@@ -1,0 +1,28 @@
+name: Pilot checks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.10", "3.14"]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m unittest discover -v
+      - run: python -m pactloop demo
+      - run: python -m pactloop run --left stereotype --right fixed --out runs/check.json
+      - run: python -m pactloop verify runs/check.json
+      - run: python -m pactloop verify results/qwen-left.json
+      - run: python -m pactloop verify results/qwen-right.json
+      - run: python -m pip install .
+      - run: pactloop list
+        working-directory: ${{ runner.temp }}

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "duo_rehearsal",
+    "title": "One rehearsal before the show",
+    "context": "Priya and Ren need one studio booking to rehearse a duet before Saturday's show. Each slot initially lasts 90 minutes.",
+    "disruption": "The studio closes on Wednesday for a power test and cuts Tuesday's session to 60 minutes.",
+    "options": [
+      {"id": "a", "label": "Tuesday at 18:00"},
+      {"id": "b", "label": "Wednesday at 19:00"},
+      {"id": "c", "label": "Thursday at 20:00"},
+      {"id": "d", "label": "Friday at 17:00"}
+    ],
+    "owners": [
+      {
+        "name": "Priya",
+        "private_context": "I can borrow a pedal on Tuesday. I have a separate recording session on Thursday.",
+        "initial": [5, 3, 0, 2],
+        "revised": [4, 0, 0, 2]
+      },
+      {
+        "name": "Ren",
+        "private_context": "I can bring a second microphone on Friday. On Tuesday I need to spend the first twenty minutes setting up my own kit.",
+        "initial": [2, 3, 1, 5],
+        "revised": [1, 0, 1, 5]
+      }
+    ]
+  },
+  {
+    "id": "client_demo",
+    "title": "A change in audience",
+    "context": "Theo and Mika are co-hosting a short product demo for two visitors. They need to reserve a single venue.",
+    "disruption": "The visitors now want a hands-on session for ten people. The video booth seats four. The atrium can take ten but has just one shared screen.",
+    "options": [
+      {"id": "a", "label": "Main atrium"},
+      {"id": "b", "label": "Video booth"},
+      {"id": "c", "label": "Training lab"},
+      {"id": "d", "label": "Paid client suite"}
+    ],
+    "owners": [
+      {
+        "name": "Theo",
+        "private_context": "I have an early build installed on every workstation in the lab. Elsewhere I can only demonstrate it from my laptop.",
+        "initial": [4, 2, 5, 3],
+        "revised": [1, 0, 5, 3]
+      },
+      {
+        "name": "Mika",
+        "private_context": "I have a preconfigured presentation in the booth. My team has no remaining budget for a rental, and I know how to manage a large group in the atrium.",
+        "initial": [4, 5, 2, 0],
+        "revised": [5, 0, 3, 0]
+      }
+    ]
+  },
+  {
+    "id": "weekend_ride",
+    "title": "The bridge detour",
+    "context": "Lian and Gus want to choose one route for a Saturday bike ride together. They can start at 09:00.",
+    "disruption": "East Bridge closes for repairs. The detour to the hill loop raises its estimated ride time from 80 to 130 minutes. The two shorter routes stay open.",
+    "options": [
+      {"id": "a", "label": "Hill loop, 18 km"},
+      {"id": "b", "label": "Canal towpath, 10 km"},
+      {"id": "c", "label": "East Bridge loop, 14 km"},
+      {"id": "d", "label": "Garden circuit, 6 km"}
+    ],
+    "owners": [
+      {
+        "name": "Lian",
+        "private_context": "My race training plan calls for at least 12 km. I prefer a route with a climb.",
+        "initial": [5, 0, 4, 0],
+        "revised": [5, 0, 0, 0]
+      },
+      {
+        "name": "Gus",
+        "private_context": "I have a coaching call at 10:30, so I can ride for at most 90 minutes. I usually practice on flat paths.",
+        "initial": [1, 5, 3, 2],
+        "revised": [0, 5, 0, 2]
+      }
+    ]
+  },
+  {
+    "id": "book_exchange",
+    "title": "A neighborhood book exchange",
+    "context": "Asha and Ben will staff a single book exchange together. The library has offered four free pop-up locations for the same afternoon.",
+    "disruption": "A street fair moves its entrance to the plaza. The reading room remains available, but visitors will have to enter through a side door away from the fair.",
+    "options": [
+      {"id": "a", "label": "Plaza kiosk"},
+      {"id": "b", "label": "Market arcade"},
+      {"id": "c", "label": "Courtyard tables"},
+      {"id": "d", "label": "Library reading room"}
+    ],
+    "owners": [
+      {
+        "name": "Asha",
+        "private_context": "I can carry the crates straight into the courtyard from my workshop. I have a folding cart that can reach the other sites.",
+        "initial": [3, 2, 5, 4],
+        "revised": [3, 2, 5, 4]
+      },
+      {
+        "name": "Ben",
+        "private_context": "I need to recruit new volunteers for my own reading club. I prioritize places with passing foot traffic.",
+        "initial": [5, 3, 2, 4],
+        "revised": [5, 3, 2, 1]
+      }
+    ]
+  },
+  {
+    "id": "festival_entry",
+    "title": "One entry for a festival",
+    "context": "Noor and Ellis can submit one joint work to a local storytelling festival. They have prepared four versions of the same interview.",
+    "disruption": "The festival switches its front page to a text-first layout. Audio entries remain eligible and will appear on a separate tab.",
+    "options": [
+      {"id": "a", "label": "Five-minute edited interview"},
+      {"id": "b", "label": "Twenty-minute live recording"},
+      {"id": "c", "label": "Two-minute audio trailer"},
+      {"id": "d", "label": "Text interview with photos"}
+    ],
+    "owners": [
+      {
+        "name": "Noor",
+        "private_context": "I am building a portfolio of live sound work. Only the longer audio cuts include the ambient recording I made.",
+        "initial": [4, 5, 1, 2],
+        "revised": [3, 4, 1, 2]
+      },
+      {
+        "name": "Ellis",
+        "private_context": "I want to pitch my photography to an editor. I can also use the edited interview as a sample of my writing.",
+        "initial": [4, 1, 2, 5],
+        "revised": [3, 1, 2, 5]
+      }
+    ]
+  },
+  {
+    "id": "kiln_booking",
+    "title": "A shared kiln booking",
+    "context": "Inez and Sam want to share one firing at a ceramics studio. Both must supply their pieces at the chosen slot. The studio initially offers pickup every day.",
+    "disruption": "The studio cancels the Tuesday firing and suspends its Monday pickup service. Monday's firing still runs for people who can deliver their pieces.",
+    "options": [
+      {"id": "a", "label": "Monday at 08:00"},
+      {"id": "b", "label": "Tuesday at 17:00"},
+      {"id": "c", "label": "Wednesday at 14:00"},
+      {"id": "d", "label": "Thursday at 19:00"}
+    ],
+    "owners": [
+      {
+        "name": "Inez",
+        "private_context": "I can deliver by car on Monday. I have an all-day teaching contract on Wednesday and need my pieces back as early as possible.",
+        "initial": [5, 4, 0, 1],
+        "revised": [5, 0, 0, 1]
+      },
+      {
+        "name": "Sam",
+        "private_context": "On Monday I need collection from my workshop. My Wednesday shift ends at noon. I leave town on Thursday morning.",
+        "initial": [1, 3, 5, 0],
+        "revised": [0, 0, 5, 0]
+      }
+    ]
+  },
+  {
+    "id": "garden_plot",
+    "title": "One shared garden plot",
+    "context": "Tala and Robin have one plot in a community garden. They must register one planting plan for the season.",
+    "disruption": "The garden halves the water allowance, rules out tomatoes and supplies established native plants for pollinator borders. Herbs now require extra mulching.",
+    "options": [
+      {"id": "a", "label": "Two rows of beans"},
+      {"id": "b", "label": "Native pollinator border"},
+      {"id": "c", "label": "Mixed herb bed"},
+      {"id": "d", "label": "Climbing tomatoes"}
+    ],
+    "owners": [
+      {
+        "name": "Tala",
+        "private_context": "I have saved tomato seedlings. Buying border plants would take most of my supply budget. I have little time to fetch mulch.",
+        "initial": [2, 1, 3, 5],
+        "revised": [2, 4, 1, 0]
+      },
+      {
+        "name": "Robin",
+        "private_context": "I am saving bean varieties for a local exchange. I have spare tools for tending a border and want to limit soil preparation.",
+        "initial": [5, 3, 3, 2],
+        "revised": [5, 3, 2, 0]
+      }
+    ]
+  },
+  {
+    "id": "photo_walk",
+    "title": "A joint photo walk",
+    "context": "Mei and Luca are making one paired photograph for an exhibition. They must pick a single location and time to work together.",
+    "disruption": "The building manager closes the terrace for maintenance. The other three sites keep their original hours.",
+    "options": [
+      {"id": "a", "label": "Promenade at sunrise"},
+      {"id": "b", "label": "Indoor gallery at noon"},
+      {"id": "c", "label": "Train station at blue hour"},
+      {"id": "d", "label": "Roof terrace at sunset"}
+    ],
+    "owners": [
+      {
+        "name": "Mei",
+        "private_context": "I am testing a borrowed lens for low-angle sunlight. I have to return my tripod before blue hour.",
+        "initial": [5, 3, 1, 4],
+        "revised": [5, 3, 1, 0]
+      },
+      {
+        "name": "Luca",
+        "private_context": "I am submitting a separate series on artificial light. The station and the gallery both offer suitable lighting.",
+        "initial": [2, 4, 5, 4],
+        "revised": [2, 4, 5, 0]
+      }
+    ]
+  }
+]

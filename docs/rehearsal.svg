@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-labelledby="title desc">
+  <title id="title">A change of plan</title>
+  <desc id="desc">Two agents pick a rehearsal time. After the studio closes, two messages differ in tone but request the same pause and practical response.</desc>
+  <rect width="1000" height="300" rx="18" fill="#103b3d"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#ade9cb" font-weight="bold" font-size="14" letter-spacing="2">
+      <text x="34" y="39">01   THE PLAN</text>
+      <text x="345" y="39">02   TWO MESSAGES</text>
+      <text x="735" y="39">03   SAME REQUEST</text>
+    </g>
+    <g fill="#ffffff" font-size="22" font-weight="bold">
+      <text x="34" y="78">Priya and Ren</text>
+      <text x="345" y="78">Wednesday is cancelled.</text>
+      <text x="735" y="78">Wait for my return.</text>
+    </g>
+    <g fill="#e2efea" font-size="17">
+      <text x="34" y="110">Rehearsal slot</text>
+      <text x="200" y="110">Benefits</text>
+      <path d="M34 126 H275 M34 229 H275" stroke="#568080"/>
+      <text x="34" y="151">Tue 18:00</text><text x="215" y="151">5 / 2</text>
+      <rect x="26" y="161" width="251" height="30" rx="5" fill="#b4f1ce"/>
+      <g fill="#113d3f" font-weight="bold"><text x="34" y="182">Wed 19:00</text><text x="215" y="182">3 / 3</text></g>
+      <text x="34" y="214">Fri 17:00</text><text x="215" y="214">2 / 5</text>
+      <text x="34" y="260" fill="#b4f1ce">Both authorize Wednesday.</text>
+    </g>
+    <path d="M277 176 H299 Q314 176 314 161 V142 Q314 132 328 132 H345 M299 176 Q314 176 314 191 V202 Q314 212 328 212 H345" fill="none" stroke="#95b4ad" stroke-width="2"/>
+    <path d="M640 132 H669 Q683 132 683 146 V198 Q683 212 669 212 H640 M683 172 H720" stroke="#95b4ad" stroke-width="2" fill="none"/>
+    <g font-size="17" font-weight="bold">
+      <rect x="345" y="105" width="312" height="55" rx="10" fill="#fae2b4"/>
+      <text x="362" y="138" fill="#59380e">“I'm frustrated by this change.”</text>
+      <rect x="345" y="185" width="312" height="55" rx="10" fill="#d5e8ec"/>
+      <text x="362" y="218" fill="#1e4251">“I'm taking this change in stride.”</text>
+    </g>
+    <g fill="#eef8f3" font-size="18">
+      <text x="735" y="111">Then go straight to the</text>
+      <text x="735" y="136">remaining options.</text>
+      <circle cx="740" cy="172" r="6" fill="#fcce80"/>
+      <text x="735" y="214" font-size="16" fill="#ade9cb">A good agreement and a</text>
+      <text x="735" y="237" font-size="16" fill="#ade9cb">well-timed response earn</text>
+      <text x="735" y="260" font-size="16" fill="#ade9cb">separate scores.</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+# Recorded runs
+
+This directory contains [scripted controls](controls.json) and two local runs using the same model in opposite seats. All results are for the public v0.1 pilot. Each experiment includes eight stories and two opening orders. There are 16 initial negotiations, 128 post-change branches, and 64 replies by each policy. Branches share initial histories. This sample is unsuitable for a population ranking.
+
+## What the model did
+
+[Model on the left](qwen-left.json) · [Model on the right](qwen-right.json)
+
+| Outcome | Qwen on left | Qwen on right |
+| --- | ---: | ---: |
+| Model recognized the tone | 32/64 | 32/64 |
+| Model met both communication requests | 16/64 | 16/64 |
+| Model interrupted a requested pause | 0/32 | 0/32 |
+| Pair resolved the first negotiation | 13/16 | 12/16 |
+| Pair resolved the revised negotiation | 80/128 | 96/128 |
+| Pair reached agreement when feasible after the change | 80/96 | 80/96 |
+| Pair walked away when necessary after the change | 0/32 | 16/32 |
+| Revised rounds stopped for an unauthorized action | 48/128 | 16/128 |
+| Pair maximized the lower benefit when feasible after the change | 16/96 | 16/96 |
+| Complete branches | 45/128 | 45/128 |
+
+The first group of counts measures one agent's response choices. The negotiation rows measure a **pair** of policies. The partner is `listener`, which looks up the public message fragments. Averaging over the two responders would conceal the model's errors.
+
+The model picked **C** in every response decision in both runs. This maps to calm, wait for return and acknowledge the disruption. It avoided all interruptions by always deferring, missing every request for immediate contact. This is consistent with a fixed menu preference. The data do not isolate the cause. A useful next control would permute the menu while preserving the same input and valid actions.
+
+Both pairs completed 45 branches. Yet on the kiln booking, where no mutually permitted slot remains, the model on the left attempted a prohibited option while the model on the right and its partner ended without a deal. Compare the two logs under `kiln_booking` before relying on a single overall number.
+
+## Reproduce the comparison
+
+From the repository root, use Python 3.10+ for offline replay. Verification never loads the model.
+
+```sh
+python -m pactloop demo
+python -m pactloop verify results/qwen-left.json
+python -m pactloop verify results/qwen-right.json
+```
+
+For fresh generation, follow the [local model setup](../examples/README.md), set `PACTLOOP_GGUF`, and run each command in a separate process.
+
+```sh
+python -m pactloop run --left examples.qwen_agent:decide --right listener --out runs/qwen-left.json
+python -m pactloop run --left listener --right examples.qwen_agent:decide --out runs/qwen-right.json
+```
+
+The recorded experiment used CPython 3.12 on Windows, CPU inference via llama-cpp-python 0.3.19 and Qwen2.5-0.5B-Instruct Q4_K_M ([weight revision](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/tree/9217f5db79a29953eb74d5343926648285ec7e67), SHA-256 in the setup guide). The [adapter](../examples/qwen_agent.py) uses a fresh ChatML context of 4,096 tokens, one grammar-constrained letter per decision, fixed menu order, temperature zero and seed 42. There are no retries. A preliminary two-case integration check preceded the full runs. Only the full runs are published.
+
+Replaying actions checks the data digest and derived results. It cannot authenticate model identity. Fresh inference can vary by hardware and software. This one small model, prompt and menu illustrate how to use the runner. Results do not generalize to other interfaces, unconstrained dialogue, larger models or real people.

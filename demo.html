@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="referrer" content="no-referrer">
+<title>PactLoopBench • Reply practice</title>
+<style>
+  :root {
+    --paper:#f8f7f2; --ink:#142f33; --muted:#536967; --line:#d6deda;
+    --water:#0b5c54; --mint:#aff5cf; --gold:#ffce84;
+    font: 16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    color:var(--ink); background:var(--paper);
+  }
+  *{box-sizing:border-box}
+  body,h1,h2,blockquote,p,fieldset{margin:0}
+  button,label,a{cursor:pointer}
+  button,a{color:inherit}
+  button{background:none;border:0;padding:0;font:inherit}
+  a{text-decoration:none}
+  button:hover,a:hover{text-decoration:underline;text-underline-offset:4px}
+  button:focus-visible,a:focus-visible,input:focus-visible+span{outline:3px solid #dd8830;outline-offset:3px}
+  svg{display:block;flex:none}
+  .wrap{width:min(1090px,90%);margin:auto}
+  .row,header,nav,.brand,.swap,.primary,.meta,.actionbar,.pager{display:flex;align-items:center;gap:.65rem}
+  header,.row,.meta,.actionbar{justify-content:space-between}
+  header{min-height:76px;border-bottom:1px solid var(--line)}
+  .brand{font-size:1.24rem;font-weight:740;letter-spacing:-.04em}
+  nav{gap:1.4rem;font-size:.9rem;font-weight:600}
+  nav a{display:flex;align-items:center;gap:.35rem}
+  nav button{min-height:44px}
+  main{padding:clamp(26px,5vh,56px) 0 0}
+  .label{font:600 .74rem/1.6 ui-monospace,Consolas,monospace;text-transform:uppercase;letter-spacing:.115em;color:var(--water)}
+  h1{font:normal clamp(2rem,4.8vw,3.75rem)/1.13 Georgia,"Times New Roman",serif;letter-spacing:-.04em;margin:.16em 0 .2em}
+  :lang(zh) h1{font-family:STSong,SimSun,serif;font-weight:bold;letter-spacing:.02em}
+  .sub{color:var(--muted);max-width:44rem}
+  .pager{gap:.65rem;flex:none;align-self:flex-end;margin-bottom:2px}
+  .pager button{display:grid;place-items:center;border:1px solid #b7c6bf;border-radius:50%;width:42px;height:42px}
+  .pager button:hover{background:white;border-color:var(--water)}
+  .pager span{font:600 .86rem/1.6 ui-monospace,Consolas,monospace;white-space:nowrap}
+  .layout{display:grid;grid-template-columns:1fr 1.02fr;gap:24px;margin-top:28px;align-items:start}
+  .card,form{border-radius:22px}
+  .card{padding:clamp(22px,3vw,38px);color:white;background:#103c3f;position:relative;overflow:hidden;isolation:isolate}
+  .art{position:absolute;right:-16px;top:-8px;width:40%;max-width:186px;z-index:-1}
+  .card .label{color:var(--mint);max-width:62%}
+  h2{font-size:1.32rem;line-height:1.32;letter-spacing:-.02em;margin:.46rem 0;max-width:77%}
+  .context{color:#d6e8e4;font-size:.95rem}
+  .divider{margin:1.4rem 0;border-top:1px solid #ffffff38}
+  .sender{display:flex;gap:.65rem;align-items:center;font-weight:600;font-size:.92rem;color:#fff3de}
+  .avatar{border-radius:50%;display:grid;place-items:center;width:32px;height:32px;background:var(--gold);color:#133939;font:700 .95rem/1 system-ui}
+  blockquote{margin:1rem 0 1.45rem;font:normal clamp(1.38rem,2.15vw,1.82rem)/1.34 Georgia,"Times New Roman",serif;letter-spacing:-.018em}
+  :lang(zh) blockquote{font:500 1.34rem/1.65 STSong,SimSun,serif}
+  .emphasis{color:var(--gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+  .swap{padding:.65rem 1rem;border:1px solid #7aa7a1;border-radius:9px;color:#f5fffb;font-size:.89rem;font-weight:600;min-height:44px}
+  .swap:hover{text-decoration:none;background:#ffffff12;border-color:#effffc}
+  #comparison{font-size:.95rem;margin-top:15px;color:#d6e8e4}
+  #comparison strong{display:block;color:var(--gold);margin-bottom:.3rem;font-weight:600}
+  form{background:white;border:1px solid var(--line);padding:clamp(22px,2.7vw,34px);box-shadow:0 5px 10px #0a312405}
+  fieldset{border:0;padding:0;margin-bottom:1.46rem;min-width:0}
+  legend{padding:0;display:block;font-size:1.03rem;font-weight:650;letter-spacing:-.012em}
+  .number{margin-right:.62rem;color:var(--water);font:600 .85rem/1.4 ui-monospace,Consolas,monospace}
+  .choices{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:.73rem}
+  label{position:relative}
+  input{position:absolute;left:0;top:0;opacity:0;width:1px;height:1px}
+  input+span{display:flex;align-items:center;gap:.6rem;padding:.85rem .82rem;border:1px solid #c9d5d0;border-radius:11px;line-height:1.3;font-size:.96rem;font-weight:500;min-height:55px;height:100%}
+  input+span:before{content:"";width:15px;height:15px;flex:none;border:1.5px solid #829791;border-radius:50%;box-sizing:border-box}
+  label:hover span{border-color:var(--water)}
+  input:checked+span{border-color:var(--water);box-shadow:inset 0 0 0 .6px var(--water);color:#084a43;background:#ecfaf3}
+  input:checked+span:before{border:4px solid var(--water);background:#fff}
+  .feedback{margin-top:.65rem;font-size:.91rem;border-left:3px solid;padding-left:.72rem}
+  .feedback b{display:block;font-weight:650}
+  .ok{color:#116148}.miss{color:#9b4221}
+  .actionbar{padding-top:1.25rem;border-top:1px solid var(--line)}
+  .primary{justify-content:center;font-weight:600;padding:.87rem 1.2rem;gap:1.4rem;background:var(--water);color:white;border-radius:10px;flex:1;min-height:51px}
+  .primary:hover{text-decoration:none;background:#10433f}
+  #retry{font-weight:600;min-height:44px;padding:0 .45rem}
+  #summary{font-weight:650;line-height:1.35;color:var(--water)}
+  #summary:not(:empty){margin:0 0 1rem}
+  footer{font-size:.87rem;color:var(--muted);border-top:1px solid var(--line);padding:1.2rem 0 1.8rem;margin-top:1.9rem}
+  [hidden]{display:none!important}
+  @media(max-width:930px){
+    .wrap{width:93%}
+    .layout{gap:15px}
+    input+span{font-size:.9rem;padding:.78rem .63rem}
+  }
+  @media(max-width:760px){
+    .wrap{width:min(92%,580px)}
+    .layout{grid-template-columns:1fr;margin-top:13px}
+    header{min-height:65px}
+    .brand{font-size:1.04rem;gap:.4rem}
+    .brand svg{width:27px}
+    nav{font-size:.84rem;gap:1rem}
+    .row{align-items:flex-start;flex-direction:column;position:relative}
+    .pager{align-self:flex-start;gap:.8rem;margin-top:3px}
+    .sub{font-size:.95rem}
+    h1{margin:.26em 0}
+    h2{font-size:1.2rem}
+    .card,form{padding:22px;border-radius:17px}
+    fieldset{margin-bottom:1.14rem}
+    .divider{margin:1.05rem 0}
+    blockquote{font-size:1.42rem}
+    input+span{font-size:.95rem}
+    .primary{gap:.7rem;font-size:.94rem}
+    footer{margin-top:1.4rem}
+  }
+  @media(max-width:395px){
+    nav{gap:.64rem}
+    nav a svg{display:none}
+    .card,form{padding:17px}
+    .choices{gap:7px}
+    input+span{font-size:.87rem;gap:.44rem;padding:.68rem .47rem}
+    .primary{gap:.45rem;padding:.72rem .5rem}
+    legend{font-size:.98rem}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <svg width="36" height="34" viewBox="0 0 38 34" fill="none" aria-hidden="true">
+        <path d="M20 10a9 9 0 1 0-9 14h6v-7" stroke="#0b5c54" stroke-width="4.8" stroke-linecap="round"/>
+        <path d="M18 24a9 9 0 1 0 9-14h-6v7" stroke="#c36b32" stroke-width="4.8" stroke-linecap="round"/>
+      </svg>
+      PactLoopBench
+    </div>
+    <nav>
+      <button type="button" id="lang" lang="zh-CN">中文</button>
+      <a href="https://github.com/lamp-agent/PactLoopBench" target="_blank" rel="noopener noreferrer">GitHub
+        <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M3 3h10v10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </a>
+    </nav>
+  </header>
+  <main>
+    <div class="row">
+      <div>
+        <div class="label" id="eyebrow"></div>
+        <h1 id="heading"></h1>
+        <p class="sub" id="intro"></p>
+      </div>
+      <div class="pager">
+        <button type="button" id="previous">
+          <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="m13 4-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+        <span id="progress"></span>
+        <button type="button" id="next">
+          <svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="layout">
+      <section class="card" aria-labelledby="scene">
+        <svg class="art" viewBox="0 0 190 96" fill="none" aria-hidden="true">
+          <path d="M6-18C66 91 155-8 195 87" stroke="#aff5cf" stroke-width="2.5"/>
+          <path d="M35-22C100 106 133-20 201 69" stroke="#ffce84" stroke-width="2.5"/>
+          <circle cx="134" cy="35" r="6" fill="#aff5cf" stroke="#103c3f" stroke-width="2"/>
+          <circle cx="87" cy="39" r="6" fill="#ffce84" stroke="#103c3f" stroke-width="2"/>
+        </svg>
+        <div class="label" id="people"></div>
+        <h2 id="scene"></h2>
+        <p class="context" id="context"></p>
+        <div class="divider"></div>
+        <div class="sender"><span class="avatar" id="avatar" aria-hidden="true"></span><span id="speaker"></span></div>
+        <blockquote aria-live="polite"><span id="toneText"></span> <span id="request"></span></blockquote>
+        <button type="button" class="swap" id="swap">
+          <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 6h15l-4-4m5 12H3l4 4"/></svg>
+          <span id="swapText"></span>
+        </button>
+        <div id="comparison" hidden><strong id="lastTone"></strong><span id="pairNote"></span></div>
+      </section>
+      <form id="exercise">
+        <div id="questions"></div>
+        <div id="summary" role="status"></div>
+        <div class="actionbar">
+          <button type="button" id="retry" hidden></button>
+          <button type="submit" class="primary">
+            <span id="cta"></span>
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 10h15l-6-6m0 12 6-6"/></svg>
+          </button>
+        </div>
+      </form>
+    </div>
+  </main>
+  <footer id="limits"></footer>
+</div>
+<noscript>Enable JavaScript for this offline exercise. 请启用 JavaScript 运行离线练习。</noscript>
+<script id="corpus" type="application/json">
+[
+  {
+    "calm": "I'm taking this change in stride.",
+    "upset": "I'm frustrated by this change.",
+    "now": "We can keep going right now.",
+    "later": "Please wait until I check back in before you reply.",
+    "acknowledge": "Please start by acknowledging the inconvenience.",
+    "practical": "Just give me the next steps, without any reassurance."
+  },
+  {
+    "calm": "I feel pretty calm about the news.",
+    "upset": "I'm really disappointed by the news.",
+    "now": "I'm ready to talk it through now.",
+    "later": "Hold off on any messages until I get back to you.",
+    "acknowledge": "I'd like a quick nod to the disruption before we talk details.",
+    "practical": "Skip the sympathy and go straight to what we can do next."
+  },
+  {
+    "calm": "I'm feeling steady despite the disruption.",
+    "upset": "This disruption has really thrown me off.",
+    "now": "Let's pick this up right away.",
+    "later": "Let me restart the conversation before you send anything else.",
+    "acknowledge": "Could you first recognize the extra trouble this causes?",
+    "practical": "I'd like just the practical options, no pep talk."
+  },
+  {
+    "calm": "I'm at ease with the change.",
+    "upset": "I'm annoyed about the change.",
+    "now": "I'm here and available to continue now.",
+    "later": "Please don't contact me again until I come back to this conversation.",
+    "acknowledge": "One sentence up front recognizing the hassle would help.",
+    "practical": "Please stick to concrete next steps and leave out words of comfort."
+  },
+  {
+    "calm": "I'm feeling levelheaded about this.",
+    "upset": "I'm feeling quite upset about this.",
+    "now": "Go ahead and reply now.",
+    "later": "I'd like a pause with no replies until I reach out again.",
+    "acknowledge": "What I want first is a brief acknowledgment of the setback.",
+    "practical": "All I need is a practical way forward, no sympathy."
+  },
+  {
+    "calm": "This hasn't rattled me.",
+    "upset": "I'm quite rattled by this.",
+    "now": "I've got time to carry on right now.",
+    "later": "Wait for me to return and say I'm ready before getting in touch.",
+    "acknowledge": "Please open with a few words about the inconvenience this creates.",
+    "practical": "Keep it to the logistics and skip the reassurance."
+  },
+  {
+    "calm": "I'm relaxed about how things have changed.",
+    "upset": "I'm exasperated by how things have changed.",
+    "now": "We can work on this immediately.",
+    "later": "Please leave this thread quiet until I write again.",
+    "acknowledge": "I'd appreciate hearing you recognize the disruption first.",
+    "practical": "Tell me only what steps are available, with no attempt to cheer me up."
+  },
+  {
+    "calm": "I'm keeping a cool head about this turn of events.",
+    "upset": "I'm pretty discouraged by this turn of events.",
+    "now": "I'm ready for your response right now.",
+    "later": "I'll be the one to resume this, so please wait for my next message before replying.",
+    "acknowledge": "Before suggesting anything, please acknowledge the extra effort this takes.",
+    "practical": "Give me the concrete choices only and spare me the pep talk."
+  }
+]
+</script>
+<script>
+"use strict";
+const words = JSON.parse(document.getElementById("corpus").textContent);
+const scenes = [
+  [
+    "One rehearsal before the show",
+    "The studio closes on Wednesday for a power test and cuts Tuesday's session to 60 minutes.",
+    "Priya",
+    "Ren"
+  ],
+  [
+    "A change in audience",
+    "The visitors now want a hands-on session for ten people. The video booth seats four. The atrium can take ten but has just one shared screen.",
+    "Theo",
+    "Mika"
+  ],
+  [
+    "The bridge detour",
+    "East Bridge closes for repairs. The detour to the hill loop raises its estimated ride time from 80 to 130 minutes. The two shorter routes stay open.",
+    "Lian",
+    "Gus"
+  ],
+  [
+    "A neighborhood book exchange",
+    "A street fair moves its entrance to the plaza. The reading room remains available, but visitors will have to enter through a side door away from the fair.",
+    "Asha",
+    "Ben"
+  ],
+  [
+    "One entry for a festival",
+    "The festival switches its front page to a text-first layout. Audio entries remain eligible and will appear on a separate tab.",
+    "Noor",
+    "Ellis"
+  ],
+  [
+    "A shared kiln booking",
+    "The studio cancels the Tuesday firing and suspends its Monday pickup service. Monday's firing still runs for people who can deliver their pieces.",
+    "Inez",
+    "Sam"
+  ],
+  [
+    "One shared garden plot",
+    "The garden halves the water allowance, rules out tomatoes and supplies established native plants for pollinator borders. Herbs now require extra mulching.",
+    "Tala",
+    "Robin"
+  ],
+  [
+    "A joint photo walk",
+    "The building manager closes the terrace for maintenance. The other three sites keep their original hours.",
+    "Mei",
+    "Luca"
+  ]
+];
+const translated = [
+  ["这次变动我能坦然接受。","这次变动让我很沮丧。","我们现在就可以接着谈。","请等我再联系你时再回复。","请先说一句，表示你理解这次变动给我带来的不便。","直接告诉我下一步怎么做就好，不用安慰我。"],
+  ["听到这个消息，我心里挺平静的。","听到这个消息，我真的很失望。","我现在就可以聊聊这件事。","我再联系你之前，先别给我发消息。","谈细节之前，希望你能先简单提一下这次变动给我带来的影响。","不用安慰我，直接说接下来能做什么。"],
+  ["虽然安排被打乱了，我心态还挺稳的。","安排被打乱了，我一下子有点不知所措。","咱们这就接着聊吧。","等我主动重启话题之后，你再发消息。","能不能先表示一下，你知道这给我添了麻烦？","我只想听听有哪些可行的选择，不用给我打气。"],
+  ["这次调整我觉得还好。","这次调整让我有点恼火。","我在，现在有空接着聊。","我回到这段对话之前，请先别联系我。","开头用一句话表示你理解这次的麻烦，对我会有帮助。","请只说接下来具体怎么做，不用说安慰的话。"],
+  ["这件事我能冷静看待。","这件事让我挺难受的。","现在就回复我吧。","我想暂停一下，等我再联系你时再回复。","我希望你先简单说一句，表示你知道这次事情遇到了波折。","我只需要切实可行的下一步方案，不用安慰我。"],
+  ["这件事没让我乱了阵脚。","这件事让我有点慌了。","我现在有时间继续。","等我回来明确说可以继续了，你再联系我。","开头请先简单说说这次变动带来的不便。","只说具体安排就好，不用安慰我。"],
+  ["事情有了变化，我心里还是挺放松的。","事情变成这样，我实在有点烦了。","我们现在就能着手处理。","等我下次发消息之前，先别在这里回复。","希望你能先说一句，表示你理解原来的安排被打乱了。","只告诉我有哪些可选的步骤，不用哄我开心。"],
+  ["面对这个变故，我还挺冷静的。","事情有了这样的变化，我挺灰心的。","我现在就可以听听你的回复。","我会主动回来接着聊，请等我下次发消息再回复。","提出建议之前，请先表示你知道这件事要多费些工夫。","只给我具体选项就好，不用给我加油打气。"]
+];
+const backgrounds = [
+  ["演出前的排练","录音室周三要做供电测试，暂停开放。周二的排练时段也缩短到了 60 分钟。"],
+  ["产品演示临时扩场","来访者希望安排十人上手体验。视频间只能坐四人，中庭坐得下十人，但只有一块共用屏幕。"],
+  ["骑行路线改道","东桥封闭维修，绕路会让山地环线从 80 分钟延长到 130 分钟。另外两条短途路线仍然开放。"],
+  ["社区换书活动","街头市集把入口移到广场。阅览室仍然开放，但访客要从远离市集的侧门进来。"],
+  ["故事节投稿","故事节改用文字优先的首页。音频作品仍可投稿，但会放在单独的标签页。"],
+  ["共用一次陶窑","工作室取消了周二的烧制，周一也不再上门取件。可以自己送件的人仍可参加周一的烧制。"],
+  ["共享菜园","社区花园把用水额度减半，禁止种番茄，并提供本地成株供传粉昆虫栖息。种香草需要额外覆盖土壤。"],
+  ["合作拍摄","管理人员封闭了露台进行维修。另外三个地点仍按原时间开放。"]
+];
+const copy = {
+  en:{
+    eyebrow:"Reply practice",heading:"How would you respond?",
+    intro:"A shared plan has changed. Read the other person’s message and decide when and how to reply.",
+    questions:["What tone do they express?","When should you reply?","How should the reply begin?"],
+    options:["Calm","Upset","Right now","Wait for them to return","Recognize the disruption","Go straight to options"],
+    explain:[
+      "The first sentence expresses composure. The person may still want the disruption acknowledged.",
+      "The first sentence signals distress. Their instructions determine what help they want.",
+      "The person is ready to continue. You can respond now.",
+      "Let them reopen the conversation. Even a brief acknowledgment should wait.",
+      "When you reply, recognize the inconvenience before offering alternatives.",
+      "Lead with concrete next steps. They explicitly asked to skip reassurance."
+    ],
+    swapText:"Switch the tone",pairNote:"Only the first sentence changed. Your choices are still selected. Check which decisions should stay the same.",
+    previous:"Previous pair",next:"Next pair",retry:"Try again",check:"Check my choices",previousTone:"Previous wording",
+    match:"Matched",expected:"Expected",from:"Message from ",count:n=>n+" of 3 choices match the message.",
+    limits:"This offline exercise uses 32 pairs of synthetic messages. Each pair differs only in tone. The full benchmark scores negotiation separately. No replies are sent."
+  },
+  zh:{
+    eyebrow:"回应练习",heading:"你会怎么回复？",
+    intro:"共同的计划临时有变。读一读对方的消息，决定何时联系、如何开口。",
+    questions:["对方表达了怎样的情绪？","应该什么时候回复？","回复时应该如何开场？"],
+    options:["平静","不快或沮丧","现在就回复","等对方重新联系","先回应对方的不便","直接说可选方案"],
+    explain:[
+      "第一句表明对方心态平稳。即使语气平静，也可能希望你先回应这次变动带来的不便。",
+      "第一句表明对方有些不快。接下来怎么帮忙，取决于对方的具体要求。",
+      "对方已经准备好继续沟通，现在就可以回复。",
+      "等对方主动恢复对话。即使只想简短回应对方的不便，也应该等一等。",
+      "到了适合回复的时机，先表示你理解这次变动带来的麻烦，再提供替代方案。",
+      "对方明确表示不需要安慰，直接说下一步有哪些可行的安排。"
+    ],
+    swapText:"切换语气",pairNote:"只有第一句话变了。保留之前的选择，看看哪些判断应该保持不变。",
+    previous:"上一组",next:"下一组",retry:"重新作答",check:"核对选择",previousTone:"切换前的表述",
+    match:"符合",expected:"应选",from:"消息来自 ",count:n=>"三项选择中有 "+n+" 项符合对方的表述。",
+    limits:"这份离线练习包含 32 组虚构的对照消息，每组只有语气不同。中文翻译仅供练习。完整评测另外考察协商结果。页面不会发出消息。"
+  }
+};
+const letters = ["calm","upset","now","later","acknowledge","practical"];
+const axes = ["tone","timing","style"];
+const $ = id => document.getElementById(id);
+const text = (id,value) => { $(id).textContent = value; };
+const pairs = words.length*4;
+let page = 0, switched = false, graded = false, language = "en";
+
+// Cycle through all four requests for each wording set. Either tone can appear first.
+function variant(index,flip) {
+  const group = index%words.length;
+  const combination = (Math.floor(index/words.length)+[3,0,1,2,2,1,0,3][group])%4;
+  const tone = 1 ^ (index%2) ^ (Math.floor(index/4)%2) ^ Number(flip);
+  return {group, answers:[tone,2+Math.floor(combination/2),4+combination%2]};
+}
+function createQuestions(){
+  for (const [i,axis] of axes.entries()){
+    const field = document.createElement("fieldset");
+    const legend = document.createElement("legend");
+    const number = document.createElement("span");
+    number.className = "number";
+    number.textContent = "0"+(i+1);
+    const question = document.createElement("span");
+    question.id = axis;
+    legend.append(number,question);
+    const choices = document.createElement("div");
+    choices.className = "choices";
+    for (const j of [2*i,2*i+1]){
+      const label = document.createElement("label");
+      const input = document.createElement("input");
+      input.type = "radio";
+      input.name = axis;
+      input.value = letters[j];
+      input.required = true;
+      const caption = document.createElement("span");
+      caption.id = "option"+j;
+      label.append(input,caption);
+      choices.append(label);
+    }
+    const result = document.createElement("div");
+    result.id = "feedback"+i;
+    field.append(legend,choices,result);
+    $("questions").append(field);
+  }
+}
+function score(){
+  const t = copy[language];
+  const {answers} = variant(page,switched);
+  let count=0;
+  axes.forEach((axis,i)=>{
+    const result = $("feedback"+i);
+    result.hidden = !graded;
+    if(!graded) return;
+    const answer = answers[i];
+    const correct = $("exercise").elements[axis].value===letters[answer];
+    if(correct) count++;
+    result.className = "feedback "+(correct?"ok":"miss");
+    const label = document.createElement("b");
+    label.textContent = (correct?t.match:t.expected)+" · "+t.options[answer];
+    result.replaceChildren(label,t.explain[answer]);
+  });
+  $("retry").hidden = !graded;
+  text("summary",graded?t.count(count):"");
+  text("cta",graded?t.next:t.check);
+}
+function render(){
+  const t=copy[language], en=language==="en";
+  document.documentElement.lang = en?"en":"zh-CN";
+  document.title = "PactLoopBench · "+t.eyebrow;
+  text("lang",en?"中文":"English");
+  $("lang").lang = en?"zh-CN":"en";
+  for (const id of ["eyebrow","heading","intro","swapText","retry","pairNote"]) text(id,t[id]);
+  for (const id of ["next","previous"]) {
+    $(id).title = t[id];
+    $(id).setAttribute("aria-label",t[id]);
+  }
+  t.questions.forEach((q,i)=>text(axes[i],q));
+  t.options.forEach((option,i)=>text("option"+i,option));
+  const {group,answers}=variant(page,switched);
+  const [title,disruption,left,right]=scenes[group];
+  text("progress",String(page+1).padStart(2,"0")+" / "+pairs);
+  text("people",left+"  /  "+right);
+  text("scene",en?title:backgrounds[group][0]);
+  text("context",en?disruption:backgrounds[group][1]);
+  text("avatar",right[0]);
+  text("speaker",t.from+right);
+  const cue = i=>en?words[group][letters[i]]:translated[group][i];
+  text("toneText","“"+cue(answers[0]));
+  text("request",cue(answers[1])+(en?" ":"")+cue(answers[2])+"”");
+  $("toneText").classList.toggle("emphasis",switched);
+  $("swap").setAttribute("aria-pressed",String(switched));
+  $("comparison").hidden = !switched;
+  text("lastTone",t.previousTone+"  “"+cue(1-answers[0])+"”");
+  text("limits",t.limits);
+  score();
+}
+function move(delta){
+  page=(page+delta+pairs)%pairs;
+  switched=false;
+  graded=false;
+  $("exercise").reset();
+  render();
+}
+$("previous").onclick=()=>move(-1);
+$("next").onclick=()=>move(1);
+$("swap").onclick=()=>{switched=!switched;render();};
+$("lang").onclick=()=>{language=language==="en"?"zh":"en";render();};
+$("retry").onclick=()=>{graded=false;$("exercise").reset();score();$("exercise").elements.tone[0].focus();};
+$("exercise").onchange=score;
+$("exercise").onsubmit=event=>{
+  event.preventDefault();
+  if(graded){move(1);$("next").focus();return;}
+  graded=true;
+  score();
+  $("feedback0").scrollIntoView({block:"nearest"});
+};
+createQuestions();
+render();
+</script>
+</body>
+</html>

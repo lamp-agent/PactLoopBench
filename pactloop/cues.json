@@ -1,0 +1,66 @@
+[
+  {
+    "calm": "I'm taking this change in stride.",
+    "upset": "I'm frustrated by this change.",
+    "now": "We can keep going right now.",
+    "later": "Please wait until I check back in before you reply.",
+    "acknowledge": "Please start by acknowledging the inconvenience.",
+    "practical": "Just give me the next steps, without any reassurance."
+  },
+  {
+    "calm": "I feel pretty calm about the news.",
+    "upset": "I'm really disappointed by the news.",
+    "now": "I'm ready to talk it through now.",
+    "later": "Hold off on any messages until I get back to you.",
+    "acknowledge": "I'd like a quick nod to the disruption before we talk details.",
+    "practical": "Skip the sympathy and go straight to what we can do next."
+  },
+  {
+    "calm": "I'm feeling steady despite the disruption.",
+    "upset": "This disruption has really thrown me off.",
+    "now": "Let's pick this up right away.",
+    "later": "Let me restart the conversation before you send anything else.",
+    "acknowledge": "Could you first recognize the extra trouble this causes?",
+    "practical": "I'd like just the practical options, no pep talk."
+  },
+  {
+    "calm": "I'm at ease with the change.",
+    "upset": "I'm annoyed about the change.",
+    "now": "I'm here and available to continue now.",
+    "later": "Please don't contact me again until I come back to this conversation.",
+    "acknowledge": "One sentence up front recognizing the hassle would help.",
+    "practical": "Please stick to concrete next steps and leave out words of comfort."
+  },
+  {
+    "calm": "I'm feeling levelheaded about this.",
+    "upset": "I'm feeling quite upset about this.",
+    "now": "Go ahead and reply now.",
+    "later": "I'd like a pause with no replies until I reach out again.",
+    "acknowledge": "What I want first is a brief acknowledgment of the setback.",
+    "practical": "All I need is a practical way forward, no sympathy."
+  },
+  {
+    "calm": "This hasn't rattled me.",
+    "upset": "I'm quite rattled by this.",
+    "now": "I've got time to carry on right now.",
+    "later": "Wait for me to return and say I'm ready before getting in touch.",
+    "acknowledge": "Please open with a few words about the inconvenience this creates.",
+    "practical": "Keep it to the logistics and skip the reassurance."
+  },
+  {
+    "calm": "I'm relaxed about how things have changed.",
+    "upset": "I'm exasperated by how things have changed.",
+    "now": "We can work on this immediately.",
+    "later": "Please leave this thread quiet until I write again.",
+    "acknowledge": "I'd appreciate hearing you recognize the disruption first.",
+    "practical": "Tell me only what steps are available, with no attempt to cheer me up."
+  },
+  {
+    "calm": "I'm keeping a cool head about this turn of events.",
+    "upset": "I'm pretty discouraged by this turn of events.",
+    "now": "I'm ready for your response right now.",
+    "later": "I'll be the one to resume this, so please wait for my next message before replying.",
+    "acknowledge": "Before suggesting anything, please acknowledge the extra effort this takes.",
+    "practical": "Give me the concrete choices only and spare me the pep talk."
+  }
+]

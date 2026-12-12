@@ -1,0 +1,20 @@
+# Contributing
+
+Start with [the protocol](docs/protocol.md) and [the cases](docs/cases.md). Small pull requests that add a diagnostic, a paired wording set or a reproducible adapter are welcome.
+
+- Keep cases fictional. Exclude private conversations, accounts, model weights, access details and local paths.
+- Include a counterexample that an overconfident or overly cautious policy fails. Explain what is held fixed and what changes.
+- For a behavioral change, add tests and distinguish a new protocol from a compatible correction. Keep existing versions replayable.
+- For model experiments, disclose prompt, decoding settings, model revision, seat, opponent and errors. Report counts by seat. Keep new experiments separate from the frozen reference traces.
+- When proposing more stories, pair every story with a complete wording set. Changes to the released dataset require a version change and new reference results.
+
+Run from a checkout with Python 3.10 or newer.
+
+```sh
+python -m unittest discover -v
+python -m pactloop demo
+python -m pactloop verify results/qwen-left.json
+python -m pactloop verify results/qwen-right.json
+```
+
+The pilot uses the MIT license. Only contribute material you are allowed to share on these terms.
