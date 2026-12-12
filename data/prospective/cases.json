@@ -1,0 +1,1394 @@
+[
+  {
+    "id": "outdoors_heron",
+    "title": "A Heron for the Hallway",
+    "context": "Two neighbors want a bird photograph for the blank wall by their mailboxes. They can try one spot on Sunday morning.",
+    "owners": [
+      {
+        "name": "Ada",
+        "private_context": "My short lens excels at the hide. The mill has reliable ducks, the orchard takes patience, and I rarely get close enough at the steps.",
+        "initial": [
+          2,
+          3,
+          5,
+          4
+        ],
+        "revised": [
+          5,
+          3,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "Linus",
+        "private_context": "I love birds in flight against the river. The orchard has good silhouettes and the hide is cozy, but I have plenty of still pond shots.",
+        "initial": [
+          5,
+          4,
+          3,
+          1
+        ],
+        "revised": [
+          4,
+          5,
+          1,
+          3
+        ]
+      }
+    ],
+    "disruption": "The ferry is off for repainting. Gulls are landing right on the steps, the flock usually at the hide has scattered, and the mill wheel is stirring up the ducks. Swifts are circling the orchard.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Ferry steps"
+      },
+      {
+        "id": "b",
+        "label": "Orchard gate"
+      },
+      {
+        "id": "c",
+        "label": "Reed hide"
+      },
+      {
+        "id": "d",
+        "label": "Old mill pond"
+      }
+    ]
+  },
+  {
+    "id": "outdoors_postmark",
+    "title": "The Hilltop Postbox",
+    "context": "Two pen pals visiting the same village want to walk together before posting their annual letters. They have one afternoon free.",
+    "owners": [
+      {
+        "name": "Nessa",
+        "private_context": "I promised to push my nephew's buggy. The ridge turnstile is too narrow. I love the level meadow and the stairs have a side ramp. The towpath is a long detour.",
+        "initial": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "revised": [
+          0,
+          5,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Bram",
+        "private_context": "I agreed to bring my sister's terrier. Dogs are barred from the canal. He loves the ridge, the meadow is good for sniffing and the garden gets crowded.",
+        "initial": [
+          5,
+          0,
+          3,
+          4
+        ],
+        "revised": [
+          5,
+          0,
+          4,
+          3
+        ]
+      }
+    ],
+    "disruption": "A sheep fair has put ladder stiles at both meadow entrances and taken over the garden ramp for stalls. The stairs are unusually quiet. A temporary bridge cuts the towpath walk in half.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Ridge path"
+      },
+      {
+        "id": "b",
+        "label": "Canal towpath"
+      },
+      {
+        "id": "c",
+        "label": "Garden stairs"
+      },
+      {
+        "id": "d",
+        "label": "Clover meadow"
+      }
+    ]
+  },
+  {
+    "id": "outdoors_kite",
+    "title": "Tail Test",
+    "context": "Two friends want to test a homemade ribbon kite and film a single take. They must settle on a launch site.",
+    "owners": [
+      {
+        "name": "Oren",
+        "private_context": "I want texture behind the kite. Surf beats the dunes, the flats have some nice ripples and I would rather keep goalposts out of shot. I can film from a boardwalk.",
+        "initial": [
+          4,
+          3,
+          2,
+          5
+        ],
+        "revised": [
+          3,
+          5,
+          1,
+          4
+        ]
+      },
+      {
+        "name": "Kira",
+        "private_context": "I need a launch patch above water. Short dry grass is ideal, the flats usually work and the lawn is a hike. Beach sand gets into every knot.",
+        "initial": [
+          3,
+          5,
+          5,
+          1
+        ],
+        "revised": [
+          5,
+          1,
+          4,
+          0
+        ]
+      }
+    ],
+    "disruption": "The tide covers the entire beach launch area. The flats are damp but mirror the sky. A shuttle now stops at the lawn, where workers have hung a large banner. Extra goals went up at the field.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Dune lawn"
+      },
+      {
+        "id": "b",
+        "label": "Salt flats"
+      },
+      {
+        "id": "c",
+        "label": "Practice field"
+      },
+      {
+        "id": "d",
+        "label": "South beach"
+      }
+    ]
+  },
+  {
+    "id": "kitchen_pears",
+    "title": "The Last Six Pears",
+    "context": "Two flatmates are turning the last pears from their fruit box into one dish for tonight's supper.",
+    "owners": [
+      {
+        "name": "Hugo",
+        "private_context": "I like fruit with warm spices and browned edges. Raw pears are fine with a little bite, and I find tart crust fiddly to serve.",
+        "initial": [
+          3,
+          2,
+          4,
+          5
+        ],
+        "revised": [
+          1,
+          3,
+          5,
+          4
+        ]
+      },
+      {
+        "name": "Imani",
+        "private_context": "I enjoy pastry work and a crisp slaw. Compote feels a little plain unless the pears are very ripe. Scrubbing our grill pan is usually more work than dinner warrants.",
+        "initial": [
+          4,
+          5,
+          2,
+          3
+        ],
+        "revised": [
+          2,
+          1,
+          3,
+          5
+        ]
+      }
+    ],
+    "disruption": "The pears have softened too much for neat slices. A neighbor returns a clean sheet grill with a spice rub, and a roll of ready pastry turns up in the fridge.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Pear slaw"
+      },
+      {
+        "id": "b",
+        "label": "Pear tart"
+      },
+      {
+        "id": "c",
+        "label": "Grilled halves"
+      },
+      {
+        "id": "d",
+        "label": "Spiced compote"
+      }
+    ]
+  },
+  {
+    "id": "kitchen_jar",
+    "title": "One Jar for the Train",
+    "context": "Two cousins sharing a train table want to pack a single jar of something to spread on bread.",
+    "owners": [
+      {
+        "name": "Dev",
+        "private_context": "I prize a savory lunch, especially hummus. I only eat apple butter with cheese, which I packed. Olive paste is salty and plain peas rather dull.",
+        "initial": [
+          3,
+          4,
+          5,
+          2
+        ],
+        "revised": [
+          4,
+          0,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "Mara",
+        "private_context": "I am using only what is in my cupboard. I am out of chickpeas. I have fine apples and decent olives, and shelling the peas would take a while.",
+        "initial": [
+          4,
+          5,
+          0,
+          3
+        ],
+        "revised": [
+          3,
+          5,
+          0,
+          2
+        ]
+      }
+    ],
+    "disruption": "The cheese went in a different suitcase. The only bread left is a savory onion loaf. A tiny bag of herbs turns up, and the olives need pitting.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Olive paste"
+      },
+      {
+        "id": "b",
+        "label": "Apple butter"
+      },
+      {
+        "id": "c",
+        "label": "Lemon hummus"
+      },
+      {
+        "id": "d",
+        "label": "Pea mash"
+      }
+    ]
+  },
+  {
+    "id": "kitchen_waffle",
+    "title": "Waffle Iron Relay",
+    "context": "Two siblings will make one batch of waffles together before handing the borrowed iron back to their aunt.",
+    "owners": [
+      {
+        "name": "Celeste",
+        "private_context": "I want a long rise for a crisp shell. Cornmeal comes close. I have no grinder for the whole oats. I save cocoa for special occasions with really good chocolate.",
+        "initial": [
+          2,
+          5,
+          0,
+          4
+        ],
+        "revised": [
+          5,
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "name": "Arlo",
+        "private_context": "I like hearty oats best and yeast a close second. I promised to save the cornmeal for tomorrow. Our whisk sprays batter, so I only use cocoa when I can change clothes afterward.",
+        "initial": [
+          3,
+          4,
+          5,
+          0
+        ],
+        "revised": [
+          0,
+          1,
+          5,
+          0
+        ]
+      }
+    ],
+    "disruption": "Their aunt moves pickup forward, leaving time only for a token rise. The cornmeal needs sifting. She brings premium dark cocoa and asks them to arrive dressed for a choir photo immediately after cooking.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Cocoa hearts"
+      },
+      {
+        "id": "b",
+        "label": "Yeast waffles"
+      },
+      {
+        "id": "c",
+        "label": "Oat waffles"
+      },
+      {
+        "id": "d",
+        "label": "Cornmeal squares"
+      }
+    ]
+  },
+  {
+    "id": "crafts_ribbon",
+    "title": "The Blue Ribbon Box",
+    "context": "Two friends found a box of satin scraps. They want to make one kind of keepsake together for their old dance class.",
+    "owners": [
+      {
+        "name": "Sela",
+        "private_context": "I love sculpting whole blooms with long strips. Cuffs let me play with color. Rosettes feel repetitive and bows barely use the satin.",
+        "initial": [
+          4,
+          2,
+          3,
+          5
+        ],
+        "revised": [
+          5,
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "name": "Tobin",
+        "private_context": "I want something easy to mail. Flat bookmarks are ideal, cuffs fit most envelopes and rosettes are cute. Roses need padding.",
+        "initial": [
+          4,
+          5,
+          3,
+          2
+        ],
+        "revised": [
+          2,
+          5,
+          4,
+          3
+        ]
+      }
+    ],
+    "disruption": "The scraps turn out to be mostly short lengths in vivid colors. A stack of padded mailers arrives, each just too narrow for a finished cuff without folding it.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Braided cuffs"
+      },
+      {
+        "id": "b",
+        "label": "Bookmark bows"
+      },
+      {
+        "id": "c",
+        "label": "Tiny rosettes"
+      },
+      {
+        "id": "d",
+        "label": "Ribbon roses"
+      }
+    ]
+  },
+  {
+    "id": "crafts_tile",
+    "title": "One Square of Summer",
+    "context": "Two housemates have one tile to decorate at a drop-in pottery studio. They need to choose a technique.",
+    "owners": [
+      {
+        "name": "Jules",
+        "private_context": "I love precise wax patterns and delicate lines. I enjoy gathering leaves but find uniform dots tedious. I need a station where I can sit.",
+        "initial": [
+          5,
+          4,
+          2,
+          3
+        ],
+        "revised": [
+          0,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Pia",
+        "private_context": "I want natural shapes or playful spots. Straight strokes feel stiff. I left my required wax workshop pass at home.",
+        "initial": [
+          0,
+          3,
+          4,
+          5
+        ],
+        "revised": [
+          0,
+          2,
+          5,
+          3
+        ]
+      }
+    ],
+    "disruption": "The wax room goes standing-only. A new set of irregular sponges arrives. The studio supplies intricate leaf stamps in place of fresh leaves and swaps fine brushes for broad ones.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Wax resist"
+      },
+      {
+        "id": "b",
+        "label": "Painted lines"
+      },
+      {
+        "id": "c",
+        "label": "Sponge dots"
+      },
+      {
+        "id": "d",
+        "label": "Leaf print"
+      }
+    ]
+  },
+  {
+    "id": "crafts_patch",
+    "title": "Pockets for a Picnic Rug",
+    "context": "Two cousins plan to attach a single pocket to a picnic rug during their sewing afternoon.",
+    "owners": [
+      {
+        "name": "Rina",
+        "private_context": "I want a secure place for keys. Mesh zips shut, denim buttons and felt stretches. I promised my canvas offcut to the knitting club.",
+        "initial": [
+          3,
+          4,
+          0,
+          5
+        ],
+        "revised": [
+          2,
+          5,
+          0,
+          5
+        ]
+      },
+      {
+        "name": "Nico",
+        "private_context": "My little hand press only takes single layers. The zipper tape is too thick. Felt is forgiving, canvas wears well and denim is hard to punch.",
+        "initial": [
+          5,
+          3,
+          4,
+          0
+        ],
+        "revised": [
+          0,
+          0,
+          5,
+          0
+        ]
+      }
+    ],
+    "disruption": "The felt and denim both arrive with thick backing fused on. The canvas edges are already sealed and a matching denim button is tucked in the parcel.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Felt sleeve"
+      },
+      {
+        "id": "b",
+        "label": "Denim flap"
+      },
+      {
+        "id": "c",
+        "label": "Canvas pouch"
+      },
+      {
+        "id": "d",
+        "label": "Zipped mesh"
+      }
+    ]
+  },
+  {
+    "id": "music_duet",
+    "title": "The Stairwell Duet",
+    "context": "Two musicians plan to record one acoustic duet in their building this weekend. They need a place for the take.",
+    "owners": [
+      {
+        "name": "Felix",
+        "private_context": "I need to hear the plucked notes clearly. The lounge is ideal, the garage is quiet and the stairs echo. Wind rattles my music stand outside.",
+        "initial": [
+          3,
+          2,
+          4,
+          5
+        ],
+        "revised": [
+          4,
+          1,
+          5,
+          3
+        ]
+      },
+      {
+        "name": "Iris",
+        "private_context": "I like long echoes and the open air. The garage sounds a bit hollow and the lounge too muted. My instrument must stay dry.",
+        "initial": [
+          5,
+          4,
+          3,
+          2
+        ],
+        "revised": [
+          1,
+          0,
+          2,
+          5
+        ]
+      }
+    ],
+    "disruption": "Showers arrive with a stiff breeze. Rugs are laid on the stairs, the lounge fills with soft furniture and a rack of acoustic panels appears in the garage.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Stone stairs"
+      },
+      {
+        "id": "b",
+        "label": "Roof garden"
+      },
+      {
+        "id": "c",
+        "label": "Empty garage"
+      },
+      {
+        "id": "d",
+        "label": "Carpeted lounge"
+      }
+    ]
+  },
+  {
+    "id": "music_request",
+    "title": "A Tune for the Cake",
+    "context": "Two siblings promised a live instrumental number for a family cake cutting. They must pick one piece from their own songbook.",
+    "owners": [
+      {
+        "name": "Tessa",
+        "private_context": "The waltz has my favorite bass line. The march is lively and the air runs a little long. I never learned the reel.",
+        "initial": [
+          0,
+          5,
+          3,
+          4
+        ],
+        "revised": [
+          0,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Wes",
+        "private_context": "I know everything except the march. The reel is my showpiece. I can follow the air from the loose last page, and the waltz is pleasant enough.",
+        "initial": [
+          5,
+          3,
+          4,
+          0
+        ],
+        "revised": [
+          5,
+          2,
+          0,
+          0
+        ]
+      }
+    ],
+    "disruption": "The host cuts the introduction in half and requests a brisk finish. The loose page of the air has gone missing. The waltz loses its bass solo and ends abruptly.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Plum Reel"
+      },
+      {
+        "id": "b",
+        "label": "Copper Waltz"
+      },
+      {
+        "id": "c",
+        "label": "Honey Air"
+      },
+      {
+        "id": "d",
+        "label": "Mint March"
+      }
+    ]
+  },
+  {
+    "id": "music_label",
+    "title": "Side B",
+    "context": "Two friends are making a cassette of their own rehearsals. There is room for one more track on the second side.",
+    "owners": [
+      {
+        "name": "Mina",
+        "private_context": "I want a polished finish and rule out any clipped notes. The bass take sounded clean in rehearsal. The jam has charm, the piano needs tuning and rain hiss nearly drowns the voices.",
+        "initial": [
+          3,
+          2,
+          5,
+          4
+        ],
+        "revised": [
+          5,
+          4,
+          0,
+          2
+        ]
+      },
+      {
+        "name": "Galen",
+        "private_context": "The porch has everyone laughing, which I love. The piano sounds intimate, the chorus is sweet and the bass feels lonely.",
+        "initial": [
+          4,
+          3,
+          2,
+          5
+        ],
+        "revised": [
+          3,
+          1,
+          4,
+          5
+        ]
+      }
+    ],
+    "disruption": "A better piano take surfaces. The bass take ends with a lovely laugh but has a clipped note. Filtering the chorus removes the hiss and most low voices. The jam has a rough splice.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Piano sketch"
+      },
+      {
+        "id": "b",
+        "label": "Rain chorus"
+      },
+      {
+        "id": "c",
+        "label": "Bass solo"
+      },
+      {
+        "id": "d",
+        "label": "Porch jam"
+      }
+    ]
+  },
+  {
+    "id": "home_light",
+    "title": "The Reading Lamp",
+    "context": "Two tenants are pooling a store credit for one lamp for their shared reading corner.",
+    "owners": [
+      {
+        "name": "Bea",
+        "private_context": "I use the desk for maps. A clip leaves it clear and the arc comes close. A globe would push me over to the dining table. Our lease bars drilling.",
+        "initial": [
+          4,
+          0,
+          2,
+          5
+        ],
+        "revised": [
+          3,
+          0,
+          1,
+          5
+        ]
+      },
+      {
+        "name": "Soren",
+        "private_context": "I need to read at the desk. I like broad light from above. A globe gives a nice glow and clips tend to slip. I have no tools to mount a sconce.",
+        "initial": [
+          5,
+          0,
+          4,
+          3
+        ],
+        "revised": [
+          2,
+          0,
+          0,
+          5
+        ]
+      }
+    ],
+    "disruption": "A deep bookcase arrives beside the desk, blocking the arc and offering a sturdy clip rail. The globe now comes only with a heavy base wider than the desk's free edge.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Floor arc"
+      },
+      {
+        "id": "b",
+        "label": "Wall sconce"
+      },
+      {
+        "id": "c",
+        "label": "Desk globe"
+      },
+      {
+        "id": "d",
+        "label": "Clip light"
+      }
+    ]
+  },
+  {
+    "id": "home_coats",
+    "title": "The Coat Nook",
+    "context": "Two roommates want to turn one bare nook into coat storage before their friends visit.",
+    "owners": [
+      {
+        "name": "Otis",
+        "private_context": "I need a spot for every coat. I prefer hidden storage, then a slim tree. The rail fits my short jackets, but a rack crowds the door.",
+        "initial": [
+          4,
+          2,
+          5,
+          3
+        ],
+        "revised": [
+          5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "Lena",
+        "private_context": "I want coats off the floor. Pegs look tidy and a rack moves easily. Baskets work only if stackable. I promised to keep our bamboo tree for hats.",
+        "initial": [
+          0,
+          4,
+          2,
+          5
+        ],
+        "revised": [
+          0,
+          5,
+          0,
+          4
+        ]
+      }
+    ],
+    "disruption": "A trunk of four long coats arrives early. The rail is too low for them and the rack has only three hangers. The baskets have lost their stacking clips and fit just two coats unstacked. The tree gains four upper hooks.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Bamboo tree"
+      },
+      {
+        "id": "b",
+        "label": "Rolling rack"
+      },
+      {
+        "id": "c",
+        "label": "Basket stack"
+      },
+      {
+        "id": "d",
+        "label": "Peg rail"
+      }
+    ]
+  },
+  {
+    "id": "home_tiles",
+    "title": "The Windowsill Lineup",
+    "context": "Two partners are rearranging their collection of painted tiles along one deep windowsill. They want one shared layout.",
+    "owners": [
+      {
+        "name": "Vera",
+        "private_context": "I like the colors to flow. Two rows make nice pairs, height order is practical and a free curve is hard to keep even.",
+        "initial": [
+          4,
+          3,
+          5,
+          2
+        ],
+        "revised": [
+          1,
+          5,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Ash",
+        "private_context": "I want to see the tiny signatures on the backs. Two rows leave space to turn tiles. Stepped heights help, a curve is awkward and color groups are tight.",
+        "initial": [
+          5,
+          4,
+          2,
+          3
+        ],
+        "revised": [
+          3,
+          5,
+          4,
+          2
+        ]
+      }
+    ],
+    "disruption": "A stepped wooden riser arrives with a shallow curved lip. It holds just one row. The colors are unevenly distributed across heights, and small mirrors now fit behind grouped tiles.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Two rows"
+      },
+      {
+        "id": "b",
+        "label": "Tall to short"
+      },
+      {
+        "id": "c",
+        "label": "Color bands"
+      },
+      {
+        "id": "d",
+        "label": "One loose curve"
+      }
+    ]
+  },
+  {
+    "id": "books_margin",
+    "title": "Notes for the Next Reader",
+    "context": "Two friends sharing a mystery novel want a single system for exchanging theories without spoiling later chapters.",
+    "owners": [
+      {
+        "name": "Cora",
+        "private_context": "I want to find clues fast. I rely on tabs sticking out or little pencil marks. The notebook needs an index and slips slide out easily.",
+        "initial": [
+          4,
+          2,
+          3,
+          5
+        ],
+        "revised": [
+          5,
+          4,
+          2,
+          0
+        ]
+      },
+      {
+        "name": "Lyle",
+        "private_context": "I like room for diagrams. Slips sit beside the clues and a notebook is nearly as good. Flags are tiny. I never mark the book itself.",
+        "initial": [
+          0,
+          5,
+          4,
+          3
+        ],
+        "revised": [
+          0,
+          5,
+          2,
+          1
+        ]
+      }
+    ],
+    "disruption": "The cover is swapped for one with numbered pockets and a pencil loop. Its snug edges bend protruding flags. The notebook's elastic breaks, scattering loose entries.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Pencil dots"
+      },
+      {
+        "id": "b",
+        "label": "Numbered slips"
+      },
+      {
+        "id": "c",
+        "label": "Pocket notebook"
+      },
+      {
+        "id": "d",
+        "label": "Page flags"
+      }
+    ]
+  },
+  {
+    "id": "books_cart",
+    "title": "One Shelf on Wheels",
+    "context": "Two neighbors have one rolling shelf for a book exchange. They need a theme for the afternoon.",
+    "owners": [
+      {
+        "name": "Hector",
+        "private_context": "I can bring my theater books or illustrated stories. Travel works if my atlas set is back. I have no gardening titles to contribute.",
+        "initial": [
+          3,
+          4,
+          5,
+          0
+        ],
+        "revised": [
+          0,
+          5,
+          4,
+          0
+        ]
+      },
+      {
+        "name": "Anya",
+        "private_context": "I will only lend books I own outright. My plays are borrowed. I have plenty of garden guides, a few travel diaries and a small box of picture books.",
+        "initial": [
+          3,
+          3,
+          0,
+          5
+        ],
+        "revised": [
+          3,
+          0,
+          0,
+          5
+        ]
+      }
+    ],
+    "disruption": "The atlas loan is extended and the entire small box of picture books goes to a niece. The exchange expects lots of early readers and a visiting gardening group.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Travel diaries"
+      },
+      {
+        "id": "b",
+        "label": "Picture books"
+      },
+      {
+        "id": "c",
+        "label": "Short plays"
+      },
+      {
+        "id": "d",
+        "label": "Garden guides"
+      }
+    ]
+  },
+  {
+    "id": "books_spine",
+    "title": "The Recipe Binder",
+    "context": "Two brothers are binding family recipe cards into a single booklet. The copy shop can do one finish before closing.",
+    "owners": [
+      {
+        "name": "Jonah",
+        "private_context": "I value a handsome spine and room for additions. Posts are perfect, tape looks neat and rings are practical. A coil is hard to undo.",
+        "initial": [
+          5,
+          4,
+          3,
+          2
+        ],
+        "revised": [
+          4,
+          5,
+          3,
+          1
+        ]
+      },
+      {
+        "name": "Emil",
+        "private_context": "I want pages to lie flat. A coil is lovely and posts look smart. Tape can work if the margin is wide. Loose rings look unfinished.",
+        "initial": [
+          4,
+          3,
+          2,
+          5
+        ],
+        "revised": [
+          5,
+          0,
+          4,
+          3
+        ]
+      }
+    ],
+    "disruption": "The cards have much narrower inner margins than expected. The shop now offers slim brass posts and matching enamel rings, plus a new cloth cover. Only thick coils are left.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Brass posts"
+      },
+      {
+        "id": "b",
+        "label": "Cloth tape"
+      },
+      {
+        "id": "c",
+        "label": "Ring clips"
+      },
+      {
+        "id": "d",
+        "label": "Wire coil"
+      }
+    ]
+  },
+  {
+    "id": "games_tokens",
+    "title": "Tokens at the Tea House",
+    "context": "Two friends are choosing a single tabletop game to take to a tea house. They will play while their order brews.",
+    "owners": [
+      {
+        "name": "Etta",
+        "private_context": "I like wordplay and building long rivers. Chess takes time and chasing loose buttons is tedious. I won't take anything in a broken case.",
+        "initial": [
+          5,
+          3,
+          4,
+          2
+        ],
+        "revised": [
+          3,
+          3,
+          5,
+          0
+        ]
+      },
+      {
+        "name": "Dario",
+        "private_context": "I like quick rounds, especially dominoes. Racing is fun, chess is relaxing and I usually need a dictionary for the cubes.",
+        "initial": [
+          2,
+          3,
+          5,
+          4
+        ],
+        "revised": [
+          4,
+          1,
+          3,
+          5
+        ]
+      }
+    ],
+    "disruption": "The tea house starts offering longer reservations at tables with word lists. The button tin won't latch. A new domino mat lets the river run farther but slows scoring. The chess clock has stopped.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Word cubes"
+      },
+      {
+        "id": "b",
+        "label": "Pocket chess"
+      },
+      {
+        "id": "c",
+        "label": "River dominoes"
+      },
+      {
+        "id": "d",
+        "label": "Button race"
+      }
+    ]
+  },
+  {
+    "id": "games_quest",
+    "title": "Last Stop on the Treasure Trail",
+    "context": "Two classmates are setting up a paper treasure hunt for their friends. They need one spot for the final clue.",
+    "owners": [
+      {
+        "name": "Zoya",
+        "private_context": "I need a seat where I can wait with the prize. The bench is shaded, the cafe has a stool nearby and the lobby echoes. I lack an art room pass.",
+        "initial": [
+          3,
+          5,
+          4,
+          0
+        ],
+        "revised": [
+          0,
+          5,
+          0,
+          4
+        ]
+      },
+      {
+        "name": "Noel",
+        "private_context": "I want the clue visible on a pinboard. The cafe board is at eye level and the lobby is well lit. The art room has a tiny board. I promised to keep the bench clear.",
+        "initial": [
+          4,
+          0,
+          5,
+          2
+        ],
+        "revised": [
+          5,
+          0,
+          4,
+          0
+        ]
+      }
+    ],
+    "disruption": "A craft fair takes all seating in the lobby and cafe. A bright arrow goes up over the lobby board. The art room opens to everyone with extra chairs in place of its pinboard.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Lobby board"
+      },
+      {
+        "id": "b",
+        "label": "Courtyard bench"
+      },
+      {
+        "id": "c",
+        "label": "Cafe board"
+      },
+      {
+        "id": "d",
+        "label": "Art room"
+      }
+    ]
+  },
+  {
+    "id": "games_echo",
+    "title": "The Last Round",
+    "context": "Two hosts need a closing round for their regular living room game night. They will run it as a pair.",
+    "owners": [
+      {
+        "name": "Basil",
+        "private_context": "I like quiet, visual games. Drawing is my favorite, with the tray close behind. I hate having my rhymes judged and I find sound effects hard to invent.",
+        "initial": [
+          3,
+          2,
+          5,
+          4
+        ],
+        "revised": [
+          1,
+          4,
+          2,
+          5
+        ]
+      },
+      {
+        "name": "Keiko",
+        "private_context": "I like making funny noises and inventing rhymes. Drawing gets laughs too. Laying out the tray takes ages.",
+        "initial": [
+          4,
+          5,
+          3,
+          2
+        ],
+        "revised": [
+          5,
+          3,
+          4,
+          1
+        ]
+      }
+    ],
+    "disruption": "Someone brings a box of sound props, fresh markers and tiny colorful trinkets that need sorting. A visiting poet offers to keep score on every rhyme, and the sketch pads are almost full.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Rhyme chain"
+      },
+      {
+        "id": "b",
+        "label": "Sound riddles"
+      },
+      {
+        "id": "c",
+        "label": "Blind drawing"
+      },
+      {
+        "id": "d",
+        "label": "Memory tray"
+      }
+    ]
+  },
+  {
+    "id": "social_cards",
+    "title": "Sunday Greetings",
+    "context": "Two cousins plan to send one joint greeting to everyone who helped with their reunion. They need to choose a format.",
+    "owners": [
+      {
+        "name": "Mabel",
+        "private_context": "I favor a printed photo or a long handwritten thank-you. I could record a short message if I can borrow a quiet room. I promised to retire my reunion caricatures.",
+        "initial": [
+          2,
+          5,
+          0,
+          5
+        ],
+        "revised": [
+          0,
+          5,
+          0,
+          3
+        ]
+      },
+      {
+        "name": "Rafi",
+        "private_context": "I like hearing voices and drawing faces. Letters take time and I find printed photos expensive. I have only a few minutes before leaving town.",
+        "initial": [
+          5,
+          3,
+          4,
+          2
+        ],
+        "revised": [
+          4,
+          0,
+          3,
+          5
+        ]
+      }
+    ],
+    "disruption": "The quiet room is booked all afternoon. A kiosk offers instant free prints cropped to a square. The only envelopes left take ten minutes each to assemble. Two faces are missing from the reference sketch.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Voice note"
+      },
+      {
+        "id": "b",
+        "label": "Folded letter"
+      },
+      {
+        "id": "c",
+        "label": "Group sketch"
+      },
+      {
+        "id": "d",
+        "label": "Photo postcard"
+      }
+    ]
+  },
+  {
+    "id": "social_clock",
+    "title": "The Welcome Window",
+    "context": "Two residents want to greet new neighbors together at the courtyard gate. They can cover one half-hour slot.",
+    "owners": [
+      {
+        "name": "Dana",
+        "private_context": "I want to meet new arrivals as they unload. Midmorning is usually busy. Noon is warm but manageable and nine feels early. I teach pottery all afternoon.",
+        "initial": [
+          0,
+          5,
+          4,
+          3
+        ],
+        "revised": [
+          0,
+          2,
+          4,
+          5
+        ]
+      },
+      {
+        "name": "Ewan",
+        "private_context": "I want to catch people heading to lunch. Nine catches the early arrivals, and afternoon is quiet. My standing call blocks half past ten.",
+        "initial": [
+          3,
+          0,
+          5,
+          4
+        ],
+        "revised": [
+          4,
+          0,
+          5,
+          3
+        ]
+      }
+    ],
+    "disruption": "A moving van is due at nine and will block one side of the gate until eleven. A canopy arrives for lunch and a second family is expected in the afternoon.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Half past two"
+      },
+      {
+        "id": "b",
+        "label": "Half past ten"
+      },
+      {
+        "id": "c",
+        "label": "Noon"
+      },
+      {
+        "id": "d",
+        "label": "Nine o'clock"
+      }
+    ]
+  },
+  {
+    "id": "social_stamps",
+    "title": "A Small Thank-You",
+    "context": "Two friends want one kind of favor for the volunteers who helped sort their stamp collection.",
+    "owners": [
+      {
+        "name": "Faye",
+        "private_context": "I want to show off the cancellation marks. Cards do that beautifully and albums feel special. Rosettes hide a few details and clear packets look plain.",
+        "initial": [
+          2,
+          4,
+          5,
+          2
+        ],
+        "revised": [
+          2,
+          5,
+          2,
+          4
+        ]
+      },
+      {
+        "name": "Lars",
+        "private_context": "I like folding paper, especially rosettes and little packets. I waste sheets when the paper tears. Cards are fine. Binding tiny albums takes too long.",
+        "initial": [
+          5,
+          2,
+          3,
+          4
+        ],
+        "revised": [
+          4,
+          3,
+          5,
+          1
+        ]
+      }
+    ],
+    "disruption": "The club lends them an album punch and an ornate card stamp. Only fragile glassine with a decorative printed border is left. The folding paper comes in smaller sheets.",
+    "options": [
+      {
+        "id": "a",
+        "label": "Paper rosette"
+      },
+      {
+        "id": "b",
+        "label": "Mini album"
+      },
+      {
+        "id": "c",
+        "label": "Stamped card"
+      },
+      {
+        "id": "d",
+        "label": "Glassine packet"
+      }
+    ]
+  }
+]

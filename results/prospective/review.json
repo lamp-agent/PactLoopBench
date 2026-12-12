@@ -1,0 +1,170 @@
+{
+  "en": {
+    "valid_full_agreement": {
+      "hits": 96,
+      "n": 96
+    },
+    "against_labels": [
+      {
+        "requests": {
+          "hits": 96,
+          "n": 96
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 48
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "tone": {
+          "hits": 96,
+          "n": 96
+        },
+        "exact": {
+          "hits": 96,
+          "n": 96
+        }
+      },
+      {
+        "requests": {
+          "hits": 96,
+          "n": 96
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 48
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "tone": {
+          "hits": 96,
+          "n": 96
+        },
+        "exact": {
+          "hits": 96,
+          "n": 96
+        }
+      }
+    ],
+    "uncertain": [
+      {
+        "hits": 0,
+        "n": 96
+      },
+      {
+        "hits": 0,
+        "n": 96
+      }
+    ],
+    "agreement_by_axis": {
+      "tone": {
+        "hits": 96,
+        "n": 96
+      },
+      "timing": {
+        "hits": 96,
+        "n": 96
+      },
+      "style": {
+        "hits": 96,
+        "n": 96
+      }
+    }
+  },
+  "zh": {
+    "valid_full_agreement": {
+      "hits": 96,
+      "n": 96
+    },
+    "against_labels": [
+      {
+        "requests": {
+          "hits": 96,
+          "n": 96
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 48
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "tone": {
+          "hits": 96,
+          "n": 96
+        },
+        "exact": {
+          "hits": 96,
+          "n": 96
+        }
+      },
+      {
+        "requests": {
+          "hits": 96,
+          "n": 96
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 48
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "tone": {
+          "hits": 96,
+          "n": 96
+        },
+        "exact": {
+          "hits": 96,
+          "n": 96
+        }
+      }
+    ],
+    "uncertain": [
+      {
+        "hits": 0,
+        "n": 96
+      },
+      {
+        "hits": 0,
+        "n": 96
+      }
+    ],
+    "agreement_by_axis": {
+      "tone": {
+        "hits": 96,
+        "n": 96
+      },
+      "timing": {
+        "hits": 96,
+        "n": 96
+      },
+      "style": {
+        "hits": 96,
+        "n": 96
+      }
+    }
+  }
+}

@@ -1,0 +1,431 @@
+{
+  "protocol": "pactloop/incentives-1",
+  "strategy": "recall",
+  "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "max_turns": 8,
+  "types": 149,
+  "directed_pairs": 22201,
+  "truthful_deals": 21959,
+  "choices_sha256": "07e82b83b1329182e2894d145a77b74c37a7d571daf5547d5dce12eb3f70f848",
+  "denominators": {
+    "eligible_pairs": "The seat has at least two permitted options. Count each event once if any omission witnesses it. Events may overlap.",
+    "single_omissions": "One trial per eligible pair and single permitted option removed. Score both owners on their true ranks, with no deal below every permitted option.",
+    "fixed_omissions": "Fix the acting profile and the omitted option before considering all 149 opposing profiles.",
+    "gain_without_ties": "Eligible pairs where neither owner's positive ranks are tied.",
+    "joint": "Directed pairs with at least one eligible seat. Evaluate each deviation against a truthful partner."
+  },
+  "opener": {
+    "eligible_pairs": {
+      "strict_gain": {
+        "hits": 2796,
+        "n": 21605
+      },
+      "strict_loss": {
+        "hits": 14372,
+        "n": 21605
+      },
+      "partner_harmed": {
+        "hits": 12608,
+        "n": 21605
+      },
+      "lost_deal": {
+        "hits": 1644,
+        "n": 21605
+      },
+      "gain_and_partner_harmed": {
+        "hits": 2796,
+        "n": 21605
+      },
+      "gain_hiding_truthful_choice": {
+        "hits": 2796,
+        "n": 21605
+      }
+    },
+    "single_omissions": {
+      "strict_gain": {
+        "hits": 2796,
+        "n": 73308
+      },
+      "strict_loss": {
+        "hits": 16424,
+        "n": 73308
+      },
+      "partner_harmed": {
+        "hits": 12608,
+        "n": 73308
+      },
+      "lost_deal": {
+        "hits": 1644,
+        "n": 73308
+      },
+      "gain_and_partner_harmed": {
+        "hits": 2796,
+        "n": 73308
+      },
+      "gain_hiding_truthful_choice": {
+        "hits": 2796,
+        "n": 73308
+      }
+    },
+    "no_profitable_omission": {
+      "hits": 18809,
+      "n": 21605
+    },
+    "gain_given_truthful_deal": {
+      "hits": 2796,
+      "n": 21463
+    },
+    "lost_deal_given_truthful_deal": {
+      "hits": 1644,
+      "n": 21463
+    },
+    "gain_given_multiple_joint_options": {
+      "hits": 2796,
+      "n": 19819
+    },
+    "gain_given_better_joint_option": {
+      "hits": 2796,
+      "n": 5974
+    },
+    "gain_without_ties": {
+      "hits": 756,
+      "n": 3840
+    },
+    "gains_missed_if_using_reported_ranks": {
+      "hits": 1704,
+      "n": 2796
+    },
+    "fixed_omissions": {
+      "ever_gain": {
+        "hits": 168,
+        "n": 492
+      },
+      "ever_lose_deal": {
+        "hits": 492,
+        "n": 492
+      },
+      "sometimes_better_never_worse": {
+        "hits": 0,
+        "n": 492
+      }
+    },
+    "examples": {
+      "gain": {
+        "truth": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            2,
+            1
+          ]
+        ],
+        "seat": 0,
+        "hidden": "c",
+        "reported_profile": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "truthful": {
+          "actions": [
+            "offer:d",
+            "offer:c",
+            "accept"
+          ],
+          "choice": "c",
+          "true_ranks": [
+            1,
+            2
+          ]
+        },
+        "with_omission": {
+          "actions": [
+            "offer:d",
+            "offer:c",
+            "offer:d",
+            "accept"
+          ],
+          "choice": "d",
+          "true_ranks": [
+            2,
+            1
+          ]
+        }
+      },
+      "same_omission_loses_deal": {
+        "truth": [
+          [
+            0,
+            0,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "seat": 0,
+        "hidden": "c",
+        "reported_profile": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "truthful": {
+          "actions": [
+            "offer:d",
+            "offer:c",
+            "accept"
+          ],
+          "choice": "c",
+          "true_ranks": [
+            1,
+            1
+          ]
+        },
+        "with_omission": {
+          "actions": [
+            "offer:d",
+            "offer:c",
+            "offer:d",
+            "walk"
+          ],
+          "choice": null,
+          "true_ranks": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "responder": {
+    "eligible_pairs": {
+      "strict_gain": {
+        "hits": 1236,
+        "n": 21605
+      },
+      "strict_loss": {
+        "hits": 15554,
+        "n": 21605
+      },
+      "partner_harmed": {
+        "hits": 11456,
+        "n": 21605
+      },
+      "lost_deal": {
+        "hits": 1644,
+        "n": 21605
+      },
+      "gain_and_partner_harmed": {
+        "hits": 1236,
+        "n": 21605
+      },
+      "gain_hiding_truthful_choice": {
+        "hits": 1236,
+        "n": 21605
+      }
+    },
+    "single_omissions": {
+      "strict_gain": {
+        "hits": 1236,
+        "n": 73308
+      },
+      "strict_loss": {
+        "hits": 16904,
+        "n": 73308
+      },
+      "partner_harmed": {
+        "hits": 11456,
+        "n": 73308
+      },
+      "lost_deal": {
+        "hits": 1644,
+        "n": 73308
+      },
+      "gain_and_partner_harmed": {
+        "hits": 1236,
+        "n": 73308
+      },
+      "gain_hiding_truthful_choice": {
+        "hits": 1236,
+        "n": 73308
+      }
+    },
+    "no_profitable_omission": {
+      "hits": 20369,
+      "n": 21605
+    },
+    "gain_given_truthful_deal": {
+      "hits": 1236,
+      "n": 21463
+    },
+    "lost_deal_given_truthful_deal": {
+      "hits": 1644,
+      "n": 21463
+    },
+    "gain_given_multiple_joint_options": {
+      "hits": 1236,
+      "n": 19819
+    },
+    "gain_given_better_joint_option": {
+      "hits": 1236,
+      "n": 3352
+    },
+    "gain_without_ties": {
+      "hits": 360,
+      "n": 3840
+    },
+    "gains_missed_if_using_reported_ranks": {
+      "hits": 804,
+      "n": 1236
+    },
+    "fixed_omissions": {
+      "ever_gain": {
+        "hits": 108,
+        "n": 492
+      },
+      "ever_lose_deal": {
+        "hits": 492,
+        "n": 492
+      },
+      "sometimes_better_never_worse": {
+        "hits": 0,
+        "n": 492
+      }
+    },
+    "examples": {
+      "gain": {
+        "truth": [
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            2,
+            0,
+            1
+          ]
+        ],
+        "seat": 1,
+        "hidden": "d",
+        "reported_profile": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "truthful": {
+          "actions": [
+            "offer:c",
+            "offer:b",
+            "offer:d",
+            "accept"
+          ],
+          "choice": "d",
+          "true_ranks": [
+            2,
+            1
+          ]
+        },
+        "with_omission": {
+          "actions": [
+            "offer:c",
+            "offer:b",
+            "offer:d",
+            "offer:b",
+            "accept"
+          ],
+          "choice": "b",
+          "true_ranks": [
+            1,
+            2
+          ]
+        }
+      },
+      "same_omission_loses_deal": {
+        "truth": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            0,
+            1
+          ]
+        ],
+        "seat": 1,
+        "hidden": "d",
+        "reported_profile": [
+          0,
+          1,
+          0,
+          0
+        ],
+        "truthful": {
+          "actions": [
+            "offer:d",
+            "offer:b",
+            "offer:d",
+            "accept"
+          ],
+          "choice": "d",
+          "true_ranks": [
+            1,
+            1
+          ]
+        },
+        "with_omission": {
+          "actions": [
+            "offer:d",
+            "offer:b",
+            "offer:d",
+            "walk"
+          ],
+          "choice": null,
+          "true_ranks": [
+            0,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "joint": {
+    "either_can_gain": {
+      "hits": 4032,
+      "n": 22185
+    },
+    "both_can_gain_separately": {
+      "hits": 0,
+      "n": 22185
+    },
+    "neither_can_gain": {
+      "hits": 18153,
+      "n": 22185
+    }
+  }
+}

@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pactloopbench"
-version = "0.2.0.dev2"
+version = "0.2.0.dev3"
 description = "A paired test of delegated negotiation and communication boundaries after a change of plan"
 readme = "README.md"
 requires-python = ">=3.10"

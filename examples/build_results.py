@@ -2,6 +2,7 @@
 
 import argparse
 import json
+from hashlib import sha256
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,8 +32,35 @@ def opening_views(record):
     return [hits // 48, n // 48]
 
 
+def split_results(row):
+    arms = []
+    for key in ("joint", "factor"):
+        arm = row[key]
+        robust = count(arm["robust_timing"], 48)
+        first = count(arm["timing_pairs"], 48)
+        flips = count(arm["timing_changed"], 96)
+        if robust[0] > first[0] or 2 * robust[0] + flips[0] > 96:
+            raise ValueError("Inconsistent counts across layouts")
+        arms.append([robust, first, flips])
+    contrast = row["factor_minus_joint"]["robust_timing"]
+    difference = contrast["difference"]
+    lo, hi = contrast["bootstrap95"]
+    if difference != (arms[1][0][0] - arms[0][0][0]) / 48 or not -1 <= lo <= hi <= 1:
+        raise ValueError("Invalid paired difference or bootstrap endpoints")
+    return {"arms": arms, "difference": difference, "interval": [lo, hi]}
+
+
 def collect():
     partners = {lang: read(f"partners-{lang}.json") for lang in ("en", "zh")}
+    scores = read("prospective/scores.json")
+    lock = read("prospective-lock.json")
+    signature = sha256(json.dumps(lock, sort_keys=True, allow_nan=False).encode())
+    if scores["commitment_sha256"] != signature.hexdigest() or lock["primary"] != {
+        "model": "qwen3b",
+        "language": "en",
+        "metric": "robust_timing",
+    }:
+        raise ValueError("Unexpected prospective study commitment")
     report = {}
     for code, name in MODELS.items():
         menu = read(f"interfaces/{code}/contrast.json")
@@ -41,6 +69,7 @@ def collect():
         digest = config["weights_sha256"]
         if (
             not digest
+            or digest != lock["weights_sha256"][code]
             or digest != rotation["config"]["weights_sha256"]
             or config["language"] != "en"
             or config["wording"] != "matched"
@@ -81,6 +110,10 @@ def collect():
             "name": name,
             "menu": formats,
             "partners": tables,
+            "split": {
+                lang: split_results(scores["runs"][f"{code}-{lang}"])
+                for lang in ("en", "zh")
+            },
             "rotation": [
                 count(summary["deal_if_feasible"], 1920),
                 count(summary["verified_four_way"], 384),
@@ -162,6 +195,17 @@ td small,.metric small{font-weight:450;color:var(--muted);font-size:13px}
 .stat{margin-top:18px}
 .stat .track{height:10px}
 .stat:nth-child(3){margin-top:23px;border-top:1px solid var(--line);padding-top:20px}
+.study{border-top:2px solid var(--ink);padding-top:25px;margin:38px 0 30px}
+.study .columns{margin:23px 0 18px}
+.study h3{font-size:17px}
+.study .head{border-bottom:1px solid var(--line);padding-bottom:8px;gap:5px}
+.study .head span{color:var(--teal);font-size:13px;font-weight:650}
+.study tbody tr:first-child>*{font-weight:760}
+.study td small{white-space:nowrap}
+.study .delta{margin-top:12px;font-size:14px}
+.study strong{color:var(--teal)}
+.study .track{height:8px}
+.study tr:last-child i{background:var(--muted)}
 :lang(zh) p{line-height:1.75}
 footer{padding:22px 0 42px;border-top:1px solid var(--line);font-size:14px}
 details{margin-top:12px}
@@ -220,6 +264,14 @@ table,.metric{font-size:13px}
 <div id="rotation" class="charts"></div><p id="rotationNote" class="note"></p>
 </section>
 </div>
+<section class="study">
+<div class="kicker" id="four"></div>
+<h2 id="splitTitle"></h2><p id="splitIntro"></p>
+<div class="columns" aria-live="polite">
+<div id="split-en"></div><div id="split-zh"></div>
+</div>
+<p class="note" id="splitNote"></p>
+</section>
 </main>
 <footer class="wrap"><p id="limits"></p><details><summary id="source"></summary><div id="paths"></div></details></footer>
 <script id="data" type="application/json">{{DATA}}</script>
@@ -274,15 +326,40 @@ function drawRotation({rotation}){
     '<div class="stat"><div class="metric"><span>'+labels[i]+'</span><span>'+fraction(entry)+'</span></div>'+
     track(entry,i===3)+'</div>').join("");
 }
+function drawSplit({name,split}){
+  set("four","04　拆分提问 · "+name,"04　Split the questions · "+name);
+  set("splitTitle","把联系时机单独拿出来问，会更准吗？","Does asking about timing separately help?");
+  set("splitIntro","合问用一次生成，从八个选项中同时判断情绪、联系时机和开场方式。分问把三项拆成三个二选一问题，各生成一次。每对消息中，一条要求立即回复，另一条要求等待。调换选项字母对应的含义再测一次，四次时机都答对才算通过一对。",
+    "The joint format uses one call to choose among eight combinations of tone, timing and opening style. The separate format asks three binary questions in three calls. Each pair asks the agent to reply now in one message and wait in the other. We reverse the letter meanings and repeat the test. All four timing choices must be correct to pass.");
+  const labels=t(["两种布局都通过","只看第一种布局","换布局后改变时机"],
+    ["Both layouts correct","First layout alone","Timing flipped"]);
+  const signed=x=>(x>0?"+":"")+(100*x).toFixed(1);
+  for(const key of ["en","zh"]){
+    const {arms,difference,interval}=split[key];
+    const lang=key==="en"?t("英文消息","English messages"):t("中文消息","Chinese messages");
+    const primary=model==="qwen3b"&&key==="en";
+    const scope=primary?t("预先指定的主比较","Prespecified primary"):t("探索性比较","Exploratory");
+    const title="comparison-"+key;
+    el("split-"+key).innerHTML='<div class="head"><h3 id="'+title+'">'+lang+'</h3><span>'+scope+'</span></div>'+
+      '<table aria-labelledby="'+title+'"><thead><tr><th scope="col">'+t("时机判断","Timing")+
+      '</th><th scope="col">'+t("合问","Joint")+'</th><th scope="col">'+t("分问","Separate")+'</th></tr></thead><tbody>'+
+      labels.map((l,i)=>'<tr><th scope="row">'+l+'</th>'+arms.map(arm=>
+        '<td>'+fraction(arm[i])+track(arm[i])+'</td>').join("")+'</tr>').join("")+'</tbody></table>'+
+      '<p class="delta"><strong>'+t("通过率差值 ","Pass rate change ")+signed(difference)+t(" 个百分点"," pp")+
+      '</strong> · 95% '+t("区间","interval")+' ['+interval.map(signed).join(", ")+']</p>';
+  }
+  set("splitNote","每种语言有 48 对模拟消息。末行统计 96 条消息中有多少条在换布局后改变了时机选择。差值按首行通过率计算（分问减合问），区间按 12 组措辞进行自助抽样，单位为百分点。指令、选项数和生成次数同时变化。实验没有真人参与。",
+    "Each language has 48 simulated pairs. The last row counts timing flips among 96 messages. Differences use the first row’s pass rates, separate minus joint, in percentage points. We resampled 12 wording families for the 95% bootstrap intervals. Instructions, option counts and calls all vary. No human participants took part.");
+}
 function draw(){
   zh=location.hash.toLowerCase()!=="#en";
   document.documentElement.lang=t("zh-Hans","en");
   document.title="PactLoopBench · "+t("模型对照","Model comparisons");
   el("lang").lang=t("en","zh-Hans");
   set("lang","English","中文");
-  set("title","同一个代理，三组对照","One agent across three tests");
-  set("intro","切换代理，看看输出格式、协作搭档和用户授权如何影响模拟结果。这里展示单次实验记录，不做模型排名。",
-    "Explore output formats, partners and permissions in recorded simulations. Each comparison describes one set of runs. No model ranking is implied.");
+  set("title","同一个代理，四组对照","One agent across four tests");
+  set("intro","切换代理，看看输出格式、协作搭档、用户授权和提问方式如何影响模拟结果。这里展示单次实验记录，不做模型排名。",
+    "Explore output formats, partners, permissions and question design in recorded simulations. Each comparison describes one set of runs. No model ranking is implied.");
   set("choose","观察对象","Agent");
   for(const k of codes) pressed(k,k===model);
   drawMenu(data[model]);
@@ -303,10 +380,11 @@ function draw(){
   set("rotationNote","第一行统计所有可成交局。第二行只看起初没有共同选项的 384 组。后两行按 16 个不同开局计数，每个开局的首次决策复用于 48 局。搭档固定为规则代理 latest。",
     "The first row covers feasible games. The second covers 384 groups starting without overlap. The last two count 16 distinct openings with hidden grants. Each opening action is reused in 48 games. The partner follows the latest rule.");
   drawRotation(data[model]);
+  drawSplit(data[model]);
   set("limits","三个模型均为 Instruct 版本，采用 Q4_K_M 量化。故事和谈判历史在多个分支中复用，计数不能按独立用户样本解读。所有操作均在模拟环境内完成。",
     "All three models use Instruct weights with Q4_K_M quantization. Branches reuse stories and negotiation histories, so counts cannot be treated as independent users. All actions were simulated.");
   set("source","查看 "+data[model].name+" 的数据来源","Data sources for "+data[model].name);
-  el("paths").innerHTML=["interfaces/"+model+"/contrast.json","partners-en.json","partners-zh.json","rotation/"+model+".json"].map(p=>"<code>results/"+p+"</code>").join("");
+  el("paths").innerHTML=["interfaces/"+model+"/contrast.json","partners-en.json","partners-zh.json","rotation/"+model+".json","prospective/scores.json","prospective-lock.json"].map(p=>"<code>results/"+p+"</code>").join("");
 }
 for(const code of codes){
   const b=document.createElement("button");

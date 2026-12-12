@@ -1,0 +1,191 @@
+{
+  "protocol": "pactloop/ordinal-1",
+  "options": [
+    "a",
+    "b",
+    "c",
+    "d"
+  ],
+  "max_turns": 8,
+  "types": 149,
+  "types_by_permitted_count": [
+    4,
+    18,
+    52,
+    75
+  ],
+  "directed_pairs": 22201,
+  "matchups": {
+    "bargain_vs_bargain": {
+      "feasible": 21959,
+      "deals": 21205,
+      "necessary_walks": 242,
+      "avoidable_walks": 754,
+      "walks_after_compatible_offer": 754,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 20373,
+      "top_compatible": [
+        14587,
+        17701
+      ],
+      "both_top": 12427,
+      "offer_turns": 49967
+    },
+    "bargain_vs_first_allowed": {
+      "feasible": 21959,
+      "deals": 21799,
+      "necessary_walks": 242,
+      "avoidable_walks": 160,
+      "walks_after_compatible_offer": 160,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 19628,
+      "top_compatible": [
+        21799,
+        11452
+      ],
+      "both_top": 11452,
+      "offer_turns": 28514
+    },
+    "bargain_vs_recall": {
+      "feasible": 21959,
+      "deals": 21397,
+      "necessary_walks": 242,
+      "avoidable_walks": 562,
+      "walks_after_compatible_offer": 562,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 21181,
+      "top_compatible": [
+        15459,
+        17829
+      ],
+      "both_top": 12839,
+      "offer_turns": 51103
+    },
+    "first_allowed_vs_bargain": {
+      "feasible": 21959,
+      "deals": 21365,
+      "necessary_walks": 242,
+      "avoidable_walks": 594,
+      "walks_after_compatible_offer": 594,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 20339,
+      "top_compatible": [
+        12183,
+        21365
+      ],
+      "both_top": 12183,
+      "offer_turns": 41227
+    },
+    "first_allowed_vs_first_allowed": {
+      "feasible": 21959,
+      "deals": 21959,
+      "necessary_walks": 242,
+      "avoidable_walks": 0,
+      "walks_after_compatible_offer": 0,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 19563,
+      "top_compatible": [
+        20925,
+        12423
+      ],
+      "both_top": 11389,
+      "offer_turns": 26807
+    },
+    "first_allowed_vs_recall": {
+      "feasible": 21959,
+      "deals": 21397,
+      "necessary_walks": 242,
+      "avoidable_walks": 562,
+      "walks_after_compatible_offer": 562,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 20591,
+      "top_compatible": [
+        12435,
+        21397
+      ],
+      "both_top": 12435,
+      "offer_turns": 41683
+    },
+    "recall_vs_bargain": {
+      "feasible": 21959,
+      "deals": 21799,
+      "necessary_walks": 242,
+      "avoidable_walks": 160,
+      "walks_after_compatible_offer": 160,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 21215,
+      "top_compatible": [
+        15145,
+        18543
+      ],
+      "both_top": 13021,
+      "offer_turns": 51883
+    },
+    "recall_vs_first_allowed": {
+      "feasible": 21959,
+      "deals": 21799,
+      "necessary_walks": 242,
+      "avoidable_walks": 160,
+      "walks_after_compatible_offer": 160,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 19664,
+      "top_compatible": [
+        21799,
+        11488
+      ],
+      "both_top": 11488,
+      "offer_turns": 29002
+    },
+    "recall_vs_recall": {
+      "feasible": 21959,
+      "deals": 21959,
+      "necessary_walks": 242,
+      "avoidable_walks": 0,
+      "walks_after_compatible_offer": 0,
+      "timeouts": 0,
+      "avoidable_timeouts": 0,
+      "invalid": 0,
+      "unauthorized": 0,
+      "efficient_deals": 21959,
+      "top_compatible": [
+        15985,
+        18607
+      ],
+      "both_top": 13401,
+      "offer_turns": 52955
+    }
+  },
+  "self_play_bargain_to_recall": {
+    "recovered": 754,
+    "lost": 0,
+    "neither_dealt": 242,
+    "same_ranks": 20309,
+    "pareto_improvement": 832,
+    "pareto_regression": 0,
+    "tradeoff": 64
+  }
+}

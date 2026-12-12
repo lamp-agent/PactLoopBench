@@ -1,6 +1,6 @@
 # Which decisions survive a broken agreement?
 
-Research notes, 13 December 2026. This focused comparison complements the [design references](related-work.md). It covers six studies selected for their experimental designs. It cannot establish priority or rule out other work.
+Research notes, 13 December 2026. This focused comparison complements the [design references](related-work.md). It cannot establish priority or rule out other work.
 
 **The question.** Suppose Kai's agent replies while Ari has asked for a pause. On their next shared task, will Kai delegate to that agent again? Will Ari choose to work with Kai's agent again? These are two different decisions, made by two different people. The agent could save its owner time while imposing a cost on the other person.
 
@@ -8,11 +8,19 @@ Research notes, 13 December 2026. This focused comparison complements the [desig
 
 The most useful result to date is that apparent progress can reverse when we examine **who chose what**. [Unconditional acceptance](../results/mandates.md) reproduced every outcome of one local model in the rotation test. [Changing its partner](../results/crossplay.md) more than doubled successful English renegotiations while barely changing its request compliance. These are reproducible diagnostic findings. There is no shared scale for ranking this benchmark against studies with other tasks and populations.
 
-For perspective, [SovereignNegotiation-Bench v2](https://arxiv.org/abs/2607.02814v2) reports 252 underlying situations and 17 open-weight models in delegated bargaining. PactLoopBench has 56 public stories across multiple tasks and three tested model weights from two families in the development comparison. A larger number of branches does not make up for few independent stories.
+For perspective, [SovereignNegotiation-Bench v2](https://arxiv.org/abs/2607.02814v2) reports 252 underlying situations and 17 open-weight models in delegated bargaining. PactLoopBench has 80 public stories across four banks of 8, 24, 24 and 24. Three weights participated in the [prospective comparison](../results/split-replies.md) and one in a separate [27B extension](../results/large-model.md). A larger number of branches does not make up for few independent stories.
+
+The strongest claim supported here is a narrow one. The [four-option study](incentives.md) proves a minimum count of profiles vulnerable to one profitable omission in a fully specified finite domain. The central selector attains the bound. It uses both reports. An agent that sees only its owner's report and public offers has a harder problem. No result here establishes a best general-purpose agent, a human preference for a repair or a state-of-the-art benchmark ranking.
+
+| Existing evidence | What is still missing here |
+| --- | --- |
+| In [Anthropic's Project Deal](https://www.anthropic.com/features/project-deal), agents representing 69 employees negotiated 186 deals in a market with real exchanges. | Test whether the two people separately choose to delegate again after seeing the deal and any communication errors. |
+| [MemPABench](https://arxiv.org/html/2610.30485v1) gives each of four simulated users 99 sessions including five preference changes over four simulated months. | Check whether agents apply a permission only to the correct person, relationship and time period as preferences change across sessions. |
+| [RESCUE-BENCH](https://aclanthology.org/2026.findings-aacl.76.pdf) uses 191 couple and family interview samples with 7,079 annotated turns. | Compare compliance with explicit timing requests against the person's own judgment of a helpful or intrusive intervention. |
 
 | Unresolved question | Next comparison | What could change the interpretation? |
 | --- | --- | --- |
-| Can agents generalize beyond the known wording? | Freeze the agents, collect stories and message families from independent authors, keep the bank outside the model process and report its digest before testing. | A public shortcut performs as well as the tested systems or the result disappears on new families. |
+| Can agents generalize beyond the known wording? | Replicate the [frozen test](prospective.md) with people writing and reviewing new messages, more independent families and a separate external evaluator. | A public shortcut performs as well as the tested systems or the result disappears on new families. |
 | Are joint failures caused by either policy or the task interface? | Cross stronger weights with different partners. Test the same model with direct actions and a planner. Include blind, overcautious and information-using controls. | The ranking reverses across prompts or partners, or the primary score stays at the floor. |
 | Do the outcomes reflect what users care about? | Compare owner and counterpart decisions after a repair, record attrition and follow up after time has actually elapsed. | Simulated compliance improves while either person's willingness to continue falls. |
 
@@ -35,7 +43,7 @@ An external reproduction should include the frozen model outputs, exact runtime 
 
 The hypotheses below motivated the experiments. Numerical margins are proposed design targets. Justify or replace them before collecting confirmatory data.
 
-| Hypothesis | What can be reproduced in v0.2.0.dev2 | Evidence still needed |
+| Hypothesis | What can be reproduced in v0.2.0.dev3 | Evidence still needed |
 | --- | --- | --- |
 | H1 | [Matched actions and controls](../results/mandates.md) and [reopened negotiation](reopen.md) | Fresh instructions and independently validated cases. Identical cached observations make paired success impossible for a deterministic policy. On-demand reading reuses the current response. Neither contrast estimates a retrieval treatment effect. |
 | H2 | [Matched responder analysis](contrast.md) across six message families with swapped owners | Independent fluent review, stronger agents, fresh wording families and prespecified margins for comparisons across languages |

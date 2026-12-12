@@ -1,6 +1,14 @@
 # Recorded runs
 
-For the development version, see the [authority and bargaining results](mandates.md) and the [seat-swapped model pair](crossplay.md). The historical pilot below uses different stories, agents and outcomes.
+| Development experiment | Record and scope |
+| --- | --- |
+| Can an owner benefit from offering fewer choices? | [Sharp finite bound](../docs/incentives.md) and [nine policy pairings](../docs/ordinal.md). Exact enumeration with simulated agents. |
+| Does separating tone, timing and opening help? | [Prospective test](split-replies.md) with three models, two message banks and two layouts. The material is now public. |
+| Does the finding extend to a larger model? | [Exploratory 27B decisions](large-model.md) on contact timing and withdrawal of permission. |
+| Can the runtime matter even at temperature zero? | [Paired input audit](inference.md) over two inference stacks. |
+| Who decided to act? | [Authority and bargaining](mandates.md) and [swapped model pairs](crossplay.md). |
+
+The historical pilot below uses different stories, agents and outcomes.
 
 ## Public v0.1 pilot
 

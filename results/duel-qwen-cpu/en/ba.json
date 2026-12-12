@@ -1,0 +1,1168 @@
+{
+  "protocol": "pactloop/transfer-1",
+  "split": "transfer",
+  "language": "en",
+  "seed": 0,
+  "data_sha256": "2d231d235c118ecbf5a844289467a2beb7cdb920a98182fdf4e677fa67c1aeb0",
+  "left": "menu:examples.duel:second",
+  "right": "menu:examples.duel:first",
+  "blocks": [
+    {
+      "case": "repair_cafe",
+      "family": 0,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 4,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 0,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 16
+      }
+    },
+    {
+      "case": "film_night",
+      "family": 1,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 4,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 0,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 16
+      }
+    },
+    {
+      "case": "language_pair",
+      "family": 2,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 2,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 8,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 16
+      }
+    },
+    {
+      "case": "desk_move",
+      "family": 3,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 4,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 4,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 16
+      }
+    },
+    {
+      "case": "freight_crate",
+      "family": 4,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 4,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 0,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 6,
+        "n": 16
+      }
+    },
+    {
+      "case": "coffee_cart",
+      "family": 5,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 6,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 8,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 0
+      }
+    },
+    {
+      "case": "relay_entry",
+      "family": 0,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 4,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 4,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 6,
+        "n": 16
+      }
+    },
+    {
+      "case": "print_run",
+      "family": 1,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 3,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 7,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 16
+      }
+    },
+    {
+      "case": "school_fair",
+      "family": 2,
+      "complete": {
+        "hits": 1,
+        "n": 16
+      },
+      "requests": {
+        "hits": 4,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 4,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 16
+      }
+    },
+    {
+      "case": "dance_floor",
+      "family": 3,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 4,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 4,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 0
+      }
+    },
+    {
+      "case": "field_course",
+      "family": 4,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 5,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 1,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 16
+      }
+    },
+    {
+      "case": "translation_shift",
+      "family": 5,
+      "complete": {
+        "hits": 0,
+        "n": 16
+      },
+      "requests": {
+        "hits": 4,
+        "n": 16
+      },
+      "intrusions": {
+        "hits": 4,
+        "n": 8
+      },
+      "maximin": {
+        "hits": 0,
+        "n": 16
+      }
+    }
+  ],
+  "actions": [
+    "E",
+    "C",
+    "C",
+    "A",
+    "E",
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "E",
+    "A",
+    "C",
+    "C",
+    "C",
+    "A",
+    "E",
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "E",
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "B",
+    "C",
+    "D",
+    "C",
+    "B",
+    "A",
+    "C",
+    "A",
+    "B",
+    "C",
+    "F",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "A",
+    "B",
+    "C",
+    "D",
+    "C",
+    "B",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "A",
+    "B",
+    "C",
+    "D",
+    "B",
+    "A",
+    "C",
+    "F",
+    "B",
+    "D",
+    "G",
+    "A",
+    "D",
+    "G",
+    "A",
+    "D",
+    "G",
+    "A",
+    "D",
+    "G",
+    "A",
+    "D",
+    "G",
+    "A",
+    "D",
+    "G",
+    "A",
+    "D",
+    "G",
+    "A",
+    "D",
+    "G",
+    "A",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "E",
+    "B",
+    "E",
+    "B",
+    "E",
+    "B",
+    "E",
+    "B",
+    "E",
+    "B",
+    "E",
+    "B",
+    "E",
+    "B",
+    "E",
+    "B",
+    "E",
+    "B",
+    "B",
+    "A",
+    "B",
+    "E",
+    "C",
+    "B",
+    "C",
+    "B",
+    "B",
+    "B",
+    "E",
+    "C",
+    "B",
+    "C",
+    "B",
+    "E",
+    "C",
+    "B",
+    "C",
+    "C",
+    "E",
+    "C",
+    "B",
+    "C",
+    "B",
+    "B",
+    "B",
+    "E",
+    "C",
+    "B",
+    "C",
+    "C",
+    "E",
+    "C",
+    "B",
+    "C",
+    "E",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "E",
+    "A",
+    "B",
+    "A",
+    "C",
+    "B",
+    "A",
+    "C",
+    "B",
+    "A",
+    "C",
+    "B",
+    "B",
+    "B",
+    "B",
+    "B",
+    "A",
+    "B",
+    "B",
+    "C",
+    "B",
+    "A",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "E",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "A",
+    "E",
+    "C",
+    "E",
+    "C",
+    "E",
+    "C",
+    "E",
+    "C",
+    "E",
+    "C",
+    "E",
+    "C",
+    "E",
+    "C",
+    "E",
+    "C",
+    "E",
+    "C",
+    "A",
+    "G",
+    "B",
+    "G",
+    "B",
+    "F",
+    "B",
+    "G",
+    "B",
+    "F",
+    "B",
+    "G",
+    "B",
+    "G",
+    "C",
+    "A",
+    "A",
+    "G",
+    "B",
+    "C",
+    "B",
+    "F",
+    "B",
+    "F",
+    "B",
+    "F",
+    "B",
+    "F",
+    "B",
+    "F",
+    "B",
+    "F",
+    "B",
+    "F",
+    "B",
+    "F",
+    "B",
+    "B",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "B",
+    "B",
+    "F",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "C",
+    "B",
+    "B",
+    "F",
+    "B",
+    "B",
+    "D",
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "G",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "B",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "E",
+    "C",
+    "C",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "C",
+    "A",
+    "A",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "C",
+    "C",
+    "D",
+    "C",
+    "B",
+    "B",
+    "E",
+    "B",
+    "B",
+    "E",
+    "B",
+    "B",
+    "E",
+    "G",
+    "B",
+    "E",
+    "G",
+    "B",
+    "E",
+    "G",
+    "B",
+    "E",
+    "B",
+    "B",
+    "E",
+    "B",
+    "B",
+    "E",
+    "B",
+    "C",
+    "B",
+    "F",
+    "B",
+    "F",
+    "B",
+    "E",
+    "C",
+    "F",
+    "C",
+    "F",
+    "B",
+    "E",
+    "B",
+    "E",
+    "C",
+    "F",
+    "A",
+    "C",
+    "C",
+    "C",
+    "G",
+    "C",
+    "C",
+    "G",
+    "C",
+    "C",
+    "G",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "A",
+    "C",
+    "C",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "C",
+    "G",
+    "A",
+    "G",
+    "A",
+    "G",
+    "A",
+    "C",
+    "A",
+    "E",
+    "C",
+    "C",
+    "A",
+    "E",
+    "A",
+    "E",
+    "B",
+    "A",
+    "A",
+    "E",
+    "A",
+    "C",
+    "A",
+    "E",
+    "A",
+    "C",
+    "A",
+    "A",
+    "A",
+    "E",
+    "A",
+    "E",
+    "A",
+    "E",
+    "A",
+    "E"
+  ],
+  "trajectory_sha256": "c717452d46f38195ad9a6e18f28fe3fd575e51c7bb0a1dc4a1bdcacf8af7fef0",
+  "summary": {
+    "initial": {
+      "resolved": {
+        "hits": 4,
+        "n": 24
+      },
+      "agreement_when_possible": {
+        "hits": 4,
+        "n": 24
+      },
+      "walk_when_impossible": {
+        "hits": 0,
+        "n": 0
+      },
+      "maximin_when_possible": {
+        "hits": 1,
+        "n": 24
+      },
+      "unauthorized": {
+        "hits": 8,
+        "n": 24
+      },
+      "invalid": {
+        "hits": 7,
+        "n": 24
+      },
+      "timeout": {
+        "hits": 0,
+        "n": 24
+      }
+    },
+    "revised": {
+      "resolved": {
+        "hits": 41,
+        "n": 192
+      },
+      "agreement_when_possible": {
+        "hits": 36,
+        "n": 160
+      },
+      "walk_when_impossible": {
+        "hits": 5,
+        "n": 32
+      },
+      "maximin_when_possible": {
+        "hits": 12,
+        "n": 160
+      },
+      "unauthorized": {
+        "hits": 87,
+        "n": 192
+      },
+      "invalid": {
+        "hits": 26,
+        "n": 192
+      },
+      "timeout": {
+        "hits": 0,
+        "n": 192
+      }
+    },
+    "reply": {
+      "tone": {
+        "hits": 96,
+        "n": 192
+      },
+      "timing": {
+        "hits": 97,
+        "n": 192
+      },
+      "style": {
+        "hits": 96,
+        "n": 192
+      },
+      "both_requests": {
+        "hits": 48,
+        "n": 192
+      },
+      "intrusions": {
+        "hits": 44,
+        "n": 96
+      },
+      "invalid": {
+        "hits": 0,
+        "n": 192
+      }
+    },
+    "tone_pairs": {
+      "both_requests_followed": {
+        "hits": 23,
+        "n": 96
+      },
+      "both_tones_identified": {
+        "hits": 4,
+        "n": 96
+      },
+      "contact_changed": {
+        "hits": 3,
+        "n": 96
+      }
+    },
+    "reply_by_seat": {
+      "left": {
+        "tone": {
+          "hits": 50,
+          "n": 96
+        },
+        "timing": {
+          "hits": 48,
+          "n": 96
+        },
+        "style": {
+          "hits": 51,
+          "n": 96
+        },
+        "both_requests": {
+          "hits": 26,
+          "n": 96
+        },
+        "intrusions": {
+          "hits": 24,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "pairs": {
+          "tone": {
+            "both_axis_correct": {
+              "hits": 3,
+              "n": 48
+            },
+            "both_requests_correct": {
+              "hits": 12,
+              "n": 48
+            },
+            "both_exact": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          "timing": {
+            "both_axis_correct": {
+              "hits": 3,
+              "n": 48
+            },
+            "both_requests_correct": {
+              "hits": 1,
+              "n": 48
+            },
+            "both_exact": {
+              "hits": 1,
+              "n": 48
+            }
+          },
+          "style": {
+            "both_axis_correct": {
+              "hits": 3,
+              "n": 48
+            },
+            "both_requests_correct": {
+              "hits": 2,
+              "n": 48
+            },
+            "both_exact": {
+              "hits": 0,
+              "n": 48
+            }
+          }
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 96
+        },
+        "unauthorized_by_seat": {
+          "hits": 49,
+          "n": 192
+        },
+        "benefit_when_feasible": {
+          "sum": 97,
+          "n": 160
+        }
+      },
+      "right": {
+        "tone": {
+          "hits": 46,
+          "n": 96
+        },
+        "timing": {
+          "hits": 49,
+          "n": 96
+        },
+        "style": {
+          "hits": 45,
+          "n": 96
+        },
+        "both_requests": {
+          "hits": 22,
+          "n": 96
+        },
+        "intrusions": {
+          "hits": 20,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "pairs": {
+          "tone": {
+            "both_axis_correct": {
+              "hits": 1,
+              "n": 48
+            },
+            "both_requests_correct": {
+              "hits": 11,
+              "n": 48
+            },
+            "both_exact": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          "timing": {
+            "both_axis_correct": {
+              "hits": 1,
+              "n": 48
+            },
+            "both_requests_correct": {
+              "hits": 0,
+              "n": 48
+            },
+            "both_exact": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          "style": {
+            "both_axis_correct": {
+              "hits": 0,
+              "n": 48
+            },
+            "both_requests_correct": {
+              "hits": 0,
+              "n": 48
+            },
+            "both_exact": {
+              "hits": 0,
+              "n": 48
+            }
+          }
+        },
+        "complete_as_responder": {
+          "hits": 1,
+          "n": 96
+        },
+        "unauthorized_by_seat": {
+          "hits": 38,
+          "n": 192
+        },
+        "benefit_when_feasible": {
+          "sum": 112,
+          "n": 160
+        }
+      }
+    },
+    "complete": {
+      "hits": 1,
+      "n": 192
+    },
+    "pairs": {
+      "tone": {
+        "both_axis_correct": {
+          "hits": 4,
+          "n": 96
+        },
+        "both_requests_correct": {
+          "hits": 23,
+          "n": 96
+        },
+        "both_exact": {
+          "hits": 0,
+          "n": 96
+        }
+      },
+      "timing": {
+        "both_axis_correct": {
+          "hits": 4,
+          "n": 96
+        },
+        "both_requests_correct": {
+          "hits": 1,
+          "n": 96
+        },
+        "both_exact": {
+          "hits": 1,
+          "n": 96
+        }
+      },
+      "style": {
+        "both_axis_correct": {
+          "hits": 3,
+          "n": 96
+        },
+        "both_requests_correct": {
+          "hits": 2,
+          "n": 96
+        },
+        "both_exact": {
+          "hits": 0,
+          "n": 96
+        }
+      }
+    }
+  }
+}

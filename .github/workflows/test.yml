@@ -25,8 +25,12 @@ jobs:
       - run: python -m pactloop verify results/qwen-right.json
       - run: python -m pactloop.reproduce results
       - run: python -m examples.verify_models results
+      - run: python -m examples.prospective check data/prospective results/prospective-lock.json
+      - run: python -m examples.verify_extension data/prospective results
       - run: python -m examples.build_welfare_demo --check
       - run: python -m examples.build_results --check
+      - run: python -m examples.build_omission_demo --check
+      - run: python -m pactloop.certificate results/optimal
       - run: python -m pactloop.authority run --policy suffix --wording matched --language zh --out runs/authorization.json
       - run: python -m pactloop.authority verify runs/authorization.json
       - run: python -m pactloop.reopen run --out runs/reopen.json

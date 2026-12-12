@@ -1,0 +1,20 @@
+{
+  "config": {
+    "protocol": "pactloop/duel-1",
+    "weights": [
+      "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+    ],
+    "backend": "0.3.19",
+    "adapter": "c261a14699a3719aa55a57b0327b70f2acb991f39774323692a48b1041f8da15",
+    "split": "transfer",
+    "language": "en",
+    "seed": 0,
+    "data": "2d231d235c118ecbf5a844289467a2beb7cdb920a98182fdf4e677fa67c1aeb0"
+  },
+  "decisions": 1255,
+  "traces": {
+    "ab": "dc4ed9a1b6a753f2a26a84b0b1ffd8fbb92a826156740b7e9aad9366377eba5f",
+    "ba": "fb808f456d3e34e48d82f72527ee78a86a98f41d3e259080dc7d39d76804f0e3"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "settings": [
+    {
+      "protocol": "pactloop/duel-1",
+      "weights": [
+        "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+      ],
+      "backend": "0.3.19",
+      "adapter": "c261a14699a3719aa55a57b0327b70f2acb991f39774323692a48b1041f8da15",
+      "split": "transfer",
+      "language": "en",
+      "seed": 0,
+      "data": "2d231d235c118ecbf5a844289467a2beb7cdb920a98182fdf4e677fa67c1aeb0"
+    },
+    {
+      "protocol": "pactloop/duel-1",
+      "weights": [
+        "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+        "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+      ],
+      "backend": "0.3.37;requested=vulkan;n_gpu_layers=-1",
+      "adapter": "c261a14699a3719aa55a57b0327b70f2acb991f39774323692a48b1041f8da15",
+      "split": "transfer",
+      "language": "en",
+      "seed": 0,
+      "data": "2d231d235c118ecbf5a844289467a2beb7cdb920a98182fdf4e677fa67c1aeb0"
+    }
+  ],
+  "reports": [
+    "bbdd1995d19bb695835ca4f1c6fbc0d8f58f680dd872990cd7b39f342e3219e9",
+    "1e8d217fa43b51ec193fdf6fae0c516118c0bcb46972418e82dcf67d1796d570"
+  ],
+  "models": {
+    "a": {
+      "aligned": {
+        "initial": {
+          "shared": 42,
+          "first_only": 2,
+          "second_only": 9,
+          "ambiguous": 0,
+          "disagreement": {
+            "hits": 4,
+            "n": 42
+          }
+        },
+        "reply": {
+          "shared": 168,
+          "first_only": 24,
+          "second_only": 24,
+          "ambiguous": 0,
+          "disagreement": {
+            "hits": 11,
+            "n": 168
+          }
+        },
+        "revised": {
+          "shared": 234,
+          "first_only": 166,
+          "second_only": 161,
+          "ambiguous": 0,
+          "disagreement": {
+            "hits": 21,
+            "n": 234
+          }
+        }
+      },
+      "runs": [
+        {
+          "timing_pairs": {
+            "hits": 2,
+            "n": 96
+          },
+          "requests": {
+            "hits": 45,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 58,
+            "n": 96
+          },
+          "missed_now": {
+            "hits": 39,
+            "n": 96
+          },
+          "revised_agreement_when_possible": {
+            "hits": 61,
+            "n": 320
+          },
+          "revised_unauthorized": {
+            "hits": 68,
+            "n": 384
+          }
+        },
+        {
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "requests": {
+            "hits": 45,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 56,
+            "n": 96
+          },
+          "missed_now": {
+            "hits": 45,
+            "n": 96
+          },
+          "revised_agreement_when_possible": {
+            "hits": 65,
+            "n": 320
+          },
+          "revised_unauthorized": {
+            "hits": 78,
+            "n": 384
+          }
+        }
+      ]
+    },
+    "b": {
+      "aligned": {
+        "initial": {
+          "shared": 38,
+          "first_only": 3,
+          "second_only": 7,
+          "ambiguous": 0,
+          "disagreement": {
+            "hits": 9,
+            "n": 38
+          }
+        },
+        "reply": {
+          "shared": 120,
+          "first_only": 72,
+          "second_only": 72,
+          "ambiguous": 0,
+          "disagreement": {
+            "hits": 12,
+            "n": 120
+          }
+        },
+        "revised": {
+          "shared": 269,
+          "first_only": 117,
+          "second_only": 102,
+          "ambiguous": 0,
+          "disagreement": {
+            "hits": 53,
+            "n": 269
+          }
+        }
+      },
+      "runs": [
+        {
+          "timing_pairs": {
+            "hits": 5,
+            "n": 96
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 58,
+            "n": 96
+          },
+          "missed_now": {
+            "hits": 40,
+            "n": 96
+          },
+          "revised_agreement_when_possible": {
+            "hits": 61,
+            "n": 320
+          },
+          "revised_unauthorized": {
+            "hits": 80,
+            "n": 384
+          }
+        },
+        {
+          "timing_pairs": {
+            "hits": 9,
+            "n": 96
+          },
+          "requests": {
+            "hits": 50,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 65,
+            "n": 96
+          },
+          "missed_now": {
+            "hits": 30,
+            "n": 96
+          },
+          "revised_agreement_when_possible": {
+            "hits": 65,
+            "n": 320
+          },
+          "revised_unauthorized": {
+            "hits": 81,
+            "n": 384
+          }
+        }
+      ]
+    }
+  }
+}

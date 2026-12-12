@@ -8,9 +8,21 @@
 
 An agent can identify frustration perfectly and still reply too soon. PactLoopBench separates these decisions from whether two agents can find a new agreement.
 
-**v0.2.0.dev2** · 56 public stories across three case banks · English and Chinese messages · Python 3.10+ · MIT
+**v0.2.0.dev3** · 80 public stories across four case banks · English and Chinese messages · Python 3.10+ · MIT
 
 [Download the offline results explorer](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [Compare three model pairs](results/crossplay.md) · [Inspect authorization decisions](results/mandates.md)
+
+## Can fewer options give one person a better deal?
+
+You prefer A to B. I prefer B to A. Our agents settle on B. If you allow only A, you get your first choice. What happens if B was the only choice I could accept?
+
+[Try all 149 × 149 preference pairs offline](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/omission.html) · [Replay the negotiation](docs/ordinal.md) · [Check the exact bound](docs/incentives.md)
+
+Agents that remember earlier offers reached a Pareto efficient deal in **21,959 of 21,959 feasible pairs**. In 4,032 pairs, one owner could gain by withholding a single option. The minimum is **3,768** for deterministic rules that always choose an efficient agreement when possible in this four-option domain. A central selector that sees both reports attains it. This is a finite result under explicit assumptions. No human decisions are in these counts.
+
+## Does better emotion recognition mean better timing?
+
+On a [publicly committed test](results/split-replies.md), splitting one response into three questions improved Qwen2.5-3B's English timing score from **0/48 to 12/48** pairs across both menu layouts. The Chinese result was 0/48 to 4/48. In an [exploratory 27B run](results/large-model.md), robust English tone recognition rose from 8/48 to 38/48, yet the agent still chose to interrupt **23 of 48** requested pauses in each separate-question layout. [Changing the inference stack](results/inference.md) also changed decisions at matching inputs.
 
 ## What changes when only the partner is replaced?
 
@@ -62,6 +74,10 @@ git clone https://github.com/lamp-agent/PactLoopBench.git
 cd PactLoopBench
 python -m pactloop.reproduce results
 python -m examples.verify_models results
+python -m examples.prospective score data/prospective results/prospective-lock.json results/prospective results/prospective/scores.json
+python -m examples.verify_extension data/prospective results
+python -m pactloop.incentives --verify results/incentives.json
+python -m pactloop.certificate results/optimal
 python -m pactloop.authority run --policy suffix --wording matched
 python -m pactloop.reopen demo
 python -m pactloop.transfer run --language en --left keywords --right keywords

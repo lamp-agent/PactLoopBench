@@ -1,4 +1,4 @@
-"""Check all development GPU records offline, including a blind acceptance control."""
+"""Replay the dev2 model comparisons, including a blind acceptance control."""
 
 import argparse
 from pathlib import Path

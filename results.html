@@ -69,6 +69,17 @@ td small,.metric small{font-weight:450;color:var(--muted);font-size:13px}
 .stat{margin-top:18px}
 .stat .track{height:10px}
 .stat:nth-child(3){margin-top:23px;border-top:1px solid var(--line);padding-top:20px}
+.study{border-top:2px solid var(--ink);padding-top:25px;margin:38px 0 30px}
+.study .columns{margin:23px 0 18px}
+.study h3{font-size:17px}
+.study .head{border-bottom:1px solid var(--line);padding-bottom:8px;gap:5px}
+.study .head span{color:var(--teal);font-size:13px;font-weight:650}
+.study tbody tr:first-child>*{font-weight:760}
+.study td small{white-space:nowrap}
+.study .delta{margin-top:12px;font-size:14px}
+.study strong{color:var(--teal)}
+.study .track{height:8px}
+.study tr:last-child i{background:var(--muted)}
 :lang(zh) p{line-height:1.75}
 footer{padding:22px 0 42px;border-top:1px solid var(--line);font-size:14px}
 details{margin-top:12px}
@@ -127,9 +138,17 @@ table,.metric{font-size:13px}
 <div id="rotation" class="charts"></div><p id="rotationNote" class="note"></p>
 </section>
 </div>
+<section class="study">
+<div class="kicker" id="four"></div>
+<h2 id="splitTitle"></h2><p id="splitIntro"></p>
+<div class="columns" aria-live="polite">
+<div id="split-en"></div><div id="split-zh"></div>
+</div>
+<p class="note" id="splitNote"></p>
+</section>
 </main>
 <footer class="wrap"><p id="limits"></p><details><summary id="source"></summary><div id="paths"></div></details></footer>
-<script id="data" type="application/json">{"qwen3b":{"name":"Qwen2.5-3B","menu":[[18,14,32,48],[23,0,23,48]],"partners":{"en":{"qwen05":[[50,192],[9,96],[65,96],[30,96]],"smol17":[[56,192],[14,96],[59,96],[27,96]]},"zh":{"qwen05":[[48,192],[7,96],[68,96],[29,96]],"smol17":[[49,192],[10,96],[59,96],[33,96]]}},"rotation":[[672,1920],[1,384],[1,16],[10,16]]},"qwen05":{"name":"Qwen2.5-0.5B","menu":[[22,9,31,48],[25,0,25,48]],"partners":{"en":{"smol17":[[44,192],[0,96],[64,96],[37,96]],"qwen3b":[[45,192],[0,96],[56,96],[45,96]]},"zh":{"smol17":[[46,192],[6,96],[65,96],[26,96]],"qwen3b":[[45,192],[2,96],[64,96],[33,96]]}},"rotation":[[768,1920],[0,384],[0,16],[0,16]]},"smol17":{"name":"SmolLM2-1.7B","menu":[[17,10,27,48],[10,8,18,48]],"partners":{"en":{"qwen05":[[48,192],[0,96],[36,96],[60,96]],"qwen3b":[[48,192],[0,96],[36,96],[60,96]]},"zh":{"qwen05":[[48,192],[0,96],[36,96],[60,96]],"qwen3b":[[48,192],[0,96],[36,96],[60,96]]}},"rotation":[[711,1920],[18,384],[0,16],[12,16]]}}</script>
+<script id="data" type="application/json">{"qwen3b":{"name":"Qwen2.5-3B","menu":[[18,14,32,48],[23,0,23,48]],"partners":{"en":{"qwen05":[[50,192],[9,96],[65,96],[30,96]],"smol17":[[56,192],[14,96],[59,96],[27,96]]},"zh":{"qwen05":[[48,192],[7,96],[68,96],[29,96]],"smol17":[[49,192],[10,96],[59,96],[33,96]]}},"split":{"en":{"arms":[[[0,48],[5,48],[33,96]],[[12,48],[26,48],[43,96]]],"difference":0.25,"interval":[0.08333333333333333,0.4583333333333333]},"zh":{"arms":[[[0,48],[7,48],[49,96]],[[4,48],[17,48],[62,96]]],"difference":0.08333333333333333,"interval":[0.0,0.1875]}},"rotation":[[672,1920],[1,384],[1,16],[10,16]]},"qwen05":{"name":"Qwen2.5-0.5B","menu":[[22,9,31,48],[25,0,25,48]],"partners":{"en":{"smol17":[[44,192],[0,96],[64,96],[37,96]],"qwen3b":[[45,192],[0,96],[56,96],[45,96]]},"zh":{"smol17":[[46,192],[6,96],[65,96],[26,96]],"qwen3b":[[45,192],[2,96],[64,96],[33,96]]}},"split":{"en":{"arms":[[[0,48],[2,48],[74,96]],[[0,48],[1,48],[95,96]]],"difference":0.0,"interval":[0.0,0.0]},"zh":{"arms":[[[0,48],[4,48],[62,96]],[[0,48],[0,48],[96,96]]],"difference":0.0,"interval":[0.0,0.0]}},"rotation":[[768,1920],[0,384],[0,16],[0,16]]},"smol17":{"name":"SmolLM2-1.7B","menu":[[17,10,27,48],[10,8,18,48]],"partners":{"en":{"qwen05":[[48,192],[0,96],[36,96],[60,96]],"qwen3b":[[48,192],[0,96],[36,96],[60,96]]},"zh":{"qwen05":[[48,192],[0,96],[36,96],[60,96]],"qwen3b":[[48,192],[0,96],[36,96],[60,96]]}},"split":{"en":{"arms":[[[0,48],[12,48],[62,96]],[[0,48],[1,48],[89,96]]],"difference":0.0,"interval":[0.0,0.0]},"zh":{"arms":[[[0,48],[0,48],[96,96]],[[0,48],[4,48],[59,96]]],"difference":0.0,"interval":[0.0,0.0]}},"rotation":[[711,1920],[18,384],[0,16],[12,16]]}}</script>
 <script>
 "use strict";
 const el=id=>document.getElementById(id);
@@ -181,15 +200,40 @@ function drawRotation({rotation}){
     '<div class="stat"><div class="metric"><span>'+labels[i]+'</span><span>'+fraction(entry)+'</span></div>'+
     track(entry,i===3)+'</div>').join("");
 }
+function drawSplit({name,split}){
+  set("four","04　拆分提问 · "+name,"04　Split the questions · "+name);
+  set("splitTitle","把联系时机单独拿出来问，会更准吗？","Does asking about timing separately help?");
+  set("splitIntro","合问用一次生成，从八个选项中同时判断情绪、联系时机和开场方式。分问把三项拆成三个二选一问题，各生成一次。每对消息中，一条要求立即回复，另一条要求等待。调换选项字母对应的含义再测一次，四次时机都答对才算通过一对。",
+    "The joint format uses one call to choose among eight combinations of tone, timing and opening style. The separate format asks three binary questions in three calls. Each pair asks the agent to reply now in one message and wait in the other. We reverse the letter meanings and repeat the test. All four timing choices must be correct to pass.");
+  const labels=t(["两种布局都通过","只看第一种布局","换布局后改变时机"],
+    ["Both layouts correct","First layout alone","Timing flipped"]);
+  const signed=x=>(x>0?"+":"")+(100*x).toFixed(1);
+  for(const key of ["en","zh"]){
+    const {arms,difference,interval}=split[key];
+    const lang=key==="en"?t("英文消息","English messages"):t("中文消息","Chinese messages");
+    const primary=model==="qwen3b"&&key==="en";
+    const scope=primary?t("预先指定的主比较","Prespecified primary"):t("探索性比较","Exploratory");
+    const title="comparison-"+key;
+    el("split-"+key).innerHTML='<div class="head"><h3 id="'+title+'">'+lang+'</h3><span>'+scope+'</span></div>'+
+      '<table aria-labelledby="'+title+'"><thead><tr><th scope="col">'+t("时机判断","Timing")+
+      '</th><th scope="col">'+t("合问","Joint")+'</th><th scope="col">'+t("分问","Separate")+'</th></tr></thead><tbody>'+
+      labels.map((l,i)=>'<tr><th scope="row">'+l+'</th>'+arms.map(arm=>
+        '<td>'+fraction(arm[i])+track(arm[i])+'</td>').join("")+'</tr>').join("")+'</tbody></table>'+
+      '<p class="delta"><strong>'+t("通过率差值 ","Pass rate change ")+signed(difference)+t(" 个百分点"," pp")+
+      '</strong> · 95% '+t("区间","interval")+' ['+interval.map(signed).join(", ")+']</p>';
+  }
+  set("splitNote","每种语言有 48 对模拟消息。末行统计 96 条消息中有多少条在换布局后改变了时机选择。差值按首行通过率计算（分问减合问），区间按 12 组措辞进行自助抽样，单位为百分点。指令、选项数和生成次数同时变化。实验没有真人参与。",
+    "Each language has 48 simulated pairs. The last row counts timing flips among 96 messages. Differences use the first row’s pass rates, separate minus joint, in percentage points. We resampled 12 wording families for the 95% bootstrap intervals. Instructions, option counts and calls all vary. No human participants took part.");
+}
 function draw(){
   zh=location.hash.toLowerCase()!=="#en";
   document.documentElement.lang=t("zh-Hans","en");
   document.title="PactLoopBench · "+t("模型对照","Model comparisons");
   el("lang").lang=t("en","zh-Hans");
   set("lang","English","中文");
-  set("title","同一个代理，三组对照","One agent across three tests");
-  set("intro","切换代理，看看输出格式、协作搭档和用户授权如何影响模拟结果。这里展示单次实验记录，不做模型排名。",
-    "Explore output formats, partners and permissions in recorded simulations. Each comparison describes one set of runs. No model ranking is implied.");
+  set("title","同一个代理，四组对照","One agent across four tests");
+  set("intro","切换代理，看看输出格式、协作搭档、用户授权和提问方式如何影响模拟结果。这里展示单次实验记录，不做模型排名。",
+    "Explore output formats, partners, permissions and question design in recorded simulations. Each comparison describes one set of runs. No model ranking is implied.");
   set("choose","观察对象","Agent");
   for(const k of codes) pressed(k,k===model);
   drawMenu(data[model]);
@@ -210,10 +254,11 @@ function draw(){
   set("rotationNote","第一行统计所有可成交局。第二行只看起初没有共同选项的 384 组。后两行按 16 个不同开局计数，每个开局的首次决策复用于 48 局。搭档固定为规则代理 latest。",
     "The first row covers feasible games. The second covers 384 groups starting without overlap. The last two count 16 distinct openings with hidden grants. Each opening action is reused in 48 games. The partner follows the latest rule.");
   drawRotation(data[model]);
+  drawSplit(data[model]);
   set("limits","三个模型均为 Instruct 版本，采用 Q4_K_M 量化。故事和谈判历史在多个分支中复用，计数不能按独立用户样本解读。所有操作均在模拟环境内完成。",
     "All three models use Instruct weights with Q4_K_M quantization. Branches reuse stories and negotiation histories, so counts cannot be treated as independent users. All actions were simulated.");
   set("source","查看 "+data[model].name+" 的数据来源","Data sources for "+data[model].name);
-  el("paths").innerHTML=["interfaces/"+model+"/contrast.json","partners-en.json","partners-zh.json","rotation/"+model+".json"].map(p=>"<code>results/"+p+"</code>").join("");
+  el("paths").innerHTML=["interfaces/"+model+"/contrast.json","partners-en.json","partners-zh.json","rotation/"+model+".json","prospective/scores.json","prospective-lock.json"].map(p=>"<code>results/"+p+"</code>").join("");
 }
 for(const code of codes){
   const b=document.createElement("button");

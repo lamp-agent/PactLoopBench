@@ -8,9 +8,21 @@
 
 马上道歉看似体贴，却违反了对方“先别联系”和“直接说方案”这两个要求。如果把第一句改成“这次变动我能坦然接受”，哪部分判断应该改变？
 
-**v0.2.0.dev2 研究开发版**，共 56 个公开故事，支持中文和英文消息。各实验共享部分故事和历史，结果分开报告。
+**v0.2.0.dev3 研究开发版**，四套题库共 80 个公开故事，支持中文和英文消息。各实验共享部分故事和历史，结果分开报告。
 
 [下载离线交互结果页](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [三组模型对局](results/crossplay.md) · [逐项授权记录](results/mandates.md)
+
+## 为什么少给代理一个选项，反而可能更划算？
+
+你更喜欢 A，我更喜欢 B。双方代理谈成了 B。假如你只授权 A，最终就能拿到首选。可如果我只接受 B 呢？
+
+[下载双语演示，试遍 149 × 149 种偏好配对](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/omission.html) · [逐步回放协商](docs/ordinal.md) · [核查最优界限](docs/incentives.md)
+
+双方都记住先前提案后，全部 **21,959 个可成交配对**都达成了帕累托有效协议。仍有 4,032 个配对允许一方少报一个选项来提高自己的收益。在四个选项、有解就必须成交且结果帕累托有效的确定性规则中，这个数字最低是 **3,768**。一张可以读取双方报告的中央选择表达到了这个下限。这是给定规则内的穷举结果，不能解释为真实用户的行为概率。
+
+## 更懂情绪，就更知道何时该回复吗？
+
+[事先公开方案的实验](results/split-replies.md)里，把一个问题拆成三个后，Qwen2.5-3B 在两种菜单下都能遵守联络时机的英文配对从 **0/48 升到 12/48**，中文从 0/48 升到 4/48。[另测的 27B 模型](results/large-model.md)在英文语气识别上从 8/48 升到 38/48，但拆分后两种菜单下都仍会打扰 **23/48** 次明确要求暂停的用户。[切换推理环境](results/inference.md)也可能改变同一输入下的行为。
 
 ## 只换搭档，结果会变多少？
 
@@ -66,6 +78,10 @@ git clone https://github.com/lamp-agent/PactLoopBench.git
 cd PactLoopBench
 python -m pactloop.reproduce results
 python -m examples.verify_models results
+python -m examples.prospective score data/prospective results/prospective-lock.json results/prospective results/prospective/scores.json
+python -m examples.verify_extension data/prospective results
+python -m pactloop.incentives --verify results/incentives.json
+python -m pactloop.certificate results/optimal
 python -m pactloop.authority run --policy suffix --wording matched --language zh
 python -m pactloop.reopen demo
 python -m pactloop.transfer run --language zh --left keywords --right keywords

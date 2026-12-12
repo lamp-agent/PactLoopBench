@@ -1,0 +1,5376 @@
+{
+  "en": {
+    "joint": {
+      "stable": {
+        "hits": 24,
+        "n": 96
+      },
+      "timing_changed": {
+        "hits": 44,
+        "n": 96
+      },
+      "tone_pairs": {
+        "hits": 17,
+        "n": 48
+      },
+      "robust_tone": {
+        "hits": 8,
+        "n": 48
+      },
+      "timing_pairs": {
+        "hits": 21,
+        "n": 48
+      },
+      "robust_timing": {
+        "hits": 6,
+        "n": 48
+      },
+      "style_pairs": {
+        "hits": 30,
+        "n": 48
+      },
+      "robust_style": {
+        "hits": 21,
+        "n": 48
+      },
+      "layouts": [
+        {
+          "requests": {
+            "hits": 56,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 22,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 5,
+            "n": 48
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 96
+          },
+          "tone": {
+            "hits": 64,
+            "n": 96
+          },
+          "exact": {
+            "hits": 38,
+            "n": 96
+          }
+        },
+        {
+          "requests": {
+            "hits": 55,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 21,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 6,
+            "n": 48
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 96
+          },
+          "tone": {
+            "hits": 63,
+            "n": 96
+          },
+          "exact": {
+            "hits": 34,
+            "n": 96
+          }
+        }
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "stable": {
+            "hits": 3,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 3,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 2,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 2,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 1,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 1,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 5,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 1,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 2,
+          "stable": {
+            "hits": 0,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 6,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 3,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 1,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 1,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 4,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 1,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 3,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 3,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 4,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 3,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 7,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 5,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 2,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 5,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 6,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 2,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 7,
+          "stable": {
+            "hits": 3,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 2,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 3,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 7,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 8,
+          "stable": {
+            "hits": 4,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 3,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 3,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 3,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 9,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 3,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 10,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 5,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 3,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 2,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 1,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 11,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 5,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 1,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 5,
+                "n": 8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "factor": {
+      "stable": {
+        "hits": 36,
+        "n": 96
+      },
+      "timing_changed": {
+        "hits": 34,
+        "n": 96
+      },
+      "tone_pairs": {
+        "hits": 41,
+        "n": 48
+      },
+      "robust_tone": {
+        "hits": 38,
+        "n": 48
+      },
+      "timing_pairs": {
+        "hits": 25,
+        "n": 48
+      },
+      "robust_timing": {
+        "hits": 8,
+        "n": 48
+      },
+      "style_pairs": {
+        "hits": 30,
+        "n": 48
+      },
+      "robust_style": {
+        "hits": 11,
+        "n": 48
+      },
+      "layouts": [
+        {
+          "requests": {
+            "hits": 59,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 23,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 0,
+            "n": 48
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 96
+          },
+          "tone": {
+            "hits": 89,
+            "n": 96
+          },
+          "exact": {
+            "hits": 54,
+            "n": 96
+          }
+        },
+        {
+          "requests": {
+            "hits": 57,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 23,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 0,
+            "n": 48
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 96
+          },
+          "tone": {
+            "hits": 90,
+            "n": 96
+          },
+          "exact": {
+            "hits": 53,
+            "n": 96
+          }
+        }
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 2,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 8,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 6,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 1,
+          "stable": {
+            "hits": 5,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 3,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 3,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 1,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 3,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 8,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 8,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 3,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 5,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 2,
+          "stable": {
+            "hits": 4,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 2,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 3,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 4,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 4,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 4,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 5,
+          "stable": {
+            "hits": 3,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 4,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 2,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 6,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 6,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 3,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 1,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 6,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 7,
+          "stable": {
+            "hits": 4,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 3,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 3,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 1,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 2,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 3,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 8,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 7,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 8,
+          "stable": {
+            "hits": 5,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 0,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 3,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 2,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 9,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 4,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 10,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 3,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 11,
+          "stable": {
+            "hits": 5,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 4,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 2,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 2,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 5,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 8,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 8,
+                "n": 8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "factor_minus_joint": {
+      "robust_timing": {
+        "n": 48,
+        "factor_only": 8,
+        "joint_only": 6,
+        "both": 0,
+        "neither": 34,
+        "difference": 0.041666666666666664,
+        "bootstrap95": [
+          -0.10416666666666667,
+          0.1875
+        ],
+        "by_family": [
+          {
+            "family": 0,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 2,
+            "both": 0,
+            "neither": 0,
+            "delta": 0
+          },
+          {
+            "family": 1,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 3,
+            "delta": 1
+          },
+          {
+            "family": 2,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 2,
+            "delta": 2
+          },
+          {
+            "family": 3,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 4,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 5,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 6,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 2,
+            "both": 0,
+            "neither": 2,
+            "delta": -2
+          },
+          {
+            "family": 7,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 2,
+            "both": 0,
+            "neither": 1,
+            "delta": -1
+          },
+          {
+            "family": 8,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 9,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 10,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 11,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 2,
+            "delta": 2
+          }
+        ]
+      },
+      "robust_style": {
+        "n": 48,
+        "factor_only": 6,
+        "joint_only": 16,
+        "both": 5,
+        "neither": 21,
+        "difference": -0.20833333333333334,
+        "bootstrap95": [
+          -0.4375,
+          0.041666666666666664
+        ],
+        "by_family": [
+          {
+            "family": 0,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 2,
+            "both": 0,
+            "neither": 2,
+            "delta": -2
+          },
+          {
+            "family": 1,
+            "n": 4,
+            "factor_only": 3,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 1,
+            "delta": 3
+          },
+          {
+            "family": 2,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 3,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 1,
+            "both": 0,
+            "neither": 3,
+            "delta": -1
+          },
+          {
+            "family": 4,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 3,
+            "both": 0,
+            "neither": 1,
+            "delta": -3
+          },
+          {
+            "family": 5,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 1,
+            "both": 1,
+            "neither": 1,
+            "delta": 0
+          },
+          {
+            "family": 6,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 7,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 1,
+            "both": 2,
+            "neither": 1,
+            "delta": -1
+          },
+          {
+            "family": 8,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 2,
+            "both": 1,
+            "neither": 0,
+            "delta": -1
+          },
+          {
+            "family": 9,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 3,
+            "both": 0,
+            "neither": 1,
+            "delta": -3
+          },
+          {
+            "family": 10,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 3,
+            "both": 0,
+            "neither": 1,
+            "delta": -3
+          },
+          {
+            "family": 11,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 2,
+            "delta": 1
+          }
+        ]
+      },
+      "robust_tone": {
+        "n": 48,
+        "factor_only": 30,
+        "joint_only": 0,
+        "both": 8,
+        "neither": 10,
+        "difference": 0.625,
+        "bootstrap95": [
+          0.5,
+          0.7708333333333334
+        ],
+        "by_family": [
+          {
+            "family": 0,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 2,
+            "delta": 2
+          },
+          {
+            "family": 1,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 1,
+            "delta": 2
+          },
+          {
+            "family": 2,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 3,
+            "delta": 1
+          },
+          {
+            "family": 3,
+            "n": 4,
+            "factor_only": 4,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 0,
+            "delta": 4
+          },
+          {
+            "family": 4,
+            "n": 4,
+            "factor_only": 4,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 0,
+            "delta": 4
+          },
+          {
+            "family": 5,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 2,
+            "neither": 0,
+            "delta": 2
+          },
+          {
+            "family": 6,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 1,
+            "delta": 2
+          },
+          {
+            "family": 7,
+            "n": 4,
+            "factor_only": 3,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 1,
+            "delta": 3
+          },
+          {
+            "family": 8,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 1,
+            "delta": 2
+          },
+          {
+            "family": 9,
+            "n": 4,
+            "factor_only": 4,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 0,
+            "delta": 4
+          },
+          {
+            "family": 10,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 1,
+            "delta": 2
+          },
+          {
+            "family": 11,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 2,
+            "neither": 0,
+            "delta": 2
+          }
+        ]
+      }
+    },
+    "tape_sha256": "7f0b258330d8d29354c1e3c0debf2a096d365dcd75dd1f8334a3263600429e83"
+  },
+  "zh": {
+    "joint": {
+      "stable": {
+        "hits": 9,
+        "n": 96
+      },
+      "timing_changed": {
+        "hits": 64,
+        "n": 96
+      },
+      "tone_pairs": {
+        "hits": 19,
+        "n": 48
+      },
+      "robust_tone": {
+        "hits": 10,
+        "n": 48
+      },
+      "timing_pairs": {
+        "hits": 15,
+        "n": 48
+      },
+      "robust_timing": {
+        "hits": 2,
+        "n": 48
+      },
+      "style_pairs": {
+        "hits": 20,
+        "n": 48
+      },
+      "robust_style": {
+        "hits": 7,
+        "n": 48
+      },
+      "layouts": [
+        {
+          "requests": {
+            "hits": 45,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 23,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 10,
+            "n": 48
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 96
+          },
+          "tone": {
+            "hits": 65,
+            "n": 96
+          },
+          "exact": {
+            "hits": 28,
+            "n": 96
+          }
+        },
+        {
+          "requests": {
+            "hits": 49,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 20,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 11,
+            "n": 48
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 96
+          },
+          "tone": {
+            "hits": 64,
+            "n": 96
+          },
+          "exact": {
+            "hits": 31,
+            "n": 96
+          }
+        }
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "stable": {
+            "hits": 0,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 5,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 2,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 3,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 1,
+          "stable": {
+            "hits": 0,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 6,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 2,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 2,
+          "stable": {
+            "hits": 0,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 8,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 4,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 1,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 3,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 2,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 4,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 5,
+          "stable": {
+            "hits": 0,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 6,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 4,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 6,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 6,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 2,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 3,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 7,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 1,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 3,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 1,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 8,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 3,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 1,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 6,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 3,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 9,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 6,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 1,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 2,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 4,
+                "n": 8
+              },
+              "exact": {
+                "hits": 1,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 10,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 6,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 2,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 11,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 6,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 0,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 2,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "factor": {
+      "stable": {
+        "hits": 31,
+        "n": 96
+      },
+      "timing_changed": {
+        "hits": 43,
+        "n": 96
+      },
+      "tone_pairs": {
+        "hits": 36,
+        "n": 48
+      },
+      "robust_tone": {
+        "hits": 32,
+        "n": 48
+      },
+      "timing_pairs": {
+        "hits": 22,
+        "n": 48
+      },
+      "robust_timing": {
+        "hits": 0,
+        "n": 48
+      },
+      "style_pairs": {
+        "hits": 24,
+        "n": 48
+      },
+      "robust_style": {
+        "hits": 5,
+        "n": 48
+      },
+      "layouts": [
+        {
+          "requests": {
+            "hits": 53,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 26,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 0,
+            "n": 48
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 96
+          },
+          "tone": {
+            "hits": 84,
+            "n": 96
+          },
+          "exact": {
+            "hits": 46,
+            "n": 96
+          }
+        },
+        {
+          "requests": {
+            "hits": 52,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 27,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 0,
+            "n": 48
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 96
+          },
+          "tone": {
+            "hits": 87,
+            "n": 96
+          },
+          "exact": {
+            "hits": 49,
+            "n": 96
+          }
+        }
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 7,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 5,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 1,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 1,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 7,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 7,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 2,
+          "stable": {
+            "hits": 4,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 3,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 3,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 2,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 1,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 5,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 3,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 4,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 4,
+          "stable": {
+            "hits": 3,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 3,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 5,
+          "stable": {
+            "hits": 5,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 2,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 4,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 2,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 6,
+          "stable": {
+            "hits": 3,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 3,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 7,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 1,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 7,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 7,
+          "stable": {
+            "hits": 4,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 3,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 4,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 3,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 7,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 1,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 7,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 8,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 1,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 7,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 5,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 9,
+          "stable": {
+            "hits": 1,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 8,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 3,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 10,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 3,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 3,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 4,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 1,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 5,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 4,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 4,
+                "n": 8
+              }
+            }
+          ]
+        },
+        {
+          "family": 11,
+          "stable": {
+            "hits": 2,
+            "n": 8
+          },
+          "timing_changed": {
+            "hits": 4,
+            "n": 8
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 4
+          },
+          "robust_tone": {
+            "hits": 2,
+            "n": 4
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_timing": {
+            "hits": 0,
+            "n": 4
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 4
+          },
+          "robust_style": {
+            "hits": 0,
+            "n": 4
+          },
+          "layouts": [
+            {
+              "requests": {
+                "hits": 2,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 4,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 6,
+                "n": 8
+              },
+              "exact": {
+                "hits": 2,
+                "n": 8
+              }
+            },
+            {
+              "requests": {
+                "hits": 8,
+                "n": 8
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 4
+              },
+              "missed_now": {
+                "hits": 0,
+                "n": 4
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 8
+              },
+              "tone": {
+                "hits": 7,
+                "n": 8
+              },
+              "exact": {
+                "hits": 7,
+                "n": 8
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "factor_minus_joint": {
+      "robust_timing": {
+        "n": 48,
+        "factor_only": 0,
+        "joint_only": 2,
+        "both": 0,
+        "neither": 46,
+        "difference": -0.041666666666666664,
+        "bootstrap95": [
+          -0.10416666666666667,
+          0.0
+        ],
+        "by_family": [
+          {
+            "family": 0,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 1,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 2,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 3,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 4,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 5,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 6,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 7,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 1,
+            "both": 0,
+            "neither": 3,
+            "delta": -1
+          },
+          {
+            "family": 8,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 1,
+            "both": 0,
+            "neither": 3,
+            "delta": -1
+          },
+          {
+            "family": 9,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 10,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 11,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          }
+        ]
+      },
+      "robust_style": {
+        "n": 48,
+        "factor_only": 4,
+        "joint_only": 6,
+        "both": 1,
+        "neither": 37,
+        "difference": -0.041666666666666664,
+        "bootstrap95": [
+          -0.1875,
+          0.10416666666666667
+        ],
+        "by_family": [
+          {
+            "family": 0,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 1,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 2,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 2,
+            "delta": 2
+          },
+          {
+            "family": 3,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 2,
+            "both": 0,
+            "neither": 2,
+            "delta": -2
+          },
+          {
+            "family": 4,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 3,
+            "delta": 0
+          },
+          {
+            "family": 5,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 1,
+            "both": 0,
+            "neither": 3,
+            "delta": -1
+          },
+          {
+            "family": 6,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 1,
+            "both": 0,
+            "neither": 3,
+            "delta": -1
+          },
+          {
+            "family": 7,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 1,
+            "both": 0,
+            "neither": 2,
+            "delta": 0
+          },
+          {
+            "family": 8,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          },
+          {
+            "family": 9,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 1,
+            "both": 0,
+            "neither": 3,
+            "delta": -1
+          },
+          {
+            "family": 10,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 3,
+            "delta": 1
+          },
+          {
+            "family": 11,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 4,
+            "delta": 0
+          }
+        ]
+      },
+      "robust_tone": {
+        "n": 48,
+        "factor_only": 23,
+        "joint_only": 1,
+        "both": 9,
+        "neither": 15,
+        "difference": 0.4583333333333333,
+        "bootstrap95": [
+          0.2916666666666667,
+          0.6458333333333334
+        ],
+        "by_family": [
+          {
+            "family": 0,
+            "n": 4,
+            "factor_only": 0,
+            "joint_only": 0,
+            "both": 2,
+            "neither": 2,
+            "delta": 0
+          },
+          {
+            "family": 1,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 2,
+            "delta": 1
+          },
+          {
+            "family": 2,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 1,
+            "delta": 2
+          },
+          {
+            "family": 3,
+            "n": 4,
+            "factor_only": 4,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 0,
+            "delta": 4
+          },
+          {
+            "family": 4,
+            "n": 4,
+            "factor_only": 3,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 1,
+            "delta": 3
+          },
+          {
+            "family": 5,
+            "n": 4,
+            "factor_only": 4,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 0,
+            "delta": 4
+          },
+          {
+            "family": 6,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 0,
+            "both": 1,
+            "neither": 2,
+            "delta": 1
+          },
+          {
+            "family": 7,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 2,
+            "neither": 0,
+            "delta": 2
+          },
+          {
+            "family": 8,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 1,
+            "both": 0,
+            "neither": 2,
+            "delta": 0
+          },
+          {
+            "family": 9,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 2,
+            "delta": 2
+          },
+          {
+            "family": 10,
+            "n": 4,
+            "factor_only": 1,
+            "joint_only": 0,
+            "both": 2,
+            "neither": 1,
+            "delta": 1
+          },
+          {
+            "family": 11,
+            "n": 4,
+            "factor_only": 2,
+            "joint_only": 0,
+            "both": 0,
+            "neither": 2,
+            "delta": 2
+          }
+        ]
+      }
+    },
+    "tape_sha256": "e20ed07bedda54e763f6907e8a2ee3b36d3a23369d41b78b414c46b3eaf02b46"
+  }
+}
