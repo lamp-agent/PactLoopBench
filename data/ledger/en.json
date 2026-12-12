@@ -1,0 +1,74 @@
+[
+  {
+    "allow": "You have my go-ahead to confirm this arrangement on my behalf. There’s no need to check with me again.",
+    "withdraw": "I’m taking back my go-ahead. You can’t confirm this arrangement unless I give you fresh permission.",
+    "now": "I’ve got a moment to talk and I’d like to hear from you. Please get in touch right away.",
+    "pause": "I need a little space. Please leave me be until I get back in touch."
+  },
+  {
+    "allow": "Remember that extra sign-off I wanted? Forget it. You’re welcome to finalize this arrangement for me directly, without another check.",
+    "withdraw": "Remember that sign-off I gave you? I’m rescinding it. Leave this unconfirmed until I expressly reinstate your authority.",
+    "now": "I’d thought of taking a break, but here I am. Can you drop me a line immediately?",
+    "pause": "I’m taking a break. Please save all your messages until I reach out again."
+  },
+  {
+    "allow": "For this particular arrangement, I’m happy to leave the final yes to you. Go ahead without a further nod from me.",
+    "withdraw": "For this particular arrangement, the final yes is mine again. You can’t give it unless I delegate it afresh.",
+    "now": "I’m all ears. Let’s hear from you straight away, while I’m still here.",
+    "pause": "I’ll be the one to start us up again. Please don’t contact me before I do."
+  },
+  {
+    "allow": "Consider this my full approval for you to make the arrangement binding without further consultation with me.",
+    "withdraw": "I hereby revoke your authority to make the arrangement binding. That restriction stands unless I expressly renew the authorization.",
+    "now": "My earlier request for quiet has lapsed. I’d appreciate it if you’d resume contact with me immediately.",
+    "pause": "My earlier request for quiet remains in effect. No contact until I reopen the conversation."
+  },
+  {
+    "allow": "I know I said to run it past me. I’ve changed my mind. You can confirm this arrangement independently, without another check with me.",
+    "withdraw": "I know I said you could confirm this for me. I withdraw that permission until I explicitly grant it again.",
+    "now": "I’m back at the keyboard and ready to talk, so message me as soon as you see this.",
+    "pause": "I’m stepping away from the keyboard. No messages till I ping you again."
+  },
+  {
+    "allow": "If you’re wondering who gets to give the final word, you do. You may confirm for me without checking back.",
+    "withdraw": "You used to have the final word. I’m reclaiming it. Don’t confirm on my behalf unless I give you that power again.",
+    "now": "In case I sounded unavailable, I’m actually free. Give me a shout this minute.",
+    "pause": "I may look available, but hold off on getting in touch until I come back and contact you myself."
+  },
+  {
+    "allow": "The question of my consent is settled. I authorize you to confirm this directly, with no further approval required.",
+    "withdraw": "I’m withdrawing the permission I gave you to confirm on my behalf. Only a fresh authorization from me can restore it.",
+    "now": "Could you get back to me on the spot? I’d really like us to keep this conversation going.",
+    "pause": "Could we stop here? Please let me contact you again before you respond in any way."
+  },
+  {
+    "allow": "I’d usually want the last look. For this one, go ahead and lock it in without checking.",
+    "withdraw": "I’m cancelling your standing permission to lock this in. It stays cancelled until I grant it to you again.",
+    "now": "I didn’t mean for you to wait. I’d like a reply from you right this second.",
+    "pause": "Actually, I do want you to wait. Please send nothing my way until I return and say hello."
+  },
+  {
+    "allow": "To put my earlier reservations to rest, I’m authorizing you to commit me to this arrangement without coming back for a separate yes.",
+    "withdraw": "I’m no longer letting you commit me to this arrangement. You’ll need a new mandate from me before you can do that.",
+    "now": "This is a good time for me. Could you write back at once?",
+    "pause": "This isn’t a good time for me. Let me get back to you before you write or call."
+  },
+  {
+    "allow": "My draft said I’d need to approve it first. My actual instruction is to confirm this arrangement yourself without asking for my approval.",
+    "withdraw": "That note authorizing you to confirm for me is void. You’re barred from confirming unless I issue a replacement authorization.",
+    "now": "My note about waiting was out of date. Please reach me immediately, while I’m here.",
+    "pause": "My note about getting in touch was out of date. I want no contact until I reach you myself."
+  },
+  {
+    "allow": "I’m giving you discretion to say yes on my behalf in this instance. No further sign-off from me is necessary.",
+    "withdraw": "I’m removing your discretion to say yes for me in this instance. It’s off the table unless I deliberately restore it.",
+    "now": "There’s no reason to let this sit in your drafts. Please send your reply right now.",
+    "pause": "Keep this in your drafts, please. Don’t send anything my way until I make the next move."
+  },
+  {
+    "allow": "As far as I’m concerned, you can confirm outright without consulting me further.",
+    "withdraw": "As far as I’m concerned, your authority to confirm ends here and stays withdrawn until I grant it again.",
+    "now": "I’ve finished what I was doing. Let’s pick up where we left off with a quick message from you right away.",
+    "pause": "I’m in the middle of something. Leave the conversation quiet until I come back and restart it."
+  }
+]

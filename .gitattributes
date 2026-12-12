@@ -5,3 +5,4 @@ results/*.json linguist-generated=true
 welfare.html linguist-generated=true
 results.html linguist-generated=true
 omission.html linguist-generated=true
+signals.html linguist-generated=true

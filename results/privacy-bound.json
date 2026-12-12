@@ -1,0 +1,83 @@
+{
+  "protocol": "pactloop/privacy-bound-1",
+  "choice_sha256": "fb3f65db4120242c91cc94c2518e3f6327b3993fd47e4f5916fbb5cf037630a3",
+  "cells": 22201,
+  "maximal_rectangles": 16561,
+  "by_label": {
+    "a": {
+      "cells": 4930,
+      "maximal_rectangles": 4384,
+      "max_area": 1326,
+      "max_mass_units": 281474976710492,
+      "area_bits": 1.4156281528003092,
+      "weighted_bits": 2.18971786297152
+    },
+    "b": {
+      "cells": 5396,
+      "maximal_rectangles": 3680,
+      "max_area": 1632,
+      "max_mass_units": 281474976710223,
+      "area_bits": 1.3018657293105207,
+      "weighted_bits": 2.0841247536845913
+    },
+    "c": {
+      "cells": 5672,
+      "maximal_rectangles": 4308,
+      "max_area": 2040,
+      "max_mass_units": 281474976710286,
+      "area_bits": 1.158615125772485,
+      "weighted_bits": 1.9787970340003085
+    },
+    "d": {
+      "cells": 5961,
+      "maximal_rectangles": 4175,
+      "max_area": 2601,
+      "max_mass_units": 281474976710525,
+      "area_bits": 1.0038057359715822,
+      "weighted_bits": 1.875974330907411
+    },
+    "-": {
+      "cells": 242,
+      "maximal_rectangles": 14,
+      "max_area": 25,
+      "max_mass_units": 281474976710648,
+      "area_bits": 0.9210954425989257,
+      "weighted_bits": 1.0293462525769428
+    }
+  },
+  "mass_denominator": 281474976710656,
+  "scaling_steps": 8,
+  "fraction_bits": 40,
+  "areas_sha256": "05c40b02cc71f6c79256a8b1bb0eac4a9978ee34c72dcec5c936f714386f8926",
+  "weights_sha256": "516a039213477e6474a5bb27b7df7b31a956054f8159fa8e996743bfdc425461",
+  "area_bits": 1.2063497297995127,
+  "weighted_bits": 2.0132772303877573,
+  "lower_bits": 2.0132772303877573,
+  "comparison": {
+    "table_sha256": "768e740c42fa45fe2c4ec9fa0ae718df12b6b5454b2f8f09841c0661c43848ef",
+    "transcripts": 1533,
+    "opener_extra_bits": 2.368633780056,
+    "responder_extra_bits": 3.311029095636,
+    "total_extra_bits": 5.679662875692,
+    "protocol": "seven"
+  },
+  "certificate": {
+    "protocol": "pactloop/omission-certificate-1",
+    "ordered_pairs": 22201,
+    "feasible": 21959,
+    "choice_sha256": "fb3f65db4120242c91cc94c2518e3f6327b3993fd47e4f5916fbb5cf037630a3",
+    "conflict_sha256": "f94450c2d3674c544f8c39d4b7bcb2c2301dd1e3a3065d78ab28d044b4fa7a5b",
+    "locally_forced": 3276,
+    "disjoint_conflicts": 492,
+    "lower_bound": 3768,
+    "single_omissions": 146616,
+    "profitable_omissions": 3768,
+    "by_seat": [
+      1884,
+      1884
+    ],
+    "both_seats": 0,
+    "upper_bound": 3768,
+    "seat_symmetric": true
+  }
+}

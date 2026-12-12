@@ -3,7 +3,7 @@ message: "Please cite the version used in your experiment."
 title: "PactLoopBench: Delegated negotiation and communication after a change of plan"
 authors:
   - name: PactLoopBench contributors
-version: 0.2.0.dev3
+version: 0.2.0.dev4
 license: MIT
 repository-code: "https://github.com/lamp-agent/PactLoopBench"
 type: software

@@ -2,7 +2,7 @@
 
 The first owner ranks D above C. The second ranks C above D. Neither allows A or B. The [recall agents](ordinal.md) agree on C. If the first owner omits C, both agents agree on D, improving the first owner's rank from 1 to 2 while lowering the other's from 2 to 1. If the second owner allows only C, the very same omission costs both owners the deal.
 
-**How much of this problem could a better rule remove?** Across all 21,959 feasible ordered pairs, recall allows a strictly profitable omission on 4,032. **The exact minimum is 3,768** for the class below. A central selector with both reports achieves that bound, a net reduction of 264. The selector sees information that the individual agents lack. Whether a decentralized protocol can match it under the eight-action limit remains open.
+**How much of this problem could a better rule remove?** Across all 21,959 feasible ordered pairs, recall allows a strictly profitable omission on 4,032. **The exact minimum is 3,768** for the class below. A central selector with both reports achieves that bound, a net reduction of 264. A [later experiment](protocols.md) implements the same table with two local agents in at most seven public actions and measures what their offers reveal.
 
 [Try the offline examples](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/omission.html) · [Replay the cases](../results/incentives.json) · [Inspect the certificate checker](../pactloop/certificate.py)
 

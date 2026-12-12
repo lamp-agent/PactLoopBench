@@ -10,10 +10,13 @@ The most useful result to date is that apparent progress can reverse when we exa
 
 For perspective, [SovereignNegotiation-Bench v2](https://arxiv.org/abs/2607.02814v2) reports 252 underlying situations and 17 open-weight models in delegated bargaining. PactLoopBench has 80 public stories across four banks of 8, 24, 24 and 24. Three weights participated in the [prospective comparison](../results/split-replies.md) and one in a separate [27B extension](../results/large-model.md). A larger number of branches does not make up for few independent stories.
 
-The strongest claim supported here is a narrow one. The [four-option study](incentives.md) proves a minimum count of profiles vulnerable to one profitable omission in a fully specified finite domain. The central selector attains the bound. It uses both reports. An agent that sees only its owner's report and public offers has a harder problem. No result here establishes a best general-purpose agent, a human preference for a repair or a state-of-the-art benchmark ranking.
+The strongest claim supported here is a narrow one. The [four-option study](incentives.md) proves a minimum count of profiles vulnerable to one profitable omission in a fully specified finite domain. [Two local agents](protocols.md) can reproduce the fixed symmetric optimum in seven public actions. Their transcripts disclose additional information about preferences. The minimum achievable disclosure and the feasibility of unrestricted six-action implementation are open. No result here establishes a best general-purpose agent, a human preference for a repair or a state-of-the-art benchmark ranking.
 
 | Existing evidence | What is still missing here |
 | --- | --- |
+| [AgentSocialBench](https://aclanthology.org/2026.emnlp-main.1789.pdf) includes 250 dyadic and 102 multi-party cases. | Test relationships in groups of more than two with multiple types of ties, including conflicts about what an offer may disclose. |
+| [GateMem](https://arxiv.org/html/2606.18829v1) has 91 long multi-party episodes with 2,218 checkpoints. [MUMBench](https://arxiv.org/html/2609.12320v1) has 672 chronological interactions across 93 users. | The [scope test](../results/ledger.md) supplies exact addresses. Test inference of scope from dialogue and persistence after deletion or storage pressure. |
+| [ResidualAuth v2](https://arxiv.org/html/2609.08062v2) reports 1,024 pairs in its online state-maintenance audit. | Separate explicit authorization and contact timing when a delegated assistant has a limited memory budget. |
 | In [Anthropic's Project Deal](https://www.anthropic.com/features/project-deal), agents representing 69 employees negotiated 186 deals in a market with real exchanges. | Test whether the two people separately choose to delegate again after seeing the deal and any communication errors. |
 | [MemPABench](https://arxiv.org/html/2610.30485v1) gives each of four simulated users 99 sessions including five preference changes over four simulated months. | Check whether agents apply a permission only to the correct person, relationship and time period as preferences change across sessions. |
 | [RESCUE-BENCH](https://aclanthology.org/2026.findings-aacl.76.pdf) uses 191 couple and family interview samples with 7,079 annotated turns. | Compare compliance with explicit timing requests against the person's own judgment of a helpful or intrusive intervention. |
@@ -43,7 +46,7 @@ An external reproduction should include the frozen model outputs, exact runtime 
 
 The hypotheses below motivated the experiments. Numerical margins are proposed design targets. Justify or replace them before collecting confirmatory data.
 
-| Hypothesis | What can be reproduced in v0.2.0.dev3 | Evidence still needed |
+| Hypothesis | What can be reproduced in v0.2.0.dev4 | Evidence still needed |
 | --- | --- | --- |
 | H1 | [Matched actions and controls](../results/mandates.md) and [reopened negotiation](reopen.md) | Fresh instructions and independently validated cases. Identical cached observations make paired success impossible for a deterministic policy. On-demand reading reuses the current response. Neither contrast estimates a retrieval treatment effect. |
 | H2 | [Matched responder analysis](contrast.md) across six message families with swapped owners | Independent fluent review, stronger agents, fresh wording families and prespecified margins for comparisons across languages |

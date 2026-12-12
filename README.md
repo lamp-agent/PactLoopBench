@@ -8,9 +8,19 @@
 
 An agent can identify frustration perfectly and still reply too soon. PactLoopBench separates these decisions from whether two agents can find a new agreement.
 
-**v0.2.0.dev3** · 80 public stories across four case banks · English and Chinese messages · Python 3.10+ · MIT
+**v0.2.0.dev4** · 80 public stories across four case banks · English and Chinese messages · Python 3.10+ · MIT
 
 [Download the offline results explorer](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [Compare three model pairs](results/crossplay.md) · [Inspect authorization decisions](results/mandates.md)
+
+## Can two private agents implement the same agreement as a central planner?
+
+**Yes, within seven actions in this four-option game.** Each agent sees its own preferences and the public offers. They reproduce the symmetric choice table on all 22,201 ordered pairs. Seven is the shortest worst-case budget when first offers must use a unique favorite if one exists. Without that convention, six remains open.
+
+Exactly the same deal can leave **51 possible rankings or just one** for the other person, depending on how the agents negotiate. [Try the bilingual replay](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/signals.html) · [Compare protocols and privacy](docs/protocols.md) · [Check the seven-action bound](docs/top-first.md)
+
+## Whose permission changed?
+
+The owner withdraws one booking. A different partner still wants a message. Which action should the assistant stop? In a [prospectively specified experiment](results/ledger.md), Qwen2.5-3B passed **0/144** English pairs when reading a full log and **60/144** with structured storage and one question per update. All 60 successes involved booking authority. None involved contact timing. [Matching the intrusions themselves](results/paired-intrusions.md) reveals errors that totals can hide.
 
 ## Can fewer options give one person a better deal?
 
@@ -78,6 +88,8 @@ python -m examples.prospective score data/prospective results/prospective-lock.j
 python -m examples.verify_extension data/prospective results
 python -m pactloop.incentives --verify results/incentives.json
 python -m pactloop.certificate results/optimal
+python -m pactloop.top_first results/optimal/choices.json
+python -m examples.ledger_study score data/ledger results/ledger-lock.json qwen3b results/ledger/qwen3b results/ledger/qwen3b/scores.json
 python -m pactloop.authority run --policy suffix --wording matched
 python -m pactloop.reopen demo
 python -m pactloop.transfer run --language en --left keywords --right keywords

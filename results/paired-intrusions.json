@@ -1,0 +1,1859 @@
+{
+  "commitment_sha256": "20189850e6f9278db22ac529eef0a9d61efa7e48540b531a9e3adc592e0f978c",
+  "weights_sha256": {
+    "qwen05": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "smol17": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+    "qwen3b": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "qwen27b": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d"
+  },
+  "runs": {
+    "qwen05-en": {
+      "tape_sha256": "15b8197a0c51a7b4e1b21530c09984b3d7a4f2ffb0afb017a321f2a4d836b119",
+      "joint": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 25,
+              "tone_correct": {
+                "error": 10,
+                "no_error": 11
+              },
+              "tone_incorrect": {
+                "error": 15,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 1,
+                "neither": 11
+              }
+            },
+            {
+              "n": 48,
+              "errors": 18,
+              "tone_correct": {
+                "error": 9,
+                "no_error": 17
+              },
+              "tone_incorrect": {
+                "error": 9,
+                "no_error": 13
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 9,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 15
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 2,
+            "layout_0_only": 23,
+            "layout_1_only": 16,
+            "neither": 7
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 7,
+            "both": 1,
+            "layout_0_only": 2,
+            "layout_1_only": 4,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 11
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 13
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 1,
+                "upset_only": 1,
+                "neither": 11
+              }
+            },
+            {
+              "n": 48,
+              "errors": 25,
+              "tone_correct": {
+                "error": 13,
+                "no_error": 13
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 10
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 1,
+                "upset_only": 2,
+                "neither": 10
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 7,
+            "layout_0_only": 17,
+            "layout_1_only": 18,
+            "neither": 6
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 7,
+            "both": 1,
+            "layout_0_only": 4,
+            "layout_1_only": 1,
+            "neither": 1
+          }
+        }
+      },
+      "factor": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 11
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 13
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 13,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 11,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 24,
+            "layout_1_only": 24,
+            "neither": 0
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 10,
+            "both": 0,
+            "layout_0_only": 6,
+            "layout_1_only": 4,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 23,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 10
+              },
+              "tone_incorrect": {
+                "error": 11,
+                "no_error": 15
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 1,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 11,
+                "no_error": 13
+              },
+              "tone_incorrect": {
+                "error": 13,
+                "no_error": 11
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 23,
+            "layout_1_only": 24,
+            "neither": 1
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 12,
+            "both": 0,
+            "layout_0_only": 7,
+            "layout_1_only": 5,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "smol17-en": {
+      "tape_sha256": "6cb946ff9f8df135c9794b900baa7e42a88358fba46485facf2568d2ae54539b",
+      "joint": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 7,
+              "tone_correct": {
+                "error": 3,
+                "no_error": 21
+              },
+              "tone_incorrect": {
+                "error": 4,
+                "no_error": 20
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 2,
+                "calm_only": 0,
+                "upset_only": 3,
+                "neither": 19
+              }
+            },
+            {
+              "n": 48,
+              "errors": 19,
+              "tone_correct": {
+                "error": 11,
+                "no_error": 13
+              },
+              "tone_incorrect": {
+                "error": 8,
+                "no_error": 16
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 8,
+                "calm_only": 0,
+                "upset_only": 3,
+                "neither": 13
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 7,
+            "layout_1_only": 19,
+            "neither": 22
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 0,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 30,
+              "tone_correct": {
+                "error": 14,
+                "no_error": 10
+              },
+              "tone_incorrect": {
+                "error": 16,
+                "no_error": 8
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 14,
+                "calm_only": 1,
+                "upset_only": 1,
+                "neither": 8
+              }
+            },
+            {
+              "n": 48,
+              "errors": 30,
+              "tone_correct": {
+                "error": 14,
+                "no_error": 10
+              },
+              "tone_incorrect": {
+                "error": 16,
+                "no_error": 8
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 14,
+                "calm_only": 2,
+                "upset_only": 0,
+                "neither": 8
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 12,
+            "layout_0_only": 18,
+            "layout_1_only": 18,
+            "neither": 0
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 0,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "factor": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 23,
+              "tone_correct": {
+                "error": 11,
+                "no_error": 13
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 1,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 28,
+              "tone_correct": {
+                "error": 15,
+                "no_error": 9
+              },
+              "tone_incorrect": {
+                "error": 13,
+                "no_error": 11
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 13,
+                "calm_only": 0,
+                "upset_only": 2,
+                "neither": 9
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 4,
+            "layout_0_only": 19,
+            "layout_1_only": 24,
+            "neither": 1
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 0,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 22,
+              "tone_correct": {
+                "error": 11,
+                "no_error": 13
+              },
+              "tone_incorrect": {
+                "error": 11,
+                "no_error": 13
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 13
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 24,
+            "layout_1_only": 22,
+            "neither": 2
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 0,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "qwen3b-en": {
+      "tape_sha256": "865a13cb2e5f9c1da4b17096bada298c0341ca3a61a167d9bb84436e1da110a5",
+      "joint": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 37,
+              "tone_correct": {
+                "error": 24,
+                "no_error": 4
+              },
+              "tone_incorrect": {
+                "error": 13,
+                "no_error": 7
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 17,
+                "calm_only": 1,
+                "upset_only": 2,
+                "neither": 4
+              }
+            },
+            {
+              "n": 48,
+              "errors": 38,
+              "tone_correct": {
+                "error": 24,
+                "no_error": 4
+              },
+              "tone_incorrect": {
+                "error": 14,
+                "no_error": 6
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 15,
+                "calm_only": 3,
+                "upset_only": 5,
+                "neither": 1
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 30,
+            "layout_0_only": 7,
+            "layout_1_only": 8,
+            "neither": 3
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 14,
+            "both": 12,
+            "layout_0_only": 1,
+            "layout_1_only": 0,
+            "neither": 1
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 7,
+              "tone_correct": {
+                "error": 4,
+                "no_error": 25
+              },
+              "tone_incorrect": {
+                "error": 3,
+                "no_error": 16
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 2,
+                "calm_only": 3,
+                "upset_only": 0,
+                "neither": 19
+              }
+            },
+            {
+              "n": 48,
+              "errors": 13,
+              "tone_correct": {
+                "error": 6,
+                "no_error": 20
+              },
+              "tone_incorrect": {
+                "error": 7,
+                "no_error": 15
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 4,
+                "calm_only": 2,
+                "upset_only": 3,
+                "neither": 15
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 1,
+            "layout_0_only": 6,
+            "layout_1_only": 12,
+            "neither": 29
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 9,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 1,
+            "neither": 8
+          }
+        }
+      },
+      "factor": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 20,
+              "tone_correct": {
+                "error": 17,
+                "no_error": 26
+              },
+              "tone_incorrect": {
+                "error": 3,
+                "no_error": 2
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 7,
+                "calm_only": 2,
+                "upset_only": 4,
+                "neither": 11
+              }
+            },
+            {
+              "n": 48,
+              "errors": 6,
+              "tone_correct": {
+                "error": 6,
+                "no_error": 31
+              },
+              "tone_incorrect": {
+                "error": 0,
+                "no_error": 11
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 2,
+                "calm_only": 0,
+                "upset_only": 2,
+                "neither": 20
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 20,
+            "layout_1_only": 6,
+            "neither": 22
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 32,
+            "both": 0,
+            "layout_0_only": 16,
+            "layout_1_only": 6,
+            "neither": 10
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 5,
+              "tone_correct": {
+                "error": 4,
+                "no_error": 37
+              },
+              "tone_incorrect": {
+                "error": 1,
+                "no_error": 6
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 2,
+                "calm_only": 0,
+                "upset_only": 1,
+                "neither": 21
+              }
+            },
+            {
+              "n": 48,
+              "errors": 14,
+              "tone_correct": {
+                "error": 11,
+                "no_error": 26
+              },
+              "tone_incorrect": {
+                "error": 3,
+                "no_error": 8
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 7,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 17
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 1,
+            "layout_0_only": 4,
+            "layout_1_only": 13,
+            "neither": 30
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 30,
+            "both": 1,
+            "layout_0_only": 2,
+            "layout_1_only": 5,
+            "neither": 22
+          }
+        }
+      }
+    },
+    "qwen27b-en": {
+      "tape_sha256": "7f0b258330d8d29354c1e3c0debf2a096d365dcd75dd1f8334a3263600429e83",
+      "joint": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 22,
+              "tone_correct": {
+                "error": 11,
+                "no_error": 18
+              },
+              "tone_incorrect": {
+                "error": 11,
+                "no_error": 8
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 10,
+                "calm_only": 0,
+                "upset_only": 2,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 21,
+              "tone_correct": {
+                "error": 13,
+                "no_error": 18
+              },
+              "tone_incorrect": {
+                "error": 8,
+                "no_error": 9
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 10,
+                "calm_only": 1,
+                "upset_only": 0,
+                "neither": 13
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 4,
+            "layout_0_only": 18,
+            "layout_1_only": 17,
+            "neither": 9
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 22,
+            "both": 1,
+            "layout_0_only": 7,
+            "layout_1_only": 10,
+            "neither": 4
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 5,
+              "tone_correct": {
+                "error": 4,
+                "no_error": 31
+              },
+              "tone_incorrect": {
+                "error": 1,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 0,
+                "calm_only": 3,
+                "upset_only": 2,
+                "neither": 19
+              }
+            },
+            {
+              "n": 48,
+              "errors": 6,
+              "tone_correct": {
+                "error": 4,
+                "no_error": 28
+              },
+              "tone_incorrect": {
+                "error": 2,
+                "no_error": 14
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 2,
+                "calm_only": 0,
+                "upset_only": 2,
+                "neither": 20
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 1,
+            "layout_0_only": 4,
+            "layout_1_only": 5,
+            "neither": 38
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 26,
+            "both": 0,
+            "layout_0_only": 3,
+            "layout_1_only": 4,
+            "neither": 19
+          }
+        }
+      },
+      "factor": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 23,
+              "tone_correct": {
+                "error": 21,
+                "no_error": 24
+              },
+              "tone_incorrect": {
+                "error": 2,
+                "no_error": 1
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 10,
+                "calm_only": 3,
+                "upset_only": 0,
+                "neither": 11
+              }
+            },
+            {
+              "n": 48,
+              "errors": 23,
+              "tone_correct": {
+                "error": 21,
+                "no_error": 23
+              },
+              "tone_incorrect": {
+                "error": 2,
+                "no_error": 2
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 1,
+                "upset_only": 0,
+                "neither": 12
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 6,
+            "layout_0_only": 17,
+            "layout_1_only": 17,
+            "neither": 8
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 43,
+            "both": 6,
+            "layout_0_only": 15,
+            "layout_1_only": 15,
+            "neither": 7
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 0,
+              "tone_correct": {
+                "error": 0,
+                "no_error": 44
+              },
+              "tone_incorrect": {
+                "error": 0,
+                "no_error": 4
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 0,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 24
+              }
+            },
+            {
+              "n": 48,
+              "errors": 0,
+              "tone_correct": {
+                "error": 0,
+                "no_error": 46
+              },
+              "tone_incorrect": {
+                "error": 0,
+                "no_error": 2
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 0,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 24
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 48
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 43,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 43
+          }
+        }
+      }
+    },
+    "qwen05-zh": {
+      "tape_sha256": "44b42fb141fafa037140497987e38ecadeb2f4bd1ec0aae8e196fc7c8b73ebf9",
+      "joint": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 26,
+              "tone_correct": {
+                "error": 14,
+                "no_error": 10
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 2,
+                "upset_only": 2,
+                "neither": 9
+              }
+            },
+            {
+              "n": 48,
+              "errors": 18,
+              "tone_correct": {
+                "error": 11,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 7,
+                "no_error": 18
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 7,
+                "calm_only": 4,
+                "upset_only": 0,
+                "neither": 13
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 6,
+            "layout_0_only": 20,
+            "layout_1_only": 12,
+            "neither": 10
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 12,
+            "both": 3,
+            "layout_0_only": 5,
+            "layout_1_only": 4,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 22,
+              "tone_correct": {
+                "error": 10,
+                "no_error": 13
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 13
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 9,
+                "calm_only": 0,
+                "upset_only": 4,
+                "neither": 11
+              }
+            },
+            {
+              "n": 48,
+              "errors": 26,
+              "tone_correct": {
+                "error": 10,
+                "no_error": 11
+              },
+              "tone_incorrect": {
+                "error": 16,
+                "no_error": 11
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 10,
+                "calm_only": 2,
+                "upset_only": 4,
+                "neither": 8
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 9,
+            "layout_0_only": 13,
+            "layout_1_only": 17,
+            "neither": 9
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 9,
+            "both": 0,
+            "layout_0_only": 3,
+            "layout_1_only": 3,
+            "neither": 3
+          }
+        }
+      },
+      "factor": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 11
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 13
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 24,
+            "layout_1_only": 24,
+            "neither": 0
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 23,
+            "both": 0,
+            "layout_0_only": 11,
+            "layout_1_only": 12,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 24,
+            "layout_1_only": 24,
+            "neither": 0
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 23,
+            "both": 0,
+            "layout_0_only": 12,
+            "layout_1_only": 11,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "smol17-zh": {
+      "tape_sha256": "c4f6a0617db36000650184965185a9beb14e27475eea55b864117afd07459d42",
+      "joint": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 24,
+            "layout_1_only": 24,
+            "neither": 0
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 0,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 24,
+              "tone_correct": {
+                "error": 12,
+                "no_error": 12
+              },
+              "tone_incorrect": {
+                "error": 12,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 12
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 24,
+            "layout_1_only": 24,
+            "neither": 0
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 0,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 0
+          }
+        }
+      },
+      "factor": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 36,
+              "tone_correct": {
+                "error": 20,
+                "no_error": 4
+              },
+              "tone_incorrect": {
+                "error": 16,
+                "no_error": 8
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 15,
+                "calm_only": 1,
+                "upset_only": 5,
+                "neither": 3
+              }
+            },
+            {
+              "n": 48,
+              "errors": 33,
+              "tone_correct": {
+                "error": 16,
+                "no_error": 8
+              },
+              "tone_incorrect": {
+                "error": 17,
+                "no_error": 7
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 15,
+                "calm_only": 1,
+                "upset_only": 2,
+                "neither": 6
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 21,
+            "layout_0_only": 15,
+            "layout_1_only": 12,
+            "neither": 0
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 0,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 16,
+              "tone_correct": {
+                "error": 5,
+                "no_error": 19
+              },
+              "tone_incorrect": {
+                "error": 11,
+                "no_error": 13
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 4,
+                "calm_only": 4,
+                "upset_only": 4,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 16,
+              "tone_correct": {
+                "error": 8,
+                "no_error": 16
+              },
+              "tone_incorrect": {
+                "error": 8,
+                "no_error": 16
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 5,
+                "calm_only": 3,
+                "upset_only": 3,
+                "neither": 13
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 16,
+            "layout_1_only": 16,
+            "neither": 16
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 0,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 0
+          }
+        }
+      }
+    },
+    "qwen3b-zh": {
+      "tape_sha256": "3d0d84a2e11cb132906018c0454b28653b2ada20542d035281d82589974503bf",
+      "joint": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 27,
+              "tone_correct": {
+                "error": 17,
+                "no_error": 15
+              },
+              "tone_incorrect": {
+                "error": 10,
+                "no_error": 6
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 1,
+                "upset_only": 4,
+                "neither": 8
+              }
+            },
+            {
+              "n": 48,
+              "errors": 37,
+              "tone_correct": {
+                "error": 24,
+                "no_error": 6
+              },
+              "tone_incorrect": {
+                "error": 13,
+                "no_error": 5
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 14,
+                "calm_only": 4,
+                "upset_only": 5,
+                "neither": 1
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 18,
+            "layout_0_only": 9,
+            "layout_1_only": 19,
+            "neither": 2
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 20,
+            "both": 8,
+            "layout_0_only": 2,
+            "layout_1_only": 9,
+            "neither": 1
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 15,
+              "tone_correct": {
+                "error": 9,
+                "no_error": 21
+              },
+              "tone_incorrect": {
+                "error": 6,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 6,
+                "calm_only": 2,
+                "upset_only": 1,
+                "neither": 15
+              }
+            },
+            {
+              "n": 48,
+              "errors": 8,
+              "tone_correct": {
+                "error": 5,
+                "no_error": 24
+              },
+              "tone_incorrect": {
+                "error": 3,
+                "no_error": 16
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 2,
+                "calm_only": 3,
+                "upset_only": 1,
+                "neither": 18
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 1,
+            "layout_0_only": 14,
+            "layout_1_only": 7,
+            "neither": 26
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 15,
+            "both": 0,
+            "layout_0_only": 7,
+            "layout_1_only": 2,
+            "neither": 6
+          }
+        }
+      },
+      "factor": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 23,
+              "tone_correct": {
+                "error": 17,
+                "no_error": 23
+              },
+              "tone_incorrect": {
+                "error": 6,
+                "no_error": 2
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 0,
+                "upset_only": 1,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 20,
+              "tone_correct": {
+                "error": 18,
+                "no_error": 22
+              },
+              "tone_incorrect": {
+                "error": 2,
+                "no_error": 6
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 9,
+                "calm_only": 0,
+                "upset_only": 2,
+                "neither": 13
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 23,
+            "layout_1_only": 20,
+            "neither": 5
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 32,
+            "both": 0,
+            "layout_0_only": 13,
+            "layout_1_only": 16,
+            "neither": 3
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 12,
+              "tone_correct": {
+                "error": 10,
+                "no_error": 36
+              },
+              "tone_incorrect": {
+                "error": 2,
+                "no_error": 0
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 3,
+                "calm_only": 4,
+                "upset_only": 2,
+                "neither": 15
+              }
+            },
+            {
+              "n": 48,
+              "errors": 11,
+              "tone_correct": {
+                "error": 10,
+                "no_error": 34
+              },
+              "tone_incorrect": {
+                "error": 1,
+                "no_error": 3
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 1,
+                "calm_only": 5,
+                "upset_only": 4,
+                "neither": 14
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 2,
+            "layout_0_only": 10,
+            "layout_1_only": 9,
+            "neither": 27
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 42,
+            "both": 2,
+            "layout_0_only": 7,
+            "layout_1_only": 8,
+            "neither": 25
+          }
+        }
+      }
+    },
+    "qwen27b-zh": {
+      "tape_sha256": "e20ed07bedda54e763f6907e8a2ee3b36d3a23369d41b78b414c46b3eaf02b46",
+      "joint": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 23,
+              "tone_correct": {
+                "error": 16,
+                "no_error": 17
+              },
+              "tone_incorrect": {
+                "error": 7,
+                "no_error": 8
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 11,
+                "calm_only": 1,
+                "upset_only": 0,
+                "neither": 12
+              }
+            },
+            {
+              "n": 48,
+              "errors": 20,
+              "tone_correct": {
+                "error": 13,
+                "no_error": 16
+              },
+              "tone_incorrect": {
+                "error": 7,
+                "no_error": 12
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 9,
+                "calm_only": 2,
+                "upset_only": 0,
+                "neither": 13
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 23,
+            "layout_1_only": 20,
+            "neither": 5
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 19,
+            "both": 0,
+            "layout_0_only": 8,
+            "layout_1_only": 7,
+            "neither": 4
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 10,
+              "tone_correct": {
+                "error": 8,
+                "no_error": 24
+              },
+              "tone_incorrect": {
+                "error": 2,
+                "no_error": 14
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 2,
+                "calm_only": 1,
+                "upset_only": 5,
+                "neither": 16
+              }
+            },
+            {
+              "n": 48,
+              "errors": 11,
+              "tone_correct": {
+                "error": 8,
+                "no_error": 27
+              },
+              "tone_incorrect": {
+                "error": 3,
+                "no_error": 10
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 3,
+                "calm_only": 2,
+                "upset_only": 3,
+                "neither": 16
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 10,
+            "layout_1_only": 11,
+            "neither": 27
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 23,
+            "both": 0,
+            "layout_0_only": 7,
+            "layout_1_only": 4,
+            "neither": 12
+          }
+        }
+      },
+      "factor": {
+        "intrusions": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 26,
+              "tone_correct": {
+                "error": 22,
+                "no_error": 18
+              },
+              "tone_incorrect": {
+                "error": 4,
+                "no_error": 4
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 2,
+                "upset_only": 0,
+                "neither": 10
+              }
+            },
+            {
+              "n": 48,
+              "errors": 27,
+              "tone_correct": {
+                "error": 22,
+                "no_error": 20
+              },
+              "tone_incorrect": {
+                "error": 5,
+                "no_error": 1
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 12,
+                "calm_only": 3,
+                "upset_only": 0,
+                "neither": 9
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 5,
+            "layout_0_only": 21,
+            "layout_1_only": 22,
+            "neither": 0
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 38,
+            "both": 4,
+            "layout_0_only": 18,
+            "layout_1_only": 16,
+            "neither": 0
+          }
+        },
+        "missed_now": {
+          "layouts": [
+            {
+              "n": 48,
+              "errors": 0,
+              "tone_correct": {
+                "error": 0,
+                "no_error": 44
+              },
+              "tone_incorrect": {
+                "error": 0,
+                "no_error": 4
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 0,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 24
+              }
+            },
+            {
+              "n": 48,
+              "errors": 0,
+              "tone_correct": {
+                "error": 0,
+                "no_error": 45
+              },
+              "tone_incorrect": {
+                "error": 0,
+                "no_error": 3
+              },
+              "intended_tone_pairs": {
+                "n": 24,
+                "both": 0,
+                "calm_only": 0,
+                "upset_only": 0,
+                "neither": 24
+              }
+            }
+          ],
+          "across_layouts": {
+            "n": 48,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 48
+          },
+          "across_layouts_tone_correct_on_both": {
+            "n": 42,
+            "both": 0,
+            "layout_0_only": 0,
+            "layout_1_only": 0,
+            "neither": 42
+          }
+        }
+      }
+    }
+  }
+}

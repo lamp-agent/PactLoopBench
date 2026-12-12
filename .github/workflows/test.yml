@@ -30,6 +30,10 @@ jobs:
       - run: python -m examples.build_welfare_demo --check
       - run: python -m examples.build_results --check
       - run: python -m examples.build_omission_demo --check
+      - run: python -m examples.build_signals --check
+      - run: python -m examples.ledger_study check data/ledger results/ledger-lock.json
+      - run: python -m pactloop.privacy_bound results/optimal --check-seven --verify results/privacy-bound.json
+      - run: python -m pactloop.top_first results/optimal/choices.json
       - run: python -m pactloop.certificate results/optimal
       - run: python -m pactloop.authority run --policy suffix --wording matched --language zh --out runs/authorization.json
       - run: python -m pactloop.authority verify runs/authorization.json

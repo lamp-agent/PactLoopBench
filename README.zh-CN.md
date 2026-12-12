@@ -8,9 +8,19 @@
 
 马上道歉看似体贴，却违反了对方“先别联系”和“直接说方案”这两个要求。如果把第一句改成“这次变动我能坦然接受”，哪部分判断应该改变？
 
-**v0.2.0.dev3 研究开发版**，四套题库共 80 个公开故事，支持中文和英文消息。各实验共享部分故事和历史，结果分开报告。
+**v0.2.0.dev4 研究开发版**，四套题库共 80 个公开故事，支持中文和英文消息。各实验共享部分故事和历史，结果分开报告。
 
 [下载离线交互结果页](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [三组模型对局](results/crossplay.md) · [逐项授权记录](results/mandates.md)
+
+## 双方只知道自己的偏好，能谈出与中央协调器相同的结果吗？
+
+在这个四选项游戏里，**七步足够**。两位代理只看各自的偏好和公开提案，在 22,201 个有序配对中都复现了指定的对称选择表。若规定双方第一次出价时有唯一首选就必须先报首选，那么最坏情况下至少需要七步。放宽开局规则后，六步能否做到仍待验证。
+
+同样的成交结果，观察报价后，一种协议还留下 **51 种**可能的对方偏好，另一种只剩 **1 种**。这是六个演示案例中的一例。[下载双语回放](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/signals.html) · [对照协商与信息披露](docs/protocols.md) · [核查步数界限](docs/top-first.md)
+
+## 这次是谁撤回了授权？
+
+委托人取消了某项安排的确认授权，另一位伙伴仍希望收到回复。代理能否只停下该停的那一项？在[事先公开实验方案的测试](results/ledger.md)里，Qwen2.5-3B 直接读完整记录时，通过了 0/144 组英文对照。逐条解析、按委托人和伙伴及事项分别存储后，通过了 **60/144** 组，但全部来自确认授权，联络时机仍是 0/72。[逐条核查打扰行为](results/paired-intrusions.md)还能发现总数相同却答错不同消息的情况。
 
 ## 为什么少给代理一个选项，反而可能更划算？
 
@@ -82,6 +92,8 @@ python -m examples.prospective score data/prospective results/prospective-lock.j
 python -m examples.verify_extension data/prospective results
 python -m pactloop.incentives --verify results/incentives.json
 python -m pactloop.certificate results/optimal
+python -m pactloop.top_first results/optimal/choices.json
+python -m examples.ledger_study score data/ledger results/ledger-lock.json qwen3b results/ledger/qwen3b results/ledger/qwen3b/scores.json
 python -m pactloop.authority run --policy suffix --wording matched --language zh
 python -m pactloop.reopen demo
 python -m pactloop.transfer run --language zh --left keywords --right keywords

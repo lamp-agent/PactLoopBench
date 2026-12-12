@@ -2,6 +2,9 @@
 
 | Development experiment | Record and scope |
 | --- | --- |
+| What can an agent infer from the offers? | [Distributed negotiation](../docs/protocols.md) with [matched and mixed pairings](protocols.json), [action bounds](rounds.json) and [disclosure limits](privacy-bound.json). |
+| Who changed permission? | [Scope study](ledger.md) with English and Chinese messages, matched histories and a [public commitment](ledger-lock.json). |
+| Are the same requests interrupted? | [Matched decision audit](paired-intrusions.md) over four local models and two response layouts. |
 | Can an owner benefit from offering fewer choices? | [Sharp finite bound](../docs/incentives.md) and [nine policy pairings](../docs/ordinal.md). Exact enumeration with simulated agents. |
 | Does separating tone, timing and opening help? | [Prospective test](split-replies.md) with three models, two message banks and two layouts. The material is now public. |
 | Does the finding extend to a larger model? | [Exploratory 27B decisions](large-model.md) on contact timing and withdrawal of permission. |

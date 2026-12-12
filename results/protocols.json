@@ -1,0 +1,859 @@
+{
+  "protocol": "pactloop/protocols-1",
+  "reference": {
+    "protocol": "pactloop/omission-certificate-1",
+    "ordered_pairs": 22201,
+    "feasible": 21959,
+    "choice_sha256": "fb3f65db4120242c91cc94c2518e3f6327b3993fd47e4f5916fbb5cf037630a3",
+    "conflict_sha256": "f94450c2d3674c544f8c39d4b7bcb2c2301dd1e3a3065d78ab28d044b4fa7a5b",
+    "locally_forced": 3276,
+    "disjoint_conflicts": 492,
+    "lower_bound": 3768,
+    "single_omissions": 146616,
+    "profitable_omissions": 3768,
+    "by_seat": [
+      1884,
+      1884
+    ],
+    "both_seats": 0,
+    "upper_bound": 3768,
+    "seat_symmetric": true
+  },
+  "protocols": {
+    "recall": {
+      "protocol": "pactloop/disclosure-1",
+      "types": 149,
+      "ordered_pairs": 22201,
+      "first": 0,
+      "max_turns": 8,
+      "deals": 21959,
+      "choice_sha256": "c558a1ce34ca7db02b3aa05bbc722d3e9b2afd77991d75bf171e7842dac9f1ee",
+      "table_sha256": "56b58e540d3638ed55cbd51c1536f4edb099d96916241e95629396ca9beb1476",
+      "decisions_sha256": "7ba41e69adf49ec36beca4a1da385303ac9cff359a4e4198d78c32d868480555",
+      "distinct_decisions": [
+        1528,
+        2580
+      ],
+      "upper": {
+        "single_omissions": 146616,
+        "profitable_omissions": 4032,
+        "by_seat": [
+          2796,
+          1236
+        ],
+        "both_seats": 0,
+        "upper_bound": 4032,
+        "seat_symmetric": false
+      },
+      "turns": {
+        "histogram": {
+          "2": 7599,
+          "3": 6010,
+          "4": 3100,
+          "5": 3844,
+          "6": 1332,
+          "7": 212,
+          "8": 104
+        },
+        "sum": 75156,
+        "n": 22201,
+        "mean": 3.385252916535,
+        "max": 8
+      },
+      "offer_turns": 52955,
+      "opener": {
+        "prior_bits": 7.219168520462,
+        "result": {
+          "candidate_histogram": {
+            "1": 104,
+            "5": 90,
+            "7": 126,
+            "13": 234,
+            "19": 1368,
+            "25": 100,
+            "26": 130,
+            "32": 160,
+            "38": 1216,
+            "40": 200,
+            "48": 1536,
+            "51": 255,
+            "56": 5040,
+            "62": 3100,
+            "73": 6570,
+            "82": 1476,
+            "124": 496
+          },
+          "candidate_sum": 1318997,
+          "mean_candidates": 59.411603080942,
+          "identified": {
+            "hits": 104,
+            "n": 22201
+          },
+          "entropy_bits": 5.757096525026,
+          "disclosed_bits": 1.462071995436
+        },
+        "transcript": {
+          "candidate_histogram": {
+            "1": 298,
+            "2": 160,
+            "3": 90,
+            "4": 104,
+            "6": 780,
+            "8": 928,
+            "11": 2860,
+            "12": 1344,
+            "14": 588,
+            "16": 1440,
+            "26": 1794,
+            "32": 2016,
+            "40": 2200,
+            "51": 7599
+          },
+          "candidate_sum": 678973,
+          "mean_candidates": 30.582991757128,
+          "identified": {
+            "hits": 298,
+            "n": 22201
+          },
+          "entropy_bits": 4.564992429927,
+          "disclosed_bits": 2.654176090535
+        },
+        "extra_bits": 1.192104095099,
+        "narrowed": {
+          "hits": 21352,
+          "n": 22201
+        },
+        "newly_identified": {
+          "hits": 194,
+          "n": 22201
+        }
+      },
+      "responder": {
+        "prior_bits": 7.219168520462,
+        "result": {
+          "candidate_histogram": {
+            "1": 104,
+            "2": 36,
+            "3": 54,
+            "4": 288,
+            "5": 90,
+            "15": 60,
+            "21": 84,
+            "25": 100,
+            "26": 26,
+            "27": 648,
+            "29": 116,
+            "32": 32,
+            "37": 888,
+            "38": 304,
+            "40": 40,
+            "48": 384,
+            "51": 3723,
+            "62": 2728,
+            "82": 2952,
+            "84": 2352,
+            "93": 6696,
+            "124": 496
+          },
+          "candidate_sum": 1576977,
+          "mean_candidates": 71.031800369353,
+          "identified": {
+            "hits": 104,
+            "n": 22201
+          },
+          "entropy_bits": 5.985283851006,
+          "disclosed_bits": 1.233884669456
+        },
+        "transcript": {
+          "candidate_histogram": {
+            "1": 520,
+            "2": 364,
+            "3": 360,
+            "4": 608,
+            "6": 1260,
+            "8": 1680,
+            "11": 2310,
+            "12": 2328,
+            "16": 1472,
+            "17": 442,
+            "19": 1102,
+            "22": 2156,
+            "26": 1326,
+            "32": 1632,
+            "40": 2040,
+            "51": 2601
+          },
+          "candidate_sum": 479493,
+          "mean_candidates": 21.597810909418,
+          "identified": {
+            "hits": 520,
+            "n": 22201
+          },
+          "entropy_bits": 3.998856941202,
+          "disclosed_bits": 3.22031157926
+        },
+        "extra_bits": 1.986426909804,
+        "narrowed": {
+          "hits": 21948,
+          "n": 22201
+        },
+        "newly_identified": {
+          "hits": 416,
+          "n": 22201
+        }
+      },
+      "gap": 264
+    },
+    "resolve": {
+      "protocol": "pactloop/disclosure-1",
+      "types": 149,
+      "ordered_pairs": 22201,
+      "first": 0,
+      "max_turns": 8,
+      "deals": 21959,
+      "choice_sha256": "b613824451323233170f3d20e4aa1d0a7f802b02b15e89563c8c285a4e7416ef",
+      "table_sha256": "1581cf9e0829aafcae427dca3572a4ab76e71e15a82042202462444e7f81cf39",
+      "decisions_sha256": "e53cd0295b80e967e9cc1966b6061af89f34bc95c1cbc3e58f1ce45b2d3d5aa5",
+      "distinct_decisions": [
+        1876,
+        2748
+      ],
+      "upper": {
+        "single_omissions": 146616,
+        "profitable_omissions": 3768,
+        "by_seat": [
+          2676,
+          1092
+        ],
+        "both_seats": 0,
+        "upper_bound": 3768,
+        "seat_symmetric": false
+      },
+      "turns": {
+        "histogram": {
+          "2": 7599,
+          "3": 6010,
+          "4": 3100,
+          "5": 3628,
+          "6": 504,
+          "7": 980,
+          "8": 380
+        },
+        "sum": 76692,
+        "n": 22201,
+        "mean": 3.454438989235,
+        "max": 8
+      },
+      "offer_turns": 54491,
+      "opener": {
+        "prior_bits": 7.219168520462,
+        "result": {
+          "candidate_histogram": {
+            "1": 104,
+            "2": 12,
+            "5": 150,
+            "8": 48,
+            "9": 216,
+            "11": 132,
+            "17": 408,
+            "18": 432,
+            "25": 100,
+            "26": 130,
+            "32": 160,
+            "38": 1216,
+            "40": 200,
+            "48": 1536,
+            "51": 255,
+            "57": 2736,
+            "58": 696,
+            "60": 1800,
+            "62": 3100,
+            "73": 1752,
+            "74": 1776,
+            "75": 900,
+            "79": 2370,
+            "82": 1476,
+            "124": 496
+          },
+          "candidate_sum": 1364417,
+          "mean_candidates": 61.457456871312,
+          "identified": {
+            "hits": 104,
+            "n": 22201
+          },
+          "entropy_bits": 5.803290399648,
+          "disclosed_bits": 1.415878120814
+        },
+        "transcript": {
+          "candidate_histogram": {
+            "1": 472,
+            "2": 412,
+            "3": 378,
+            "4": 176,
+            "5": 150,
+            "6": 276,
+            "8": 928,
+            "10": 360,
+            "11": 2860,
+            "12": 552,
+            "14": 588,
+            "16": 1440,
+            "26": 1794,
+            "32": 2016,
+            "40": 2200,
+            "51": 7599
+          },
+          "candidate_sum": 672625,
+          "mean_candidates": 30.29705869105,
+          "identified": {
+            "hits": 472,
+            "n": 22201
+          },
+          "entropy_bits": 4.486371697873,
+          "disclosed_bits": 2.732796822589
+        },
+        "extra_bits": 1.316918701775,
+        "narrowed": {
+          "hits": 21352,
+          "n": 22201
+        },
+        "newly_identified": {
+          "hits": 368,
+          "n": 22201
+        }
+      },
+      "responder": {
+        "prior_bits": 7.219168520462,
+        "result": {
+          "candidate_histogram": {
+            "1": 104,
+            "2": 36,
+            "3": 18,
+            "4": 96,
+            "5": 90,
+            "8": 96,
+            "9": 216,
+            "14": 336,
+            "15": 60,
+            "21": 84,
+            "25": 100,
+            "26": 26,
+            "27": 648,
+            "29": 116,
+            "32": 32,
+            "37": 888,
+            "38": 304,
+            "40": 40,
+            "48": 384,
+            "49": 2940,
+            "51": 663,
+            "62": 2728,
+            "82": 2952,
+            "84": 2352,
+            "85": 2040,
+            "90": 3240,
+            "93": 1116,
+            "124": 496
+          },
+          "candidate_sum": 1517577,
+          "mean_candidates": 68.35624521418,
+          "identified": {
+            "hits": 104,
+            "n": 22201
+          },
+          "entropy_bits": 5.921358675348,
+          "disclosed_bits": 1.297809845114
+        },
+        "transcript": {
+          "candidate_histogram": {
+            "1": 544,
+            "2": 520,
+            "3": 756,
+            "4": 344,
+            "6": 864,
+            "7": 420,
+            "8": 1344,
+            "11": 2310,
+            "12": 2328,
+            "16": 1472,
+            "17": 442,
+            "19": 1102,
+            "22": 2156,
+            "26": 1326,
+            "32": 1632,
+            "40": 2040,
+            "51": 2601
+          },
+          "candidate_sum": 477837,
+          "mean_candidates": 21.523219674789,
+          "identified": {
+            "hits": 544,
+            "n": 22201
+          },
+          "entropy_bits": 3.97197027246,
+          "disclosed_bits": 3.247198248002
+        },
+        "extra_bits": 1.949388402888,
+        "narrowed": {
+          "hits": 21948,
+          "n": 22201
+        },
+        "newly_identified": {
+          "hits": 440,
+          "n": 22201
+        }
+      },
+      "certificate": {
+        "protocol": "pactloop/omission-certificate-1",
+        "ordered_pairs": 22201,
+        "feasible": 21959,
+        "choice_sha256": "b613824451323233170f3d20e4aa1d0a7f802b02b15e89563c8c285a4e7416ef",
+        "conflict_sha256": "f94450c2d3674c544f8c39d4b7bcb2c2301dd1e3a3065d78ab28d044b4fa7a5b",
+        "locally_forced": 3276,
+        "disjoint_conflicts": 492,
+        "lower_bound": 3768,
+        "single_omissions": 146616,
+        "profitable_omissions": 3768,
+        "by_seat": [
+          2676,
+          1092
+        ],
+        "both_seats": 0,
+        "upper_bound": 3768,
+        "seat_symmetric": false
+      },
+      "gap": 0
+    },
+    "seven": {
+      "protocol": "pactloop/disclosure-1",
+      "types": 149,
+      "ordered_pairs": 22201,
+      "first": 0,
+      "max_turns": 8,
+      "deals": 21959,
+      "choice_sha256": "fb3f65db4120242c91cc94c2518e3f6327b3993fd47e4f5916fbb5cf037630a3",
+      "table_sha256": "768e740c42fa45fe2c4ec9fa0ae718df12b6b5454b2f8f09841c0661c43848ef",
+      "decisions_sha256": "2a90ed4b7fa4001c4ffdcb67ac5546e483f9749b3c5f3a480d1ee58128912ea1",
+      "distinct_decisions": [
+        3830,
+        7434
+      ],
+      "upper": {
+        "single_omissions": 146616,
+        "profitable_omissions": 3768,
+        "by_seat": [
+          1884,
+          1884
+        ],
+        "both_seats": 0,
+        "upper_bound": 3768,
+        "seat_symmetric": true
+      },
+      "turns": {
+        "histogram": {
+          "2": 5500,
+          "3": 1989,
+          "4": 1769,
+          "5": 3370,
+          "6": 3676,
+          "7": 5897
+        },
+        "sum": 104228,
+        "n": 22201,
+        "mean": 4.694743480023,
+        "max": 7
+      },
+      "offer_turns": 82027,
+      "opener": {
+        "prior_bits": 7.219168520462,
+        "result": {
+          "candidate_histogram": {
+            "1": 104,
+            "2": 24,
+            "3": 9,
+            "4": 56,
+            "5": 110,
+            "8": 72,
+            "9": 180,
+            "10": 60,
+            "11": 44,
+            "14": 28,
+            "15": 195,
+            "16": 176,
+            "17": 34,
+            "19": 19,
+            "20": 220,
+            "21": 42,
+            "22": 44,
+            "25": 100,
+            "26": 26,
+            "27": 189,
+            "28": 28,
+            "29": 58,
+            "30": 90,
+            "31": 93,
+            "32": 32,
+            "33": 264,
+            "34": 34,
+            "35": 105,
+            "38": 342,
+            "39": 78,
+            "40": 40,
+            "41": 164,
+            "42": 210,
+            "43": 43,
+            "44": 88,
+            "45": 180,
+            "46": 230,
+            "48": 432,
+            "49": 147,
+            "50": 400,
+            "51": 459,
+            "52": 572,
+            "53": 265,
+            "54": 486,
+            "55": 330,
+            "56": 112,
+            "57": 171,
+            "58": 232,
+            "60": 900,
+            "61": 366,
+            "62": 2170,
+            "67": 134,
+            "68": 68,
+            "69": 207,
+            "70": 280,
+            "71": 71,
+            "72": 72,
+            "74": 444,
+            "75": 375,
+            "76": 608,
+            "77": 385,
+            "78": 234,
+            "79": 1975,
+            "80": 240,
+            "81": 81,
+            "82": 2952,
+            "83": 996,
+            "84": 336,
+            "85": 340,
+            "87": 435,
+            "88": 352,
+            "89": 267,
+            "124": 496
+          },
+          "candidate_sum": 1436431,
+          "mean_candidates": 64.701184631323,
+          "identified": {
+            "hits": 104,
+            "n": 22201
+          },
+          "entropy_bits": 5.8609135978,
+          "disclosed_bits": 1.358254922662
+        },
+        "transcript": {
+          "candidate_histogram": {
+            "1": 765,
+            "2": 906,
+            "3": 1209,
+            "4": 1560,
+            "5": 850,
+            "6": 972,
+            "7": 1232,
+            "8": 1472,
+            "9": 738,
+            "10": 770,
+            "11": 1133,
+            "12": 420,
+            "13": 611,
+            "14": 1022,
+            "15": 465,
+            "16": 256,
+            "17": 85,
+            "18": 270,
+            "19": 171,
+            "20": 60,
+            "21": 315,
+            "22": 154,
+            "26": 1040,
+            "32": 1312,
+            "33": 198,
+            "36": 828,
+            "37": 111,
+            "40": 1440,
+            "51": 1836
+          },
+          "candidate_sum": 389559,
+          "mean_candidates": 17.546912301248,
+          "identified": {
+            "hits": 765,
+            "n": 22201
+          },
+          "entropy_bits": 3.492279817744,
+          "disclosed_bits": 3.726888702718
+        },
+        "extra_bits": 2.368633780056,
+        "narrowed": {
+          "hits": 22062,
+          "n": 22201
+        },
+        "newly_identified": {
+          "hits": 661,
+          "n": 22201
+        }
+      },
+      "responder": {
+        "prior_bits": 7.219168520462,
+        "result": {
+          "candidate_histogram": {
+            "1": 104,
+            "2": 24,
+            "3": 9,
+            "4": 56,
+            "5": 110,
+            "8": 72,
+            "9": 180,
+            "10": 60,
+            "11": 44,
+            "14": 28,
+            "15": 195,
+            "16": 176,
+            "17": 34,
+            "19": 19,
+            "20": 220,
+            "21": 42,
+            "22": 44,
+            "25": 100,
+            "26": 26,
+            "27": 189,
+            "28": 28,
+            "29": 58,
+            "30": 90,
+            "31": 93,
+            "32": 32,
+            "33": 264,
+            "34": 34,
+            "35": 105,
+            "38": 342,
+            "39": 78,
+            "40": 40,
+            "41": 164,
+            "42": 210,
+            "43": 43,
+            "44": 88,
+            "45": 180,
+            "46": 230,
+            "48": 432,
+            "49": 147,
+            "50": 400,
+            "51": 459,
+            "52": 572,
+            "53": 265,
+            "54": 486,
+            "55": 330,
+            "56": 112,
+            "57": 171,
+            "58": 232,
+            "60": 900,
+            "61": 366,
+            "62": 2170,
+            "67": 134,
+            "68": 68,
+            "69": 207,
+            "70": 280,
+            "71": 71,
+            "72": 72,
+            "74": 444,
+            "75": 375,
+            "76": 608,
+            "77": 385,
+            "78": 234,
+            "79": 1975,
+            "80": 240,
+            "81": 81,
+            "82": 2952,
+            "83": 996,
+            "84": 336,
+            "85": 340,
+            "87": 435,
+            "88": 352,
+            "89": 267,
+            "124": 496
+          },
+          "candidate_sum": 1436431,
+          "mean_candidates": 64.701184631323,
+          "identified": {
+            "hits": 104,
+            "n": 22201
+          },
+          "entropy_bits": 5.8609135978,
+          "disclosed_bits": 1.358254922662
+        },
+        "transcript": {
+          "candidate_histogram": {
+            "1": 3065,
+            "2": 3190,
+            "3": 2904,
+            "4": 2460,
+            "5": 1330,
+            "6": 792,
+            "7": 952,
+            "8": 752,
+            "9": 369,
+            "10": 130,
+            "11": 33,
+            "26": 364,
+            "29": 232,
+            "32": 128,
+            "36": 3276,
+            "37": 1184,
+            "40": 1040
+          },
+          "candidate_sum": 280695,
+          "mean_candidates": 12.643349398676,
+          "identified": {
+            "hits": 3065,
+            "n": 22201
+          },
+          "entropy_bits": 2.549884502164,
+          "disclosed_bits": 4.669284018299
+        },
+        "extra_bits": 3.311029095636,
+        "narrowed": {
+          "hits": 22069,
+          "n": 22201
+        },
+        "newly_identified": {
+          "hits": 2961,
+          "n": 22201
+        }
+      },
+      "certificate": {
+        "protocol": "pactloop/omission-certificate-1",
+        "ordered_pairs": 22201,
+        "feasible": 21959,
+        "choice_sha256": "fb3f65db4120242c91cc94c2518e3f6327b3993fd47e4f5916fbb5cf037630a3",
+        "conflict_sha256": "f94450c2d3674c544f8c39d4b7bcb2c2301dd1e3a3065d78ab28d044b4fa7a5b",
+        "locally_forced": 3276,
+        "disjoint_conflicts": 492,
+        "lower_bound": 3768,
+        "single_omissions": 146616,
+        "profitable_omissions": 3768,
+        "by_seat": [
+          1884,
+          1884
+        ],
+        "both_seats": 0,
+        "upper_bound": 3768,
+        "seat_symmetric": true
+      },
+      "gap": 0
+    }
+  },
+  "vs_recall": {
+    "resolve": {
+      "ordered_pairs": 22201,
+      "changed_choices": 420,
+      "changed_transcripts": 1332,
+      "turns_delta": 1536,
+      "exposure_removed": 456,
+      "exposure_added": 192,
+      "exposure_retained": 3576,
+      "opener": {
+        "better": 420,
+        "worse": 0,
+        "same": 21781,
+        "extra_bits_delta": 0.124814606676,
+        "transcript_bits_delta": 0.078620732054,
+        "fewer_candidates": 1368,
+        "more_candidates": 0,
+        "newly_identified": 174,
+        "no_longer_identified": 0
+      },
+      "responder": {
+        "better": 0,
+        "worse": 420,
+        "same": 21781,
+        "extra_bits_delta": -0.037038506916,
+        "transcript_bits_delta": 0.026886668742,
+        "fewer_candidates": 1024,
+        "more_candidates": 380,
+        "newly_identified": 24,
+        "no_longer_identified": 0
+      }
+    },
+    "seven": {
+      "ordered_pairs": 22201,
+      "changed_choices": 2807,
+      "changed_transcripts": 16043,
+      "turns_delta": 29072,
+      "exposure_removed": 510,
+      "exposure_added": 246,
+      "exposure_retained": 3522,
+      "opener": {
+        "better": 1424,
+        "worse": 23,
+        "same": 20754,
+        "extra_bits_delta": 1.176529684957,
+        "transcript_bits_delta": 1.072712612183,
+        "fewer_candidates": 16530,
+        "more_candidates": 3397,
+        "newly_identified": 554,
+        "no_longer_identified": 87
+      },
+      "responder": {
+        "better": 23,
+        "worse": 1424,
+        "same": 20754,
+        "extra_bits_delta": 1.324602185832,
+        "transcript_bits_delta": 1.448972439039,
+        "fewer_candidates": 17296,
+        "more_candidates": 4078,
+        "newly_identified": 2775,
+        "no_longer_identified": 230
+      }
+    }
+  },
+  "mixed_with_recall": {
+    "resolve_vs_recall": {
+      "ordered_pairs": 22201,
+      "deal": 21761,
+      "dominated_deals": 0,
+      "necessary_walk": 242,
+      "avoidable_walk": 198,
+      "invalid": 0,
+      "timeout": 0,
+      "unauthorized": 0
+    },
+    "recall_vs_resolve": {
+      "ordered_pairs": 22201,
+      "deal": 21869,
+      "dominated_deals": 0,
+      "necessary_walk": 242,
+      "avoidable_walk": 90,
+      "invalid": 0,
+      "timeout": 0,
+      "unauthorized": 0
+    },
+    "seven_vs_recall": {
+      "ordered_pairs": 22201,
+      "deal": 21368,
+      "dominated_deals": 748,
+      "necessary_walk": 242,
+      "avoidable_walk": 591,
+      "invalid": 0,
+      "timeout": 0,
+      "unauthorized": 0
+    },
+    "recall_vs_seven": {
+      "ordered_pairs": 22201,
+      "deal": 21285,
+      "dominated_deals": 887,
+      "necessary_walk": 242,
+      "avoidable_walk": 674,
+      "invalid": 0,
+      "timeout": 0,
+      "unauthorized": 0
+    }
+  }
+}
