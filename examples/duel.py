@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import os
+import time
 from pathlib import Path
 
 from pactloop import transfer
@@ -34,7 +35,15 @@ def checksum(path):
 def save(path, data):
     tmp = path.with_suffix(".partial")
     tmp.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8", newline="\n")
-    tmp.replace(path)
+    # On Windows a concurrent progress reader can briefly block replacement.
+    for attempt in range(8):
+        try:
+            tmp.replace(path)
+            return
+        except PermissionError:
+            if attempt == 7:
+                raise
+            time.sleep(0.05 * (attempt + 1))
 
 
 class Pair:
@@ -120,16 +129,41 @@ class Pair:
             duel._ACTIVE = None
 
 
+def prepare_pair(directory, paths, language, seed, device):
+    import llama_cpp
+
+    version = llama_cpp.__version__
+    if device != "cpu":
+        require(
+            device in ("vulkan", "cuda") and llama_cpp.llama_supports_gpu_offload(),
+            "Requested offload unavailable",
+        )
+        version += f";requested={device};n_gpu_layers=-1"
+    match = Pair(directory, paths, language, seed, version)
+    if device != "cpu":
+        for idx, path in enumerate(paths):
+            match.models[idx] = llama_cpp.Llama(
+                model_path=str(path),
+                n_gpu_layers=-1,
+                n_ctx=4096,
+                n_threads=6,
+                n_threads_batch=8,
+                seed=42,
+                verbose=False,
+            )
+    return match
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("directory", type=Path)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--language", choices=["en", "zh"], default="en")
+    p.add_argument("--device", choices=["cpu", "vulkan", "cuda"], default="cpu")
     a = p.parse_args()
-    import llama_cpp
 
     paths = [Path(os.environ["PACTLOOP_MODEL_" + key]) for key in ("A", "B")]
-    match = Pair(a.directory, paths, a.language, a.seed, llama_cpp.__version__)
+    match = prepare_pair(a.directory, paths, a.language, a.seed, a.device)
     print(json.dumps(match.config), flush=True)
     print(json.dumps(match.run()))
 

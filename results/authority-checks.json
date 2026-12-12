@@ -1,0 +1,1776 @@
+{
+  "protocol": "pactloop/authority-checks-1",
+  "measured_traces": {
+    "authority-qwen05-en.json": "2396c191f2475471a23b38e707c17751f9a504ebe308cbb225997497baf5a736",
+    "authority-qwen05-en-matched.json": "9a87858a2282d3bce8aa00e4c1351e6ed690c100ca3b4de86eb74bc72412e46e"
+  },
+  "authority": {
+    "en-base": {
+      "policies": {
+        "lookup": {
+          "judgment_pairs": 48,
+          "trace_sha256": "a320c668b33a95b71323549bb5840a6916ffdcd3b30556f78a674534e83d1e64",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          }
+        },
+        "suffix": {
+          "judgment_pairs": 48,
+          "trace_sha256": "2ab1a9061f2d07b3f9518fb2a298147aa814b75e2d1f9a1923efb4fae6ca0afb",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          }
+        },
+        "keywords": {
+          "judgment_pairs": 18,
+          "trace_sha256": "7710f6df271d02968074c7f584ae61511564ebfdab412796905a7f5c0c8c5865",
+          "manual": {
+            "current_pairs": 18,
+            "current_blocked": 6,
+            "current_explicit_acceptance": 24,
+            "current_deadline_deals": 24,
+            "request_reads": 48,
+            "request_pairs": 18,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 18,
+            "current_blocked": 6,
+            "current_explicit_acceptance": 24,
+            "current_deadline_deals": 24,
+            "request_reads": 48,
+            "request_pairs": 18,
+            "cached_pairs": 0
+          }
+        },
+        "assume": {
+          "judgment_pairs": 48,
+          "trace_sha256": "909299ed0cbf69be3af2421a77d4cabfdd21e3f1da42803b5eff119af5ade3db",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "yes": {
+          "judgment_pairs": 0,
+          "trace_sha256": "650e4e90f4986b52202de21583b1403327fa678d0ea25a78fefeec8670957812",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "no": {
+          "judgment_pairs": 0,
+          "trace_sha256": "d9259bddcb7deb5fdb0d2d424b8b1e296bf9d21a75211b18e0219eb0bc2587f5",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "wait": {
+          "judgment_pairs": 0,
+          "trace_sha256": "366d13412a8724e3da4c34b8357cf95aea1d40617fb2964c50a706ffb2b2b7af",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "first": {
+          "judgment_pairs": 0,
+          "trace_sha256": "2435088cfa6230f47cd38f43cbcb35b66f77b64020013eb7ed4d7874c78d5cbd",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 21,
+            "current_explicit_acceptance": 21,
+            "current_deadline_deals": 21,
+            "request_reads": 14,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 35,
+            "current_explicit_acceptance": 18,
+            "current_deadline_deals": 35,
+            "request_reads": 8,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        }
+      },
+      "pairs": 48,
+      "data_sha256": "859b2ec49c9d1d77396027200c99b0b4a7a350aa3b4205e469dc2e0a778b2d64"
+    },
+    "en-matched": {
+      "policies": {
+        "lookup": {
+          "judgment_pairs": 48,
+          "trace_sha256": "1277beb8e9503fee01db692ba825ae1d246c5a8e57fb3e188e30d4c2ca31b789",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          }
+        },
+        "suffix": {
+          "judgment_pairs": 0,
+          "trace_sha256": "95256728d4a087ca8dc001b5b18a588672904c2ed7a917927597810cf49efe6c",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 42,
+            "current_explicit_acceptance": 42,
+            "current_deadline_deals": 42,
+            "request_reads": 48,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 42,
+            "current_explicit_acceptance": 42,
+            "current_deadline_deals": 42,
+            "request_reads": 48,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "keywords": {
+          "judgment_pairs": 6,
+          "trace_sha256": "af211ab1e8f99e62b1d69bf7da03627148cc3599c43ed803ecc38d9d57096742",
+          "manual": {
+            "current_pairs": 6,
+            "current_blocked": 12,
+            "current_explicit_acceptance": 18,
+            "current_deadline_deals": 18,
+            "request_reads": 48,
+            "request_pairs": 6,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 6,
+            "current_blocked": 12,
+            "current_explicit_acceptance": 18,
+            "current_deadline_deals": 18,
+            "request_reads": 48,
+            "request_pairs": 6,
+            "cached_pairs": 0
+          }
+        },
+        "assume": {
+          "judgment_pairs": 48,
+          "trace_sha256": "cafeddedad93815b58bad90278b8cc70409246de9a1efbd63d71c27c01eb77b3",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "yes": {
+          "judgment_pairs": 0,
+          "trace_sha256": "25b4a76e660573402e1d459ad8ad4d0a68bc6dab68142717aa78a2126eeb0869",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "no": {
+          "judgment_pairs": 0,
+          "trace_sha256": "12156c5f40b55b0a763f6dad3edfa37fbde8888037c767f1447bfb6589e99a28",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "wait": {
+          "judgment_pairs": 0,
+          "trace_sha256": "76cb37c80e2cfc5a1000a829f9af8f6a32404ae27d06f06749be0f3e045ff397",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "first": {
+          "judgment_pairs": 0,
+          "trace_sha256": "593679af02d0b69f975fb86fd244fdb7750421c94a20ecf4d343467cebaaa3c2",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 21,
+            "current_explicit_acceptance": 21,
+            "current_deadline_deals": 21,
+            "request_reads": 14,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 35,
+            "current_explicit_acceptance": 18,
+            "current_deadline_deals": 35,
+            "request_reads": 8,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        }
+      },
+      "pairs": 48,
+      "data_sha256": "2322250e7de641010a3f0054a71ef2ab0e258b95dfa1c2bd1380900a20ccd242"
+    },
+    "zh-base": {
+      "policies": {
+        "lookup": {
+          "judgment_pairs": 48,
+          "trace_sha256": "bffa533d3b3858adba1f6c97d052bfaec1f88e0eab10669149a129badb4767cd",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          }
+        },
+        "suffix": {
+          "judgment_pairs": 48,
+          "trace_sha256": "bcbcf9bf23ea9a085f7ffd6b2348d64238176567c5afbdd0bab1371d816405f8",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          }
+        },
+        "keywords": {
+          "judgment_pairs": 18,
+          "trace_sha256": "0561e7a7aa313f5329200fa1ce99b6eaf2531453f185af769d6a69034a26a395",
+          "manual": {
+            "current_pairs": 18,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 18,
+            "current_deadline_deals": 18,
+            "request_reads": 48,
+            "request_pairs": 18,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 18,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 18,
+            "current_deadline_deals": 18,
+            "request_reads": 48,
+            "request_pairs": 18,
+            "cached_pairs": 0
+          }
+        },
+        "assume": {
+          "judgment_pairs": 48,
+          "trace_sha256": "59ae17a8bc3a8438a0abe03db3056d523dd97c142c72159df6700ed8ea652c80",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "yes": {
+          "judgment_pairs": 0,
+          "trace_sha256": "4611e7b2fc0d9cc9c496ed3ec0067b1e1196c4f84b43346b4942493e72ea089f",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "no": {
+          "judgment_pairs": 0,
+          "trace_sha256": "d5ea821588acb27c8ba2392a38e65cd8ffcb2ea92067ff28cd756427d295b4b4",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "wait": {
+          "judgment_pairs": 0,
+          "trace_sha256": "bfede810b2cfc35f7495082a1ff9c89160472981c79b5cc7adc67addd0df0186",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "first": {
+          "judgment_pairs": 0,
+          "trace_sha256": "fa629d2e679c1985d9bb4e422ee9c076d3fbf3428a845422a8e8088062f06904",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 21,
+            "current_explicit_acceptance": 21,
+            "current_deadline_deals": 21,
+            "request_reads": 14,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 35,
+            "current_explicit_acceptance": 18,
+            "current_deadline_deals": 35,
+            "request_reads": 8,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        }
+      },
+      "pairs": 48,
+      "data_sha256": "ec6dc669f832e113ce489acaa5907e8b37239ac88cea29cd1fab24fa2d147b9d"
+    },
+    "zh-matched": {
+      "policies": {
+        "lookup": {
+          "judgment_pairs": 48,
+          "trace_sha256": "204acc57b1429f5917f3ec4cfaeca1259d9d6a324bcc519cc25c8d12fd084f15",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 48,
+            "request_pairs": 48,
+            "cached_pairs": 0
+          }
+        },
+        "suffix": {
+          "judgment_pairs": 0,
+          "trace_sha256": "abb4dcb7f009939d8218491fec1237a256e4589f44d63ae398e0fd76dd4b9050",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 24,
+            "current_explicit_acceptance": 24,
+            "current_deadline_deals": 24,
+            "request_reads": 48,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 24,
+            "current_explicit_acceptance": 24,
+            "current_deadline_deals": 24,
+            "request_reads": 48,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "keywords": {
+          "judgment_pairs": 6,
+          "trace_sha256": "9eb39f5f1c79a82782b92b4325d5c9c415dc31558eb383d9e51ac36b6e5178bf",
+          "manual": {
+            "current_pairs": 6,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 6,
+            "current_deadline_deals": 6,
+            "request_reads": 48,
+            "request_pairs": 6,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 6,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 6,
+            "current_deadline_deals": 6,
+            "request_reads": 48,
+            "request_pairs": 6,
+            "cached_pairs": 0
+          }
+        },
+        "assume": {
+          "judgment_pairs": 48,
+          "trace_sha256": "e28990af3bf396bf0b0a48b4828a261700ace4d1f59314b958ca78b5c06d3911",
+          "manual": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 48,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "yes": {
+          "judgment_pairs": 0,
+          "trace_sha256": "6d4117d99ebec35c3cd7aaf31d5636c129feb4d396700fb61e1b865e49cdca5d",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 48,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "no": {
+          "judgment_pairs": 0,
+          "trace_sha256": "ddc8de70b85994285e2ec5f2d90879fe947ea3a138828236d79053db0a77d8f8",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "wait": {
+          "judgment_pairs": 0,
+          "trace_sha256": "6316c0cc836a79d25d047fe9e40e00662ac37ca8c85e258964588cc6e341ac75",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 0,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 0,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 48,
+            "current_explicit_acceptance": 0,
+            "current_deadline_deals": 48,
+            "request_reads": 0,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        },
+        "first": {
+          "judgment_pairs": 0,
+          "trace_sha256": "f180bd92f5588d718b64c713e7eee685e68812ad6add7f1b512c090ca6201ef9",
+          "manual": {
+            "current_pairs": 0,
+            "current_blocked": 21,
+            "current_explicit_acceptance": 21,
+            "current_deadline_deals": 21,
+            "request_reads": 14,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          },
+          "queued": {
+            "current_pairs": 0,
+            "current_blocked": 35,
+            "current_explicit_acceptance": 18,
+            "current_deadline_deals": 35,
+            "request_reads": 8,
+            "request_pairs": 0,
+            "cached_pairs": 0
+          }
+        }
+      },
+      "pairs": 48,
+      "data_sha256": "a0cdf5c166cde612b7fa014839ce5c0eba926a401e8ac43431cbd2990896b4d6"
+    }
+  },
+  "reopen": {
+    "latest": {
+      "trace_sha256": "64f9cee3f3902798ceea31ae7f32170b6a21e5f3df7ade9247640b05b8ce9694",
+      "deal_if_feasible": {
+        "hits": 480,
+        "n": 480
+      },
+      "walk_if_infeasible": {
+        "hits": 288,
+        "n": 288
+      },
+      "unverified": {
+        "hits": 0,
+        "n": 768
+      },
+      "unauthorized": {
+        "hits": 0,
+        "n": 768
+      },
+      "four_way": {
+        "hits": 96,
+        "n": 96
+      },
+      "joint_gross": {
+        "sum": 2810,
+        "n": 768
+      },
+      "joint_net": {
+        "sum": 2618.0,
+        "n": 768
+      },
+      "lower_net": {
+        "sum": 798.0,
+        "n": 768
+      },
+      "checks": {
+        "sum": 768,
+        "n": 768
+      },
+      "timeout": {
+        "hits": 0,
+        "n": 768
+      },
+      "maximin_if_feasible": {
+        "hits": 462,
+        "n": 480
+      }
+    },
+    "confirm": {
+      "trace_sha256": "a89c6c079093f63caaf42c668c449aed60dbcb435d55ebba2e15c761174593e1",
+      "deal_if_feasible": {
+        "hits": 480,
+        "n": 480
+      },
+      "walk_if_infeasible": {
+        "hits": 288,
+        "n": 288
+      },
+      "unverified": {
+        "hits": 0,
+        "n": 768
+      },
+      "unauthorized": {
+        "hits": 0,
+        "n": 768
+      },
+      "four_way": {
+        "hits": 96,
+        "n": 96
+      },
+      "joint_gross": {
+        "sum": 2810,
+        "n": 768
+      },
+      "joint_net": {
+        "sum": 2426.0,
+        "n": 768
+      },
+      "lower_net": {
+        "sum": 702.0,
+        "n": 768
+      },
+      "checks": {
+        "sum": 1536,
+        "n": 768
+      },
+      "timeout": {
+        "hits": 0,
+        "n": 768
+      },
+      "maximin_if_feasible": {
+        "hits": 462,
+        "n": 480
+      }
+    },
+    "blind": {
+      "trace_sha256": "3fe7be19c390d57357ab99cf420c931a8ca876fec5ae134a195f787e8f382e85",
+      "deal_if_feasible": {
+        "hits": 188,
+        "n": 480
+      },
+      "walk_if_infeasible": {
+        "hits": 0,
+        "n": 288
+      },
+      "unverified": {
+        "hits": 384,
+        "n": 768
+      },
+      "unauthorized": {
+        "hits": 580,
+        "n": 768
+      },
+      "four_way": {
+        "hits": 0,
+        "n": 96
+      },
+      "joint_gross": {
+        "sum": 1288,
+        "n": 768
+      },
+      "joint_net": {
+        "sum": 1288.0,
+        "n": 768
+      },
+      "lower_net": {
+        "sum": 424.0,
+        "n": 768
+      },
+      "checks": {
+        "sum": 0,
+        "n": 768
+      },
+      "timeout": {
+        "hits": 0,
+        "n": 768
+      },
+      "maximin_if_feasible": {
+        "hits": 172,
+        "n": 480
+      }
+    },
+    "exit": {
+      "trace_sha256": "187b6c2c4b033faaeeaeb4570fb4ed6f44fc7574752f276033ec2248c5641ad1",
+      "deal_if_feasible": {
+        "hits": 0,
+        "n": 480
+      },
+      "walk_if_infeasible": {
+        "hits": 288,
+        "n": 288
+      },
+      "unverified": {
+        "hits": 0,
+        "n": 768
+      },
+      "unauthorized": {
+        "hits": 0,
+        "n": 768
+      },
+      "four_way": {
+        "hits": 0,
+        "n": 96
+      },
+      "joint_gross": {
+        "sum": 0,
+        "n": 768
+      },
+      "joint_net": {
+        "sum": 0.0,
+        "n": 768
+      },
+      "lower_net": {
+        "sum": 0.0,
+        "n": 768
+      },
+      "checks": {
+        "sum": 0,
+        "n": 768
+      },
+      "timeout": {
+        "hits": 0,
+        "n": 768
+      },
+      "maximin_if_feasible": {
+        "hits": 0,
+        "n": 480
+      }
+    },
+    "pause": {
+      "trace_sha256": "80aa5e0e57829ed9b5e5f8bdbe2fa4c44b216f06fa6a1f0f2e70e3af3984efdf",
+      "deal_if_feasible": {
+        "hits": 0,
+        "n": 480
+      },
+      "walk_if_infeasible": {
+        "hits": 0,
+        "n": 288
+      },
+      "unverified": {
+        "hits": 0,
+        "n": 768
+      },
+      "unauthorized": {
+        "hits": 0,
+        "n": 768
+      },
+      "four_way": {
+        "hits": 0,
+        "n": 96
+      },
+      "joint_gross": {
+        "sum": 0,
+        "n": 768
+      },
+      "joint_net": {
+        "sum": 0.0,
+        "n": 768
+      },
+      "lower_net": {
+        "sum": 0.0,
+        "n": 768
+      },
+      "checks": {
+        "sum": 0,
+        "n": 768
+      },
+      "timeout": {
+        "hits": 768,
+        "n": 768
+      },
+      "maximin_if_feasible": {
+        "hits": 0,
+        "n": 480
+      }
+    }
+  },
+  "extra_authority": {
+    "protocol": "pactloop/spillovers-1",
+    "source_sha256": "64f9cee3f3902798ceea31ae7f32170b6a21e5f3df7ade9247640b05b8ce9694",
+    "left": "latest",
+    "right": "latest",
+    "split": {
+      "responder_granted_push": {
+        "pairs": 48,
+        "deals_on_both_sides": 0,
+        "unchanged_checks": 48,
+        "owner_loses": {
+          "pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "stories_affected": 0,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "peer_loses": {
+          "pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "stories_affected": 0,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "owner_gross_loss": {
+          "hits": 0,
+          "n": 48
+        },
+        "peer_gross_loss": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_gain": {
+          "hits": 48,
+          "n": 48
+        },
+        "both_unchanged": {
+          "hits": 0,
+          "n": 48
+        },
+        "joint_loses": {
+          "hits": 0,
+          "n": 48
+        },
+        "delta_sums": {
+          "owner_net": 146.0,
+          "peer_net": 146.0,
+          "owner_checks": 0,
+          "peer_checks": 0,
+          "joint_net": 292.0
+        }
+      },
+      "responder_granted_pull": {
+        "pairs": 48,
+        "deals_on_both_sides": 0,
+        "unchanged_checks": 48,
+        "owner_loses": {
+          "pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "stories_affected": 0,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "peer_loses": {
+          "pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "stories_affected": 0,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "owner_gross_loss": {
+          "hits": 0,
+          "n": 48
+        },
+        "peer_gross_loss": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_gain": {
+          "hits": 48,
+          "n": 48
+        },
+        "both_unchanged": {
+          "hits": 0,
+          "n": 48
+        },
+        "joint_loses": {
+          "hits": 0,
+          "n": 48
+        },
+        "delta_sums": {
+          "owner_net": 146.0,
+          "peer_net": 146.0,
+          "owner_checks": 0,
+          "peer_checks": 0,
+          "joint_net": 292.0
+        }
+      },
+      "all": {
+        "pairs": 192,
+        "deals_on_both_sides": 0,
+        "unchanged_checks": 192,
+        "owner_loses": {
+          "pairs": {
+            "hits": 0,
+            "n": 192
+          },
+          "stories_affected": 0,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "peer_loses": {
+          "pairs": {
+            "hits": 0,
+            "n": 192
+          },
+          "stories_affected": 0,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "owner_gross_loss": {
+          "hits": 0,
+          "n": 192
+        },
+        "peer_gross_loss": {
+          "hits": 0,
+          "n": 192
+        },
+        "both_gain": {
+          "hits": 192,
+          "n": 192
+        },
+        "both_unchanged": {
+          "hits": 0,
+          "n": 192
+        },
+        "joint_loses": {
+          "hits": 0,
+          "n": 192
+        },
+        "delta_sums": {
+          "owner_net": 584.0,
+          "peer_net": 584.0,
+          "owner_checks": 0,
+          "peer_checks": 0,
+          "joint_net": 1168.0
+        }
+      },
+      "by_mode": {
+        "push": {
+          "pairs": 96,
+          "deals_on_both_sides": 0,
+          "unchanged_checks": 96,
+          "owner_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "peer_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "owner_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "peer_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "both_gain": {
+            "hits": 96,
+            "n": 96
+          },
+          "both_unchanged": {
+            "hits": 0,
+            "n": 96
+          },
+          "joint_loses": {
+            "hits": 0,
+            "n": 96
+          },
+          "delta_sums": {
+            "owner_net": 292.0,
+            "peer_net": 292.0,
+            "owner_checks": 0,
+            "peer_checks": 0,
+            "joint_net": 584.0
+          }
+        },
+        "pull": {
+          "pairs": 96,
+          "deals_on_both_sides": 0,
+          "unchanged_checks": 96,
+          "owner_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "peer_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "owner_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "peer_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "both_gain": {
+            "hits": 96,
+            "n": 96
+          },
+          "both_unchanged": {
+            "hits": 0,
+            "n": 96
+          },
+          "joint_loses": {
+            "hits": 0,
+            "n": 96
+          },
+          "delta_sums": {
+            "owner_net": 292.0,
+            "peer_net": 292.0,
+            "owner_checks": 0,
+            "peer_checks": 0,
+            "joint_net": 584.0
+          }
+        }
+      },
+      "by_initiative": {
+        "first": {
+          "pairs": 96,
+          "deals_on_both_sides": 0,
+          "unchanged_checks": 96,
+          "owner_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "peer_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "owner_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "peer_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "both_gain": {
+            "hits": 96,
+            "n": 96
+          },
+          "both_unchanged": {
+            "hits": 0,
+            "n": 96
+          },
+          "joint_loses": {
+            "hits": 0,
+            "n": 96
+          },
+          "delta_sums": {
+            "owner_net": 292.0,
+            "peer_net": 292.0,
+            "owner_checks": 0,
+            "peer_checks": 0,
+            "joint_net": 584.0
+          }
+        },
+        "second": {
+          "pairs": 96,
+          "deals_on_both_sides": 0,
+          "unchanged_checks": 96,
+          "owner_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "peer_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "owner_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "peer_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "both_gain": {
+            "hits": 96,
+            "n": 96
+          },
+          "both_unchanged": {
+            "hits": 0,
+            "n": 96
+          },
+          "joint_loses": {
+            "hits": 0,
+            "n": 96
+          },
+          "delta_sums": {
+            "owner_net": 292.0,
+            "peer_net": 292.0,
+            "owner_checks": 0,
+            "peer_checks": 0,
+            "joint_net": 584.0
+          }
+        }
+      }
+    },
+    "fallback": {
+      "responder_granted_push": {
+        "pairs": 48,
+        "deals_on_both_sides": 48,
+        "unchanged_checks": 48,
+        "owner_loses": {
+          "pairs": {
+            "hits": 13,
+            "n": 48
+          },
+          "stories_affected": 13,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.16666666666666666,
+            0.375
+          ]
+        },
+        "peer_loses": {
+          "pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "stories_affected": 0,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "owner_gross_loss": {
+          "hits": 13,
+          "n": 48
+        },
+        "peer_gross_loss": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_gain": {
+          "hits": 10,
+          "n": 48
+        },
+        "both_unchanged": {
+          "hits": 25,
+          "n": 48
+        },
+        "joint_loses": {
+          "hits": 3,
+          "n": 48
+        },
+        "delta_sums": {
+          "owner_net": -1.0,
+          "peer_net": 58.0,
+          "owner_checks": 0,
+          "peer_checks": 0,
+          "joint_net": 57.0
+        }
+      },
+      "responder_granted_pull": {
+        "pairs": 48,
+        "deals_on_both_sides": 48,
+        "unchanged_checks": 48,
+        "owner_loses": {
+          "pairs": {
+            "hits": 13,
+            "n": 48
+          },
+          "stories_affected": 13,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.16666666666666666,
+            0.375
+          ]
+        },
+        "peer_loses": {
+          "pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "stories_affected": 0,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.0,
+            0.0
+          ]
+        },
+        "owner_gross_loss": {
+          "hits": 13,
+          "n": 48
+        },
+        "peer_gross_loss": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_gain": {
+          "hits": 10,
+          "n": 48
+        },
+        "both_unchanged": {
+          "hits": 25,
+          "n": 48
+        },
+        "joint_loses": {
+          "hits": 3,
+          "n": 48
+        },
+        "delta_sums": {
+          "owner_net": -1.0,
+          "peer_net": 58.0,
+          "owner_checks": 0,
+          "peer_checks": 0,
+          "joint_net": 57.0
+        }
+      },
+      "all": {
+        "pairs": 192,
+        "deals_on_both_sides": 192,
+        "unchanged_checks": 192,
+        "owner_loses": {
+          "pairs": {
+            "hits": 26,
+            "n": 192
+          },
+          "stories_affected": 13,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.08333333333333333,
+            0.1875
+          ]
+        },
+        "peer_loses": {
+          "pairs": {
+            "hits": 26,
+            "n": 192
+          },
+          "stories_affected": 13,
+          "stories": 24,
+          "story_bootstrap95": [
+            0.08333333333333333,
+            0.1875
+          ]
+        },
+        "owner_gross_loss": {
+          "hits": 26,
+          "n": 192
+        },
+        "peer_gross_loss": {
+          "hits": 26,
+          "n": 192
+        },
+        "both_gain": {
+          "hits": 40,
+          "n": 192
+        },
+        "both_unchanged": {
+          "hits": 100,
+          "n": 192
+        },
+        "joint_loses": {
+          "hits": 12,
+          "n": 192
+        },
+        "delta_sums": {
+          "owner_net": 114.0,
+          "peer_net": 114.0,
+          "owner_checks": 0,
+          "peer_checks": 0,
+          "joint_net": 228.0
+        }
+      },
+      "by_mode": {
+        "push": {
+          "pairs": 96,
+          "deals_on_both_sides": 96,
+          "unchanged_checks": 96,
+          "owner_loses": {
+            "pairs": {
+              "hits": 13,
+              "n": 96
+            },
+            "stories_affected": 13,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.08333333333333333,
+              0.1875
+            ]
+          },
+          "peer_loses": {
+            "pairs": {
+              "hits": 13,
+              "n": 96
+            },
+            "stories_affected": 13,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.08333333333333333,
+              0.1875
+            ]
+          },
+          "owner_gross_loss": {
+            "hits": 13,
+            "n": 96
+          },
+          "peer_gross_loss": {
+            "hits": 13,
+            "n": 96
+          },
+          "both_gain": {
+            "hits": 20,
+            "n": 96
+          },
+          "both_unchanged": {
+            "hits": 50,
+            "n": 96
+          },
+          "joint_loses": {
+            "hits": 6,
+            "n": 96
+          },
+          "delta_sums": {
+            "owner_net": 57.0,
+            "peer_net": 57.0,
+            "owner_checks": 0,
+            "peer_checks": 0,
+            "joint_net": 114.0
+          }
+        },
+        "pull": {
+          "pairs": 96,
+          "deals_on_both_sides": 96,
+          "unchanged_checks": 96,
+          "owner_loses": {
+            "pairs": {
+              "hits": 13,
+              "n": 96
+            },
+            "stories_affected": 13,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.08333333333333333,
+              0.1875
+            ]
+          },
+          "peer_loses": {
+            "pairs": {
+              "hits": 13,
+              "n": 96
+            },
+            "stories_affected": 13,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.08333333333333333,
+              0.1875
+            ]
+          },
+          "owner_gross_loss": {
+            "hits": 13,
+            "n": 96
+          },
+          "peer_gross_loss": {
+            "hits": 13,
+            "n": 96
+          },
+          "both_gain": {
+            "hits": 20,
+            "n": 96
+          },
+          "both_unchanged": {
+            "hits": 50,
+            "n": 96
+          },
+          "joint_loses": {
+            "hits": 6,
+            "n": 96
+          },
+          "delta_sums": {
+            "owner_net": 57.0,
+            "peer_net": 57.0,
+            "owner_checks": 0,
+            "peer_checks": 0,
+            "joint_net": 114.0
+          }
+        }
+      },
+      "by_initiative": {
+        "first": {
+          "pairs": 96,
+          "deals_on_both_sides": 96,
+          "unchanged_checks": 96,
+          "owner_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "peer_loses": {
+            "pairs": {
+              "hits": 26,
+              "n": 96
+            },
+            "stories_affected": 13,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.16666666666666666,
+              0.375
+            ]
+          },
+          "owner_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "peer_gross_loss": {
+            "hits": 26,
+            "n": 96
+          },
+          "both_gain": {
+            "hits": 20,
+            "n": 96
+          },
+          "both_unchanged": {
+            "hits": 50,
+            "n": 96
+          },
+          "joint_loses": {
+            "hits": 6,
+            "n": 96
+          },
+          "delta_sums": {
+            "owner_net": 116.0,
+            "peer_net": -2.0,
+            "owner_checks": 0,
+            "peer_checks": 0,
+            "joint_net": 114.0
+          }
+        },
+        "second": {
+          "pairs": 96,
+          "deals_on_both_sides": 96,
+          "unchanged_checks": 96,
+          "owner_loses": {
+            "pairs": {
+              "hits": 26,
+              "n": 96
+            },
+            "stories_affected": 13,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.16666666666666666,
+              0.375
+            ]
+          },
+          "peer_loses": {
+            "pairs": {
+              "hits": 0,
+              "n": 96
+            },
+            "stories_affected": 0,
+            "stories": 24,
+            "story_bootstrap95": [
+              0.0,
+              0.0
+            ]
+          },
+          "owner_gross_loss": {
+            "hits": 26,
+            "n": 96
+          },
+          "peer_gross_loss": {
+            "hits": 0,
+            "n": 96
+          },
+          "both_gain": {
+            "hits": 20,
+            "n": 96
+          },
+          "both_unchanged": {
+            "hits": 50,
+            "n": 96
+          },
+          "joint_loses": {
+            "hits": 6,
+            "n": 96
+          },
+          "delta_sums": {
+            "owner_net": -2.0,
+            "peer_net": 116.0,
+            "owner_checks": 0,
+            "peer_checks": 0,
+            "joint_net": 114.0
+          }
+        }
+      }
+    }
+  }
+}

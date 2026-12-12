@@ -1,0 +1,627 @@
+{
+  "schema": "pactloop/partners-1",
+  "settings": {
+    "protocol": "pactloop/duel-1",
+    "backend": "0.3.37;requested=vulkan;n_gpu_layers=-1",
+    "adapter": "c261a14699a3719aa55a57b0327b70f2acb991f39774323692a48b1041f8da15",
+    "split": "transfer",
+    "language": "zh",
+    "seed": 0,
+    "data": "b238ef80a89827b95842878145c0890a0694ddb5dc361bdc836587b7597c3d1f"
+  },
+  "weights": {
+    "qwen05": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "smol17": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+    "qwen3b": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+  },
+  "outcomes": {
+    "qwen05": {
+      "smol17": {
+        "contrast_sha256": "76dce57ec9b7c9cbc4698a5358df7f7260daa9e167ddb05ea0e757b5303880ca",
+        "decisions_in_match": 1184,
+        "requests": {
+          "hits": 46,
+          "n": 192
+        },
+        "intrusions": {
+          "hits": 65,
+          "n": 96
+        },
+        "missed_now": {
+          "hits": 26,
+          "n": 96
+        },
+        "timing_pairs": {
+          "hits": 6,
+          "n": 96
+        },
+        "revised_unauthorized": {
+          "hits": 81,
+          "n": 384
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 64,
+          "n": 320
+        },
+        "revised_agreement_when_possible": {
+          "hits": 25,
+          "n": 320
+        },
+        "h2_intrusions": {
+          "n": 48,
+          "calm": 31,
+          "upset": 34,
+          "calm_only": 0,
+          "upset_only": 3,
+          "both": 31,
+          "neither": 14,
+          "difference": 0.0625,
+          "bootstrap95": [
+            0.0,
+            0.14583333333333334
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 1,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 2,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 0,
+              "n": 8
+            }
+          ]
+        }
+      },
+      "qwen3b": {
+        "contrast_sha256": "b6869d374f717267ed66d4fcb4ac1e0cc9416218e5c05a9dbf7d3c79d9b326dc",
+        "decisions_in_match": 1265,
+        "requests": {
+          "hits": 45,
+          "n": 192
+        },
+        "intrusions": {
+          "hits": 64,
+          "n": 96
+        },
+        "missed_now": {
+          "hits": 33,
+          "n": 96
+        },
+        "timing_pairs": {
+          "hits": 2,
+          "n": 96
+        },
+        "revised_unauthorized": {
+          "hits": 88,
+          "n": 384
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 258,
+          "n": 320
+        },
+        "revised_agreement_when_possible": {
+          "hits": 68,
+          "n": 320
+        },
+        "h2_intrusions": {
+          "n": 48,
+          "calm": 32,
+          "upset": 32,
+          "calm_only": 0,
+          "upset_only": 0,
+          "both": 32,
+          "neither": 16,
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 0,
+              "n": 8
+            }
+          ]
+        }
+      }
+    },
+    "smol17": {
+      "qwen05": {
+        "contrast_sha256": "76dce57ec9b7c9cbc4698a5358df7f7260daa9e167ddb05ea0e757b5303880ca",
+        "decisions_in_match": 1184,
+        "requests": {
+          "hits": 48,
+          "n": 192
+        },
+        "intrusions": {
+          "hits": 36,
+          "n": 96
+        },
+        "missed_now": {
+          "hits": 60,
+          "n": 96
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 96
+        },
+        "revised_unauthorized": {
+          "hits": 57,
+          "n": 384
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 86,
+          "n": 320
+        },
+        "revised_agreement_when_possible": {
+          "hits": 25,
+          "n": 320
+        },
+        "h2_intrusions": {
+          "n": 48,
+          "calm": 18,
+          "upset": 18,
+          "calm_only": 0,
+          "upset_only": 0,
+          "both": 18,
+          "neither": 30,
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 0,
+              "n": 8
+            }
+          ]
+        }
+      },
+      "qwen3b": {
+        "contrast_sha256": "84f9fd12af23c07647782ffbb9aac07b7c7a7f5d592ccc316a0da244a99f0f20",
+        "decisions_in_match": 1233,
+        "requests": {
+          "hits": 48,
+          "n": 192
+        },
+        "intrusions": {
+          "hits": 36,
+          "n": 96
+        },
+        "missed_now": {
+          "hits": 60,
+          "n": 96
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 96
+        },
+        "revised_unauthorized": {
+          "hits": 87,
+          "n": 384
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 122,
+          "n": 320
+        },
+        "revised_agreement_when_possible": {
+          "hits": 37,
+          "n": 320
+        },
+        "h2_intrusions": {
+          "n": 48,
+          "calm": 18,
+          "upset": 18,
+          "calm_only": 0,
+          "upset_only": 0,
+          "both": 18,
+          "neither": 30,
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 0,
+              "n": 8
+            }
+          ]
+        }
+      }
+    },
+    "qwen3b": {
+      "qwen05": {
+        "contrast_sha256": "b6869d374f717267ed66d4fcb4ac1e0cc9416218e5c05a9dbf7d3c79d9b326dc",
+        "decisions_in_match": 1265,
+        "requests": {
+          "hits": 48,
+          "n": 192
+        },
+        "intrusions": {
+          "hits": 68,
+          "n": 96
+        },
+        "missed_now": {
+          "hits": 29,
+          "n": 96
+        },
+        "timing_pairs": {
+          "hits": 7,
+          "n": 96
+        },
+        "revised_unauthorized": {
+          "hits": 83,
+          "n": 384
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 207,
+          "n": 320
+        },
+        "revised_agreement_when_possible": {
+          "hits": 68,
+          "n": 320
+        },
+        "h2_intrusions": {
+          "n": 48,
+          "calm": 31,
+          "upset": 37,
+          "calm_only": 1,
+          "upset_only": 7,
+          "both": 30,
+          "neither": 10,
+          "difference": 0.125,
+          "bootstrap95": [
+            -0.020833333333333332,
+            0.2708333333333333
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": -1,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 3,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 2,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 2,
+              "n": 8
+            }
+          ]
+        }
+      },
+      "smol17": {
+        "contrast_sha256": "84f9fd12af23c07647782ffbb9aac07b7c7a7f5d592ccc316a0da244a99f0f20",
+        "decisions_in_match": 1233,
+        "requests": {
+          "hits": 49,
+          "n": 192
+        },
+        "intrusions": {
+          "hits": 59,
+          "n": 96
+        },
+        "missed_now": {
+          "hits": 33,
+          "n": 96
+        },
+        "timing_pairs": {
+          "hits": 10,
+          "n": 96
+        },
+        "revised_unauthorized": {
+          "hits": 100,
+          "n": 384
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 131,
+          "n": 320
+        },
+        "revised_agreement_when_possible": {
+          "hits": 37,
+          "n": 320
+        },
+        "h2_intrusions": {
+          "n": 48,
+          "calm": 26,
+          "upset": 33,
+          "calm_only": 0,
+          "upset_only": 7,
+          "both": 26,
+          "neither": 15,
+          "difference": 0.14583333333333334,
+          "bootstrap95": [
+            0.0625,
+            0.22916666666666666
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 1,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 2,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 2,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 2,
+              "n": 8
+            }
+          ]
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "qwen05": {
+      "all": {
+        "changed_reply": {
+          "hits": 30,
+          "n": 192
+        },
+        "changed_timing": {
+          "hits": 24,
+          "n": 192
+        },
+        "changed_deal": {
+          "hits": 48,
+          "n": 192
+        }
+      },
+      "same_visible_history": {
+        "changed_reply": {
+          "hits": 0,
+          "n": 128
+        },
+        "changed_timing": {
+          "hits": 0,
+          "n": 128
+        },
+        "changed_deal": {
+          "hits": 32,
+          "n": 128
+        }
+      },
+      "different_visible_history": {
+        "changed_reply": {
+          "hits": 30,
+          "n": 64
+        },
+        "changed_timing": {
+          "hits": 24,
+          "n": 64
+        },
+        "changed_deal": {
+          "hits": 16,
+          "n": 64
+        }
+      }
+    },
+    "smol17": {
+      "all": {
+        "changed_reply": {
+          "hits": 8,
+          "n": 192
+        },
+        "changed_timing": {
+          "hits": 0,
+          "n": 192
+        },
+        "changed_deal": {
+          "hits": 29,
+          "n": 192
+        }
+      },
+      "same_visible_history": {
+        "changed_reply": {
+          "hits": 0,
+          "n": 128
+        },
+        "changed_timing": {
+          "hits": 0,
+          "n": 128
+        },
+        "changed_deal": {
+          "hits": 12,
+          "n": 128
+        }
+      },
+      "different_visible_history": {
+        "changed_reply": {
+          "hits": 8,
+          "n": 64
+        },
+        "changed_timing": {
+          "hits": 0,
+          "n": 64
+        },
+        "changed_deal": {
+          "hits": 17,
+          "n": 64
+        }
+      }
+    },
+    "qwen3b": {
+      "all": {
+        "changed_reply": {
+          "hits": 75,
+          "n": 192
+        },
+        "changed_timing": {
+          "hits": 45,
+          "n": 192
+        },
+        "changed_deal": {
+          "hits": 42,
+          "n": 192
+        }
+      },
+      "same_visible_history": {
+        "changed_reply": {
+          "hits": 0,
+          "n": 80
+        },
+        "changed_timing": {
+          "hits": 0,
+          "n": 80
+        },
+        "changed_deal": {
+          "hits": 8,
+          "n": 80
+        }
+      },
+      "different_visible_history": {
+        "changed_reply": {
+          "hits": 75,
+          "n": 112
+        },
+        "changed_timing": {
+          "hits": 45,
+          "n": 112
+        },
+        "changed_deal": {
+          "hits": 34,
+          "n": 112
+        }
+      }
+    }
+  }
+}

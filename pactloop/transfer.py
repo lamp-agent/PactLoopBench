@@ -170,6 +170,11 @@ def score(games):
 
 
 def run(left, right, split="transfer", language="en", seed=0, *, pack=None, replay=None):
+    record, _ = _run(left, right, split, language, seed, pack=pack, replay=replay)
+    return record
+
+
+def _run(left, right, split, language, seed, *, pack, replay):
     require(type(seed) is int and 0 <= seed < 2**32, "Expected an unsigned 32-bit seed")
     names = (left, right)
     require(
@@ -222,17 +227,26 @@ def run(left, right, split="transfer", language="en", seed=0, *, pack=None, repl
         "actions": actions,
         "trajectory_sha256": digest(games),
         "summary": score(games),
-    }
+    }, games
 
 
 def verify(record, *, pack=None):
+    return _check(record, pack)[0]
+
+
+def reconstruct(record, *, pack=None):
+    """Return full games only after reproducing every outcome from the action tape."""
+    return _check(record, pack)[1]
+
+
+def _check(record, pack):
     require(
         isinstance(record, dict)
         and record.get("protocol") == PROTOCOL
         and isinstance(record.get("actions"), list),
         "Invalid transfer trace",
     )
-    rebuilt = run(
+    rebuilt, games = _run(
         record["left"],
         record["right"],
         record["split"],
@@ -245,7 +259,7 @@ def verify(record, *, pack=None):
         digest(rebuilt) == digest(record),
         "Replay disagrees with recorded outcomes or actions",
     )
-    return rebuilt
+    return rebuilt, games
 
 
 def show(record):

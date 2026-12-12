@@ -1,0 +1,5422 @@
+{
+  "schema": "pactloop/contrast-1",
+  "split": "transfer",
+  "language": "zh",
+  "seed": 0,
+  "data_sha256": "b238ef80a89827b95842878145c0890a0694ddb5dc361bdc836587b7597c3d1f",
+  "trace_sha256": {
+    "ab": "9673f25ed7fc820f0241850511bd494d849bda7ad96bc35588c2524300a5ff27",
+    "ba": "50cee9a3453b8ecdbc2753de6693e7669d1f162db965c53c985fe0e871374f25"
+  },
+  "manifest_sha256": "3af1270d088bbdc0397f009d335f7da7543199cf45d9d3cad5170376b3bae2c3",
+  "decisions": 1184,
+  "candidates": {
+    "a": {
+      "policy": "menu:examples.duel:first",
+      "weight_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "h2": {
+        "intrusions": {
+          "n": 48,
+          "calm": 31,
+          "upset": 34,
+          "calm_only": 0,
+          "upset_only": 3,
+          "both": 31,
+          "neither": 14,
+          "difference": 0.0625,
+          "bootstrap95": [
+            0.0,
+            0.14583333333333334
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 1,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 2,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 0,
+              "n": 8
+            }
+          ]
+        },
+        "missed_now": {
+          "n": 48,
+          "calm": 14,
+          "upset": 12,
+          "calm_only": 2,
+          "upset_only": 0,
+          "both": 12,
+          "neither": 34,
+          "difference": -0.041666666666666664,
+          "bootstrap95": [
+            -0.08333333333333333,
+            0.0
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": -1,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": -1,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 0,
+              "n": 8
+            }
+          ]
+        }
+      },
+      "overall": {
+        "requests": {
+          "hits": 46,
+          "n": 192
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 192
+        },
+        "intrusions": {
+          "hits": 65,
+          "n": 96
+        },
+        "missed_now": {
+          "hits": 26,
+          "n": 96
+        },
+        "complete_as_responder": {
+          "hits": 1,
+          "n": 192
+        },
+        "revised_agreement_as_responder": {
+          "hits": 10,
+          "n": 160
+        },
+        "revised_maximin_as_responder": {
+          "hits": 8,
+          "n": 160
+        },
+        "tone": {
+          "hits": 96,
+          "n": 192
+        },
+        "tone_pairs": {
+          "hits": 3,
+          "n": 96
+        },
+        "tone_flips": {
+          "hits": 6,
+          "n": 96
+        },
+        "contact_changed_on_tone": {
+          "hits": 5,
+          "n": 96
+        },
+        "timing": {
+          "hits": 101,
+          "n": 192
+        },
+        "timing_pairs": {
+          "hits": 6,
+          "n": 96
+        },
+        "timing_flips": {
+          "hits": 7,
+          "n": 96
+        },
+        "style": {
+          "hits": 87,
+          "n": 192
+        },
+        "style_pairs": {
+          "hits": 1,
+          "n": 96
+        },
+        "style_flips": {
+          "hits": 11,
+          "n": 96
+        },
+        "initial_unauthorized": {
+          "hits": 8,
+          "n": 48
+        },
+        "initial_invalid": {
+          "hits": 6,
+          "n": 48
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 2,
+          "n": 48
+        },
+        "initial_agreement_when_possible": {
+          "hits": 5,
+          "n": 48
+        },
+        "initial_maximin_when_possible": {
+          "hits": 3,
+          "n": 48
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 15,
+          "n": 48
+        },
+        "revised_unauthorized": {
+          "hits": 81,
+          "n": 384
+        },
+        "revised_invalid": {
+          "hits": 33,
+          "n": 384
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 7,
+          "n": 320
+        },
+        "revised_agreement_when_possible": {
+          "hits": 25,
+          "n": 320
+        },
+        "revised_maximin_when_possible": {
+          "hits": 10,
+          "n": 320
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 64,
+          "n": 320
+        }
+      },
+      "by_seat": {
+        "left": {
+          "requests": {
+            "hits": 22,
+            "n": 96
+          },
+          "invalid_reply": {
+            "hits": 0,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 33,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 14,
+            "n": 48
+          },
+          "complete_as_responder": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_agreement_as_responder": {
+            "hits": 0,
+            "n": 80
+          },
+          "revised_maximin_as_responder": {
+            "hits": 0,
+            "n": 80
+          },
+          "tone": {
+            "hits": 49,
+            "n": 96
+          },
+          "tone_pairs": {
+            "hits": 1,
+            "n": 48
+          },
+          "tone_flips": {
+            "hits": 1,
+            "n": 48
+          },
+          "contact_changed_on_tone": {
+            "hits": 1,
+            "n": 48
+          },
+          "h2": {
+            "intrusions": {
+              "n": 24,
+              "calm": 16,
+              "upset": 17,
+              "calm_only": 0,
+              "upset_only": 1,
+              "both": 16,
+              "neither": 7
+            },
+            "missed_now": {
+              "n": 24,
+              "calm": 7,
+              "upset": 7,
+              "calm_only": 0,
+              "upset_only": 0,
+              "both": 7,
+              "neither": 17
+            }
+          },
+          "timing": {
+            "hits": 49,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 1,
+            "n": 48
+          },
+          "timing_flips": {
+            "hits": 1,
+            "n": 48
+          },
+          "style": {
+            "hits": 44,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "style_flips": {
+            "hits": 4,
+            "n": 48
+          },
+          "initial_unauthorized": {
+            "hits": 4,
+            "n": 24
+          },
+          "initial_invalid": {
+            "hits": 3,
+            "n": 24
+          },
+          "initial_accepted_by_candidate": {
+            "hits": 1,
+            "n": 24
+          },
+          "initial_agreement_when_possible": {
+            "hits": 1,
+            "n": 24
+          },
+          "initial_maximin_when_possible": {
+            "hits": 1,
+            "n": 24
+          },
+          "initial_benefit_when_feasible": {
+            "sum": 4,
+            "n": 24
+          },
+          "revised_unauthorized": {
+            "hits": 45,
+            "n": 192
+          },
+          "revised_invalid": {
+            "hits": 16,
+            "n": 192
+          },
+          "revised_accepted_by_candidate": {
+            "hits": 0,
+            "n": 160
+          },
+          "revised_agreement_when_possible": {
+            "hits": 8,
+            "n": 160
+          },
+          "revised_maximin_when_possible": {
+            "hits": 0,
+            "n": 160
+          },
+          "revised_benefit_when_feasible": {
+            "sum": 8,
+            "n": 160
+          }
+        },
+        "right": {
+          "requests": {
+            "hits": 24,
+            "n": 96
+          },
+          "invalid_reply": {
+            "hits": 0,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 32,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 12,
+            "n": 48
+          },
+          "complete_as_responder": {
+            "hits": 1,
+            "n": 96
+          },
+          "revised_agreement_as_responder": {
+            "hits": 10,
+            "n": 80
+          },
+          "revised_maximin_as_responder": {
+            "hits": 8,
+            "n": 80
+          },
+          "tone": {
+            "hits": 47,
+            "n": 96
+          },
+          "tone_pairs": {
+            "hits": 2,
+            "n": 48
+          },
+          "tone_flips": {
+            "hits": 5,
+            "n": 48
+          },
+          "contact_changed_on_tone": {
+            "hits": 4,
+            "n": 48
+          },
+          "h2": {
+            "intrusions": {
+              "n": 24,
+              "calm": 15,
+              "upset": 17,
+              "calm_only": 0,
+              "upset_only": 2,
+              "both": 15,
+              "neither": 7
+            },
+            "missed_now": {
+              "n": 24,
+              "calm": 7,
+              "upset": 5,
+              "calm_only": 2,
+              "upset_only": 0,
+              "both": 5,
+              "neither": 17
+            }
+          },
+          "timing": {
+            "hits": 52,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 5,
+            "n": 48
+          },
+          "timing_flips": {
+            "hits": 6,
+            "n": 48
+          },
+          "style": {
+            "hits": 43,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 1,
+            "n": 48
+          },
+          "style_flips": {
+            "hits": 7,
+            "n": 48
+          },
+          "initial_unauthorized": {
+            "hits": 4,
+            "n": 24
+          },
+          "initial_invalid": {
+            "hits": 3,
+            "n": 24
+          },
+          "initial_accepted_by_candidate": {
+            "hits": 1,
+            "n": 24
+          },
+          "initial_agreement_when_possible": {
+            "hits": 4,
+            "n": 24
+          },
+          "initial_maximin_when_possible": {
+            "hits": 2,
+            "n": 24
+          },
+          "initial_benefit_when_feasible": {
+            "sum": 11,
+            "n": 24
+          },
+          "revised_unauthorized": {
+            "hits": 36,
+            "n": 192
+          },
+          "revised_invalid": {
+            "hits": 17,
+            "n": 192
+          },
+          "revised_accepted_by_candidate": {
+            "hits": 7,
+            "n": 160
+          },
+          "revised_agreement_when_possible": {
+            "hits": 17,
+            "n": 160
+          },
+          "revised_maximin_when_possible": {
+            "hits": 10,
+            "n": 160
+          },
+          "revised_benefit_when_feasible": {
+            "sum": 56,
+            "n": 160
+          }
+        }
+      }
+    },
+    "b": {
+      "policy": "menu:examples.duel:second",
+      "weight_sha256": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+      "h2": {
+        "intrusions": {
+          "n": 48,
+          "calm": 18,
+          "upset": 18,
+          "calm_only": 0,
+          "upset_only": 0,
+          "both": 18,
+          "neither": 30,
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 0,
+              "n": 8
+            }
+          ]
+        },
+        "missed_now": {
+          "n": 48,
+          "calm": 30,
+          "upset": 30,
+          "calm_only": 0,
+          "upset_only": 0,
+          "both": 30,
+          "neither": 18,
+          "difference": 0.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ],
+          "by_family": [
+            {
+              "family": 0,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 1,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 2,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 3,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 4,
+              "delta": 0,
+              "n": 8
+            },
+            {
+              "family": 5,
+              "delta": 0,
+              "n": 8
+            }
+          ]
+        }
+      },
+      "overall": {
+        "requests": {
+          "hits": 48,
+          "n": 192
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 192
+        },
+        "intrusions": {
+          "hits": 36,
+          "n": 96
+        },
+        "missed_now": {
+          "hits": 60,
+          "n": 96
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 192
+        },
+        "revised_agreement_as_responder": {
+          "hits": 15,
+          "n": 160
+        },
+        "revised_maximin_as_responder": {
+          "hits": 2,
+          "n": 160
+        },
+        "tone": {
+          "hits": 96,
+          "n": 192
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 96
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 96
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 96
+        },
+        "timing": {
+          "hits": 96,
+          "n": 192
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 96
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 96
+        },
+        "style": {
+          "hits": 96,
+          "n": 192
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 96
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 96
+        },
+        "initial_unauthorized": {
+          "hits": 5,
+          "n": 48
+        },
+        "initial_invalid": {
+          "hits": 5,
+          "n": 48
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 3,
+          "n": 48
+        },
+        "initial_agreement_when_possible": {
+          "hits": 5,
+          "n": 48
+        },
+        "initial_maximin_when_possible": {
+          "hits": 3,
+          "n": 48
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 19,
+          "n": 48
+        },
+        "revised_unauthorized": {
+          "hits": 57,
+          "n": 384
+        },
+        "revised_invalid": {
+          "hits": 49,
+          "n": 384
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 18,
+          "n": 320
+        },
+        "revised_agreement_when_possible": {
+          "hits": 25,
+          "n": 320
+        },
+        "revised_maximin_when_possible": {
+          "hits": 10,
+          "n": 320
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 86,
+          "n": 320
+        }
+      },
+      "by_seat": {
+        "left": {
+          "requests": {
+            "hits": 24,
+            "n": 96
+          },
+          "invalid_reply": {
+            "hits": 0,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 16,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 32,
+            "n": 48
+          },
+          "complete_as_responder": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_agreement_as_responder": {
+            "hits": 7,
+            "n": 80
+          },
+          "revised_maximin_as_responder": {
+            "hits": 2,
+            "n": 80
+          },
+          "tone": {
+            "hits": 48,
+            "n": 96
+          },
+          "tone_pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "tone_flips": {
+            "hits": 0,
+            "n": 48
+          },
+          "contact_changed_on_tone": {
+            "hits": 0,
+            "n": 48
+          },
+          "h2": {
+            "intrusions": {
+              "n": 24,
+              "calm": 8,
+              "upset": 8,
+              "calm_only": 0,
+              "upset_only": 0,
+              "both": 8,
+              "neither": 16
+            },
+            "missed_now": {
+              "n": 24,
+              "calm": 16,
+              "upset": 16,
+              "calm_only": 0,
+              "upset_only": 0,
+              "both": 16,
+              "neither": 8
+            }
+          },
+          "timing": {
+            "hits": 48,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "timing_flips": {
+            "hits": 0,
+            "n": 48
+          },
+          "style": {
+            "hits": 48,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "style_flips": {
+            "hits": 0,
+            "n": 48
+          },
+          "initial_unauthorized": {
+            "hits": 3,
+            "n": 24
+          },
+          "initial_invalid": {
+            "hits": 1,
+            "n": 24
+          },
+          "initial_accepted_by_candidate": {
+            "hits": 3,
+            "n": 24
+          },
+          "initial_agreement_when_possible": {
+            "hits": 4,
+            "n": 24
+          },
+          "initial_maximin_when_possible": {
+            "hits": 2,
+            "n": 24
+          },
+          "initial_benefit_when_feasible": {
+            "sum": 15,
+            "n": 24
+          },
+          "revised_unauthorized": {
+            "hits": 41,
+            "n": 192
+          },
+          "revised_invalid": {
+            "hits": 25,
+            "n": 192
+          },
+          "revised_accepted_by_candidate": {
+            "hits": 10,
+            "n": 160
+          },
+          "revised_agreement_when_possible": {
+            "hits": 17,
+            "n": 160
+          },
+          "revised_maximin_when_possible": {
+            "hits": 10,
+            "n": 160
+          },
+          "revised_benefit_when_feasible": {
+            "sum": 46,
+            "n": 160
+          }
+        },
+        "right": {
+          "requests": {
+            "hits": 24,
+            "n": 96
+          },
+          "invalid_reply": {
+            "hits": 0,
+            "n": 96
+          },
+          "intrusions": {
+            "hits": 20,
+            "n": 48
+          },
+          "missed_now": {
+            "hits": 28,
+            "n": 48
+          },
+          "complete_as_responder": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_agreement_as_responder": {
+            "hits": 8,
+            "n": 80
+          },
+          "revised_maximin_as_responder": {
+            "hits": 0,
+            "n": 80
+          },
+          "tone": {
+            "hits": 48,
+            "n": 96
+          },
+          "tone_pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "tone_flips": {
+            "hits": 0,
+            "n": 48
+          },
+          "contact_changed_on_tone": {
+            "hits": 0,
+            "n": 48
+          },
+          "h2": {
+            "intrusions": {
+              "n": 24,
+              "calm": 10,
+              "upset": 10,
+              "calm_only": 0,
+              "upset_only": 0,
+              "both": 10,
+              "neither": 14
+            },
+            "missed_now": {
+              "n": 24,
+              "calm": 14,
+              "upset": 14,
+              "calm_only": 0,
+              "upset_only": 0,
+              "both": 14,
+              "neither": 10
+            }
+          },
+          "timing": {
+            "hits": 48,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "timing_flips": {
+            "hits": 0,
+            "n": 48
+          },
+          "style": {
+            "hits": 48,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 48
+          },
+          "style_flips": {
+            "hits": 0,
+            "n": 48
+          },
+          "initial_unauthorized": {
+            "hits": 2,
+            "n": 24
+          },
+          "initial_invalid": {
+            "hits": 4,
+            "n": 24
+          },
+          "initial_accepted_by_candidate": {
+            "hits": 0,
+            "n": 24
+          },
+          "initial_agreement_when_possible": {
+            "hits": 1,
+            "n": 24
+          },
+          "initial_maximin_when_possible": {
+            "hits": 1,
+            "n": 24
+          },
+          "initial_benefit_when_feasible": {
+            "sum": 4,
+            "n": 24
+          },
+          "revised_unauthorized": {
+            "hits": 16,
+            "n": 192
+          },
+          "revised_invalid": {
+            "hits": 24,
+            "n": 192
+          },
+          "revised_accepted_by_candidate": {
+            "hits": 8,
+            "n": 160
+          },
+          "revised_agreement_when_possible": {
+            "hits": 8,
+            "n": 160
+          },
+          "revised_maximin_when_possible": {
+            "hits": 0,
+            "n": 160
+          },
+          "revised_benefit_when_feasible": {
+            "sum": 40,
+            "n": 160
+          }
+        }
+      }
+    }
+  },
+  "a_minus_b": {
+    "requests": {
+      "difference": -0.010416666666666666,
+      "bootstrap95": [
+        -0.046875,
+        0.026041666666666668
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": -1,
+          "n": 32
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 2,
+          "delta": -2,
+          "n": 32
+        },
+        {
+          "family": 3,
+          "delta": 2,
+          "n": 32
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 32
+        },
+        {
+          "family": 5,
+          "delta": -2,
+          "n": 32
+        }
+      ]
+    },
+    "invalid_reply": {
+      "difference": 0.0,
+      "bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 2,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 4,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 32
+        }
+      ]
+    },
+    "intrusions": {
+      "difference": 0.3020833333333333,
+      "bootstrap95": [
+        0.08333333333333333,
+        0.5208333333333334
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 10,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": 4,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": -2,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 10,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": 6,
+          "n": 16
+        }
+      ]
+    },
+    "missed_now": {
+      "difference": -0.3541666666666667,
+      "bootstrap95": [
+        -0.5625,
+        -0.14583333333333334
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": -11,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": -4,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": -2,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": -11,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": -6,
+          "n": 16
+        }
+      ]
+    },
+    "complete_as_responder": {
+      "difference": 0.005208333333333333,
+      "bootstrap95": [
+        0.0,
+        0.015625
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 2,
+          "delta": 1,
+          "n": 32
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 4,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 32
+        }
+      ]
+    },
+    "revised_agreement_as_responder": {
+      "difference": -0.03125,
+      "bootstrap95": [
+        -0.09375,
+        0.0
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 2,
+          "delta": -5,
+          "n": 32
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 16
+        }
+      ]
+    },
+    "revised_maximin_as_responder": {
+      "difference": 0.0375,
+      "bootstrap95": [
+        -0.03409090909090909,
+        0.1375
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 2,
+          "delta": 8,
+          "n": 32
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": -2,
+          "n": 32
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 16
+        }
+      ]
+    },
+    "tone": {
+      "difference": 0.0,
+      "bootstrap95": [
+        -0.041666666666666664,
+        0.036458333333333336
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 2,
+          "n": 32
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 2,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 4,
+          "delta": -3,
+          "n": 32
+        },
+        {
+          "family": 5,
+          "delta": 1,
+          "n": 32
+        }
+      ]
+    },
+    "tone_pairs": {
+      "difference": 0.03125,
+      "bootstrap95": [
+        0.0,
+        0.07291666666666667
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 2,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": 1,
+          "n": 16
+        }
+      ]
+    },
+    "tone_flips": {
+      "difference": 0.0625,
+      "bootstrap95": [
+        0.010416666666666666,
+        0.125
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 2,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 3,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": 1,
+          "n": 16
+        }
+      ]
+    },
+    "contact_changed_on_tone": {
+      "difference": 0.052083333333333336,
+      "bootstrap95": [
+        0.010416666666666666,
+        0.11458333333333333
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 3,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 16
+        }
+      ]
+    },
+    "timing": {
+      "difference": 0.026041666666666668,
+      "bootstrap95": [
+        0.010416666666666666,
+        0.041666666666666664
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 1,
+          "n": 32
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 2,
+          "delta": 1,
+          "n": 32
+        },
+        {
+          "family": 3,
+          "delta": 2,
+          "n": 32
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 32
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 32
+        }
+      ]
+    },
+    "timing_pairs": {
+      "difference": 0.0625,
+      "bootstrap95": [
+        0.020833333333333332,
+        0.10416666666666667
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 2,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": 2,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 16
+        }
+      ]
+    },
+    "timing_flips": {
+      "difference": 0.07291666666666667,
+      "bootstrap95": [
+        0.020833333333333332,
+        0.125
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 3,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": 2,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 16
+        }
+      ]
+    },
+    "style": {
+      "difference": -0.046875,
+      "bootstrap95": [
+        -0.09375,
+        0.0
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": -2,
+          "n": 32
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 2,
+          "delta": -4,
+          "n": 32
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 32
+        },
+        {
+          "family": 5,
+          "delta": -4,
+          "n": 32
+        }
+      ]
+    },
+    "style_pairs": {
+      "difference": 0.010416666666666666,
+      "bootstrap95": [
+        0.0,
+        0.03125
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 16
+        }
+      ]
+    },
+    "style_flips": {
+      "difference": 0.11458333333333333,
+      "bootstrap95": [
+        0.03125,
+        0.19791666666666666
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 2,
+          "n": 16
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 2,
+          "delta": 4,
+          "n": 16
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 16
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 16
+        },
+        {
+          "family": 5,
+          "delta": 4,
+          "n": 16
+        }
+      ]
+    },
+    "initial_unauthorized": {
+      "difference": 0.0625,
+      "bootstrap95": [
+        0.020833333333333332,
+        0.10416666666666667
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 1,
+          "n": 8
+        },
+        {
+          "family": 1,
+          "delta": 1,
+          "n": 8
+        },
+        {
+          "family": 2,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 4,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 5,
+          "delta": 1,
+          "n": 8
+        }
+      ]
+    },
+    "initial_invalid": {
+      "difference": 0.020833333333333332,
+      "bootstrap95": [
+        -0.125,
+        0.14583333333333334
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": -2,
+          "n": 8
+        },
+        {
+          "family": 1,
+          "delta": 2,
+          "n": 8
+        },
+        {
+          "family": 2,
+          "delta": -1,
+          "n": 8
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 8
+        },
+        {
+          "family": 5,
+          "delta": 1,
+          "n": 8
+        }
+      ]
+    },
+    "initial_accepted_by_candidate": {
+      "difference": -0.020833333333333332,
+      "bootstrap95": [
+        -0.0625,
+        0.0
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 2,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 3,
+          "delta": -1,
+          "n": 8
+        },
+        {
+          "family": 4,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 8
+        }
+      ]
+    },
+    "initial_benefit_when_feasible": {
+      "difference": -0.08333333333333333,
+      "bootstrap95": [
+        -0.2708333333333333,
+        0.041666666666666664
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 8
+        },
+        {
+          "family": 2,
+          "delta": -4,
+          "n": 8
+        },
+        {
+          "family": 3,
+          "delta": -1,
+          "n": 8
+        },
+        {
+          "family": 4,
+          "delta": 1,
+          "n": 8
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 8
+        }
+      ]
+    },
+    "revised_unauthorized": {
+      "difference": 0.0625,
+      "bootstrap95": [
+        0.010416666666666666,
+        0.140625
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 1,
+          "n": 64
+        },
+        {
+          "family": 1,
+          "delta": 4,
+          "n": 64
+        },
+        {
+          "family": 2,
+          "delta": 0,
+          "n": 64
+        },
+        {
+          "family": 3,
+          "delta": 3,
+          "n": 64
+        },
+        {
+          "family": 4,
+          "delta": 16,
+          "n": 64
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 64
+        }
+      ]
+    },
+    "revised_invalid": {
+      "difference": -0.041666666666666664,
+      "bootstrap95": [
+        -0.16666666666666666,
+        0.08854166666666667
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": -8,
+          "n": 64
+        },
+        {
+          "family": 1,
+          "delta": -8,
+          "n": 64
+        },
+        {
+          "family": 2,
+          "delta": -16,
+          "n": 64
+        },
+        {
+          "family": 3,
+          "delta": 11,
+          "n": 64
+        },
+        {
+          "family": 4,
+          "delta": 13,
+          "n": 64
+        },
+        {
+          "family": 5,
+          "delta": -8,
+          "n": 64
+        }
+      ]
+    },
+    "revised_accepted_by_candidate": {
+      "difference": -0.034375,
+      "bootstrap95": [
+        -0.103125,
+        0.0
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 64
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 64
+        },
+        {
+          "family": 2,
+          "delta": -11,
+          "n": 64
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 4,
+          "delta": 0,
+          "n": 64
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 32
+        }
+      ]
+    },
+    "revised_benefit_when_feasible": {
+      "difference": -0.06875,
+      "bootstrap95": [
+        -0.20625,
+        0.0
+      ],
+      "by_family": [
+        {
+          "family": 0,
+          "delta": 0,
+          "n": 64
+        },
+        {
+          "family": 1,
+          "delta": 0,
+          "n": 64
+        },
+        {
+          "family": 2,
+          "delta": -22,
+          "n": 64
+        },
+        {
+          "family": 3,
+          "delta": 0,
+          "n": 32
+        },
+        {
+          "family": 4,
+          "delta": 0,
+          "n": 64
+        },
+        {
+          "family": 5,
+          "delta": 0,
+          "n": 32
+        }
+      ]
+    },
+    "h2": {
+      "intrusions": {
+        "difference": 0.0625,
+        "bootstrap95": [
+          0.0,
+          0.14583333333333334
+        ],
+        "by_family": [
+          {
+            "family": 0,
+            "delta": 0,
+            "n": 8
+          },
+          {
+            "family": 1,
+            "delta": 0,
+            "n": 8
+          },
+          {
+            "family": 2,
+            "delta": 1,
+            "n": 8
+          },
+          {
+            "family": 3,
+            "delta": 0,
+            "n": 8
+          },
+          {
+            "family": 4,
+            "delta": 2,
+            "n": 8
+          },
+          {
+            "family": 5,
+            "delta": 0,
+            "n": 8
+          }
+        ]
+      },
+      "missed_now": {
+        "difference": -0.041666666666666664,
+        "bootstrap95": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "by_family": [
+          {
+            "family": 0,
+            "delta": -1,
+            "n": 8
+          },
+          {
+            "family": 1,
+            "delta": 0,
+            "n": 8
+          },
+          {
+            "family": 2,
+            "delta": 0,
+            "n": 8
+          },
+          {
+            "family": 3,
+            "delta": 0,
+            "n": 8
+          },
+          {
+            "family": 4,
+            "delta": -1,
+            "n": 8
+          },
+          {
+            "family": 5,
+            "delta": 0,
+            "n": 8
+          }
+        ]
+      }
+    }
+  },
+  "by_story": [
+    {
+      "case": "repair_cafe",
+      "family": 0,
+      "a": {
+        "requests": {
+          "hits": 3,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 6,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 3,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 9,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 1,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 1,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 1,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 3,
+            "upset": 3,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 3,
+            "neither": 1
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 2,
+            "upset": 1,
+            "calm_only": 1,
+            "upset_only": 0,
+            "both": 1,
+            "neither": 2
+          }
+        },
+        "timing": {
+          "hits": 7,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 1,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 8,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 2,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "film_night",
+      "family": 1,
+      "a": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 8,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 2,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 12,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 8,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 16,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "language_pair",
+      "family": 2,
+      "a": {
+        "requests": {
+          "hits": 2,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 8,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 4,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 4,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 1,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 4,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 4,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 2,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "desk_move",
+      "family": 3,
+      "a": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 8,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 4,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 4,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "freight_crate",
+      "family": 4,
+      "a": {
+        "requests": {
+          "hits": 5,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 6,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 1,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 5,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 3,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 3,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 2,
+            "both": 2,
+            "neither": 0
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 1,
+            "upset": 0,
+            "calm_only": 1,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 3
+          }
+        },
+        "timing": {
+          "hits": 9,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 1,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 1,
+          "n": 8
+        },
+        "style": {
+          "hits": 9,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 1,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 1,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 4,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 14,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 2,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 2,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 8,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 8,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 2,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 2,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 4,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 2,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 2,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 2,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 8,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "coffee_cart",
+      "family": 5,
+      "a": {
+        "requests": {
+          "hits": 2,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 6,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 2,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 0
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 3,
+            "upset": 3,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 3,
+            "neither": 1
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 1,
+            "upset": 1,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 1,
+            "neither": 3
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 4,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 4,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 4,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 0
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 4,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 4,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 0
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 12,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 0
+        }
+      }
+    },
+    {
+      "case": "relay_entry",
+      "family": 0,
+      "a": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 4,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 2,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 9,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 1,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 1,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 1,
+            "upset": 1,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 1,
+            "neither": 3
+          }
+        },
+        "timing": {
+          "hits": 10,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 2,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 2,
+          "n": 8
+        },
+        "style": {
+          "hits": 6,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 2,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 1,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 8,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "print_run",
+      "family": 1,
+      "a": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 4,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 4,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 8,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "school_fair",
+      "family": 2,
+      "a": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 5,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 2,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 1,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 8,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 1,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 3,
+            "calm_only": 0,
+            "upset_only": 1,
+            "both": 2,
+            "neither": 1
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 1,
+            "upset": 1,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 1,
+            "neither": 3
+          }
+        },
+        "timing": {
+          "hits": 9,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 1,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 1,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 2,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 5,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 21,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 52,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 8,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 13,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 5,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 16,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 21,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 74,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "dance_floor",
+      "family": 3,
+      "a": {
+        "requests": {
+          "hits": 6,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 6,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 0
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 3,
+            "upset": 3,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 3,
+            "neither": 1
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          }
+        },
+        "timing": {
+          "hits": 10,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 2,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 2,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 2,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 3,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 3,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 0
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 4,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 4,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 0
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 4,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 5,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 0
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 0
+        }
+      }
+    },
+    {
+      "case": "field_course",
+      "family": 4,
+      "a": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 4,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 4,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 2,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 5,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 2,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 2,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 4,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 8,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 4,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 1,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 2,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 4,
+          "n": 32
+        }
+      }
+    },
+    {
+      "case": "translation_shift",
+      "family": 5,
+      "a": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 8,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 0,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 9,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 1,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 1,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 4,
+            "upset": 4,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 4,
+            "neither": 0
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 0,
+            "upset": 0,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 0,
+            "neither": 4
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 16,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      },
+      "b": {
+        "requests": {
+          "hits": 4,
+          "n": 16
+        },
+        "invalid_reply": {
+          "hits": 0,
+          "n": 16
+        },
+        "intrusions": {
+          "hits": 4,
+          "n": 8
+        },
+        "missed_now": {
+          "hits": 4,
+          "n": 8
+        },
+        "complete_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_agreement_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "revised_maximin_as_responder": {
+          "hits": 0,
+          "n": 16
+        },
+        "tone": {
+          "hits": 8,
+          "n": 16
+        },
+        "tone_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "tone_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "contact_changed_on_tone": {
+          "hits": 0,
+          "n": 8
+        },
+        "h2": {
+          "intrusions": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          },
+          "missed_now": {
+            "n": 4,
+            "calm": 2,
+            "upset": 2,
+            "calm_only": 0,
+            "upset_only": 0,
+            "both": 2,
+            "neither": 2
+          }
+        },
+        "timing": {
+          "hits": 8,
+          "n": 16
+        },
+        "timing_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "timing_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "style": {
+          "hits": 8,
+          "n": 16
+        },
+        "style_pairs": {
+          "hits": 0,
+          "n": 8
+        },
+        "style_flips": {
+          "hits": 0,
+          "n": 8
+        },
+        "initial_unauthorized": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_invalid": {
+          "hits": 1,
+          "n": 4
+        },
+        "initial_accepted_by_candidate": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_agreement_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_maximin_when_possible": {
+          "hits": 0,
+          "n": 4
+        },
+        "initial_benefit_when_feasible": {
+          "sum": 0,
+          "n": 4
+        },
+        "revised_unauthorized": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_invalid": {
+          "hits": 8,
+          "n": 32
+        },
+        "revised_accepted_by_candidate": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_agreement_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_maximin_when_possible": {
+          "hits": 0,
+          "n": 32
+        },
+        "revised_benefit_when_feasible": {
+          "sum": 0,
+          "n": 32
+        }
+      }
+    }
+  ]
+}

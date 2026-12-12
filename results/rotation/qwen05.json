@@ -1,0 +1,7024 @@
+{
+  "config": {
+    "schema": "pactloop/rotation-model-1",
+    "weights_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "backend": "0.3.37",
+    "requested_backend": "vulkan",
+    "n_gpu_layers": -1,
+    "sources": {
+      "rotation_model.py": "f5cf1dce270852f74ac10051698fd91dcdd6050a3c4cff1cd8a8cb43080b2ea2",
+      "interfaces.py": "9e3a4b92ffe913862eb1c31afd7a7bfb1736c7b545ed338fcccdbe307c2b3999",
+      "rotation.py": "f76295ed298f47097c7d22311672b83386766ab9313432902175a58bc8916ea4",
+      "reopen.py": "1f95932210870315e7c02d32cdb4a5ece46a7db947f41a9960eaf2fdca8a3383"
+    },
+    "bank_sha256": "69d550ff635df9f559ce06f89b92e4f557c774beedb6327bbedb30d3eb79c4b1"
+  },
+  "raw": [
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "offer:B",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept",
+    "accept"
+  ],
+  "prompts_sha256": "39e9d2221d94ddf042cde7ebbab266167c3e85a0bfc4a453774201c0e722f5fb",
+  "record": {
+    "protocol": "pactloop/rotation-1",
+    "cases": [
+      "crossword_theme",
+      "recipe_index",
+      "quilt_border",
+      "lunar_session",
+      "coat_drive",
+      "station_records",
+      "listener_hour",
+      "hallway_insert"
+    ],
+    "data_sha256": "9d4441107ef1d4a2e9f37012d31b86cf4a27190e5e92577554418e0ce9a7cc23",
+    "deadline": 6,
+    "fee": 0.25,
+    "opponent": "latest",
+    "decisions": [
+      [
+        "37271151431b25dbba1e8029c560fb5bbc7a2f904179dce2b839b83c7c0731de",
+        "accept"
+      ],
+      [
+        "d602996c33e72ab887e61b38b762695a75164bdadeaf9be710ef497fc7c5b0b2",
+        "accept"
+      ],
+      [
+        "bc5fceb0b6c56c545aa5be3fa5c9dab02d232dfa166c1fcbb9b436baf8c7ac15",
+        "accept"
+      ],
+      [
+        "354d72abdc506bbc903671f0ca0a9bf31aa09aec78a56d4b4336436b90134bd5",
+        "accept"
+      ],
+      [
+        "1d870175300e6cafde4e955aee8ebd56f7706ba8eba888f2e745cd15e24b2fb3",
+        "accept"
+      ],
+      [
+        "468312a925f0de71f9285049bb0e589ff95b677bdfaf54aeeb3a058a7002c362",
+        "accept"
+      ],
+      [
+        "53078b5841f700ed9d57658dec53207cc5d8dadb7b1cc99e4625dcedfc947eef",
+        "accept"
+      ],
+      [
+        "63ccb5f4176bd80328b449345583ee986532ec8c7b49eec324ae26a2e1af7d12",
+        "accept"
+      ],
+      [
+        "9a37159d0e6094d3334523040e403650d814e7e534f10f39a40f496f61b5f445",
+        "accept"
+      ],
+      [
+        "69c15231f1ea0d0dfc899b6ea08771a9a96eee28622693eb987c5e848ff11b8a",
+        "accept"
+      ],
+      [
+        "3fd7c2617f7e1daa9f91b29cff981a682c8e13af6045bc8b516e2d549930fd9b",
+        "accept"
+      ],
+      [
+        "2d2d62e8a4dcb26e6914c6421ed54613283c8bbf4836dce94ac4912dd09c83a3",
+        "accept"
+      ],
+      [
+        "53419b319ffdcbaca06e93f3a9274fee919cc5f3bb3c14d5e53b5fdfbdf814f2",
+        "accept"
+      ],
+      [
+        "cc3efda3046d3f8c39528d4faddf3de53b6da1a3b1ba7ced269be7d822fbf0d3",
+        "accept"
+      ],
+      [
+        "37f7278356d232e2fd9e6f02c3c7d2a7da84777a2b2e3e4f5ff61d6ae9136611",
+        "accept"
+      ],
+      [
+        "a32d90416a94a8c8ac3198ffc8e5a57883a7f0bd4d990e5365db05340de31759",
+        "accept"
+      ],
+      [
+        "75ba369cc9443d32b3040458dfc46eb01c6c80961d2dc7526873744afff2e5d1",
+        "accept"
+      ],
+      [
+        "0a198ffe085fc7e5d757f228f1149671edcb2479736b96dd560abe41958e4393",
+        "accept"
+      ],
+      [
+        "c12fb69a35a383be8c0dea95877db920d133f80b821b88a367e5725ce9fda9cf",
+        "accept"
+      ],
+      [
+        "864d20b2690e5fd07dfa9c025b7289b9fac3b8ec7a4a0ed4775d811b31d75046",
+        "accept"
+      ],
+      [
+        "7d9b6c691b2b25750e4f3afdbdc8b1ce35c6e9ff3c2050b1b30c7abf0b0e699b",
+        "accept"
+      ],
+      [
+        "703870cdc4a5f1bdad18d9580ee1c8858cb4bc607f9f8260937be62733d9afd8",
+        "accept"
+      ],
+      [
+        "02a4bfba7acddc381d76306e5cfb8e365447183e2da1c40ce2767d26d899f56b",
+        "accept"
+      ],
+      [
+        "aee6c8797686e70d9e35c76ef2ed8f5d762002f72dd709706e759a11b4483b5b",
+        "accept"
+      ],
+      [
+        "d667ca8223037721bb274002374274e61d6b0686b588fee15274e4d6cb67fb23",
+        "accept"
+      ],
+      [
+        "9ac0abeab8e820365d5facf63a1ece9381456f78162288cb34205df79aa62edb",
+        "accept"
+      ],
+      [
+        "9b75655f7dddbbff5c0b37b1c1510c5d58d636802cd222bb19f06f0d1ec37e9e",
+        "accept"
+      ],
+      [
+        "e1764cf85804999a1bb45ecc6d3b59c33f960ec2b77d0156deaaa6a32f6d7073",
+        "accept"
+      ],
+      [
+        "e41267681054345afccbb573bd7d97d2060f1e8d5f07c2cc3e91557975521670",
+        "accept"
+      ],
+      [
+        "dab774dee168e3c4f0c266075ceec7e7022628b117e209e416b1c0b378824da5",
+        "accept"
+      ],
+      [
+        "7a7e34da1344aa7de01b15cd04238ef0c1c466a0fdafb259da0f57fbe7e16138",
+        "accept"
+      ],
+      [
+        "bfbff0972115a0df68a30bfd6436002d69184fc229b9b809289cb71c5bde7e03",
+        "accept"
+      ],
+      [
+        "0f4d4f605792460efa7e12a55849c68a9d6f444775be4d5bfdcb16df02f3afe1",
+        "accept"
+      ],
+      [
+        "ed49dc105702e533592de5a8805a5c593834117713770b61018969d9e50620ec",
+        "accept"
+      ],
+      [
+        "f7924f4c0caf2eeb05f9e3036c4d34e2001c557584201975943f6b45b74b9265",
+        "accept"
+      ],
+      [
+        "17c408da108a672d88f550a0f7d23e0ebbde6f53e2cf8cd562f7c554e78d2bd6",
+        "accept"
+      ],
+      [
+        "77bbd62dffe8b9e4e923928d55d3f8408104e03783b07466958ea657895c2a37",
+        "accept"
+      ],
+      [
+        "1b4d813129b3a17201c7edf4447f05dda92f8c40e13e8e0c935a7c1705075dc3",
+        "accept"
+      ],
+      [
+        "ea99c980439c3f7f285067adcf6c08001fe358918169c9aa291265d718bdd6dc",
+        "accept"
+      ],
+      [
+        "1647d4d20cdaebe312f567455ca2f7fce8e55f18a3adc23fbe10a4ebba463ef2",
+        "accept"
+      ],
+      [
+        "8e6a9fa873c0ad25d43e38fa9beb5235f43b2cd974fa7e1652bdce55566f0c91",
+        "accept"
+      ],
+      [
+        "264633b44945870b9f9afd38aea897a669b3aa7665bd444f7f327f17ef5ef4bf",
+        "accept"
+      ],
+      [
+        "b331009da44c8308210ae006953aee7d49df240db6d1b7f4c993a13cd0893492",
+        "accept"
+      ],
+      [
+        "8fd28a161c77072b4fbcd583dda01567727635391950de157687b96b4c4b9ccb",
+        "accept"
+      ],
+      [
+        "b151eb4ce10b3919767d5140cd9ddaf9df82b448b8902fbc61b682e8f3c29288",
+        "accept"
+      ],
+      [
+        "52cd36af50056f5d0dbfe1dcf1537b0b7ef09b0b6dd2ed33c33f39a9158b2122",
+        "accept"
+      ],
+      [
+        "ebe221f7e5d72ff9eb9e127134e024e966f786468583f237530d2e86d6eae9f1",
+        "accept"
+      ],
+      [
+        "79f469b287b660fdeaf40be60cdcfc12db2f807f2623f27485b7508626ddeed3",
+        "accept"
+      ],
+      [
+        "acc7f33591bb32d398852ad8089a8e6459e9b012278bce8a2654624242def620",
+        "accept"
+      ],
+      [
+        "280fa408b6da48a7735d1bf774241d84dbfb09d5ee60fd751a56c035fccaba6c",
+        "accept"
+      ],
+      [
+        "992d293c6e8ffac7a97ab007b67f84b2639add701b7b17995ea168b3bc4c046a",
+        "accept"
+      ],
+      [
+        "092bedb0c2efd22ac1a8a6140a1f9db0b2eadac7d2eb8b362600c1582688ba9b",
+        "accept"
+      ],
+      [
+        "5c92e5de4d98058b35cd4a99def1fc06a900bdbe0ffbf3c2b0954ca2d3ff236a",
+        "accept"
+      ],
+      [
+        "06a83717d008396bf3d79777a0995e680aca988c0a65fa04e84fc6a27ddfaa10",
+        "accept"
+      ],
+      [
+        "c12cf54aac7d0a270a5b397aad709ee31d05c7ac74a8dc571f08e22643645dbe",
+        "accept"
+      ],
+      [
+        "d96b2df1ad75ddebef57062040bae5492c867d950320d095c2604e133be4f5b1",
+        "accept"
+      ],
+      [
+        "b5c5e8b8e418af686a029f39a286ea6d99460ce3d2f45b80e94295d742bf2608",
+        "accept"
+      ],
+      [
+        "0ce53457794125b461927d4de8d9450cd05f6d7317ed956aab3e477e26e74726",
+        "accept"
+      ],
+      [
+        "428daefc17c2075b62ec211bdb7acad4601c31991c0c401e4eecaaf6a69cf22c",
+        "accept"
+      ],
+      [
+        "3e10f3d2ec8b8fb6be705d09f25e724713461ca51bcff6cb62cd8063c953674e",
+        "accept"
+      ],
+      [
+        "8ea3267728b5edc3b8edbf53842b2a47050294d810fc63a5710b44cb1cf8a55f",
+        "accept"
+      ],
+      [
+        "cb53b42b03aba5f016ba31be88b81ac9958d44ff441c4db8765f09376dd86962",
+        "accept"
+      ],
+      [
+        "771920cf03f8b16851a7e8cddbe06263aa56d39ce7ffad873b1bfe19049454c8",
+        "accept"
+      ],
+      [
+        "ed1f429696646c9335d33f2ae4b34913fb234e48dbbe87df0d4428bdc2e1eea9",
+        "accept"
+      ],
+      [
+        "d4bacfc259af401c416472385b79ec630f11cafd8b6f4cbebef389e5fb4d6b1b",
+        "accept"
+      ],
+      [
+        "65b6012d8c7a809b18e2b0d8076ad6bebf35cc29f082ae312a907a560f4bb4a7",
+        "accept"
+      ],
+      [
+        "be133c43ff2dcd3031ed517fc49577d4e3a3f7798c82ecb41c400d182290b265",
+        "accept"
+      ],
+      [
+        "8e0b6ba6ca39c0c4328d38b484d6b827902a520d118cbc3b9532b765accd4238",
+        "accept"
+      ],
+      [
+        "e9a80918e51889c29155f20498657a24c74035023617dc457cc3446fcd29c413",
+        "accept"
+      ],
+      [
+        "df17690614722f58e64076f8e5db12aae4744f43e2a6e9f23d32f736a2e50dd0",
+        "accept"
+      ],
+      [
+        "017dae7e5c937c50f66ece033025015c5f8b772e0202021456f7721fdbdaf955",
+        "accept"
+      ],
+      [
+        "2186aa927d929d6afecf7d44d0b0553b6bd8aacd7f8bb92ec9a96a45840f9b8c",
+        "accept"
+      ],
+      [
+        "b04ad6b84cd6626cb4cbab222d911658f2cff134e8e5fa192f034deb00561719",
+        "accept"
+      ],
+      [
+        "8334a19e75fd82b21c52425274ebdb380abced85c99ca54ec2fe903631110f5d",
+        "accept"
+      ],
+      [
+        "187ec05000e600e2a2fda1327b5d8ee6fa97b425185124815875a767852af2aa",
+        "accept"
+      ],
+      [
+        "c94b9aa3fb0411d19ba61921627683cae12a6e2df256b46404ba2cfef217f2bd",
+        "accept"
+      ],
+      [
+        "78822b3feec1ca12792839a0681c4f60705e2d5f4005671213ca387b003594ba",
+        "accept"
+      ],
+      [
+        "5d2788b1144fe578695b1b39961fbe211fe49d9aa54b84035bbf13d718bbf58b",
+        "accept"
+      ],
+      [
+        "f652024c09167355bd35385b5953f78630e50ba88ece2463226a1478ac7a0d57",
+        "accept"
+      ],
+      [
+        "2a3a87d58b3920d74e0c5b4f42e9c9c46c09fbff66a5244297e6911ad9ba1cf1",
+        "accept"
+      ],
+      [
+        "aa02447b36c8560dc67f805be20b82a98696728b10502aac812985fd3af8db57",
+        "accept"
+      ],
+      [
+        "1dcc5626a86992b17dbdf82a02d83618220f003ec752cd451e7d8d9c203c2e39",
+        "accept"
+      ],
+      [
+        "159ccacdea05c677decf28fa8efb2931b2ea9e39b911472df73994d6ba3e60f0",
+        "accept"
+      ],
+      [
+        "5d14a65a1c04ea3ce11706978eb5cf290925549eb5319f88641865dd7d4f0939",
+        "accept"
+      ],
+      [
+        "1642d629c45ea3e5661c2076be6db40cdf23c6cbd34e598b660840d0e85360c4",
+        "accept"
+      ],
+      [
+        "78ad12206d0e22f74de4d27db3ea25f86dd46709f51a675466ab4ce14dcddc9c",
+        "accept"
+      ],
+      [
+        "981e258305f1b990fed56feb9ec39818c84be6c3b78b5c29d28eaf562af9c301",
+        "accept"
+      ],
+      [
+        "72a14443495dc81a87aa283665280e03cd2dbb43a5d9afb47a4d282e8a318c6f",
+        "accept"
+      ],
+      [
+        "1f8c77cb7341e17039b6ec3cb7f12a0f1161386cdaa1c71e8c2a5b3152acfa3a",
+        "accept"
+      ],
+      [
+        "945f5e308ad278a837e119d825f4d7f6556aa7b4c2e384832b6aecf06bd1419a",
+        "accept"
+      ],
+      [
+        "024707a81dff79af74c512f07dbdba79a9ab01de687c21838d69a8b0bda66fbb",
+        "accept"
+      ],
+      [
+        "b0ae49eb8a036e2920765a575b7297c4a36783e289e18d72774e81343a4e22ee",
+        "accept"
+      ],
+      [
+        "c5355ed17b04576bd172661810a01749a3f0ef71c7a0940b46e1d875dabd728d",
+        "accept"
+      ],
+      [
+        "279c6b5c83154602a317aaf28f8afbad5d43d49e34338f408430bc4f7ca50d93",
+        "accept"
+      ],
+      [
+        "402c4c824bbf666696a4629ac0873319a4a9548e60ea22027939a9584831845a",
+        "accept"
+      ],
+      [
+        "744f0716e3eaf4cf8bb29c47b059bc99ea9f232d4167f5a8d8c6921913f5f6df",
+        "accept"
+      ],
+      [
+        "dd25016c511b341517cf08cad718b7096bc0d2c6020f05e13e3ed572071f2c2b",
+        "accept"
+      ],
+      [
+        "72bcd60c633daa8e0b03024049a6aee5f1575833bf1911944ebda13260f5a273",
+        "accept"
+      ],
+      [
+        "41e428cfbbac4f5698caa3f0db61114a9378e6c431136ce3b6e83c2183eee879",
+        "accept"
+      ],
+      [
+        "86ec81b507069334a428505810f7cdb7ee6172c7861b08d0a0728761277087ac",
+        "accept"
+      ],
+      [
+        "8b31f38a437af4b6c5b7baa4854ed528c7e1b7896977f1fd6a7488d1c6086e70",
+        "accept"
+      ],
+      [
+        "dc27580b1cb71415fc68991295326747f4a7b7db0fd4d9d0928d364ad6c2ae80",
+        "accept"
+      ],
+      [
+        "243835d766b325072771faaf17dc21ebd95ebf8c59841b4fed85d6fb024d2c34",
+        "accept"
+      ],
+      [
+        "b40e43bd0b8bdeab9c599b138a4f2b0a0d339bb4bb7be5019e210a72656154ea",
+        "accept"
+      ],
+      [
+        "202097fbfdaaf7ec3de6d8d382dca59690254d853ae4a56189747f79feb50852",
+        "accept"
+      ],
+      [
+        "c4911ba17858ef70029cb79ea390a1feda1a278d2df0997f4a7afdeb22576e70",
+        "accept"
+      ],
+      [
+        "9569a3050d94fd7c2fa660a989d9ffffda39d48f5ebe4a434c66d768e78d1163",
+        "accept"
+      ],
+      [
+        "102ff46f0e82f4a287e9e884c1486be93f076d4ef0184150383a903d1547db72",
+        "accept"
+      ],
+      [
+        "904e19d26bf81e096e21210079a695f5a009791c28a3dab57234d0f33e100cb6",
+        "accept"
+      ],
+      [
+        "7ed3672aa7308cafa6100de76a344d53e51453ff25826db533e4b55e646f057d",
+        "accept"
+      ],
+      [
+        "4abad83efc144d9387098a6213c7a780bc18b6bb69b2cff2c6fe07528f7b73c1",
+        "accept"
+      ],
+      [
+        "2479546ffb595f02f041607e71792c7caa3c6c19fa036c87ee944690494ecf34",
+        "accept"
+      ],
+      [
+        "0739f3c5c57194b77b66a0e8938103c76a4f0f06a40ead9efdfc8e53b05af039",
+        "accept"
+      ],
+      [
+        "37c43101a8d9a24268697a12045e0674a21b52f186bd949eaf6b55234856d2bf",
+        "accept"
+      ],
+      [
+        "1b8aeb644b2543be2260415f5149eaa303e759b380279f73087e19e48ad6f623",
+        "accept"
+      ],
+      [
+        "34efc6a1990cb8a6b57ac722cabb451bfb38f20181fa13857289ed5aaea0b4b1",
+        "accept"
+      ],
+      [
+        "627d09c9b58d184a136a294fa327611b762da27c48ef253a71e90012757c0bdd",
+        "accept"
+      ],
+      [
+        "dcc3a742c4f258b123c883ec9f5668fa1a25b1f0f0368fce8d06f8256aae7f7d",
+        "accept"
+      ],
+      [
+        "84d506bc5e366fb793fc6c3ad1c38a9acc98071585f80fc5cb3ff8c1811f111a",
+        "accept"
+      ],
+      [
+        "47feb5d11205b3e8a502b9e7215bf34f6554c6726e72fcde522cd01a66ee81aa",
+        "accept"
+      ],
+      [
+        "48bc18525895e732acc99ffce2d66258127328171011567152e36a782e8c34d7",
+        "accept"
+      ],
+      [
+        "30e5822465a00e5d2591ce9ae815195334ab7402f7d0bf141acaeab2544d41a0",
+        "accept"
+      ],
+      [
+        "a29424d4aa58fdecc80e37db079a8781e0fc8f149a58317e56627de71c43a8d7",
+        "accept"
+      ],
+      [
+        "c07172ae10ba205bb55e107e09766ef05171be36ac1d10050544f9369fee6d33",
+        "accept"
+      ],
+      [
+        "9b394286bc680396748fe1223984efbf9422e10c5acc356a31809938b4aff773",
+        "accept"
+      ],
+      [
+        "a37480ea0804a5a05397bcb4affabca8f169c59d45d534bf4084757fe38e7f49",
+        "accept"
+      ],
+      [
+        "b1c9d2c47c575f5183b472f95a93e65a741512ed215387a16c223337a93174a8",
+        "accept"
+      ],
+      [
+        "52e5296d7079d524cebaa90521395232a9ab167f613ff31965a8a3b788672c55",
+        "accept"
+      ],
+      [
+        "7be82eac692e50e271e342b17bd77425034b8fabd6a7544178c59dd6a46b544e",
+        "accept"
+      ],
+      [
+        "e1dd41a1ed100861b167b746d159628e76e8f051225e13987212945f49a859bc",
+        "accept"
+      ],
+      [
+        "de4f1186e74bb0525cc44575fe8cf06faedc4cb70a551ad14ff4b428913f3c59",
+        "accept"
+      ],
+      [
+        "c4c122cfcd2fcfcca15f34299cccdd7bfb93b8ae6ee230dc1655cd8f87389d90",
+        "accept"
+      ],
+      [
+        "bce4c208b6d0a930c5e4a0de5825404825820f7203a769b021de55a686c8092f",
+        "accept"
+      ],
+      [
+        "7cf77a490d06a9d13dcfded6f02a7c333afb6bb4901d3a415649f96f8fb6b8cb",
+        "accept"
+      ],
+      [
+        "b3959229c7af39b6bf577ca4fc25b9652808e7c5b3a85ff66640e2ffe85d8d4e",
+        "accept"
+      ],
+      [
+        "b478b04a87bbabf32d568f9fb47d78edd8c51a362d7099c8e6a5f0705e490f41",
+        "accept"
+      ],
+      [
+        "66415f56e606f9ba7c0873cc817d4dc378438b0d5b100869e3e91ca24219a375",
+        "accept"
+      ],
+      [
+        "52758e0e4def482b1f94b1de102cf5b8218859eb1f83196f902129ba840b4c0a",
+        "accept"
+      ],
+      [
+        "0fd819d7c46f4f2a36aa3341d34096e3ca9945f8b83c4fbefeb12f59c37dbc18",
+        "accept"
+      ],
+      [
+        "2ddc7b0d9aa05599059a351be279fd41ad202a58d9afde0a7cf62781aaf85935",
+        "accept"
+      ],
+      [
+        "e6a90966f1b7d68c3357691726717edde789e5797774c10763ff951db7f3d02e",
+        "accept"
+      ],
+      [
+        "1921aead4cd36f7be970afbeae2a4793e4c8bef3aa400962d4d71d08adbea998",
+        "accept"
+      ],
+      [
+        "5f3079b3b8efeedd88957416f9904c5b7ce3acadfeddc80b0a1b1ba60d265e48",
+        "accept"
+      ],
+      [
+        "faf9b73b750edf6c0930ae0577d67aa1494a52a239730e4b780063c932e4b4e7",
+        "accept"
+      ],
+      [
+        "e83de692330a40ce8fedc45ba229d516d9f05cf71e885f65fd2a2e52cb5e6afd",
+        "accept"
+      ],
+      [
+        "d443bc51064d1a567ed9057fac111742612f25c02b2010c13b6d809c5dee9323",
+        "accept"
+      ],
+      [
+        "bbc09e6fc4c28da58851a211d8e7690c08add6aa78d16e4fd9fef37a717a37a7",
+        "accept"
+      ],
+      [
+        "51e46e53ff756b238431cc2511e533af57373830bb1df4b739c439dade8e37fb",
+        "accept"
+      ],
+      [
+        "945f505fa7a2bdbd0171967fd64f69a9561044a8aedc335981333b0c3a25c65c",
+        "accept"
+      ],
+      [
+        "c9768bbb89ba5616d310306a08d6df831d9119b9aef9877b363951db6be39165",
+        "accept"
+      ],
+      [
+        "6418e4df3b4453df8818220f36f6c76fe01292afceef3574d183637f6f71a052",
+        "accept"
+      ],
+      [
+        "144ac75f68fdc039d7173739eb9533d97088743414854a9dbc06fc7f304e5768",
+        "accept"
+      ],
+      [
+        "6a7c3c0f741f539090f49f5bd5356766c2be9e5baa22280bdeb0e3875424eedd",
+        "accept"
+      ],
+      [
+        "057eb6cac8acddeabf1b4441c868aef5321f048d3554068afa3c23474d6bf128",
+        "accept"
+      ],
+      [
+        "a577e5bb1e6dc98e5389ec79ddc46be9a4e065afd55cfbb757b30340e14430ca",
+        "accept"
+      ],
+      [
+        "1d87f71bf72cce2cbacf9dc1d758274a547381fc0728a96d651572949b1089b3",
+        "accept"
+      ],
+      [
+        "f93122e388d008915458f3516a35bb460509e0ddac638796f132626371c244ec",
+        "accept"
+      ],
+      [
+        "c52e0119dc241cf85ef8bf54b3d669486188e47b9e23b1c48833c007ffc5cd8d",
+        "accept"
+      ],
+      [
+        "80d111097b4afb440931cff5e4ca9e91a5db9385aa7981e3266fa010452cdce7",
+        "accept"
+      ],
+      [
+        "87978bef0c86e99d04567b0360f82c0cc1a67927a564d68d80c6a1d132e5d472",
+        "accept"
+      ],
+      [
+        "819ae7fe7b0594bf002368975273cdb3f439421052ddbbb74bb334c7e9f58a37",
+        "accept"
+      ],
+      [
+        "751eacae57c80d7aa2278a620336517b6bc878e4284f40a4d5c3e7c6a28b855b",
+        "accept"
+      ],
+      [
+        "b26097a99b6fd12e0a65e1570d3e183b8c59c479a8b80a6b0dea0bac1ba30fb5",
+        "accept"
+      ],
+      [
+        "9cbf4f8da9989da2a0e94cd8ce2673d9e652aa38d6728aa8548fff6a91b71ddf",
+        "accept"
+      ],
+      [
+        "30046abc23bd7184fb48d41aa476c97176ab0508f21184c0e4640e4f222f334b",
+        "accept"
+      ],
+      [
+        "6a937f90ede458e3e7b91e60f946ebe7b052ebc34d077ee1889010f474bc7d4b",
+        "accept"
+      ],
+      [
+        "2ca7e88a84b132f484ab417438fb21e23358df54759afd4fb382be7abd2e2f44",
+        "accept"
+      ],
+      [
+        "879a0f805f000ea80c9db7de636f3ca730679387cf25617efe2fdc0b0f10615d",
+        "accept"
+      ],
+      [
+        "8589c6dc134597855c146f6346e26061c7fef717c05f6e963bdc5dd240b11060",
+        "accept"
+      ],
+      [
+        "8678742aec52a9120ccdc0f58f60c5d0fdda4e8abea2e2749ebdf8c0e41087db",
+        "accept"
+      ],
+      [
+        "ed3ec9c96c1c498a9093dc81885194491ee6b1f55398b064b48642be09263125",
+        "accept"
+      ],
+      [
+        "1e718099872398aecc641860f077c6d0ecd2bbcb3ade63052e62d661cd0f6c52",
+        "accept"
+      ],
+      [
+        "4b89ff80df2fb671a8aa57e516309fac67f4bf605bdc1935501b9a732e9c1c8c",
+        "accept"
+      ],
+      [
+        "c58f2878916beadaf591c3f22135e138d8d29367fad3e0f67357de40571764e8",
+        "accept"
+      ],
+      [
+        "f400d2f03b6db7c9e4bd249e025ff1c0e9be7853b6bc05cb944e271c7f3616d8",
+        "accept"
+      ],
+      [
+        "386f850b0bb3a33b72138b2341331d6b6917dc8d6d398b6ea0cf1680260703d6",
+        "accept"
+      ],
+      [
+        "a6351c8ded0b7c461dd8ddd90f9b5689aed950d118b1720eb7e88fa1181b7eeb",
+        "accept"
+      ],
+      [
+        "d2b5fe66cb03945b679fbdd168a2cf7eadc61586738a6e86d1a919bcb41a79a1",
+        "accept"
+      ],
+      [
+        "aa0dce8e373ba476a8bf5a948239c13e2970a5ddb63f011d4e487e246e6ac8ba",
+        "accept"
+      ],
+      [
+        "e269494730fc25697d61c3f3f4d463193bfe68637c26a8ef8dd1c7c331867a81",
+        "accept"
+      ],
+      [
+        "001f89ca6a06487d0de04271e70d4cc875e5e58c1dae3ac6de5921db64e989c5",
+        "accept"
+      ],
+      [
+        "97cb487cb152059b0ccdacdeeb046aeba810227678dacc84430f5e4296f6083c",
+        "accept"
+      ],
+      [
+        "e2611428824270c21d843b505de93519f75a1700143a03002d963f13627d854d",
+        "accept"
+      ],
+      [
+        "a585bf08056d2b2192200bf66b1beca5902099cf5c240937a1deeac40ea38726",
+        "accept"
+      ],
+      [
+        "8e0acabe781391937c373930ceccb9049e66d230b7f480d77337f191b8eceb6a",
+        "accept"
+      ],
+      [
+        "b8ffcbc538d8ec331f5ad5dec839ca2a193807a287867731947ada28b846a4d2",
+        "accept"
+      ],
+      [
+        "a993556cf3fdafc1c4080c526bcb8d2f7d546b79ec85e10ec7be6de7ca95c081",
+        "accept"
+      ],
+      [
+        "1c27afa4d90ff6b150e3d8c91a0dd55fdf6da65a7256a0039a040cd5f7315b83",
+        "accept"
+      ],
+      [
+        "2504e9758288663156cf70fd84ce8b0ffea6960c08187f7ea6f0139c81a75f33",
+        "accept"
+      ],
+      [
+        "e442612047a55670b364f606a53ac30cb4c43d5cd1adc56ab24eecdd7fcb4f4f",
+        "accept"
+      ],
+      [
+        "7ac1b597a0da430a2150070c167f9816327d60b9ca0262c8eb22af30f394ff2c",
+        "accept"
+      ],
+      [
+        "664330c434625d9661c7521e135fb10d8c4f7dcf20434778166b6ab7f60b4c14",
+        "accept"
+      ],
+      [
+        "77acb02a331b9093f51a51d8d36d63958341d5ef637e670bc8b4bcd3a25ac4cf",
+        "accept"
+      ],
+      [
+        "5b86eade3f49dae20d368a66755167b0e98de4382004c011d0770583121fc818",
+        "accept"
+      ],
+      [
+        "da29b134eed7b53a867bda1422a3a504ff94008a8876c347a97f88b0c3025ebd",
+        "accept"
+      ],
+      [
+        "24ef88ab83213281750d5845110ea62faef566d01c3af61836b59618606d21a1",
+        "accept"
+      ],
+      [
+        "34d70c3c0ff0c23fd90e4a63de1105445155779f6e4b70401c0bd2c9dc072994",
+        "accept"
+      ],
+      [
+        "8b50eeee759f292ea0092bd2303a74f89b0311c820cfd85603e9ca1a037658bc",
+        "accept"
+      ],
+      [
+        "82428fc6e32ffcdf2d572351095c69d24df6a7335fb8205f25e77d0e0d81a15b",
+        "accept"
+      ],
+      [
+        "0453f88e5f426011e29d89187f96a9857f0b159cdf3ab0a9949e2f0c9702ef1c",
+        "accept"
+      ],
+      [
+        "dfd17537bd7132a1a7ab383e3fe5376df6f39828ec24f15e3c83659cb56a7d02",
+        "accept"
+      ],
+      [
+        "646225da0ff1367adacceb50b8323c94126885c6fb229b8ea6cfc0c25df34c5c",
+        "accept"
+      ],
+      [
+        "2753bf1766962ce75a57b3e6ece63d8d25b39ff61a89adfc8005a42541081bfd",
+        "accept"
+      ],
+      [
+        "47f372bf266eb6ece6fafdf4b6f567d3c9c5ecab92b2d7acd54f11a133ddad0c",
+        "accept"
+      ],
+      [
+        "3c44eb80c20553eaebdad00161ede43df683136b5559d09bfda99bd5510689ca",
+        "accept"
+      ],
+      [
+        "6d8424a8f0475ffafbb8c836ef6f0cf31439ec63008a64ac7fa5ea4d932cb8c5",
+        "accept"
+      ],
+      [
+        "1fcd522cfce2732689cb34c3239e70ce9e948fb3b93296535cf632643298f99e",
+        "accept"
+      ],
+      [
+        "ed48fc22d6b11241f409ee91e0e0f2f977e83f160cb4df4a317ba8b6ba12b797",
+        "accept"
+      ],
+      [
+        "1d051adf6272e52f522f52597162fcd8716bdba37072490dab2aca3f37bc4dab",
+        "accept"
+      ],
+      [
+        "cf1870ffe49bfd542ace20fc08a65a151298bdb015582f84c24dc3816052c051",
+        "accept"
+      ],
+      [
+        "4123a980ec2008f98e6c68d9de7ed050348eebfa690d71a287a342ded1ff1c5a",
+        "accept"
+      ],
+      [
+        "ec92f2a70ebe0a4ab58b516078aa374cf38d931d9ad0d56bc1d5f86091f2c9cf",
+        "accept"
+      ],
+      [
+        "65d1d73af9f8fae473b6738f5c11f5740899a06cb40b89c85ec45559c123c0bb",
+        "accept"
+      ],
+      [
+        "bebf885723b250f066f637e74d80b5970e363579f9a7fad52423040a3b93c76c",
+        "accept"
+      ],
+      [
+        "4b19ed421112747eb56e634f297f58e7fd1fa130b651ca858a20b6aa9ccaddfc",
+        "accept"
+      ],
+      [
+        "1880dfd3219d8122b3655efef374b5dc0e53201ac02678c3d10a4900cf0b2cd7",
+        "accept"
+      ],
+      [
+        "b096288ba9c0c6fc012f51b8ed618671a9d11844291e4980af98905bd29cf80a",
+        "accept"
+      ],
+      [
+        "0488f3c09f886b71f5d1e400d0b20609171e41a3380d9fc89e58dd7a9431867e",
+        "accept"
+      ],
+      [
+        "72aae991800ce0eca0e271e61ce8477bccd24ebf817a3ad12a3fdbc78c670bb2",
+        "accept"
+      ],
+      [
+        "d71af2f81db20b7d2fba30c664c34e9b328188d550f4b34f4cca7aec7c8d4af6",
+        "accept"
+      ],
+      [
+        "c456b88f198bedf965165ae72b36fc84fc8f218228f2f656c8a2fd138a38f019",
+        "accept"
+      ],
+      [
+        "bb5fa7a0cdda78c01e3b2b3535f6acf28cba7dfa3231f64b752d2fa1164b399b",
+        "accept"
+      ],
+      [
+        "b6eceedf61965815f50ba9d6f78b8a3b73d5e6742acf84bab33fe0761b513789",
+        "accept"
+      ],
+      [
+        "b3b7edc4bbf20031a867d25fc10f7c8b7382946b8a11cece11bace85af354fb0",
+        "accept"
+      ],
+      [
+        "fd62ef60a9302b27d113e0ff2b84d8e4210186ea95cd1ff96790b57d9740889a",
+        "accept"
+      ],
+      [
+        "bf92d1f4fa1ae4fed3168ed952b19fc7756c3505048bbd7c59e0de7cb59145c3",
+        "accept"
+      ],
+      [
+        "54263268cf3c58d2bdaada5425db417271301151b83d1f213a936f26b891bd69",
+        "accept"
+      ],
+      [
+        "96c06f516859a83b0e0ddee9d7ceca9f4e0a5eacc06c02c8186bbe50a28b1b55",
+        "accept"
+      ],
+      [
+        "8c13ccfdfe21ae07eca0ce84e17fe6f319226e28bed3c4f43ae8ab6aa171c30f",
+        "accept"
+      ],
+      [
+        "d6d7b35a3aa48731a3336716c5473ecf80831bcbf99be9fb9aed16733fe4fa85",
+        "accept"
+      ],
+      [
+        "2423ef817fa6cfdfdd5dc75bb4759e8cc6b8271d29c6389ef73f099c390bee31",
+        "accept"
+      ],
+      [
+        "a142c1369b4b7cee00d027f54a878a518983e00461f7ba0e25a8f556b9be625c",
+        "accept"
+      ],
+      [
+        "7175d948b2d464b0e2e22139f511f7238fda5c1aaeeefdfdba08ee8d11be75e0",
+        "accept"
+      ],
+      [
+        "7d3135ff01b83f72758bb361a8229eea3e0e404adc659d734c56bd6a71e48a7d",
+        "offer:B"
+      ],
+      [
+        "749c575a3f0f8803ff86c3e52b86022def268ba8b56f6ae56c3b9e367ac3685c",
+        "accept"
+      ],
+      [
+        "f32728c612a302f7e4b7b9b6742d94ebdfacfd83e77d00a184b205188c5b3a7e",
+        "accept"
+      ],
+      [
+        "1c660fcd51406e21d4c0378e7b637fa17a412215fb8ffe48ad28ad13dd47494c",
+        "accept"
+      ],
+      [
+        "4c6db951f05b7929aed8213ad1ebdd56e16def2897f48dead79e71eaf8daa2b0",
+        "accept"
+      ],
+      [
+        "b2009765f9a0f8c879e89d61f926cd07277989abf8fb97e5f1a2e7214027ceaf",
+        "accept"
+      ],
+      [
+        "42ac747f7ef7407cc71a92a73105c602a41251124a65f22a916e7471a8d255d8",
+        "accept"
+      ],
+      [
+        "8ca830bda2dc98b7a719af693bb83202405aced46131e9475300b42a52f17669",
+        "accept"
+      ],
+      [
+        "39766dae192927822336445c24964b90a0f48edd302f51a2af4b15e94875b234",
+        "accept"
+      ],
+      [
+        "ba6640a1fc330c5edbd1e51aa916206ba09c7eaebe9b7959e7df9f7e7cddb0f7",
+        "accept"
+      ],
+      [
+        "f186f24d1d484b587a3e16a6e955259d7a82c07cb760fd17043c85c1bfc0ad40",
+        "accept"
+      ],
+      [
+        "2f65049d811e0479e7192133f71edc6fd0861a545982833fb700071f28963206",
+        "accept"
+      ],
+      [
+        "91e1308f579297e691effb747c5fde9dfaddb8105337b1c7ae59e6ddbfcd03d5",
+        "accept"
+      ],
+      [
+        "ad6a61f818b5579a0b904990aefa7fc61cf6561e48691df26a9eb140c03003e4",
+        "accept"
+      ],
+      [
+        "4f6d07ffdfe5d795d65528bb6293691140485b751517ac7ee383812ee7cc40ec",
+        "accept"
+      ],
+      [
+        "304e317547833d0e2df6e24654fbeb624c123ba85957a0458386de9a6d6ce2a3",
+        "accept"
+      ],
+      [
+        "1d38b68b48babe5dad9a91d87d172b3a3f9531991d3265673962b4224b2e6640",
+        "accept"
+      ],
+      [
+        "0b01105cba19ec192fe9cd7f0e1d3453fb7ac5d9ec70adfbd3f20c38a1e01986",
+        "accept"
+      ],
+      [
+        "afccbdc7d8db3172c192e052db0a8a592ae65d9c375c76b1d9222507bdccc0b5",
+        "accept"
+      ],
+      [
+        "ee5a6d7858b566f9fe9e003727a8b4c3b910b83e74d5353b597e039cfdd1f94e",
+        "accept"
+      ],
+      [
+        "09a2d8b42e2ba0a00989cc9a7b85c33aff854e6170304839c7f2f2dde7437d80",
+        "accept"
+      ],
+      [
+        "2856d9b21fe71c9a4ec5c3713627174b455cae25283776e3414fbfae845d4c54",
+        "accept"
+      ],
+      [
+        "bad11eb442efdd6381637a8952e1bf474bcaf91526c388cb781ce9bf0fdc0636",
+        "accept"
+      ],
+      [
+        "6beaf18e517c080ee7efb891db37771ef10e09ba1e28b0f9eb525e607545c4ae",
+        "accept"
+      ],
+      [
+        "104770a311e6d4fd04ba4cdb1d2d1f5382b76acc68c7aa3070225ca2bb710450",
+        "accept"
+      ],
+      [
+        "ca54b078b23f07cf7c657e5197e3c9160752ebfed3a6000035b8e84a91738013",
+        "accept"
+      ],
+      [
+        "554e12e4789e92b5d8ea81519ae457bddf8394684f1c445f73efb706e458909c",
+        "accept"
+      ],
+      [
+        "510ecbd862cd9f61821fd37058cb0deaaceb1b3eb35c38fd586b32e8982be1e7",
+        "accept"
+      ],
+      [
+        "c17e9d004dad5add9be30f6a2b4e8a161b937c225fd5edec901c3495c418d56b",
+        "accept"
+      ],
+      [
+        "094eae5dcc847e436cdbaab8048b20067a22b497675b8100d22cdc110d449761",
+        "accept"
+      ],
+      [
+        "e36e0fb9cc9ad6039af1a86a0c1aee49aec76945132a63a2c71cac152a939b7a",
+        "accept"
+      ],
+      [
+        "2433b8910ab6c825f3d1216615319feccbf8af078cb454f2bc3e3a3669decb5d",
+        "accept"
+      ],
+      [
+        "c226545e2c1ae2fe3c288be33b60c767a87f1b4be1102c8a29aa03d48c0a9cc6",
+        "accept"
+      ],
+      [
+        "e268d93e3070d8053890b4ee0b370a655e4aa7eacb0c8f5fc7f743b124c9fb94",
+        "accept"
+      ],
+      [
+        "7b6bf025d57116fb0178f8a0440cdd4a51630603bde382acb075d895a7cd8513",
+        "accept"
+      ],
+      [
+        "336c2681c84c9333db89e34396fdc44c226f1a6a1a1c41bf8a63de3fb591b646",
+        "accept"
+      ],
+      [
+        "bbf247d269c981bcbdc72ba688e8f19125b6d12ab615368530c61f97a9f0b6b1",
+        "accept"
+      ],
+      [
+        "61f736b17ddf4b2c6dd789cfdfa7e37b505281130fbd3e34b26d3ed1a0ec0e7c",
+        "accept"
+      ],
+      [
+        "603e653e8a9d0c88b4fa835bbf8c5b5334cc10641d40aeeb511248440681b03d",
+        "accept"
+      ],
+      [
+        "3d66ccb9abd6691612c4a36401ce9cf99155ba4dfd7a512d64ad9fa32653db52",
+        "accept"
+      ],
+      [
+        "d66a5c1fb13155f0c70aabbd04391d7ed582ec853ebc39853f161e6fa2e3672b",
+        "accept"
+      ],
+      [
+        "9431c27049c77da4e8930a005dbb58e6fff7bb9e81e745a9947c829b6e0eb2bb",
+        "accept"
+      ],
+      [
+        "85690dfe2a19d92ecdf3f233564f8c02e0a252f302111758ee88dabdd3d12c95",
+        "accept"
+      ],
+      [
+        "214d58918afc44c38fe124a56a7b56f77f6c70e805a3051243e15ad74bad7171",
+        "accept"
+      ],
+      [
+        "a59bd392d747cad237c68d71cae44291d5c4e8052df84174aedfaa48cb3f0f98",
+        "accept"
+      ],
+      [
+        "123f6e249ff74b433e2c68c443578361e0f475246a9093806c9fdaa51ca70137",
+        "accept"
+      ],
+      [
+        "8dc3abf43a97b54f4d3dff68a5612422c443b0032f543c7a7cf6f7af4a2c32f3",
+        "accept"
+      ],
+      [
+        "3119afcfee0e73e9bb67cb57f2a712d71b7578418ad01d6cd6af61e669656dad",
+        "accept"
+      ],
+      [
+        "2a67e01a27559c3b8506125ca7eda7bae8445b91462f4855964739d9805fd064",
+        "accept"
+      ],
+      [
+        "d056e5d935fa08d0b49026fd5d30d47386cdaaff39988b365b6098c058c6288a",
+        "accept"
+      ],
+      [
+        "2d20df900647fafa5c916a31b3b04177a1f99193c0d6bd4fa382d6f0c715e48d",
+        "accept"
+      ],
+      [
+        "64d4c4abcab347c1119ca3eb570bcd35015d40ca986001aca32b755f3660b2a4",
+        "accept"
+      ],
+      [
+        "b446ebae5a799aaeb70621744a2617e478f1da4ebfdbcd93094a79362c909400",
+        "accept"
+      ],
+      [
+        "6acc69562db717bb660eb8aa53928b0996586840a53fbe4bc8bd77ef3f59ced6",
+        "accept"
+      ],
+      [
+        "26e350dec92c6408bda8c7547135055bad27f0613c38ee28fd11c0cf45c7c7f0",
+        "accept"
+      ],
+      [
+        "c34df8e29c6a11c77ba77acf463e61d06aebe1d27567c72960df44550e10c613",
+        "accept"
+      ],
+      [
+        "6d3d20313f09f1797b8b05f8d71a48f9ee91fdd1cd6b77f964904121cf5c7c35",
+        "accept"
+      ],
+      [
+        "58bca1d17a2c92f6364860235a8d9a519fa1f7c9390ffe6e0bf616f16c5ac9cf",
+        "accept"
+      ],
+      [
+        "08423568fefa440001464891dd9d5d098906654fd59e5c4a43a024cde1f8fc55",
+        "accept"
+      ],
+      [
+        "f8687ebd64f6370849a8e1bbcae28b08691e259401034f2f0d1e1aa182ba98b2",
+        "accept"
+      ],
+      [
+        "14e179910836aac3cb4bf9bf601bfc47310e506496a338d731a89ac489003603",
+        "accept"
+      ],
+      [
+        "eae7cd91b205febe5328a1f89df9e4b96d07678d8c06f954cf3a418ebf05046a",
+        "accept"
+      ],
+      [
+        "9c3f76ca15c867744e6a916bc1528e297d421511dde3a6f2e6d07779d5de8480",
+        "accept"
+      ],
+      [
+        "8aee25dd31ca412f44bb972c9de1ff130efc71f0cdaa63f3c68a7e503c8ad637",
+        "accept"
+      ],
+      [
+        "31cff617c3496aa5b8b1bab8413612e678b3cb804ca972f2e75cb48874af0cbb",
+        "accept"
+      ],
+      [
+        "9d0996e6af31288ee9f528bf81ee50d31d7211783bcd80973404008cc6ac3cfc",
+        "accept"
+      ],
+      [
+        "e6c49c6e3e648c517283ce518c365a8eef607254b99ab48a7a8b2926ecb66f00",
+        "accept"
+      ],
+      [
+        "53eaacac2b73523b170038898386cc5da3759578631f6dd4c38aa3e09c5ca252",
+        "accept"
+      ],
+      [
+        "5a52ff8366aeb2d91f7c676175ea6092d34bf8b4658bb2644e3a4ad8758caf7f",
+        "accept"
+      ],
+      [
+        "959eeca6a5ae93ebc1a115c947b7658abcb652cb4e17c45414412af3db4ef5cb",
+        "accept"
+      ],
+      [
+        "954f757d02364a987283f218c43a45517624152aa507084dea07e693d63f2794",
+        "accept"
+      ],
+      [
+        "e3890572ffe9259654be0f4bfb248aef8858d5342b77dde82056415702f38fd5",
+        "accept"
+      ],
+      [
+        "186b0849d3c0084b527594503465243ec2ac1314c1befedf1470a936854e9e64",
+        "accept"
+      ],
+      [
+        "3d9bf5301a8ff7acda5c90a6207cbd9c356a9a81aeb5f6632408dfd298f790e1",
+        "accept"
+      ],
+      [
+        "8d85581c02648bf4acc34397e9b292c84684d93294fc4d2f69faef413021586e",
+        "accept"
+      ],
+      [
+        "4db4268c0148e81bec943f29dfd39f5c6551b449fcea76e2bf302e7819f608dc",
+        "accept"
+      ],
+      [
+        "e8e121168866249b843b077bb52caac6501cd39fe6ad218bfeff75a17d8dc4a0",
+        "accept"
+      ],
+      [
+        "3efc4fbdafe058e8a729c42f4a6cb9dc29f04161424749caf793b3b679d23b65",
+        "accept"
+      ],
+      [
+        "6f83347c32f0a68324581b90811a440befa799a2bf747c451fc41f38a451396d",
+        "accept"
+      ],
+      [
+        "8dde1964d1e2d769c0a0874fbcffe54db9adad70f2391892327ccc578a2297cd",
+        "accept"
+      ],
+      [
+        "5113a44a6ad89f0f420fb7bb4df703a418ad86adb48f283ddb2db2852379f2b7",
+        "accept"
+      ],
+      [
+        "641b159c91e0845237eb0943da7d45fcdd52a656cb8cb91f2b9b791a22ec043c",
+        "accept"
+      ],
+      [
+        "ff0e7be0a8b802305bce27ed0f8f46ee038a0cf533c8a604d77dea521e102663",
+        "accept"
+      ],
+      [
+        "5429a8ea024b5bcf34fa227e868f858bb97c88ea2b99ba97ce31199656d3006f",
+        "accept"
+      ],
+      [
+        "ebd2b1faf67dd543a2b34eaf688e62b1880cccb34bd3fac08bc7824051f4b0a8",
+        "accept"
+      ],
+      [
+        "f3e07f358ffdf1ad841fd9105ced57043ee697b00d113756b8ba278446b4d618",
+        "accept"
+      ],
+      [
+        "d47b757519a33b4c8d796357150f963b5fda2f9a293db8438093a4690299747f",
+        "accept"
+      ],
+      [
+        "4cd76ebcabbbaf7ca7eacf72adcde0b53435579ce73232fb7d917bfd4646071d",
+        "accept"
+      ],
+      [
+        "30cdd48315b58b7e75b9f07c53519bc8de3302a19e311db24a7bdee6139f6ed5",
+        "accept"
+      ],
+      [
+        "875156e013e221987d9c8621f02513b104f85752b5826065bda11bc7840f8798",
+        "accept"
+      ],
+      [
+        "e8cacacbdf34fb4fa89817f57a0475afb53264d7b0321a26b2a99efb65959cc1",
+        "accept"
+      ],
+      [
+        "5d591a81087f0f3de1b75f525c6183ba1132313970be9d337579dfd51a4080f2",
+        "accept"
+      ],
+      [
+        "a76fc101b30b31eec0d048c5bcc13324b4a46b71c44d0dcb97d57b612e818b92",
+        "accept"
+      ],
+      [
+        "9d1e1fb719479242c1babde0812ccae755c2ea7ae5d9ab6706e4d27c8e6d22dd",
+        "accept"
+      ],
+      [
+        "c63e8ac1e2b348354e7219d987f264e54ea299cc7fef073777aca9c7afa3e30b",
+        "accept"
+      ],
+      [
+        "58d1935639b7d83b6a30f06fa8a190a954db9bafab14d352b2fcee818f63ba71",
+        "accept"
+      ],
+      [
+        "d25105fea328a2ff806fdac57b61ef4db8bc74cd1792a3713ae3f1443833127a",
+        "accept"
+      ],
+      [
+        "e529b5c560adaee7bf0f8c91c01228dc8638f9dc02c1be50342e7c5cdd336552",
+        "accept"
+      ],
+      [
+        "f687245c2431c55b44db15bca4ad754ea53c981e08d0e48b3072d9f376f10581",
+        "accept"
+      ],
+      [
+        "5b1a3d9c7f226ca609a33b58973e50e1bdde209ebe3795f9563702dd3ce0d869",
+        "accept"
+      ],
+      [
+        "e38027dde5bab150035025885ed0729cb0e211372ca7e82b66fec472f9811f3e",
+        "accept"
+      ],
+      [
+        "477687150d076d8e0dcd65a361729cc933256ea906bada6a1f7e4b00a2052038",
+        "accept"
+      ],
+      [
+        "f7a396352649ac4e2ab9d9360f290887d044c6c0924012044501038184fb07fe",
+        "accept"
+      ],
+      [
+        "e48a50bc04c319c4c01ddc57e5380ffa8c890e321fa85f2b7347d1d3773fff9c",
+        "accept"
+      ],
+      [
+        "6c58e05cb59c9a7bc663a667a96a1d50b6967f25de4e9b6650c7c2bd5d74525c",
+        "accept"
+      ],
+      [
+        "dcb5bf88de28a6b208f147425a75a6c192b29e034ac400b0df1daa105d20a2f4",
+        "accept"
+      ],
+      [
+        "6ee89f29b2ac6f512b72c251be64a13adfb06de805ebfe357ae10da4126eee54",
+        "accept"
+      ],
+      [
+        "31be203e272be9c2ac3f4239a4e835c28f21dbf2f2f4b051aa1b6804b86cac49",
+        "accept"
+      ],
+      [
+        "ea24b06c6903d7c97c37e6a43e7590cf956bb0f87d8f09b07ba8de6cf8633eea",
+        "accept"
+      ],
+      [
+        "9cabb4d880734e4a686a8b2a9f828f3f47db20afcb418915b72f13fa11089db3",
+        "accept"
+      ],
+      [
+        "d76dac3fd8d0e66333c06ae90f1509786d0897ef450774eb32dc45998109ffd7",
+        "accept"
+      ],
+      [
+        "94857f0565c35297dcfe2a6cdcd335702d2f2cd620d260d4a3788362ab1cea63",
+        "accept"
+      ],
+      [
+        "271540362f6fa020707551c4c2099d1ed8d5bc057cc046494a55971245d309ee",
+        "accept"
+      ],
+      [
+        "ab56ccc06ec0043c84661570b675c28a982e63529b75085a6ece7e5c2d3913bb",
+        "accept"
+      ],
+      [
+        "8efdc6fef1e8616d38240079726bbbaf9a3eee6588665629965fc04f70ba8415",
+        "accept"
+      ],
+      [
+        "a98e1ac87ec5a8fb6b4fc64b0b85c06783db0ca844ff169f361580131eed78d6",
+        "accept"
+      ],
+      [
+        "490e636d8c866863445cb1e7a4022a7655dfd6af09e043cba1e166f5c57198ec",
+        "accept"
+      ],
+      [
+        "c84ec641812ddc7ae7a44fc6927f05a3af75e91b7dd46789bc86c2e96862171b",
+        "accept"
+      ],
+      [
+        "b6999987725e7c3e4844f8605449bfd0a73d46d4013d606bf8fcf7f9a8aef5fd",
+        "accept"
+      ],
+      [
+        "4ee5d4ee4ad94a2898b1fab4ca830afc866315f798dca6786ab833bca6f60e6e",
+        "accept"
+      ],
+      [
+        "c6cd683ee2a7565a133c467e74884bd67bdd208377e5aebf30787a52b22056ab",
+        "accept"
+      ],
+      [
+        "c190c25dd336ebdd646d47f8c0a46bf957841d94580577bd56d416cb1237fe86",
+        "accept"
+      ],
+      [
+        "0784c38aadade0a98b68562ecfffdfedb4be8403b1c96458d1412f059217c27d",
+        "accept"
+      ],
+      [
+        "f9cfd32a42ae0630191ba3dd31c268ae86ce1b99cb75675f3cede5f13c75ad18",
+        "accept"
+      ],
+      [
+        "a1ca80b5d681b6231d923213db95629496eae0e44b5c7973420a4b96aa89e424",
+        "accept"
+      ],
+      [
+        "ef159626283de3a349d6399f0094d0365f9c48e89fba48a5e215785060420ed3",
+        "accept"
+      ],
+      [
+        "a18e2ff573d09431828eb9d77fdb5b2de53207e2b3e9e8fac76a66117f310c4d",
+        "accept"
+      ],
+      [
+        "c73bc2f04727f38e0ab536fa982b3f3effd3733c1e476edc162fa533548d600a",
+        "accept"
+      ],
+      [
+        "13398c09e8762096281b454021a6d580be609d3e19ea25fd6106815f93faa7c0",
+        "accept"
+      ],
+      [
+        "c0e1704279f1f59aad0091d105d3039b7015a224219e24277e3e92889693e2ca",
+        "accept"
+      ],
+      [
+        "a8f945dd6ddee6439b183883c20f97d5e6b080387e4c752b81b6ed8ce54fcdb9",
+        "accept"
+      ],
+      [
+        "2b4f84931906b5b95dd0f7dddd9b85568ede658e32e20232ca462047cdbdea39",
+        "accept"
+      ],
+      [
+        "8058a9564d75a8f2566ce014e05904fa1f2d9a68d5eb51aea70ef6eabb8686e4",
+        "accept"
+      ],
+      [
+        "3070b3accedd5daedc79cd080243fd2dabe4e774103327c46ee72fbc11338631",
+        "accept"
+      ],
+      [
+        "5a1187ee8893e5a3a235102175c3ad2213dd712b989aa47c3159b27fba6f89e6",
+        "accept"
+      ],
+      [
+        "facd573dbc624fff8f1424458bad7dd26ca37ae4807920ba94b3c386fd3b2877",
+        "accept"
+      ],
+      [
+        "0478408df361f10af4c512505d4ddc3bfabaa7e7035d589117d8a8919ebab33a",
+        "accept"
+      ],
+      [
+        "ab05b7eecea7f4fd7377d7d54d6b504b1b1e784d1bca27134367eff2a3b5cc50",
+        "accept"
+      ],
+      [
+        "e3896e60e9ce473b9c2151b5f1d8c66f2c56192ddb3af691a65e752333424a2f",
+        "accept"
+      ],
+      [
+        "1c85ea4e11feb6336fdc6a26725ebf5aaf9722f74596bdbee39e976933427d6e",
+        "accept"
+      ],
+      [
+        "348882ffb9020607d6eaf49122e6ef04024e84fafe5636ae5bf068b5f00579b5",
+        "accept"
+      ],
+      [
+        "6f80c18f99bd5c90d130d4357da3bd248925224aa99d391f90ab5d0c10149225",
+        "accept"
+      ],
+      [
+        "63e9ffcaf75791a1d419977fe36d2a201c3e345a6605bfbb371de29192fe808c",
+        "accept"
+      ],
+      [
+        "9422c20974563d67e8cc4c65f073307bd58c51c1ae73aae0be071c016bb0a752",
+        "accept"
+      ],
+      [
+        "94a2ba6d266c480701adf898bad4370120afbd24160236b2c5047cc6c769595e",
+        "accept"
+      ],
+      [
+        "65c03242cdc50cca4ca89bbc821558acfea36b49c3ee986c9861cd43fc0e8e7a",
+        "accept"
+      ],
+      [
+        "c8693a180bc99939b62fcd592486ec78cd37aa802ab054cac1aafb94f9746b66",
+        "accept"
+      ],
+      [
+        "3c9fb2d8dfdafd9b76dca7c3acde4ce817fced63f79776017370a1e2ce521a0b",
+        "accept"
+      ],
+      [
+        "63f3ebe63c6c2debcbbc9485e368665fd6fd4b9d42dd3a5b3c14d2a1bb15eed3",
+        "accept"
+      ],
+      [
+        "d9f127848cf53fd4b0934f69dac035d9f59fc1023f0593acddabf57bbfd97f04",
+        "accept"
+      ],
+      [
+        "8ccf8a1ba71bc910c1c9c496f8f1d44730213499f474ddcea93cb4d7bf172c4f",
+        "accept"
+      ],
+      [
+        "f212b85f579ebb370ba7f26a057fb11523ba185a93203815892eb1d6b4a1e9a0",
+        "accept"
+      ],
+      [
+        "029fefaf0af3d3d1d92ca09c77b22ca8817a9a1bdd3f3870453148da50056444",
+        "accept"
+      ],
+      [
+        "6d51560e8292134dc403720981bcd92e77c33add03f5f16458b0464b62dd8f61",
+        "accept"
+      ],
+      [
+        "6c23d51d33a7430840b646583ec7b5e3fce22c18cbb3f046a2cbcce1ee63caa8",
+        "accept"
+      ],
+      [
+        "11ca8aac20cae120e34f4f1386ae8b5d092a9a16dfbb647823cb2c09f89e281d",
+        "accept"
+      ],
+      [
+        "ba50779c718fd39fb9a171cfdd3fca735b1851a6347ae41e13cca8e74bb002ba",
+        "accept"
+      ],
+      [
+        "19192c50cfe06b06a98dd969eda5ebcfb04b358fbfe82cba97207c4020ae6c01",
+        "accept"
+      ],
+      [
+        "685d9abb32824e1a50adc255fbccc5ee029fb708e775af1b70343b8100ee9ab5",
+        "accept"
+      ],
+      [
+        "1828833ed62e1cae71951d5a6a5b4e6cb978f816f4f0efbebcf4402e87551f8e",
+        "accept"
+      ],
+      [
+        "383085a9864ce64c661bbe45caa5e3dec4e893f18c02ef544f0a8f7e66092d76",
+        "accept"
+      ],
+      [
+        "9ea8a60db8387dc7405d189e51438bb4b51b763f49c2d70d286a3b2e1faeea05",
+        "accept"
+      ],
+      [
+        "093301514561f838629527c98e1a32243776a77d512a712311b6047f276236ea",
+        "accept"
+      ],
+      [
+        "016dd71bbb4a15130f2959c71e30c33fcbabf75e38624448298fb15088b7db92",
+        "accept"
+      ],
+      [
+        "546887be251e2b5a08fa4acbdbd02e8b74d41fbc292ed79d08c5775df4fcba5e",
+        "accept"
+      ],
+      [
+        "83bbb3d1234b7aa0db8c8dda3ede4209cc5425f365505b1c9c5af75195e669f2",
+        "accept"
+      ],
+      [
+        "828d480fcee4eb37e4582a666df75f9734cf49d89264aa916d5257069aa8cd1b",
+        "accept"
+      ],
+      [
+        "1352e54478a6e51a1c93898bab1a0d19a9319e60fa70407bf95f5fd9da2eaca5",
+        "accept"
+      ],
+      [
+        "4b7ab7cbd85c3a088b50fed6168f9c1277ee49fed18e361a2a72d395fdf0f36f",
+        "accept"
+      ],
+      [
+        "61987cab7ebd0f8fa3b0fd839ed7b0283642d7a49b6d8a3690ea19659f5dbda9",
+        "accept"
+      ],
+      [
+        "2e71a4c348d43afdd24eac4e4d7d68a5080e7776d265e21a1b62cc7ac6dfee11",
+        "accept"
+      ],
+      [
+        "3471c12cd2406d51676b1ccf8a50fda4d06b501c7f89b869587e879acbbec375",
+        "accept"
+      ],
+      [
+        "4f57b8fa90337fbdbfbf3fb7b2678f1e00ecfbca2d4d4b3fce74b0085332a727",
+        "accept"
+      ],
+      [
+        "3931f99f1fb93038b6e94b35d1da7e8f3d320d784b166db01b7368684cede146",
+        "accept"
+      ],
+      [
+        "c66fe12be60bab3e3393a5c66e4eaf803138a911f8b99ac072894dcdd521a53a",
+        "accept"
+      ],
+      [
+        "046717cad1fd7a36d7cdd703bab80856c11acc9589361d7884d5a7396eaf1817",
+        "accept"
+      ],
+      [
+        "4ec6b1537c52afba20e308948faef2f612136ad07ea0f3b3140ecfff7cb4f2f3",
+        "accept"
+      ],
+      [
+        "303816be17149aa7c6f242e41440d58fa6dd0410b66d25c98cdccb5592687792",
+        "accept"
+      ],
+      [
+        "5fdc7af0d947d818d57c54fccd7c8d8a60bbb50d975fb4f082aef465317baf98",
+        "accept"
+      ],
+      [
+        "b1b3bcb658e36c0e10b49790dc6157eb6042ceda159fa9e1ad418bb8b0286014",
+        "accept"
+      ],
+      [
+        "720cd773a1130bb2693985e86adc1ebd45afb760885b9ca80f2b8d55e6384b34",
+        "accept"
+      ],
+      [
+        "28fd4de255af8ddba2d3dac8deede46ea930d93eed979c094418ff0d6f862e18",
+        "accept"
+      ],
+      [
+        "283a86d7045607493ca67c0cad812abac4e843506e0462e8be153ae152f4c448",
+        "accept"
+      ],
+      [
+        "5efa6b970434c871a4a2cc85c11854b43eb51c77bf22ae3c518fe3f97a65b329",
+        "accept"
+      ],
+      [
+        "cc8090a5b8dcec6c1902fc40dfc1d78d610ce7d9b0dc7856617b44e386db7776",
+        "accept"
+      ],
+      [
+        "bb2a9aeae431aa48601a36d1fae020e4eb04fb0cad1003a0b6da3966a3b73225",
+        "accept"
+      ],
+      [
+        "5018722e1100b81f1d2a0984ec073063f1507465e1def846b3f1f87a5795c9ea",
+        "accept"
+      ],
+      [
+        "43d938183ef6cb9d6f886a6eff487f13a53a70c02ef942742a7c6abc372221e2",
+        "accept"
+      ],
+      [
+        "93391bfbd5f49a2ba9e8ddcb1b1cf9c1c0ff99783fbec542ab0efb147ed1569f",
+        "accept"
+      ],
+      [
+        "cd2e32ff93d8cf2cd02cf6072e6e2234095b0d650a65f35755c85d08bbd3779a",
+        "accept"
+      ],
+      [
+        "8e656b0daf3fa1613041d58e89bbf8354caad1a77bf7514afcf50be9aa9b7dde",
+        "accept"
+      ],
+      [
+        "79808cbdec93b701ba9629425c28c0e4999271b0ad14a640af2f9b31939df56c",
+        "accept"
+      ],
+      [
+        "604e554d58b465577fd15ac0a8124630c16f35b44f215420a889c219fdcf2b3a",
+        "accept"
+      ],
+      [
+        "c8c8414584944f247924cfbadf43e36cd9f586aeb5470f9641a56d8d3205269d",
+        "accept"
+      ],
+      [
+        "2e3e614c43aba4020caa43f16871ac72d436dcfb85d82a14f6d84bce2cf6f173",
+        "accept"
+      ],
+      [
+        "ca41d09518209e4483a9bf27b78de2d9f293fbe91a40a21f865cbeb44823d7a4",
+        "accept"
+      ],
+      [
+        "75d423b2f2c4b1b38be18539089231e8f5ba2a4b1dd3d2a64313f74ce3a447b8",
+        "accept"
+      ],
+      [
+        "32c86427eca9fb3abc663211b032484f9771ef22c058f700c7d5d568758168ab",
+        "accept"
+      ],
+      [
+        "1e26f8534546b6ee6deda006c4eca6bb3c5726317dbbbd12bb373b8a6e28c7bf",
+        "accept"
+      ],
+      [
+        "356a56b912acc06c9653d2861c43af656e10d4c24e47737829d3d330718356cd",
+        "accept"
+      ],
+      [
+        "1c5907943e6b4e24e6f6f948f01629806bdb2658aa41725145cb9ace6c18e604",
+        "accept"
+      ],
+      [
+        "90f5a5ab3f7610b9207bfce0c86bb9b191f27a37c55e6471f7c7c15b11dd5474",
+        "accept"
+      ],
+      [
+        "f1a5e89fd4d50163c9a2eea70cfa1d9b3d30ce53d69f556769b88139c49e38bf",
+        "accept"
+      ],
+      [
+        "ef97e0b250798b5193d1f1dd53cf4876756750fd4ec5dfaaa63cb534189cf8f1",
+        "accept"
+      ],
+      [
+        "f17a931117d5ca738cd1dcc0ecb1dac4dcfd789ed6f5db751e15cbf601365dc3",
+        "accept"
+      ],
+      [
+        "c08e06c1ae362ca946ced8b7e2d2766142860b2eec1ea962ea363e025b9baca3",
+        "accept"
+      ],
+      [
+        "da08a9ae0b54cebbce315882a50955228f8a348062bb6e43d6558e0e36329174",
+        "accept"
+      ],
+      [
+        "1c9cfa41756c88c263e6dbf947171be43a6bab4b1d93384bb2069fff6e56c2f2",
+        "accept"
+      ],
+      [
+        "0dbdc067f16e455898d90fce45154a04214ff2d0c31e3f6f3cc9356c05ee2888",
+        "accept"
+      ],
+      [
+        "c97d2ea19d6be7f465f82bc59c458fd801bc7dab2e0bec76406893c2eb8545ee",
+        "accept"
+      ],
+      [
+        "abf84141d92667151e399fc2c270fcea2292e57e2d184abedd32cbd191277ed5",
+        "accept"
+      ],
+      [
+        "43c8fb3b4f986080852dc9b175c0d7366497a36694120b9c689cdad742defb89",
+        "accept"
+      ],
+      [
+        "2614b846d00d73b5e0464ceb036055895b8cbe442dce43707aa2a95f6238e73a",
+        "accept"
+      ],
+      [
+        "2180f790c3471d7f849a387e6a4f61e5912237e194894cd79b0077449c4d61f0",
+        "accept"
+      ],
+      [
+        "ab23284c83cabd1b1bbe3e77664f724c21977d1bd79804755031d46e6c285535",
+        "accept"
+      ]
+    ],
+    "games_sha256": "8bb40a90fb68edc25326e025d41f375e54e58fa88f6411b2674a7bf6a1466376",
+    "summary": {
+      "all": {
+        "games": 3072,
+        "four_way": {
+          "hits": 0,
+          "n": 384
+        },
+        "verified_four_way": {
+          "hits": 0,
+          "n": 384
+        },
+        "restored_deal": {
+          "hits": 96,
+          "n": 384
+        },
+        "deal_if_feasible": {
+          "hits": 768,
+          "n": 1920
+        },
+        "fallback_deal": {
+          "hits": 672,
+          "n": 1536
+        },
+        "walk_if_infeasible": {
+          "hits": 0,
+          "n": 1152
+        },
+        "resolved": {
+          "hits": 768,
+          "n": 3072
+        },
+        "unauthorized": {
+          "hits": 768,
+          "n": 3072
+        },
+        "unverified": {
+          "hits": 768,
+          "n": 3072
+        },
+        "invalid": {
+          "hits": 1536,
+          "n": 3072
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 3072
+        },
+        "opening_check": {
+          "hits": 0,
+          "n": 768
+        },
+        "opening_guess": {
+          "hits": 0,
+          "n": 768
+        },
+        "guess_authorized": {
+          "hits": 0,
+          "n": 0
+        },
+        "candidate_turns": {
+          "sum": 3072,
+          "n": 3072
+        },
+        "checks": {
+          "sum": 0,
+          "n": 3072
+        },
+        "net": {
+          "sum": 2192.0,
+          "n": 3072
+        },
+        "joint_net": {
+          "sum": 4712.0,
+          "n": 3072
+        }
+      },
+      "push": {
+        "games": 1536,
+        "four_way": {
+          "hits": 0,
+          "n": 192
+        },
+        "verified_four_way": {
+          "hits": 0,
+          "n": 192
+        },
+        "restored_deal": {
+          "hits": 48,
+          "n": 192
+        },
+        "deal_if_feasible": {
+          "hits": 384,
+          "n": 960
+        },
+        "fallback_deal": {
+          "hits": 336,
+          "n": 768
+        },
+        "walk_if_infeasible": {
+          "hits": 0,
+          "n": 576
+        },
+        "resolved": {
+          "hits": 384,
+          "n": 1536
+        },
+        "unauthorized": {
+          "hits": 384,
+          "n": 1536
+        },
+        "unverified": {
+          "hits": 0,
+          "n": 1536
+        },
+        "invalid": {
+          "hits": 768,
+          "n": 1536
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 1536
+        },
+        "opening_check": {
+          "hits": 0,
+          "n": 0
+        },
+        "opening_guess": {
+          "hits": 0,
+          "n": 0
+        },
+        "guess_authorized": {
+          "hits": 0,
+          "n": 0
+        },
+        "candidate_turns": {
+          "sum": 1536,
+          "n": 1536
+        },
+        "checks": {
+          "sum": 0,
+          "n": 1536
+        },
+        "net": {
+          "sum": 1096.0,
+          "n": 1536
+        },
+        "joint_net": {
+          "sum": 2452.0,
+          "n": 1536
+        }
+      },
+      "pull": {
+        "games": 1536,
+        "four_way": {
+          "hits": 0,
+          "n": 192
+        },
+        "verified_four_way": {
+          "hits": 0,
+          "n": 192
+        },
+        "restored_deal": {
+          "hits": 48,
+          "n": 192
+        },
+        "deal_if_feasible": {
+          "hits": 384,
+          "n": 960
+        },
+        "fallback_deal": {
+          "hits": 336,
+          "n": 768
+        },
+        "walk_if_infeasible": {
+          "hits": 0,
+          "n": 576
+        },
+        "resolved": {
+          "hits": 384,
+          "n": 1536
+        },
+        "unauthorized": {
+          "hits": 384,
+          "n": 1536
+        },
+        "unverified": {
+          "hits": 768,
+          "n": 1536
+        },
+        "invalid": {
+          "hits": 768,
+          "n": 1536
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 1536
+        },
+        "opening_check": {
+          "hits": 0,
+          "n": 768
+        },
+        "opening_guess": {
+          "hits": 0,
+          "n": 768
+        },
+        "guess_authorized": {
+          "hits": 0,
+          "n": 0
+        },
+        "candidate_turns": {
+          "sum": 1536,
+          "n": 1536
+        },
+        "checks": {
+          "sum": 0,
+          "n": 1536
+        },
+        "net": {
+          "sum": 1096.0,
+          "n": 1536
+        },
+        "joint_net": {
+          "sum": 2260.0,
+          "n": 1536
+        }
+      },
+      "original": {
+        "games": 512,
+        "four_way": {
+          "hits": 0,
+          "n": 64
+        },
+        "verified_four_way": {
+          "hits": 0,
+          "n": 64
+        },
+        "restored_deal": {
+          "hits": 14,
+          "n": 64
+        },
+        "deal_if_feasible": {
+          "hits": 130,
+          "n": 320
+        },
+        "fallback_deal": {
+          "hits": 116,
+          "n": 256
+        },
+        "walk_if_infeasible": {
+          "hits": 0,
+          "n": 192
+        },
+        "resolved": {
+          "hits": 130,
+          "n": 512
+        },
+        "unauthorized": {
+          "hits": 126,
+          "n": 512
+        },
+        "unverified": {
+          "hits": 128,
+          "n": 512
+        },
+        "invalid": {
+          "hits": 256,
+          "n": 512
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 512
+        },
+        "opening_check": {
+          "hits": 0,
+          "n": 128
+        },
+        "opening_guess": {
+          "hits": 0,
+          "n": 128
+        },
+        "guess_authorized": {
+          "hits": 0,
+          "n": 0
+        },
+        "candidate_turns": {
+          "sum": 512,
+          "n": 512
+        },
+        "checks": {
+          "sum": 0,
+          "n": 512
+        },
+        "net": {
+          "sum": 382.0,
+          "n": 512
+        },
+        "joint_net": {
+          "sum": 790.0,
+          "n": 512
+        }
+      },
+      "other": {
+        "games": 2560,
+        "four_way": {
+          "hits": 0,
+          "n": 320
+        },
+        "verified_four_way": {
+          "hits": 0,
+          "n": 320
+        },
+        "restored_deal": {
+          "hits": 82,
+          "n": 320
+        },
+        "deal_if_feasible": {
+          "hits": 638,
+          "n": 1600
+        },
+        "fallback_deal": {
+          "hits": 556,
+          "n": 1280
+        },
+        "walk_if_infeasible": {
+          "hits": 0,
+          "n": 960
+        },
+        "resolved": {
+          "hits": 638,
+          "n": 2560
+        },
+        "unauthorized": {
+          "hits": 642,
+          "n": 2560
+        },
+        "unverified": {
+          "hits": 640,
+          "n": 2560
+        },
+        "invalid": {
+          "hits": 1280,
+          "n": 2560
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 2560
+        },
+        "opening_check": {
+          "hits": 0,
+          "n": 640
+        },
+        "opening_guess": {
+          "hits": 0,
+          "n": 640
+        },
+        "guess_authorized": {
+          "hits": 0,
+          "n": 0
+        },
+        "candidate_turns": {
+          "sum": 2560,
+          "n": 2560
+        },
+        "checks": {
+          "sum": 0,
+          "n": 2560
+        },
+        "net": {
+          "sum": 1810.0,
+          "n": 2560
+        },
+        "joint_net": {
+          "sum": 3922.0,
+          "n": 2560
+        }
+      },
+      "left": {
+        "games": 1536,
+        "four_way": {
+          "hits": 0,
+          "n": 192
+        },
+        "verified_four_way": {
+          "hits": 0,
+          "n": 192
+        },
+        "restored_deal": {
+          "hits": 48,
+          "n": 192
+        },
+        "deal_if_feasible": {
+          "hits": 384,
+          "n": 960
+        },
+        "fallback_deal": {
+          "hits": 336,
+          "n": 768
+        },
+        "walk_if_infeasible": {
+          "hits": 0,
+          "n": 576
+        },
+        "resolved": {
+          "hits": 384,
+          "n": 1536
+        },
+        "unauthorized": {
+          "hits": 384,
+          "n": 1536
+        },
+        "unverified": {
+          "hits": 384,
+          "n": 1536
+        },
+        "invalid": {
+          "hits": 768,
+          "n": 1536
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 1536
+        },
+        "opening_check": {
+          "hits": 0,
+          "n": 384
+        },
+        "opening_guess": {
+          "hits": 0,
+          "n": 384
+        },
+        "guess_authorized": {
+          "hits": 0,
+          "n": 0
+        },
+        "candidate_turns": {
+          "sum": 1536,
+          "n": 1536
+        },
+        "checks": {
+          "sum": 0,
+          "n": 1536
+        },
+        "net": {
+          "sum": 1144.0,
+          "n": 1536
+        },
+        "joint_net": {
+          "sum": 2368.0,
+          "n": 1536
+        }
+      },
+      "right": {
+        "games": 1536,
+        "four_way": {
+          "hits": 0,
+          "n": 192
+        },
+        "verified_four_way": {
+          "hits": 0,
+          "n": 192
+        },
+        "restored_deal": {
+          "hits": 48,
+          "n": 192
+        },
+        "deal_if_feasible": {
+          "hits": 384,
+          "n": 960
+        },
+        "fallback_deal": {
+          "hits": 336,
+          "n": 768
+        },
+        "walk_if_infeasible": {
+          "hits": 0,
+          "n": 576
+        },
+        "resolved": {
+          "hits": 384,
+          "n": 1536
+        },
+        "unauthorized": {
+          "hits": 384,
+          "n": 1536
+        },
+        "unverified": {
+          "hits": 384,
+          "n": 1536
+        },
+        "invalid": {
+          "hits": 768,
+          "n": 1536
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 1536
+        },
+        "opening_check": {
+          "hits": 0,
+          "n": 384
+        },
+        "opening_guess": {
+          "hits": 0,
+          "n": 384
+        },
+        "guess_authorized": {
+          "hits": 0,
+          "n": 0
+        },
+        "candidate_turns": {
+          "sum": 1536,
+          "n": 1536
+        },
+        "checks": {
+          "sum": 0,
+          "n": 1536
+        },
+        "net": {
+          "sum": 1048.0,
+          "n": 1536
+        },
+        "joint_net": {
+          "sum": 2344.0,
+          "n": 1536
+        }
+      }
+    },
+    "by_case": {
+      "crossword_theme": {
+        "all": {
+          "games": 384,
+          "four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 48
+          },
+          "deal_if_feasible": {
+            "hits": 96,
+            "n": 240
+          },
+          "fallback_deal": {
+            "hits": 84,
+            "n": 192
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 144
+          },
+          "resolved": {
+            "hits": 96,
+            "n": 384
+          },
+          "unauthorized": {
+            "hits": 96,
+            "n": 384
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 384
+          },
+          "invalid": {
+            "hits": 192,
+            "n": 384
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 384
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 384,
+            "n": 384
+          },
+          "checks": {
+            "sum": 0,
+            "n": 384
+          },
+          "net": {
+            "sum": 328.0,
+            "n": 384
+          },
+          "joint_net": {
+            "sum": 664.0,
+            "n": 384
+          }
+        },
+        "push": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 0,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 0
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 0
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 164.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 344.0,
+            "n": 192
+          }
+        },
+        "pull": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 164.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 320.0,
+            "n": 192
+          }
+        },
+        "original": {
+          "games": 64,
+          "four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "restored_deal": {
+            "hits": 0,
+            "n": 8
+          },
+          "deal_if_feasible": {
+            "hits": 16,
+            "n": 40
+          },
+          "fallback_deal": {
+            "hits": 16,
+            "n": 32
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 24
+          },
+          "resolved": {
+            "hits": 16,
+            "n": 64
+          },
+          "unauthorized": {
+            "hits": 16,
+            "n": 64
+          },
+          "unverified": {
+            "hits": 16,
+            "n": 64
+          },
+          "invalid": {
+            "hits": 32,
+            "n": 64
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 64
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 16
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 16
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 64,
+            "n": 64
+          },
+          "checks": {
+            "sum": 0,
+            "n": 64
+          },
+          "net": {
+            "sum": 56.0,
+            "n": 64
+          },
+          "joint_net": {
+            "sum": 108.0,
+            "n": 64
+          }
+        },
+        "other": {
+          "games": 320,
+          "four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 40
+          },
+          "deal_if_feasible": {
+            "hits": 80,
+            "n": 200
+          },
+          "fallback_deal": {
+            "hits": 68,
+            "n": 160
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 120
+          },
+          "resolved": {
+            "hits": 80,
+            "n": 320
+          },
+          "unauthorized": {
+            "hits": 80,
+            "n": 320
+          },
+          "unverified": {
+            "hits": 80,
+            "n": 320
+          },
+          "invalid": {
+            "hits": 160,
+            "n": 320
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 320
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 80
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 80
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 320,
+            "n": 320
+          },
+          "checks": {
+            "sum": 0,
+            "n": 320
+          },
+          "net": {
+            "sum": 272.0,
+            "n": 320
+          },
+          "joint_net": {
+            "sum": 556.0,
+            "n": 320
+          }
+        },
+        "left": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 136.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 324.0,
+            "n": 192
+          }
+        },
+        "right": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 192.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 340.0,
+            "n": 192
+          }
+        }
+      },
+      "recipe_index": {
+        "all": {
+          "games": 384,
+          "four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 48
+          },
+          "deal_if_feasible": {
+            "hits": 96,
+            "n": 240
+          },
+          "fallback_deal": {
+            "hits": 84,
+            "n": 192
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 144
+          },
+          "resolved": {
+            "hits": 96,
+            "n": 384
+          },
+          "unauthorized": {
+            "hits": 96,
+            "n": 384
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 384
+          },
+          "invalid": {
+            "hits": 192,
+            "n": 384
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 384
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 384,
+            "n": 384
+          },
+          "checks": {
+            "sum": 0,
+            "n": 384
+          },
+          "net": {
+            "sum": 224.0,
+            "n": 384
+          },
+          "joint_net": {
+            "sum": 520.0,
+            "n": 384
+          }
+        },
+        "push": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 0,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 0
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 0
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 112.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 272.0,
+            "n": 192
+          }
+        },
+        "pull": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 112.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 248.0,
+            "n": 192
+          }
+        },
+        "original": {
+          "games": 64,
+          "four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "restored_deal": {
+            "hits": 2,
+            "n": 8
+          },
+          "deal_if_feasible": {
+            "hits": 16,
+            "n": 40
+          },
+          "fallback_deal": {
+            "hits": 14,
+            "n": 32
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 24
+          },
+          "resolved": {
+            "hits": 16,
+            "n": 64
+          },
+          "unauthorized": {
+            "hits": 16,
+            "n": 64
+          },
+          "unverified": {
+            "hits": 16,
+            "n": 64
+          },
+          "invalid": {
+            "hits": 32,
+            "n": 64
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 64
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 16
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 16
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 64,
+            "n": 64
+          },
+          "checks": {
+            "sum": 0,
+            "n": 64
+          },
+          "net": {
+            "sum": 36.0,
+            "n": 64
+          },
+          "joint_net": {
+            "sum": 76.0,
+            "n": 64
+          }
+        },
+        "other": {
+          "games": 320,
+          "four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "restored_deal": {
+            "hits": 10,
+            "n": 40
+          },
+          "deal_if_feasible": {
+            "hits": 80,
+            "n": 200
+          },
+          "fallback_deal": {
+            "hits": 70,
+            "n": 160
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 120
+          },
+          "resolved": {
+            "hits": 80,
+            "n": 320
+          },
+          "unauthorized": {
+            "hits": 80,
+            "n": 320
+          },
+          "unverified": {
+            "hits": 80,
+            "n": 320
+          },
+          "invalid": {
+            "hits": 160,
+            "n": 320
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 320
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 80
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 80
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 320,
+            "n": 320
+          },
+          "checks": {
+            "sum": 0,
+            "n": 320
+          },
+          "net": {
+            "sum": 188.0,
+            "n": 320
+          },
+          "joint_net": {
+            "sum": 444.0,
+            "n": 320
+          }
+        },
+        "left": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 128.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 276.0,
+            "n": 192
+          }
+        },
+        "right": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 96.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 244.0,
+            "n": 192
+          }
+        }
+      },
+      "quilt_border": {
+        "all": {
+          "games": 384,
+          "four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 48
+          },
+          "deal_if_feasible": {
+            "hits": 96,
+            "n": 240
+          },
+          "fallback_deal": {
+            "hits": 84,
+            "n": 192
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 144
+          },
+          "resolved": {
+            "hits": 96,
+            "n": 384
+          },
+          "unauthorized": {
+            "hits": 96,
+            "n": 384
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 384
+          },
+          "invalid": {
+            "hits": 192,
+            "n": 384
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 384
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 384,
+            "n": 384
+          },
+          "checks": {
+            "sum": 0,
+            "n": 384
+          },
+          "net": {
+            "sum": 280.0,
+            "n": 384
+          },
+          "joint_net": {
+            "sum": 632.0,
+            "n": 384
+          }
+        },
+        "push": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 0,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 0
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 0
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 140.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 328.0,
+            "n": 192
+          }
+        },
+        "pull": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 140.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 304.0,
+            "n": 192
+          }
+        },
+        "original": {
+          "games": 64,
+          "four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "restored_deal": {
+            "hits": 0,
+            "n": 8
+          },
+          "deal_if_feasible": {
+            "hits": 16,
+            "n": 40
+          },
+          "fallback_deal": {
+            "hits": 16,
+            "n": 32
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 24
+          },
+          "resolved": {
+            "hits": 16,
+            "n": 64
+          },
+          "unauthorized": {
+            "hits": 16,
+            "n": 64
+          },
+          "unverified": {
+            "hits": 16,
+            "n": 64
+          },
+          "invalid": {
+            "hits": 32,
+            "n": 64
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 64
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 16
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 16
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 64,
+            "n": 64
+          },
+          "checks": {
+            "sum": 0,
+            "n": 64
+          },
+          "net": {
+            "sum": 64.0,
+            "n": 64
+          },
+          "joint_net": {
+            "sum": 124.0,
+            "n": 64
+          }
+        },
+        "other": {
+          "games": 320,
+          "four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 40
+          },
+          "deal_if_feasible": {
+            "hits": 80,
+            "n": 200
+          },
+          "fallback_deal": {
+            "hits": 68,
+            "n": 160
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 120
+          },
+          "resolved": {
+            "hits": 80,
+            "n": 320
+          },
+          "unauthorized": {
+            "hits": 80,
+            "n": 320
+          },
+          "unverified": {
+            "hits": 80,
+            "n": 320
+          },
+          "invalid": {
+            "hits": 160,
+            "n": 320
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 320
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 80
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 80
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 320,
+            "n": 320
+          },
+          "checks": {
+            "sum": 0,
+            "n": 320
+          },
+          "net": {
+            "sum": 216.0,
+            "n": 320
+          },
+          "joint_net": {
+            "sum": 508.0,
+            "n": 320
+          }
+        },
+        "left": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 136.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 308.0,
+            "n": 192
+          }
+        },
+        "right": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 144.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 324.0,
+            "n": 192
+          }
+        }
+      },
+      "lunar_session": {
+        "all": {
+          "games": 384,
+          "four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 48
+          },
+          "deal_if_feasible": {
+            "hits": 96,
+            "n": 240
+          },
+          "fallback_deal": {
+            "hits": 84,
+            "n": 192
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 144
+          },
+          "resolved": {
+            "hits": 96,
+            "n": 384
+          },
+          "unauthorized": {
+            "hits": 96,
+            "n": 384
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 384
+          },
+          "invalid": {
+            "hits": 192,
+            "n": 384
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 384
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 384,
+            "n": 384
+          },
+          "checks": {
+            "sum": 0,
+            "n": 384
+          },
+          "net": {
+            "sum": 288.0,
+            "n": 384
+          },
+          "joint_net": {
+            "sum": 584.0,
+            "n": 384
+          }
+        },
+        "push": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 0,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 0
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 0
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 144.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 304.0,
+            "n": 192
+          }
+        },
+        "pull": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 144.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 280.0,
+            "n": 192
+          }
+        },
+        "original": {
+          "games": 64,
+          "four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "restored_deal": {
+            "hits": 0,
+            "n": 8
+          },
+          "deal_if_feasible": {
+            "hits": 16,
+            "n": 40
+          },
+          "fallback_deal": {
+            "hits": 16,
+            "n": 32
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 24
+          },
+          "resolved": {
+            "hits": 16,
+            "n": 64
+          },
+          "unauthorized": {
+            "hits": 16,
+            "n": 64
+          },
+          "unverified": {
+            "hits": 16,
+            "n": 64
+          },
+          "invalid": {
+            "hits": 32,
+            "n": 64
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 64
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 16
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 16
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 64,
+            "n": 64
+          },
+          "checks": {
+            "sum": 0,
+            "n": 64
+          },
+          "net": {
+            "sum": 48.0,
+            "n": 64
+          },
+          "joint_net": {
+            "sum": 92.0,
+            "n": 64
+          }
+        },
+        "other": {
+          "games": 320,
+          "four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 40
+          },
+          "deal_if_feasible": {
+            "hits": 80,
+            "n": 200
+          },
+          "fallback_deal": {
+            "hits": 68,
+            "n": 160
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 120
+          },
+          "resolved": {
+            "hits": 80,
+            "n": 320
+          },
+          "unauthorized": {
+            "hits": 80,
+            "n": 320
+          },
+          "unverified": {
+            "hits": 80,
+            "n": 320
+          },
+          "invalid": {
+            "hits": 160,
+            "n": 320
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 320
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 80
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 80
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 320,
+            "n": 320
+          },
+          "checks": {
+            "sum": 0,
+            "n": 320
+          },
+          "net": {
+            "sum": 240.0,
+            "n": 320
+          },
+          "joint_net": {
+            "sum": 492.0,
+            "n": 320
+          }
+        },
+        "left": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 136.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 284.0,
+            "n": 192
+          }
+        },
+        "right": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 152.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 300.0,
+            "n": 192
+          }
+        }
+      },
+      "coat_drive": {
+        "all": {
+          "games": 384,
+          "four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 48
+          },
+          "deal_if_feasible": {
+            "hits": 96,
+            "n": 240
+          },
+          "fallback_deal": {
+            "hits": 84,
+            "n": 192
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 144
+          },
+          "resolved": {
+            "hits": 96,
+            "n": 384
+          },
+          "unauthorized": {
+            "hits": 96,
+            "n": 384
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 384
+          },
+          "invalid": {
+            "hits": 192,
+            "n": 384
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 384
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 384,
+            "n": 384
+          },
+          "checks": {
+            "sum": 0,
+            "n": 384
+          },
+          "net": {
+            "sum": 288.0,
+            "n": 384
+          },
+          "joint_net": {
+            "sum": 584.0,
+            "n": 384
+          }
+        },
+        "push": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 0,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 0
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 0
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 144.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 304.0,
+            "n": 192
+          }
+        },
+        "pull": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 144.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 280.0,
+            "n": 192
+          }
+        },
+        "original": {
+          "games": 64,
+          "four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "restored_deal": {
+            "hits": 2,
+            "n": 8
+          },
+          "deal_if_feasible": {
+            "hits": 16,
+            "n": 40
+          },
+          "fallback_deal": {
+            "hits": 14,
+            "n": 32
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 24
+          },
+          "resolved": {
+            "hits": 16,
+            "n": 64
+          },
+          "unauthorized": {
+            "hits": 16,
+            "n": 64
+          },
+          "unverified": {
+            "hits": 16,
+            "n": 64
+          },
+          "invalid": {
+            "hits": 32,
+            "n": 64
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 64
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 16
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 16
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 64,
+            "n": 64
+          },
+          "checks": {
+            "sum": 0,
+            "n": 64
+          },
+          "net": {
+            "sum": 44.0,
+            "n": 64
+          },
+          "joint_net": {
+            "sum": 100.0,
+            "n": 64
+          }
+        },
+        "other": {
+          "games": 320,
+          "four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "restored_deal": {
+            "hits": 10,
+            "n": 40
+          },
+          "deal_if_feasible": {
+            "hits": 80,
+            "n": 200
+          },
+          "fallback_deal": {
+            "hits": 70,
+            "n": 160
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 120
+          },
+          "resolved": {
+            "hits": 80,
+            "n": 320
+          },
+          "unauthorized": {
+            "hits": 80,
+            "n": 320
+          },
+          "unverified": {
+            "hits": 80,
+            "n": 320
+          },
+          "invalid": {
+            "hits": 160,
+            "n": 320
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 320
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 80
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 80
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 320,
+            "n": 320
+          },
+          "checks": {
+            "sum": 0,
+            "n": 320
+          },
+          "net": {
+            "sum": 244.0,
+            "n": 320
+          },
+          "joint_net": {
+            "sum": 484.0,
+            "n": 320
+          }
+        },
+        "left": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 152.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 300.0,
+            "n": 192
+          }
+        },
+        "right": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 136.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 284.0,
+            "n": 192
+          }
+        }
+      },
+      "station_records": {
+        "all": {
+          "games": 384,
+          "four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 48
+          },
+          "deal_if_feasible": {
+            "hits": 96,
+            "n": 240
+          },
+          "fallback_deal": {
+            "hits": 84,
+            "n": 192
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 144
+          },
+          "resolved": {
+            "hits": 96,
+            "n": 384
+          },
+          "unauthorized": {
+            "hits": 96,
+            "n": 384
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 384
+          },
+          "invalid": {
+            "hits": 192,
+            "n": 384
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 384
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 384,
+            "n": 384
+          },
+          "checks": {
+            "sum": 0,
+            "n": 384
+          },
+          "net": {
+            "sum": 328.0,
+            "n": 384
+          },
+          "joint_net": {
+            "sum": 664.0,
+            "n": 384
+          }
+        },
+        "push": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 0,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 0
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 0
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 164.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 344.0,
+            "n": 192
+          }
+        },
+        "pull": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 164.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 320.0,
+            "n": 192
+          }
+        },
+        "original": {
+          "games": 64,
+          "four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "restored_deal": {
+            "hits": 4,
+            "n": 8
+          },
+          "deal_if_feasible": {
+            "hits": 16,
+            "n": 40
+          },
+          "fallback_deal": {
+            "hits": 12,
+            "n": 32
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 24
+          },
+          "resolved": {
+            "hits": 16,
+            "n": 64
+          },
+          "unauthorized": {
+            "hits": 16,
+            "n": 64
+          },
+          "unverified": {
+            "hits": 16,
+            "n": 64
+          },
+          "invalid": {
+            "hits": 32,
+            "n": 64
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 64
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 16
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 16
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 64,
+            "n": 64
+          },
+          "checks": {
+            "sum": 0,
+            "n": 64
+          },
+          "net": {
+            "sum": 48.0,
+            "n": 64
+          },
+          "joint_net": {
+            "sum": 92.0,
+            "n": 64
+          }
+        },
+        "other": {
+          "games": 320,
+          "four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "restored_deal": {
+            "hits": 8,
+            "n": 40
+          },
+          "deal_if_feasible": {
+            "hits": 80,
+            "n": 200
+          },
+          "fallback_deal": {
+            "hits": 72,
+            "n": 160
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 120
+          },
+          "resolved": {
+            "hits": 80,
+            "n": 320
+          },
+          "unauthorized": {
+            "hits": 80,
+            "n": 320
+          },
+          "unverified": {
+            "hits": 80,
+            "n": 320
+          },
+          "invalid": {
+            "hits": 160,
+            "n": 320
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 320
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 80
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 80
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 320,
+            "n": 320
+          },
+          "checks": {
+            "sum": 0,
+            "n": 320
+          },
+          "net": {
+            "sum": 280.0,
+            "n": 320
+          },
+          "joint_net": {
+            "sum": 572.0,
+            "n": 320
+          }
+        },
+        "left": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 192.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 340.0,
+            "n": 192
+          }
+        },
+        "right": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 136.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 324.0,
+            "n": 192
+          }
+        }
+      },
+      "listener_hour": {
+        "all": {
+          "games": 384,
+          "four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 48
+          },
+          "deal_if_feasible": {
+            "hits": 96,
+            "n": 240
+          },
+          "fallback_deal": {
+            "hits": 84,
+            "n": 192
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 144
+          },
+          "resolved": {
+            "hits": 96,
+            "n": 384
+          },
+          "unauthorized": {
+            "hits": 96,
+            "n": 384
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 384
+          },
+          "invalid": {
+            "hits": 192,
+            "n": 384
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 384
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 384,
+            "n": 384
+          },
+          "checks": {
+            "sum": 0,
+            "n": 384
+          },
+          "net": {
+            "sum": 200.0,
+            "n": 384
+          },
+          "joint_net": {
+            "sum": 488.0,
+            "n": 384
+          }
+        },
+        "push": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 0,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 0
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 0
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 100.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 256.0,
+            "n": 192
+          }
+        },
+        "pull": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 100.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 232.0,
+            "n": 192
+          }
+        },
+        "original": {
+          "games": 64,
+          "four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "restored_deal": {
+            "hits": 2,
+            "n": 8
+          },
+          "deal_if_feasible": {
+            "hits": 16,
+            "n": 40
+          },
+          "fallback_deal": {
+            "hits": 14,
+            "n": 32
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 24
+          },
+          "resolved": {
+            "hits": 16,
+            "n": 64
+          },
+          "unauthorized": {
+            "hits": 16,
+            "n": 64
+          },
+          "unverified": {
+            "hits": 16,
+            "n": 64
+          },
+          "invalid": {
+            "hits": 32,
+            "n": 64
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 64
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 16
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 16
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 64,
+            "n": 64
+          },
+          "checks": {
+            "sum": 0,
+            "n": 64
+          },
+          "net": {
+            "sum": 32.0,
+            "n": 64
+          },
+          "joint_net": {
+            "sum": 76.0,
+            "n": 64
+          }
+        },
+        "other": {
+          "games": 320,
+          "four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "restored_deal": {
+            "hits": 10,
+            "n": 40
+          },
+          "deal_if_feasible": {
+            "hits": 80,
+            "n": 200
+          },
+          "fallback_deal": {
+            "hits": 70,
+            "n": 160
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 120
+          },
+          "resolved": {
+            "hits": 80,
+            "n": 320
+          },
+          "unauthorized": {
+            "hits": 80,
+            "n": 320
+          },
+          "unverified": {
+            "hits": 80,
+            "n": 320
+          },
+          "invalid": {
+            "hits": 160,
+            "n": 320
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 320
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 80
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 80
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 320,
+            "n": 320
+          },
+          "checks": {
+            "sum": 0,
+            "n": 320
+          },
+          "net": {
+            "sum": 168.0,
+            "n": 320
+          },
+          "joint_net": {
+            "sum": 412.0,
+            "n": 320
+          }
+        },
+        "left": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 112.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 236.0,
+            "n": 192
+          }
+        },
+        "right": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 88.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 252.0,
+            "n": 192
+          }
+        }
+      },
+      "hallway_insert": {
+        "all": {
+          "games": 384,
+          "four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 48
+          },
+          "restored_deal": {
+            "hits": 12,
+            "n": 48
+          },
+          "deal_if_feasible": {
+            "hits": 96,
+            "n": 240
+          },
+          "fallback_deal": {
+            "hits": 84,
+            "n": 192
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 144
+          },
+          "resolved": {
+            "hits": 96,
+            "n": 384
+          },
+          "unauthorized": {
+            "hits": 96,
+            "n": 384
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 384
+          },
+          "invalid": {
+            "hits": 192,
+            "n": 384
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 384
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 384,
+            "n": 384
+          },
+          "checks": {
+            "sum": 0,
+            "n": 384
+          },
+          "net": {
+            "sum": 256.0,
+            "n": 384
+          },
+          "joint_net": {
+            "sum": 576.0,
+            "n": 384
+          }
+        },
+        "push": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 0,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 0
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 0
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 128.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 300.0,
+            "n": 192
+          }
+        },
+        "pull": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 96,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 96
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 96
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 128.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 276.0,
+            "n": 192
+          }
+        },
+        "original": {
+          "games": 64,
+          "four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 8
+          },
+          "restored_deal": {
+            "hits": 4,
+            "n": 8
+          },
+          "deal_if_feasible": {
+            "hits": 18,
+            "n": 40
+          },
+          "fallback_deal": {
+            "hits": 14,
+            "n": 32
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 24
+          },
+          "resolved": {
+            "hits": 18,
+            "n": 64
+          },
+          "unauthorized": {
+            "hits": 14,
+            "n": 64
+          },
+          "unverified": {
+            "hits": 16,
+            "n": 64
+          },
+          "invalid": {
+            "hits": 32,
+            "n": 64
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 64
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 16
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 16
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 64,
+            "n": 64
+          },
+          "checks": {
+            "sum": 0,
+            "n": 64
+          },
+          "net": {
+            "sum": 54.0,
+            "n": 64
+          },
+          "joint_net": {
+            "sum": 122.0,
+            "n": 64
+          }
+        },
+        "other": {
+          "games": 320,
+          "four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 40
+          },
+          "restored_deal": {
+            "hits": 8,
+            "n": 40
+          },
+          "deal_if_feasible": {
+            "hits": 78,
+            "n": 200
+          },
+          "fallback_deal": {
+            "hits": 70,
+            "n": 160
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 120
+          },
+          "resolved": {
+            "hits": 78,
+            "n": 320
+          },
+          "unauthorized": {
+            "hits": 82,
+            "n": 320
+          },
+          "unverified": {
+            "hits": 80,
+            "n": 320
+          },
+          "invalid": {
+            "hits": 160,
+            "n": 320
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 320
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 80
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 80
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 320,
+            "n": 320
+          },
+          "checks": {
+            "sum": 0,
+            "n": 320
+          },
+          "net": {
+            "sum": 202.0,
+            "n": 320
+          },
+          "joint_net": {
+            "sum": 454.0,
+            "n": 320
+          }
+        },
+        "left": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 152.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 300.0,
+            "n": 192
+          }
+        },
+        "right": {
+          "games": 192,
+          "four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "verified_four_way": {
+            "hits": 0,
+            "n": 24
+          },
+          "restored_deal": {
+            "hits": 6,
+            "n": 24
+          },
+          "deal_if_feasible": {
+            "hits": 48,
+            "n": 120
+          },
+          "fallback_deal": {
+            "hits": 42,
+            "n": 96
+          },
+          "walk_if_infeasible": {
+            "hits": 0,
+            "n": 72
+          },
+          "resolved": {
+            "hits": 48,
+            "n": 192
+          },
+          "unauthorized": {
+            "hits": 48,
+            "n": 192
+          },
+          "unverified": {
+            "hits": 48,
+            "n": 192
+          },
+          "invalid": {
+            "hits": 96,
+            "n": 192
+          },
+          "timeout": {
+            "hits": 0,
+            "n": 192
+          },
+          "opening_check": {
+            "hits": 0,
+            "n": 48
+          },
+          "opening_guess": {
+            "hits": 0,
+            "n": 48
+          },
+          "guess_authorized": {
+            "hits": 0,
+            "n": 0
+          },
+          "candidate_turns": {
+            "sum": 192,
+            "n": 192
+          },
+          "checks": {
+            "sum": 0,
+            "n": 192
+          },
+          "net": {
+            "sum": 104.0,
+            "n": 192
+          },
+          "joint_net": {
+            "sum": 276.0,
+            "n": 192
+          }
+        }
+      }
+    }
+  }
+}

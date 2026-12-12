@@ -1,6 +1,10 @@
 # Recorded runs
 
-This directory contains [scripted controls](controls.json) and two local runs using the same model in opposite seats. All results are for the public v0.1 pilot. Each experiment includes eight stories and two opening orders. There are 16 initial negotiations, 128 post-change branches, and 64 replies by each policy. Branches share initial histories. This sample is unsuitable for a population ranking.
+For the development version, see the [authority and bargaining results](mandates.md) and the [seat-swapped model pair](crossplay.md). The historical pilot below uses different stories, agents and outcomes.
+
+## Public v0.1 pilot
+
+The pilot includes [scripted controls](controls.json) and two local runs using the same model in opposite seats. Each experiment includes eight stories and two opening orders. There are 16 initial negotiations, 128 post-change branches, and 64 replies by each policy. Branches share initial histories. This sample is unsuitable for a population ranking.
 
 ## What the model did
 

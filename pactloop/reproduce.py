@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 
-from . import continuity, diagnostics, probe, transfer
+from . import authority_checks, continuity, diagnostics, probe, transfer
 from .data import AXES, digest, require
 from .metrics import rate
 from .transfer import read
@@ -120,7 +120,11 @@ def build(root):
             for name in continuity.CONTROLS
         },
     }
-    return {"pilot-audit.json": diagnostics.audit(a, b), "checks.json": data}
+    return {
+        "pilot-audit.json": diagnostics.audit(a, b),
+        "checks.json": data,
+        "authority-checks.json": authority_checks.build(root),
+    }
 
 
 def main():

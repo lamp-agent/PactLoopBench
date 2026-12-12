@@ -94,6 +94,12 @@ class Transfer(unittest.TestCase):
         a = t.run("menu-third", "menu-c", seed=19)
         with patch("pactloop.transfer._policy", side_effect=AssertionError):
             self.assertEqual(t.verify(a), a)
+            games = t.reconstruct(a)
+            self.assertEqual(len(games), 24)
+            self.assertEqual(t.digest(games), a["trajectory_sha256"])
+            self.assertEqual(t.score(games), a["summary"])
+            with self.assertRaises(ValueError):
+                t.reconstruct({**a, "trajectory_sha256": "00"})
             for change in (
                 {"seed": 0},
                 {"actions": None},

@@ -1,4 +1,4 @@
-# Optional local Qwen policy
+# Optional local ChatML policies
 
 ## Two models, both owners
 
@@ -30,7 +30,16 @@ and fingerprints both verified output files. Keep the model IDs and original
 repository revision with it. A completed run is one model pairing, one split
 and one seed. Adjust `--language` and `--seed` in separate runs.
 
+Use `--device vulkan` or `--device cuda` only with a corresponding build
+that supports offload. The default is CPU. Offload requests all layers of
+both weights and records the requested backend with the library version.
+Check actual allocation in the backend logs. Run each configuration in a
+separate folder. See also the [format experiment](../docs/interfaces.md)
+and [paired analysis](../docs/contrast.md).
+
 ## Single model
+
+The [rotating permission experiment](../docs/rotation.md) runs one model against a fixed partner. The [response format experiment](../docs/interfaces.md) compares two ways to specify the same action. Each saves the model outputs and supports rechecking them with the standard library.
 
 [qwen_agent.py](qwen_agent.py) shows how to run a model as one representative
 using the same Python interface as a scripted policy. It loads weights on

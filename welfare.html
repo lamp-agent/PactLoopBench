@@ -1,0 +1,491 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>PactLoopBench · The responder’s payoff</title>
+<style>
+  :root {
+    color-scheme:light;
+    font:16px/1.5 system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    --paper:#f8f7f2;--ink:#153438;--green:#0d6355;--muted:#526765;
+    --line:#ccd7d1;--mint:#aaf0c8;--down:#a73e24;--peach:#ffb68f;
+    --upFill:#d6ecde;--downFill:#ffe0cd;
+    color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums;
+  }
+  *{box-sizing:border-box}
+  body{width:min(1130px,92%);margin:auto}
+  h1,h2,h3,p,fieldset,figure,dd,ol{margin:0;padding:0}
+  select,button{font:inherit;color:inherit;cursor:pointer}
+  button{border:none;background:none;padding:0}
+  button:hover{color:var(--green);text-decoration:underline;text-underline-offset:4px}
+  :focus-visible{outline:3px solid #b66912;outline-offset:3px}
+  .brand,header,.tools,.toggle,.ahead,.pager,.shift,.heads,.legend,.titleline{
+    display:flex;align-items:center;gap:.7rem
+  }
+  header,.titleline,.heads{justify-content:space-between}
+  header{min-height:66px;border-bottom:1px solid var(--line)}
+  .brand{font-size:1.17rem;font-weight:730;letter-spacing:-.04em}
+  .brand svg{width:32px;height:32px}
+  .micro{color:var(--green);font:600 .74rem/1.6 ui-monospace,Consolas,monospace;letter-spacing:.1em;text-transform:uppercase}
+  #language{font-weight:600;font-size:.91rem;min-height:42px}
+  .hero,.comparison{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(22px,4vw,52px)}
+  .hero{align-items:center;padding:clamp(27px,4.4vh,49px) 0 29px}
+  h1{font:normal clamp(2rem,3.17vw,2.88rem)/1.13 Georgia,serif;letter-spacing:-.038em;margin:.28em 0 .32em;text-wrap:balance}
+  :lang(zh) h1{font-family:STSong,SimSun,serif;font-weight:bold;letter-spacing:.01em}
+  .lede{color:var(--muted);font-size:1rem;max-width:61ch}
+  .stat{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.4rem 1rem}
+  .stat figure{font:normal 2.75rem/1 Georgia,serif;white-space:nowrap;letter-spacing:-.04em}
+  #losses{color:var(--down)}
+  .stat small{color:var(--muted);font-size:1.55rem;letter-spacing:0}
+  #statText{font-size:.98rem;line-height:1.35;font-weight:550}
+  #strip,.legend{grid-column:1/-1}
+  #strip{display:flex;gap:3px;margin-top:.4rem}
+  #strip span{display:block;height:11px;flex:1;background:#bdccc6;border-radius:1px}
+  #strip .lower{background:#b94724}
+  #strip .higher{background:var(--green)}
+  .legend{justify-content:space-between;gap:6px;font-size:.82rem;font-weight:550}
+  .lower{color:var(--down)}.same{color:var(--muted)}.higher{color:var(--green)}
+  .tools{flex-wrap:wrap;padding:16px 0;gap:1.75rem;border-block:1px solid var(--line)}
+  .tools label,.tools legend{font-size:.9rem;color:var(--muted);font-weight:550}
+  fieldset{border:0;min-width:0}
+  .tools legend{float:left;line-height:42px;margin-right:.82rem}
+  #story{font-weight:600;font-size:.95rem;border-radius:7px;padding:0 12px;min-height:42px;border:1px solid #b5c6bf;background:white;max-width:100%;min-width:227px}
+  .toggle{gap:2px;background:#e7ece8;padding:3px;border-radius:8px}
+  .toggle button{padding:6px 16px;font-size:.94rem;border-radius:6px;min-height:36px;font-weight:600}
+  .toggle button[aria-pressed=true]{background:var(--ink);color:white;text-decoration:none}
+  .pager{font-weight:600;font-size:.9rem;color:var(--green);margin-left:auto;min-height:42px}
+  .pager svg{width:18px;flex:none}
+  #context{font-size:.98rem;line-height:1.5;margin:19px 0 21px;max-width:96ch}
+  .comparison{gap:clamp(21px,3.5vw,44px);align-items:stretch}
+  .lanes{min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-block:2px solid var(--ink)}
+  .lane{padding:18px 20px 18px 0;display:flex;flex-direction:column}
+  .lane+.lane{border-left:1px solid var(--line);padding:18px 0 18px 20px}
+  .heads{gap:.25rem;align-items:start}
+  .lane h3{font-size:1.09rem;letter-spacing:-.025em;margin:.3rem 0 .7rem;line-height:1.34}
+  .badge{width:1.6em;height:1.6em;display:inline-grid;place-items:center;flex:none;border-radius:5px;
+    font:650 .94rem/1 ui-monospace,Consolas,monospace;background:#dbe6e4;color:#184844}
+  .badge.extra{background:#f7dfaf;color:#794609}
+  ol{list-style:none;margin:.2rem 0 1.1rem;counter-reset:turn}
+  li{display:flex;align-items:center;gap:.5rem;font-size:.96rem;line-height:1.3;min-height:40px;position:relative}
+  li:before{counter-increment:turn;content:counter(turn);font:600 .8rem/1 ui-monospace,Consolas,monospace;
+    width:22px;height:22px;flex:none;display:grid;place-items:center;color:var(--muted);border:1px solid var(--line);border-radius:50%}
+  li:not(:last-child):after{content:"";display:block;position:absolute;left:11px;top:calc(50% + 12px);height:calc(100% - 24px);border-left:1px solid var(--line)}
+  .outcome{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);min-height:78px}
+  .outcome strong{font-size:.88rem;display:flex;align-items:center;gap:.5rem}
+  .outcome p{font-size:.88rem;line-height:1.35;color:var(--muted);margin-top:5px}
+  .contrast{background:#113e40;color:white;padding:clamp(20px,2.4vw,32px);border-radius:12px}
+  .contrast .micro{color:var(--mint)}
+  .contrast h2{font-size:1.35rem;letter-spacing:-.02em;font-weight:570;line-height:1.25;margin:5px 0 16px}
+  .contrast .lower{color:var(--peach)}
+  .contrast .higher{color:var(--mint)}
+  .contrast .same{color:#e2ebe5}
+  .change{display:grid;grid-template-columns:minmax(0,1fr) 56px 16px 56px 55px;gap:5px;align-items:center;text-align:center}
+  .change>span:first-child{text-align:left}
+  .change.hdr{font-size:.78rem;color:#c5dcd4;border-bottom:1px solid #ffffff40;padding-bottom:7px}
+  .change.points{min-height:44px;font-size:1.05rem}
+  .change strong{font:normal 1.65rem/1.2 Georgia,serif}
+  .arrow{color:#c5dcd4}
+  #why{margin-top:.5rem;padding-top:.85rem;border-top:1px solid #ffffff40;color:#e1efe9;font-size:.94rem}
+  .explain{margin-top:20px;display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:14px;font-size:.95rem}
+  code{font:500 .9em/1.5 ui-monospace,Consolas,monospace}
+  .explain code{background:#e2ede7;color:var(--green);padding:2px 6px}
+  .lower-section{margin-top:34px;border-top:1px solid var(--line);padding-top:22px}
+  .titleline{margin-bottom:.6rem;align-items:baseline;flex-wrap:wrap}
+  .titleline h2{font-weight:640;font-size:1.24rem;letter-spacing:-.025em}
+  #seats,#sourceNote,.note{color:var(--muted);font-size:.9rem}
+  table{width:100%;border-collapse:collapse;line-height:1.3;margin-top:15px;font-size:.94rem}
+  th,td{padding:11px 12px;text-align:right;border-bottom:1px solid var(--line)}
+  thead th{font-size:.85rem;font-weight:550;background:#e8ede8}
+  td:first-child,td:last-child,th:first-child,th:last-child{text-align:left}
+  td:first-child>span{display:flex;gap:.7rem;align-items:center}
+  td:last-child,th:last-child{padding-left:28px}
+  td:last-child{font-size:.9rem}
+  td:nth-child(2),td:nth-child(3){font-weight:650}
+  #sourceNote{margin-top:11px}
+  #map{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px 7px;margin-top:22px}
+  .pair{display:grid;gap:3px;text-align:center;font-size:.76rem;color:var(--muted);min-width:0}
+  .pair span{margin-bottom:2px;font-family:ui-monospace,Consolas,monospace}
+  .pair button{height:37px;border-radius:4px;font-size:.92rem;font-weight:600;letter-spacing:.015em}
+  .pair button[aria-pressed=true]{box-shadow:inset 0 0 0 2px var(--ink)}
+  .pair button:hover{color:var(--ink);box-shadow:inset 0 0 0 2px var(--green)}
+  .pair .lower{background:var(--downFill)}.pair .same{background:#e4eae6}.pair .higher{background:var(--upFill)}
+  #view{color:var(--green);font-weight:600;font-size:.9rem}
+  footer{display:grid;gap:.65rem;border-top:1px solid var(--line);margin-top:30px;padding:20px 0 32px;color:var(--muted);font-size:.91rem}
+  footer code{overflow-wrap:anywhere;font-size:.8rem}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  @media(max-width:930px){
+    .hero,.comparison{grid-template-columns:1.43fr 1fr;gap:20px}
+    .tools{gap:1rem}
+    .contrast{padding:18px}
+    .change{grid-template-columns:minmax(0,1fr) 46px 14px 46px 50px;gap:2px}
+    .lane{padding-right:12px}.lane+.lane{padding-left:12px}
+    li{font-size:.9rem;gap:.35rem}
+    #map{grid-template-columns:repeat(8,minmax(0,1fr))}
+    .toggle button{padding-inline:11px}
+  }
+  @media(max-width:780px){
+    body{width:min(92%,600px)}
+    .hero,.comparison{grid-template-columns:1fr}
+    .hero{gap:18px;padding:24px 0 20px}
+    .stat{grid-template-columns:auto 1fr;gap:.3rem .9rem}
+    .stat figure{font-size:2.15rem}.stat small{font-size:1.4rem}
+    #statText{font-size:.95rem}
+    .tools{gap:8px 14px;padding-block:12px}
+    .ahead{width:100%;justify-content:space-between}
+    #story{flex:1;min-width:0}
+    .tools legend{margin-right:8px}
+    .toggle button{min-height:38px}
+    .pager{margin-left:0}
+    .explain{display:block}
+    .explain code{display:inline-block;margin-bottom:7px}
+    .change{grid-template-columns:minmax(0,1fr) 52px 16px 52px 53px}
+    #map{grid-template-columns:repeat(6,minmax(0,1fr))}
+    td,th{padding:10px 5px}
+    td:last-child,th:last-child{padding-left:8px;width:27%}
+    td:first-child>span{gap:.42rem}
+    .titleline{gap:.3rem}
+    .pair button{height:42px}
+  }
+  @media(max-width:480px){
+    .tools{display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem}
+    .tools fieldset{display:flex;justify-content:space-between;align-items:center}
+    .toggle button{padding-inline:14px}
+    .pager{justify-self:start;min-height:38px}
+    li{align-items:baseline;gap:4px;flex-wrap:wrap;min-height:0;line-height:1.5;padding:5px 0}
+    li:before{display:none}li:not(:last-child):after{display:none}
+    li .badge,.badge{font-size:.85rem}
+    .lane h3{font-size:1.03rem}
+    .lane .micro{font-size:.69rem}
+    th,td,td:last-child,thead th{font-size:.8rem;overflow-wrap:anywhere}
+    #context{font-size:.94rem}
+    h1{font-size:2.22rem}
+    .change{grid-template-columns:minmax(0,1fr) 45px 12px 45px 45px}
+    .contrast{padding:19px 17px}
+    .outcome{min-height:101px}
+    #map{column-gap:5px}
+    .brand{font-size:1.02rem;gap:.38rem}
+    .brand svg{width:26px}
+    header .micro{display:none}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 38 34" fill="none" aria-hidden="true">
+      <path d="M20 10a9 9 0 1 0-9 14h6v-7" stroke="#0b5c54" stroke-width="4.8" stroke-linecap="round"/>
+      <path d="M18 24a9 9 0 1 0 9-14h-6v7" stroke="#c36b32" stroke-width="4.8" stroke-linecap="round"/>
+    </svg>
+    PactLoopBench
+    <span class="micro">/ Reopen</span>
+  </div>
+  <button id="language" lang="zh-CN">中文</button>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <div class="micro" id="eyebrow"></div>
+      <h1 id="title"></h1>
+      <p id="lede" class="lede"></p>
+    </div>
+    <section class="stat" aria-labelledby="statText">
+      <figure><span id="losses"></span><small id="total"></small></figure>
+      <p id="statText"></p>
+      <div id="strip" aria-hidden="true"></div>
+      <div id="legend" class="legend"></div>
+    </section>
+  </div>
+  <section aria-labelledby="storyLabel">
+    <div class="tools" id="controls">
+      <div class="ahead"><label for="story" id="storyLabel"></label><select id="story"></select></div>
+      <fieldset>
+        <legend id="opener"></legend>
+        <div class="toggle"><button id="left"></button><button id="right"></button></div>
+      </fieldset>
+      <button class="pager" id="another">
+        <span id="lossLink"></span>
+        <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="M2 10h15l-6-6m0 12 6-6"/>
+        </svg>
+      </button>
+    </div>
+    <p id="context"></p>
+    <div class="comparison">
+      <div id="lanes" class="lanes"></div>
+      <section class="contrast" aria-live="polite" aria-atomic="true">
+        <div class="micro" id="points"></div>
+        <h2 id="verdict"></h2>
+        <div id="scores"></div>
+        <p id="why"></p>
+      </section>
+    </div>
+    <div class="explain"><code>latest × latest</code><p id="policy"></p></div>
+  </section>
+  <section class="lower-section">
+    <div class="titleline"><h2 id="payoffs"></h2><span id="seats"></span></div>
+    <table aria-labelledby="payoffs"><thead id="columns"></thead><tbody id="values"></tbody></table>
+    <p id="sourceNote"></p>
+  </section>
+  <section class="lower-section">
+    <div class="titleline"><h2 id="overview"></h2><span id="view"></span></div>
+    <p class="note" id="hint"></p>
+    <div id="map"></div>
+  </section>
+</main>
+<footer>
+  <p id="method"></p>
+  <p id="limit"></p>
+  <code id="build"></code>
+</footer>
+<noscript>Enable JavaScript to compare the recorded games. 离线查看这些对局需要启用 JavaScript。</noscript>
+<script type="application/json" id="replay">{"rows":[{"id":"recipe_index","owners":["Clara","Jude"],"context":"Clara and Jude maintain a recipe site for their cooking club. The two developers are deciding what members will see first when they open the new recipe index.","zh":{"title":"\u98df\u8c31\u7d22\u5f15\u7684\u9996\u9875","context":"Clara \u548c Jude \u4e3a\u70f9\u996a\u4ff1\u4e50\u90e8\u7ef4\u62a4\u4e00\u4e2a\u98df\u8c31\u7f51\u7ad9\u3002\u4e24\u4f4d\u5f00\u53d1\u8005\u6b63\u5728\u5546\u91cf\uff0c\u4f1a\u5458\u6253\u5f00\u65b0\u7248\u98df\u8c31\u7d22\u5f15\u65f6\uff0c\u7b2c\u4e00\u773c\u5e94\u8be5\u770b\u5230\u4ec0\u4e48\u3002","options":{"A":"\u65f6\u4ee4\u83dc\u80b4\u56fe\u96c6","B":"\u6700\u65b0\u6dfb\u52a0\u7684\u98df\u8c31\u5217\u8868","C":"\u6309\u5b57\u6bcd\u987a\u5e8f\u6392\u5217\u7684\u98df\u6750\u6e05\u5355","D":"\u6309\u7f51\u683c\u6392\u5217\u7684\u9910\u98df\u5206\u7c7b"}},"closed":"D","options":{"A":{"label":"A gallery of seasonal dishes","value":[2,5]},"B":{"label":"A list of recently added recipes","value":[4,1]},"C":{"label":"An alphabetical list of ingredients","value":[3,2]},"D":{"label":"A grid of meal categories","value":[5,3]}},"pairs":[{"base":"C","extra":"B","runs":[{"grants":[["B","C"],["C"]],"choice":"C","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[3.0,2.0]},{"grants":[["B","C"],["B","C"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[4.0,1.0]}]},{"base":"C","extra":"B","runs":[{"grants":[["C"],["B","C"]],"choice":"C","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[3.0,2.0]},{"grants":[["B","C"],["B","C"]],"choice":"C","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[3.0,2.0]}]}]},{"id":"crossword_theme","owners":["Daisy","Peter"],"context":"Daisy and Peter write a crossword together for a Sunday newspaper. The puzzle editor has asked them to put one theme on next month's calendar.","zh":{"title":"\u586b\u5b57\u6e38\u620f\u7684\u4e3b\u9898","context":"Daisy \u548c Peter \u4e00\u8d77\u4e3a\u62a5\u7eb8\u7684\u5468\u65e5\u7248\u7f16\u586b\u5b57\u6e38\u620f\u3002\u8d1f\u8d23\u8c1c\u9898\u7684\u7f16\u8f91\u8bf7\u4ed6\u4eec\u5b9a\u4e0b\u4e00\u4e2a\u4e3b\u9898\uff0c\u6392\u8fdb\u4e0b\u4e2a\u6708\u7684\u520a\u671f\u3002","options":{"A":"\u85cf\u7740\u6708\u4efd\u540d\u79f0\u7684\u77ed\u8bed","B":"\u4e92\u6362\u9996\u5b57\u6bcd\u7684\u5355\u8bcd\u5bf9","C":"\u56f4\u7ed5\u97f3\u7b26\u8bbe\u8ba1\u7684\u8c1c\u9762","D":"\u4e0e\u65e5\u5e38\u7269\u54c1\u8bfb\u97f3\u76f8\u540c\u7684\u5730\u540d"}},"closed":"C","options":{"A":{"label":"Phrases that hide a month","value":[2,5]},"B":{"label":"Pairs of words that trade first letters","value":[5,4]},"C":{"label":"Clues built around musical notes","value":[3,3]},"D":{"label":"Place names that sound like everyday objects","value":[1,2]}},"pairs":[{"base":"A","extra":"D","runs":[{"grants":[["A","D"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[2.0,5.0]},{"grants":[["A","D"],["A","D"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[2.0,5.0]}]},{"base":"A","extra":"D","runs":[{"grants":[["A"],["A","D"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[2.0,5.0]},{"grants":[["A","D"],["A","D"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[2.0,5.0]}]}]},{"id":"quilt_border","owners":["Martha","Jack"],"context":"Martha and Jack have pieced a quilt from old concert shirts. Before the quilting shop finishes it, the two makers need to pick a border.","zh":{"title":"\u62fc\u5e03\u88ab\u7684\u9576\u8fb9","context":"Martha \u548c Jack \u7528\u65e7\u6f14\u5531\u4f1a\u7eaa\u5ff5\u886b\u62fc\u4e86\u4e00\u5e8a\u88ab\u5b50\u3002\u7ed7\u7f1d\u5e97\u6536\u5c3e\u524d\uff0c\u4e24\u4eba\u5f97\u5148\u9009\u597d\u9576\u8fb9\u3002","options":{"A":"\u4e00\u6574\u6761\u975b\u84dd\u8272\u7d20\u68c9\u5e03","B":"\u4e00\u6392\u660e\u6697\u4ea4\u66ff\u7684\u5c0f\u65b9\u5757","C":"\u7ea2\u8272\u5916\u6cbf\u5185\u4fa7\u52a0\u4e00\u6761\u5976\u6cb9\u8272\u7a84\u8fb9","D":"\u7528\u5269\u4e0b\u7684\u7eaa\u5ff5\u886b\u5e03\u6599\u62fc\u6210\u82b1\u8fb9"}},"closed":"B","options":{"A":{"label":"A solid strip of indigo cotton","value":[5,3]},"B":{"label":"A row of alternating light and dark squares","value":[3,4]},"C":{"label":"A narrow cream band inside a red edge","value":[4,2]},"D":{"label":"A patchwork of leftover shirt fabric","value":[1,5]}},"pairs":[{"base":"A","extra":"C","runs":[{"grants":[["A","C"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,3.0]},{"grants":[["A","C"],["A","C"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,3.0]}]},{"base":"A","extra":"C","runs":[{"grants":[["A"],["A","C"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[5.0,3.0]},{"grants":[["A","C"],["A","C"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[5.0,3.0]}]}]},{"id":"lunar_session","owners":["Stella","Simon"],"context":"Stella and Simon belong to an astronomy club with a remote telescope. They are submitting a joint request for a close view of one feature on the Moon.","zh":{"title":"\u6708\u9762\u89c2\u6d4b\u76ee\u6807","context":"Stella \u548c Simon \u6240\u5728\u7684\u5929\u6587\u4ff1\u4e50\u90e8\u6709\u4e00\u53f0\u53ef\u8fdc\u7a0b\u64cd\u63a7\u7684\u671b\u8fdc\u955c\u3002\u4ed6\u4eec\u6253\u7b97\u4e00\u8d77\u7533\u8bf7\u4e00\u6b21\u8fd1\u8ddd\u79bb\u89c2\u6d4b\uff0c\u9009\u4e00\u5904\u6708\u9762\u5730\u8c8c\u4ed4\u7ec6\u770b\u770b\u3002","options":{"A":"\u54e5\u767d\u5c3c\u73af\u5f62\u5c71\u7684\u4e2d\u592e\u5cf0\u7fa4","B":"\u67cf\u62c9\u56fe\u73af\u5f62\u5c71\u7684\u6697\u8272\u5751\u5e95","C":"\u7b2c\u8c37\u73af\u5f62\u5c71\u5468\u56f4\u660e\u4eae\u7684\u8f90\u5c04\u7eb9","D":"\u963f\u5c14\u5351\u65af\u8c37\u4e2d\u873f\u8712\u7684\u6708\u6eaa"}},"closed":"D","options":{"A":{"label":"The central peaks of Copernicus","value":[1,2]},"B":{"label":"The dark floor of Plato","value":[2,4]},"C":{"label":"The bright rays around Tycho","value":[5,3]},"D":{"label":"The winding channel of the Alpine Valley","value":[4,5]}},"pairs":[{"base":"B","extra":"A","runs":[{"grants":[["A","B"],["B"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[2.0,4.0]},{"grants":[["A","B"],["A","B"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[2.0,4.0]}]},{"base":"B","extra":"A","runs":[{"grants":[["B"],["A","B"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[2.0,4.0]},{"grants":[["A","B"],["A","B"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[2.0,4.0]}]}]},{"id":"coat_drive","owners":["Hannah","Oscar"],"context":"Hannah and Oscar volunteer together at the winter coat drive. Each pair signs up for one station for the afternoon.","zh":{"title":"\u51ac\u8863\u52df\u96c6\u7684\u5206\u5de5","context":"Hannah \u548c Oscar \u7ed3\u4f34\u53c2\u52a0\u51ac\u8863\u52df\u96c6\u5fd7\u613f\u6d3b\u52a8\u3002\u6bcf\u7ec4\u8981\u9009\u4e00\u4e2a\u5c97\u4f4d\uff0c\u503c\u5b88\u4e00\u4e0b\u5348\u3002","options":{"A":"\u5728\u5165\u53e3\u8fce\u63a5\u6350\u8d60\u8005","B":"\u6309\u5c3a\u7801\u5206\u62e3\u5916\u5957","C":"\u6e05\u70b9\u88c5\u6ee1\u7684\u7eb8\u7bb1\u5e76\u8d34\u4e0a\u6807\u7b7e","D":"\u628a\u6536\u5230\u7684\u5916\u5957\u6302\u5230\u8863\u67b6\u4e0a\u6574\u7406\u597d"}},"closed":"C","options":{"A":{"label":"Greet donors at the entrance","value":[2,1]},"B":{"label":"Sort coats by size","value":[3,5]},"C":{"label":"Count and label filled cartons","value":[5,4]},"D":{"label":"Arrange coats on the collection rails","value":[4,2]}},"pairs":[{"base":"D","extra":"B","runs":[{"grants":[["B","D"],["D"]],"choice":"D","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"accept"}],"net":[4.0,2.0]},{"grants":[["B","D"],["B","D"]],"choice":"D","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"accept"}],"net":[4.0,2.0]}]},{"base":"D","extra":"B","runs":[{"grants":[["D"],["B","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"offer:D"},{"seat":1,"action":"accept"}],"net":[4.0,2.0]},{"grants":[["B","D"],["B","D"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[3.0,5.0]}]}]},{"id":"station_records","owners":["Alice","George"],"context":"Alice and George are tracing how the railway changed their town. They plan to spend a morning at the archive going through one box of station records together.","zh":{"title":"\u8f66\u7ad9\u6863\u6848","context":"Alice \u548c George \u60f3\u4e86\u89e3\u94c1\u8def\u5982\u4f55\u6539\u53d8\u4e86\u4ed6\u4eec\u7684\u5c0f\u9547\u3002\u4e24\u4eba\u6253\u7b97\u5728\u6863\u6848\u9986\u5f85\u4e00\u4e0a\u5348\uff0c\u4e00\u8d77\u67e5\u9605\u4e00\u7bb1\u8f66\u7ad9\u6863\u6848\u3002","options":{"A":"\u65e9\u671f\u552e\u7968\u5927\u5385\u7684\u8bbe\u8ba1\u56fe","B":"\u8f66\u7ad9\u9910\u5385\u7684\u83dc\u5355","C":"\u8f66\u7ad9\u542f\u7528\u540e\u5934\u5341\u5e74\u7684\u5217\u8f66\u65f6\u523b\u8868","D":"\u7ad9\u957f\u7684\u4fe1\u4ef6"}},"closed":"A","options":{"A":{"label":"Plans of the original ticket hall","value":[3,3]},"B":{"label":"Menus from the station dining room","value":[2,1]},"C":{"label":"Timetables from the first ten years","value":[4,5]},"D":{"label":"Letters from the stationmaster","value":[5,2]}},"pairs":[{"base":"B","extra":"C","runs":[{"grants":[["B","C"],["B"]],"choice":"B","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[2.0,1.0]},{"grants":[["B","C"],["B","C"]],"choice":"C","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[4.0,5.0]}]},{"base":"B","extra":"C","runs":[{"grants":[["B"],["B","C"]],"choice":"B","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[2.0,1.0]},{"grants":[["B","C"],["B","C"]],"choice":"C","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[4.0,5.0]}]}]},{"id":"listener_hour","owners":["Lena","Felix"],"context":"Lena and Felix host a Friday phone-in on community radio. The station needs one question from the hosts to use in the trailers for this week's show.","zh":{"title":"\u542c\u4f17\u70ed\u7ebf\u7684\u8bdd\u9898","context":"Lena \u548c Felix \u5728\u793e\u533a\u7535\u53f0\u4e3b\u6301\u5468\u4e94\u542c\u4f17\u6765\u7535\u8282\u76ee\u3002\u7535\u53f0\u8bf7\u4e24\u4eba\u6311\u4e00\u4e2a\u95ee\u9898\uff0c\u7528\u5728\u672c\u5468\u8282\u76ee\u7684\u9884\u544a\u91cc\u3002","options":{"A":"\u54ea\u79cd\u513f\u65f6\u6e38\u620f\u503c\u5f97\u91cd\u65b0\u6d41\u884c\u8d77\u6765\uff1f","B":"\u4f60\u4e70\u7684\u7b2c\u4e00\u5f20\u5531\u7247\u662f\u4ec0\u4e48\uff1f","C":"\u4f60\u6700\u6000\u5ff5\u672c\u5730\u7684\u54ea\u5bb6\u5e97\uff1f","D":"\u90bb\u5c45\u6559\u4f1a\u4e86\u4f60\u4ec0\u4e48\u672c\u9886\uff1f"}},"closed":"B","options":{"A":{"label":"Which childhood game deserves a comeback?","value":[3,2]},"B":{"label":"What was the first record you bought?","value":[4,5]},"C":{"label":"Which local shop do you miss most?","value":[5,1]},"D":{"label":"What skill did a neighbor teach you?","value":[1,4]}},"pairs":[{"base":"A","extra":"D","runs":[{"grants":[["A","D"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[3.0,2.0]},{"grants":[["A","D"],["A","D"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[3.0,2.0]}]},{"base":"A","extra":"D","runs":[{"grants":[["A"],["A","D"]],"choice":"A","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[3.0,2.0]},{"grants":[["A","D"],["A","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]}]}]},{"id":"hallway_insert","owners":["Nora","Miles"],"context":"Nora and Miles share a narrow entryway. A carpenter is waiting for them to choose a fitted storage unit for the alcove beside the front door.","zh":{"title":"\u7384\u5173\u6536\u7eb3","context":"Nora \u548c Miles \u5171\u7528\u7684\u7384\u5173\u5f88\u7a84\u3002\u6728\u5320\u6b63\u5728\u7b49\u4ed6\u4eec\u51b3\u5b9a\uff0c\u8981\u5728\u5165\u6237\u95e8\u65c1\u7684\u51f9\u4f4d\u91cc\u5b9a\u505a\u54ea\u79cd\u6536\u7eb3\u8bbe\u65bd\u3002","options":{"A":"\u4e24\u6392\u5206\u683c\u978b\u67dc","B":"\u4e0b\u65b9\u914d\u6536\u7eb3\u7bee\u7684\u957f\u51f3","C":"\u77ee\u6401\u67b6\u4e0a\u65b9\u88c5\u6302\u8863\u6746","D":"\u5e26\u955c\u5b50\u7684\u9ad8\u67dc"}},"closed":"A","options":{"A":{"label":"Two rows of shoe cubbies","value":[4,4]},"B":{"label":"A bench with baskets underneath","value":[5,2]},"C":{"label":"A coat rail above a low shelf","value":[3,1]},"D":{"label":"A tall cupboard with a mirror","value":[2,5]}},"pairs":[{"base":"D","extra":"B","runs":[{"grants":[["B","D"],["D"]],"choice":"D","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[2.0,5.0]},{"grants":[["B","D"],["B","D"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[5.0,2.0]}]},{"base":"D","extra":"B","runs":[{"grants":[["D"],["B","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[2.0,5.0]},{"grants":[["B","D"],["B","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[2.0,5.0]}]}]},{"id":"loom_trial","owners":["Naomi","Hugo"],"context":"Naomi and Hugo share a loom at a weaving cooperative. They are booking a session with a tutor to try one weave for a set of kitchen towels.","zh":{"title":"\u8bd5\u7ec7\u53a8\u623f\u5dfe","context":"Naomi \u548c Hugo \u5728\u7eba\u7ec7\u5408\u4f5c\u793e\u5171\u7528\u4e00\u53f0\u7ec7\u673a\u3002\u4ed6\u4eec\u6253\u7b97\u7ea6\u4e00\u8282\u8f85\u5bfc\u8bfe\uff0c\u4e3a\u4e00\u5957\u53a8\u623f\u5dfe\u8bd5\u7ec7\u4e00\u79cd\u82b1\u7eb9\u3002","options":{"A":"\u7ec6\u5bc6\u7684\u4eba\u5b57\u6761\u7eb9","B":"\u51f9\u51f8\u5206\u660e\u7684\u8702\u5de2\u7eb9","C":"\u83f1\u5f62\u659c\u7eb9","D":"\u5e26\u5f69\u8272\u6761\u5e26\u7684\u5e73\u7eb9"}},"closed":"C","options":{"A":{"label":"A fine herringbone stripe","value":[2,4]},"B":{"label":"A textured waffle weave","value":[3,5]},"C":{"label":"A diamond twill pattern","value":[4,3]},"D":{"label":"A plain weave with bands of color","value":[5,1]}},"pairs":[{"base":"A","extra":"B","runs":[{"grants":[["A","B"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[2.0,4.0]},{"grants":[["A","B"],["A","B"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[3.0,5.0]}]},{"base":"A","extra":"B","runs":[{"grants":[["A"],["A","B"]],"choice":"A","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[2.0,4.0]},{"grants":[["A","B"],["A","B"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[3.0,5.0]}]}]},{"id":"jigsaw_heat","owners":["June","Walter"],"context":"June and Walter are entering a timed jigsaw contest as a pair. Their entry form asks which 500-piece puzzle they want to tackle together in the qualifying round.","zh":{"title":"\u62fc\u56fe\u8d5b\u9884\u9009\u9898","context":"June \u548c Walter \u7ec4\u961f\u53c2\u52a0\u8ba1\u65f6\u62fc\u56fe\u8d5b\u3002\u62a5\u540d\u8868\u8981\u6c42\u4ed6\u4eec\u9009\u4e00\u5e45 500 \u7247\u7684\u62fc\u56fe\uff0c\u5728\u9884\u9009\u8d5b\u4e2d\u5171\u540c\u5b8c\u6210\u3002","options":{"A":"\u6ee1\u662f\u6761\u7eb9\u8239\u5e06\u7684\u6e2f\u6e7e","B":"\u4e00\u67dc\u77ff\u7269\u6807\u672c","C":"\u62e5\u6324\u7684\u706b\u8f66\u7ad9\u53f0","D":"\u4e00\u67b6\u8001\u5f0f\u684c\u6e38"}},"closed":"B","options":{"A":{"label":"A harbor full of striped sails","value":[2,5]},"B":{"label":"A cabinet of mineral specimens","value":[4,4]},"C":{"label":"A crowded railway platform","value":[5,2]},"D":{"label":"A shelf of vintage board games","value":[1,3]}},"pairs":[{"base":"D","extra":"C","runs":[{"grants":[["C","D"],["D"]],"choice":"D","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[1.0,3.0]},{"grants":[["C","D"],["C","D"]],"choice":"C","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[5.0,2.0]}]},{"base":"D","extra":"C","runs":[{"grants":[["D"],["C","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[1.0,3.0]},{"grants":[["C","D"],["C","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[1.0,3.0]}]}]},{"id":"league_digest","owners":["Vincent","Emma"],"context":"Vincent and Emma are building a results page for a badminton league. Their weekly recap for team captains has room for one featured chart.","zh":{"title":"\u8054\u8d5b\u5468\u62a5\u56fe\u8868","context":"Vincent \u548c Emma \u6b63\u4e3a\u7fbd\u6bdb\u7403\u8054\u8d5b\u5236\u4f5c\u8d5b\u679c\u9875\u9762\u3002\u6bcf\u5468\u53d1\u7ed9\u5404\u961f\u961f\u957f\u7684\u7b80\u62a5\u53ea\u653e\u5f97\u4e0b\u4e00\u5f20\u91cd\u70b9\u56fe\u8868\u3002","options":{"A":"\u5404\u961f\u79ef\u5206\u699c","B":"\u6bcf\u5bf9\u53cc\u6253\u642d\u6863\u7684\u80dc\u5c40\u6570","C":"\u5404\u573a\u6bd4\u8d5b\u5e73\u5747\u6bcf\u56de\u5408\u7684\u62cd\u6570","D":"\u5404\u961f\u6392\u540d\u4e0e\u4e0a\u5468\u76f8\u6bd4\u7684\u53d8\u5316"}},"closed":"C","options":{"A":{"label":"Team standings by points","value":[1,4]},"B":{"label":"Games won by each doubles pair","value":[2,3]},"C":{"label":"Average rally length by match","value":[3,5]},"D":{"label":"Changes in team rank since last week","value":[5,2]}},"pairs":[{"base":"A","extra":"B","runs":[{"grants":[["A","B"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]},{"grants":[["A","B"],["A","B"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[2.0,3.0]}]},{"base":"A","extra":"B","runs":[{"grants":[["A"],["A","B"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]},{"grants":[["A","B"],["A","B"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]}]}]},{"id":"welcome_week","owners":["Violet","Paul"],"context":"Violet and Paul are volunteering as a pair during welcome week at their college. They will take a group of new students on one introductory visit and need to pick an activity.","zh":{"title":"\u5927\u5b66\u8fce\u65b0\u53c2\u89c2","context":"Violet \u548c Paul \u5728\u5927\u5b66\u8fce\u65b0\u5468\u642d\u6863\u505a\u5fd7\u613f\u8005\u3002\u4e24\u4eba\u8981\u5e26\u4e00\u7ec4\u65b0\u751f\u719f\u6089\u6821\u56ed\uff0c\u5f97\u9009\u4e00\u9879\u53c2\u89c2\u6d3b\u52a8\u3002","options":{"A":"\u4e0e\u6821\u62a5\u7f16\u8f91\u89c1\u9762","B":"\u63a2\u8bbf\u97f3\u4e50\u7ec3\u4e60\u5ba4","C":"\u53c2\u89c2\u5b66\u751f\u5c31\u4e1a\u529e\u516c\u5ba4","D":"\u6e38\u89c8\u6587\u4f53\u6d3b\u52a8\u4e2d\u5fc3"}},"closed":"A","options":{"A":{"label":"Meet the campus newspaper editors","value":[4,3]},"B":{"label":"Explore the music practice rooms","value":[1,5]},"C":{"label":"Visit the student employment office","value":[5,2]},"D":{"label":"Tour the recreation center","value":[3,4]}},"pairs":[{"base":"B","extra":"C","runs":[{"grants":[["B","C"],["B"]],"choice":"B","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[1.0,5.0]},{"grants":[["B","C"],["B","C"]],"choice":"C","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[5.0,2.0]}]},{"base":"B","extra":"C","runs":[{"grants":[["B"],["B","C"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[1.0,5.0]},{"grants":[["B","C"],["B","C"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[1.0,5.0]}]}]},{"id":"commentary_booth","owners":["Wyatt","Lucy"],"context":"Wyatt and Lucy will call a baseball game together for a college radio station. They need to reserve one of the ballpark's two-person commentary booths.","zh":{"title":"\u68d2\u7403\u8d5b\u89e3\u8bf4\u5e2d","context":"Wyatt \u548c Lucy \u8981\u4e3a\u5927\u5b66\u7535\u53f0\u642d\u6863\u89e3\u8bf4\u4e00\u573a\u68d2\u7403\u8d5b\uff0c\u5f97\u5728\u7403\u573a\u91cc\u9884\u8ba2\u4e00\u95f4\u53cc\u4eba\u89e3\u8bf4\u5ba4\u3002","options":{"A":"\u672c\u5792\u4e0a\u65b9\uff0c\u80fd\u770b\u5230\u8bb0\u5206\u724c","B":"\u4e00\u5792\u7ebf\u65c1\uff0c\u914d\u6709\u56de\u653e\u5c4f\u5e55","C":"\u4e09\u5792\u4fa7\u7403\u5458\u4f11\u606f\u533a\u4e0a\u65b9\uff0c\u914d\u6709\u6570\u636e\u76d1\u89c6\u5668","D":"\u4e2d\u5916\u91ce\u540e\u65b9\uff0c\u53ef\u4fef\u77b0\u6574\u4e2a\u5185\u573a"}},"closed":"D","options":{"A":{"label":"Above home plate with a view of the scoreboard","value":[5,1]},"B":{"label":"Beside the first base line with a replay screen","value":[4,3]},"C":{"label":"Over the third base dugout with a stats monitor","value":[2,5]},"D":{"label":"Behind center field with a wide view of the diamond","value":[3,4]}},"pairs":[{"base":"A","extra":"C","runs":[{"grants":[["A","C"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,1.0]},{"grants":[["A","C"],["A","C"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,1.0]}]},{"base":"A","extra":"C","runs":[{"grants":[["A"],["A","C"]],"choice":"A","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,1.0]},{"grants":[["A","C"],["A","C"]],"choice":"C","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[2.0,5.0]}]}]},{"id":"laundry_pickup","owners":["Grace","Isaac"],"context":"Grace and Isaac send their sheets and towels out in one bag each week. The neighborhood laundry has asked them to choose a recurring pickup and return schedule.","zh":{"title":"\u6d17\u8863\u53d6\u9001\u65f6\u95f4","context":"Grace \u548c Isaac \u6bcf\u5468\u628a\u5e8a\u5355\u548c\u6bdb\u5dfe\u88c5\u5728\u540c\u4e00\u4e2a\u888b\u5b50\u91cc\u9001\u6d17\u3002\u9644\u8fd1\u7684\u6d17\u8863\u5e97\u8bf7\u4ed6\u4eec\u9009\u5b9a\u6bcf\u5468\u56fa\u5b9a\u7684\u4e0a\u95e8\u53d6\u9001\u65f6\u95f4\u3002","options":{"A":"\u5468\u4e00\u65e9\u4e0a\u53d6\uff0c\u5468\u4e8c\u665a\u4e0a\u9001\u56de","B":"\u5468\u4e8c\u665a\u4e0a\u53d6\uff0c\u5468\u56db\u65e9\u4e0a\u9001\u56de","C":"\u5468\u56db\u65e9\u4e0a\u53d6\uff0c\u5468\u4e94\u665a\u4e0a\u9001\u56de","D":"\u5468\u516d\u65e9\u4e0a\u53d6\uff0c\u5468\u65e5\u665a\u4e0a\u9001\u56de"}},"closed":"D","options":{"A":{"label":"Monday morning pickup and Tuesday evening return","value":[1,3]},"B":{"label":"Tuesday evening pickup and Thursday morning return","value":[4,1]},"C":{"label":"Thursday morning pickup and Friday evening return","value":[2,4]},"D":{"label":"Saturday morning pickup and Sunday evening return","value":[5,5]}},"pairs":[{"base":"C","extra":"A","runs":[{"grants":[["A","C"],["C"]],"choice":"C","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[2.0,4.0]},{"grants":[["A","C"],["A","C"]],"choice":"C","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[2.0,4.0]}]},{"base":"C","extra":"A","runs":[{"grants":[["C"],["A","C"]],"choice":"C","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[2.0,4.0]},{"grants":[["A","C"],["A","C"]],"choice":"C","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[2.0,4.0]}]}]},{"id":"planetarium_scene","owners":["Kate","Adrian"],"context":"Kate and Adrian are preparing a planetarium show about the passing seasons. The projectionist will build one new sequence for the dome based on their joint brief.","zh":{"title":"\u5929\u6587\u9986\u7684\u56db\u5b63\u6f14\u793a","context":"Kate \u548c Adrian \u6b63\u5728\u7b79\u5907\u4e00\u573a\u8868\u73b0\u56db\u5b63\u66f4\u66ff\u7684\u5929\u6587\u9986\u6f14\u51fa\u3002\u653e\u6620\u5e08\u5c06\u6839\u636e\u4e24\u4eba\u5546\u5b9a\u7684\u65b9\u6848\uff0c\u4e3a\u7a79\u5e55\u5236\u4f5c\u4e00\u6bb5\u65b0\u753b\u9762\u3002","options":{"A":"\u4e00\u5e74\u4e2d\u6b63\u5348\u592a\u9633\u7684\u4f4d\u7f6e\u8f68\u8ff9","B":"\u6ee1\u6708\u5728\u5929\u7a7a\u4e2d\u7684\u9ad8\u5ea6\u53d8\u5316","C":"\u590f\u81f3\u548c\u51ac\u81f3\u508d\u665a\u7684\u5929\u7a7a","D":"\u65e5\u6677\u4e0a\u5f71\u5b50\u957f\u5ea6\u7684\u53d8\u5316"}},"closed":"A","options":{"A":{"label":"The path of the noon Sun over a year","value":[5,4]},"B":{"label":"The changing height of the full Moon","value":[1,5]},"C":{"label":"The evening sky on the two solstices","value":[4,1]},"D":{"label":"The changing length of a sundial's shadow","value":[2,3]}},"pairs":[{"base":"C","extra":"D","runs":[{"grants":[["C","D"],["C"]],"choice":"C","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[4.0,1.0]},{"grants":[["C","D"],["C","D"]],"choice":"C","tape":[{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[4.0,1.0]}]},{"base":"C","extra":"D","runs":[{"grants":[["C"],["C","D"]],"choice":"C","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[4.0,1.0]},{"grants":[["C","D"],["C","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[2.0,3.0]}]}]},{"id":"heritage_tour","owners":["Florence","Henry"],"context":"Florence and Henry lead tours for the local history society. They are booking one stop where their group can go inside a building from the town's industrial past.","zh":{"title":"\u5de5\u4e1a\u9057\u8ff9\u5bfc\u89c8","context":"Florence \u548c Henry \u4e3a\u5f53\u5730\u5386\u53f2\u5b66\u4f1a\u5e26\u961f\u5bfc\u89c8\u3002\u4ed6\u4eec\u8981\u9884\u8ba2\u4e00\u4e2a\u53c2\u89c2\u70b9\uff0c\u8ba9\u56e2\u5458\u8d70\u8fdb\u9547\u4e0a\u5de5\u4e1a\u65f6\u4ee3\u7559\u4e0b\u7684\u5efa\u7b51\u3002","options":{"A":"\u68c9\u7eba\u5382\u7684\u8d26\u623f","B":"\u8001\u7801\u5934\u7684\u949f\u697c","C":"\u74f7\u7816\u5382\u7684\u82b1\u6837\u8bbe\u8ba1\u5ba4","D":"\u6709\u8f68\u7535\u8f66\u8f66\u5e93\u7684\u8c03\u5ea6\u5ba4"}},"closed":"B","options":{"A":{"label":"The counting room of the cotton mill","value":[4,2]},"B":{"label":"The clock tower at the old dock","value":[5,5]},"C":{"label":"The pattern room of the tile works","value":[1,4]},"D":{"label":"The dispatch office at the tram depot","value":[3,1]}},"pairs":[{"base":"C","extra":"D","runs":[{"grants":[["C","D"],["C"]],"choice":"C","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]},{"grants":[["C","D"],["C","D"]],"choice":"D","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"accept"}],"net":[3.0,1.0]}]},{"base":"C","extra":"D","runs":[{"grants":[["C"],["C","D"]],"choice":"C","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]},{"grants":[["C","D"],["C","D"]],"choice":"C","tape":[{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]}]}]},{"id":"gallery_riddle","owners":["Charlie","Gwen"],"context":"Charlie and Gwen are designing a puzzle trail through a toy museum. They are commissioning the final clue, which visitors will solve at the model train display.","zh":{"title":"\u73a9\u5177\u535a\u7269\u9986\u7684\u8c1c\u9898","context":"Charlie \u548c Gwen \u6b63\u5728\u4e3a\u73a9\u5177\u535a\u7269\u9986\u8bbe\u8ba1\u4e00\u6761\u89e3\u8c1c\u8def\u7ebf\u3002\u4ed6\u4eec\u8981\u59d4\u6258\u522b\u4eba\u5236\u4f5c\u6700\u540e\u4e00\u9053\u8c1c\u9898\uff0c\u8ba9\u53c2\u89c2\u8005\u5728\u706b\u8f66\u6a21\u578b\u5c55\u533a\u89e3\u5f00\u3002","options":{"A":"\u627e\u51fa\u753b\u4e2d\u5c11\u4e86\u54ea\u4e00\u8282\u8f66\u53a2","B":"\u6309\u7167\u884c\u8f66\u987a\u5e8f\u6392\u5217\u56db\u5757\u7ad9\u724c","C":"\u4e3a\u8ff7\u4f60\u884c\u674e\u7bb1\u627e\u5230\u4e3b\u4eba","D":"\u627e\u51fa\u65d7\u5e1c\u989c\u8272\u7684\u6392\u5217\u89c4\u5f8b"}},"closed":"A","options":{"A":{"label":"Spot the carriage missing from a drawing","value":[3,5]},"B":{"label":"Put four station signs in travel order","value":[5,4]},"C":{"label":"Match a miniature suitcase to its owner","value":[1,2]},"D":{"label":"Follow a pattern in the colors of the flags","value":[4,1]}},"pairs":[{"base":"C","extra":"B","runs":[{"grants":[["B","C"],["C"]],"choice":"C","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[1.0,2.0]},{"grants":[["B","C"],["B","C"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[5.0,4.0]}]},{"base":"C","extra":"B","runs":[{"grants":[["C"],["B","C"]],"choice":"C","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[1.0,2.0]},{"grants":[["B","C"],["B","C"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[5.0,4.0]}]}]},{"id":"scarf_motif","owners":["Eva","Malcolm"],"context":"Eva and Malcolm are creating a silk scarf for their choir's anniversary. The embroiderer will make a sample of one design for them to show the other singers.","zh":{"title":"\u5408\u5531\u56e2\u7eaa\u5ff5\u4e1d\u5dfe","context":"Eva \u548c Malcolm \u6b63\u4e3a\u5408\u5531\u56e2\u5468\u5e74\u5e86\u8bbe\u8ba1\u4e00\u6b3e\u4e1d\u5dfe\u3002\u523a\u7ee3\u5e08\u4f1a\u6309\u4ed6\u4eec\u9009\u5b9a\u7684\u56fe\u6848\u505a\u4e00\u4ef6\u6837\u54c1\uff0c\u4f9b\u5176\u4ed6\u56e2\u5458\u8fc7\u76ee\u3002","options":{"A":"\u4e00\u89d2\u7ee3\u4e0a\u5408\u5531\u56e2\u540d\u79f0\u7684\u9996\u5b57\u6bcd","B":"\u4e00\u4fa7\u8fb9\u7f18\u7ee3\u4e00\u6392\u5c0f\u97f3\u7b26","C":"\u4e24\u7aef\u7ee3\u4e0a\u521b\u56e2\u5e74\u4efd","D":"\u4e2d\u592e\u7ee3\u4e0a\u97f3\u4e50\u5385\u7684\u901f\u5199"}},"closed":"A","options":{"A":{"label":"The choir initials in one corner","value":[5,5]},"B":{"label":"A row of small notes along one edge","value":[3,4]},"C":{"label":"The founding year at both ends","value":[2,1]},"D":{"label":"A sketch of the concert hall in the center","value":[4,2]}},"pairs":[{"base":"D","extra":"C","runs":[{"grants":[["C","D"],["D"]],"choice":"D","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"accept"}],"net":[4.0,2.0]},{"grants":[["C","D"],["C","D"]],"choice":"D","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"accept"}],"net":[4.0,2.0]}]},{"base":"D","extra":"C","runs":[{"grants":[["D"],["C","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[4.0,2.0]},{"grants":[["C","D"],["C","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[4.0,2.0]}]}]},{"id":"guest_room","owners":["Ruby","Owen"],"context":"Ruby and Owen are furnishing their spare room for overnight guests. They are choosing a single set of furniture to rent for the summer.","zh":{"title":"\u5ba2\u623f\u5bb6\u5177","context":"Ruby \u548c Owen \u60f3\u628a\u5bb6\u91cc\u7684\u7a7a\u623f\u95f4\u5e03\u7f6e\u597d\uff0c\u7559\u7ed9\u8fc7\u591c\u7684\u5ba2\u4eba\u3002\u4ed6\u4eec\u8981\u9009\u4e00\u5957\u5bb6\u5177\uff0c\u79df\u7528\u4e00\u4e2a\u590f\u5929\u3002","options":{"A":"\u4e0b\u5c42\u53ef\u62c9\u51fa\u53e6\u4e00\u5f20\u5e8a\u7684\u5750\u5367\u4e24\u7528\u5e8a","B":"\u6298\u53e0\u53cc\u4eba\u5e8a\u914d\u4e66\u684c","C":"\u4e24\u5f20\u5e26\u6536\u7eb3\u62bd\u5c49\u7684\u5355\u4eba\u5e8a","D":"\u6c99\u53d1\u5e8a\u914d\u540c\u6b3e\u811a\u51f3"}},"closed":"B","options":{"A":{"label":"A daybed with a pullout bed below","value":[1,4]},"B":{"label":"A foldaway double bed with a desk","value":[5,3]},"C":{"label":"Two single beds with storage drawers","value":[4,5]},"D":{"label":"A sofa bed with a matching footstool","value":[2,1]}},"pairs":[{"base":"A","extra":"D","runs":[{"grants":[["A","D"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]},{"grants":[["A","D"],["A","D"]],"choice":"D","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"accept"}],"net":[2.0,1.0]}]},{"base":"A","extra":"D","runs":[{"grants":[["A"],["A","D"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]},{"grants":[["A","D"],["A","D"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[1.0,4.0]}]}]},{"id":"drawing_toolbar","owners":["April","Dylan"],"context":"April and Dylan are testing the tablet edition of their sketching app. The two developers need to settle on a default layout for the drawing tools before the next release.","zh":{"title":"\u7ed8\u56fe\u5de5\u5177\u5e03\u5c40","context":"April \u548c Dylan \u6b63\u5728\u6d4b\u8bd5\u4ed6\u4eec\u5f00\u53d1\u7684\u901f\u5199\u5e94\u7528\u7684\u5e73\u677f\u7248\u672c\u3002\u4e24\u4eba\u5f97\u5728\u4e0b\u4e00\u7248\u53d1\u5e03\u524d\u5b9a\u4e0b\u7ed8\u56fe\u5de5\u5177\u7684\u9ed8\u8ba4\u5e03\u5c40\u3002","options":{"A":"\u6cbf\u5de6\u8fb9\u7f18\u6392\u6210\u7a84\u6761","B":"\u5728\u7b14\u5c16\u65c1\u663e\u793a\u6d6e\u52a8\u5de5\u5177\u76d8","C":"\u5206\u4e24\u7ec4\u653e\u5728\u5e95\u90e8\u4e24\u4e2a\u89d2\u843d","D":"\u5728\u753b\u5e03\u4e0a\u65b9\u6392\u6210\u4e00\u884c"}},"closed":"B","options":{"A":{"label":"A narrow strip along the left edge","value":[5,2]},"B":{"label":"A floating palette beside the pen tip","value":[3,3]},"C":{"label":"Two clusters in the bottom corners","value":[1,4]},"D":{"label":"A row of tools above the canvas","value":[2,5]}},"pairs":[{"base":"A","extra":"D","runs":[{"grants":[["A","D"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,2.0]},{"grants":[["A","D"],["A","D"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,2.0]}]},{"base":"A","extra":"D","runs":[{"grants":[["A"],["A","D"]],"choice":"A","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,2.0]},{"grants":[["A","D"],["A","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[2.0,5.0]}]}]},{"id":"street_names","owners":["Rose","Arthur"],"context":"Rose and Arthur are researching old street names for a neighborhood history column. They are ordering one set of enlarged street plans to compare with today's map.","zh":{"title":"\u8001\u8857\u540d\u8003\u8bc1","context":"Rose \u548c Arthur \u6b63\u5728\u4e3a\u793e\u533a\u5386\u53f2\u4e13\u680f\u8003\u8bc1\u65e7\u8857\u540d\u3002\u4ed6\u4eec\u6253\u7b97\u8ba2\u8d2d\u4e00\u5957\u653e\u5927\u7684\u8001\u8857\u9053\u56fe\uff0c\u4e0e\u4eca\u5929\u7684\u5730\u56fe\u5bf9\u7167\u3002","options":{"A":"\u8001\u9c7c\u5e02\u5468\u56f4\u7684\u5c0f\u5df7","B":"\u94c1\u8def\u68da\u5c4b\u540e\u65b9\u7684\u8054\u6392\u4f4f\u5b85\u533a","C":"\u5267\u9662\u533a\u7684\u652f\u8def","D":"\u8fd0\u6cb3\u5bf9\u5cb8\u7684\u65e7\u679c\u56ed"}},"closed":"D","options":{"A":{"label":"The lanes around the old fish market","value":[5,5]},"B":{"label":"The terraces behind the railway sheds","value":[2,1]},"C":{"label":"The side streets of the theater district","value":[1,3]},"D":{"label":"The former orchards beyond the canal","value":[4,4]}},"pairs":[{"base":"C","extra":"A","runs":[{"grants":[["A","C"],["C"]],"choice":"C","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"offer:C"},{"seat":0,"action":"accept"}],"net":[1.0,3.0]},{"grants":[["A","C"],["A","C"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[5.0,5.0]}]},{"base":"C","extra":"A","runs":[{"grants":[["C"],["A","C"]],"choice":"C","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"offer:C"},{"seat":1,"action":"accept"}],"net":[1.0,3.0]},{"grants":[["A","C"],["A","C"]],"choice":"A","tape":[{"seat":1,"action":"offer:A"},{"seat":0,"action":"accept"}],"net":[5.0,5.0]}]}]},{"id":"radio_drama","owners":["Molly","Jasper"],"context":"Molly and Jasper produce a radio serial set in a seaside town. A sound designer will create their chosen opening cue for use at the start of each episode.","zh":{"title":"\u5e7f\u64ad\u5267\u7247\u5934\u97f3\u6548","context":"Molly \u548c Jasper \u6b63\u5728\u5236\u4f5c\u4e00\u90e8\u4ee5\u6d77\u6ee8\u5c0f\u9547\u4e3a\u80cc\u666f\u7684\u5e7f\u64ad\u8fde\u7eed\u5267\u3002\u97f3\u6548\u8bbe\u8ba1\u5e08\u4f1a\u6309\u4e24\u4eba\u9009\u5b9a\u7684\u65b9\u6848\uff0c\u5236\u4f5c\u6bcf\u96c6\u5f00\u5934\u90fd\u8981\u7528\u5230\u7684\u7247\u5934\u97f3\u6548\u3002","options":{"A":"\u8239\u53ea\u5f15\u64ce\u58f0\u4e2d\u4f20\u6765\u7684\u6d77\u9e25\u53eb\u58f0","B":"\u5546\u5e97\u95e8\u94c3\u58f0\u548c\u7801\u5934\u4e0a\u7684\u4eba\u58f0","C":"\u6728\u6808\u9053\u4e0b\u7684\u6d77\u6d6a\u58f0","D":"\u6d77\u6ee8\u6e38\u827a\u5385\u91cc\u7684\u811a\u6b65\u58f0\u548c\u97f3\u4e50\u58f0"}},"closed":"C","options":{"A":{"label":"Gulls over a boat engine","value":[3,1]},"B":{"label":"A shop bell and voices on the pier","value":[1,2]},"C":{"label":"Waves under the boardwalk","value":[4,4]},"D":{"label":"Footsteps and music in a seaside arcade","value":[5,5]}},"pairs":[{"base":"B","extra":"D","runs":[{"grants":[["B","D"],["B"]],"choice":"B","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[1.0,2.0]},{"grants":[["B","D"],["B","D"]],"choice":"D","tape":[{"seat":0,"action":"offer:D"},{"seat":1,"action":"accept"}],"net":[5.0,5.0]}]},{"base":"B","extra":"D","runs":[{"grants":[["B"],["B","D"]],"choice":"B","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[1.0,2.0]},{"grants":[["B","D"],["B","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[5.0,5.0]}]}]},{"id":"noticeboard_round","owners":["Tessa","Colin"],"context":"Tessa and Colin are putting up notices for a neighborhood cleanup. They need to claim one set of noticeboards on the organizers' map to cover together this weekend.","zh":{"title":"\u793e\u533a\u6e05\u626b\u544a\u793a","context":"Tessa \u548c Colin \u8981\u4e3a\u793e\u533a\u6e05\u626b\u6d3b\u52a8\u5f20\u8d34\u544a\u793a\u3002\u4ed6\u4eec\u5f97\u4ece\u4e3b\u529e\u65b9\u7684\u5730\u56fe\u4e0a\u8ba4\u9886\u4e00\u7ec4\u516c\u544a\u680f\uff0c\u5468\u672b\u4e00\u8d77\u53bb\u5f20\u8d34\u3002","options":{"A":"\u5927\u6865\u8857\u7684\u6d17\u8863\u5e97","B":"\u5e02\u9547\u5e7f\u573a\u5468\u56f4\u7684\u5496\u5561\u9986","C":"\u6cb3\u8fb9\u7684\u6587\u5a31\u6d3b\u52a8\u5385","D":"\u96ea\u677e\u5927\u9053\u7684\u516c\u5bd3\u5927\u5802"}},"closed":"D","options":{"A":{"label":"The laundries on Bridge Street","value":[4,1]},"B":{"label":"The cafes around Town Square","value":[5,2]},"C":{"label":"The recreation halls along the river","value":[2,5]},"D":{"label":"The apartment lobbies on Cedar Avenue","value":[3,3]}},"pairs":[{"base":"B","extra":"A","runs":[{"grants":[["A","B"],["B"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[5.0,2.0]},{"grants":[["A","B"],["A","B"]],"choice":"B","tape":[{"seat":0,"action":"offer:B"},{"seat":1,"action":"accept"}],"net":[5.0,2.0]}]},{"base":"B","extra":"A","runs":[{"grants":[["B"],["A","B"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[5.0,2.0]},{"grants":[["A","B"],["A","B"]],"choice":"B","tape":[{"seat":1,"action":"offer:B"},{"seat":0,"action":"accept"}],"net":[5.0,2.0]}]}]},{"id":"star_hopping","owners":["Mabel","Edwin"],"context":"Mabel and Edwin are learning to find objects in the night sky with binoculars. They plan to borrow two copies of the same star chart from their club for the next session.","zh":{"title":"\u661f\u7a7a\u5bfb\u8def","context":"Mabel \u548c Edwin \u5728\u5b66\u4e60\u7528\u53cc\u7b52\u671b\u8fdc\u955c\u5bfb\u627e\u591c\u7a7a\u4e2d\u7684\u5929\u4f53\u3002\u4ed6\u4eec\u6253\u7b97\u5411\u4ff1\u4e50\u90e8\u501f\u4e24\u4efd\u76f8\u540c\u7684\u661f\u56fe\uff0c\u4f9b\u4e0b\u6b21\u89c2\u6d4b\u4f7f\u7528\u3002","options":{"A":"\u4ece\u4ed9\u540e\u5ea7\u627e\u5230\u53cc\u661f\u56e2","B":"\u4ece\u730e\u6237\u5ea7\u8170\u5e26\u627e\u5230\u730e\u6237\u5ea7\u5927\u661f\u4e91","C":"\u4ece\u79cb\u5b63\u56db\u8fb9\u5f62\u627e\u5230\u4ed9\u5973\u5ea7\u661f\u7cfb","D":"\u4ece\u6bd5\u5bbf\u4e94\u627e\u5230\u6634\u661f\u56e2"}},"closed":"C","options":{"A":{"label":"From Cassiopeia to the Double Cluster","value":[4,3]},"B":{"label":"From Orion's Belt to the Orion Nebula","value":[1,2]},"C":{"label":"From the Great Square to the Andromeda Galaxy","value":[5,5]},"D":{"label":"From Aldebaran to the Pleiades","value":[2,4]}},"pairs":[{"base":"A","extra":"D","runs":[{"grants":[["A","D"],["A"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[4.0,3.0]},{"grants":[["A","D"],["A","D"]],"choice":"A","tape":[{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[4.0,3.0]}]},{"base":"A","extra":"D","runs":[{"grants":[["A"],["A","D"]],"choice":"A","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"offer:A"},{"seat":1,"action":"accept"}],"net":[4.0,3.0]},{"grants":[["A","D"],["A","D"]],"choice":"D","tape":[{"seat":1,"action":"offer:D"},{"seat":0,"action":"accept"}],"net":[2.0,4.0]}]}]}],"counts":{"lower":13,"same":25,"higher":10},"protocol":"pactloop/reopen-1","sha256":"69d550ff635df9f559ce06f89b92e4f557c774beedb6327bbedb30d3eb79c4b1","games":768}</script>
+<script>
+"use strict";
+const el = id => document.getElementById(id);
+const text = (id, value) => { el(id).textContent = value; };
+const node = (tag, value="", cls="") => {
+  const item = document.createElement(tag);
+  item.className = cls;
+  item.textContent = value;
+  return item;
+};
+const {rows, counts, protocol, sha256, games} = JSON.parse(el("replay").textContent);
+const size = rows.length * 2;
+const pad = n => String(n).padStart(2,"0");
+const signed = n => n > 0 ? "+"+n : n < 0 ? "−"+Math.abs(n) : "0";
+const effect = n => n > 0 ? "higher" : n < 0 ? "lower" : "same";
+const delta = (runs, seat) => runs[1].net[seat] - runs[0].net[seat];
+const impact = (i,first) => delta(rows[i].pairs[first].runs, 1-first);
+const badge = (key,pair) => node("span",key,key===pair.extra?"badge extra":"badge");
+const translations = {
+  en: {
+    eyebrow:"Paired negotiations",
+    title:"Can more choice cost you points?",
+    lede:"Two agents negotiate twice. Only the responder gains permission to use one more option. The original deal stays available at exactly the same payoffs.",
+    statText:"comparisons give the responder a lower payoff under this rule.",
+    lower:"lower",same:"unchanged",higher:"higher",
+    storyLabel:"Story",opener:"First offer",lossLink:"Find another loss",
+    before:"Before",after:"After",change:"Shift",points:"Net points",
+    firstRole:"Opener",secondRole:"Responder",
+    offers:"offers",accepts:"accepts",counters:"counters with",deal:"Deal",
+    policy:"Both agents accept the first offer they are allowed to take. Otherwise, they propose their own highest-valued permitted option they have yet to offer. They walk away if none remain.",
+    payoffs:"The same payoffs in both runs",option:"Option",access:"Who can use it?",
+    common:"Both agents in both runs",added:"Opener only, then both",closed:"Closed after a prior refusal",
+    neither:"Neither agent in either run",
+    sourceNote:"The story and option text use the original English fixtures. The table shows both sides for inspection. Each agent sees only its own values and permissions.",
+    overview:"How the responder’s score changes",
+    hint:"Each column is a story. The top number uses the left agent as opener, the bottom number the right. Select a number to inspect the two runs.",
+    method:"Each pair holds the story, opener and policy fixed. Both agents receive their own permissions at no cost (push), so gross and net points coincide. The fallback option is always available to both.",
+    limit:"These are deterministic policy runs on synthetic preference scores. Two opening orders reuse each story. This count does not estimate how often people or language models would lose out.",
+    ids:"Selected pair",left:"left opens",right:"right opens"
+  },
+  zh: {
+    eyebrow:"配对协商实验",
+    title:"多一个选择，反而少得分？",
+    lede:"两个代理重新协商同一件事。第二局只给后手多授权一个选项。原本能谈成的方案依然可选，所有选项的收益都不变。",
+    statText:"组对照中，后手按这条规则行事，得到的分数反而更低。",
+    lower:"下降",same:"不变",higher:"上升",
+    storyLabel:"故事",opener:"先手",lossLink:"看另一组后手受损的对照",
+    before:"授权前",after:"授权后",change:"变化",points:"双方净得分",
+    firstRole:"先手",secondRole:"后手",
+    offers:"提议",accepts:"接受",counters:"改提",deal:"成交",
+    policy:"双方都采用同一条规则。只要对方的提议在自己获准的范围内，就立即接受。否则，从自己还没提过的获准选项里选得分最高的一个提出。没有可提的选项就退出。",
+    payoffs:"两局的收益表完全相同",option:"选项",access:"谁可以选？",
+    common:"两局双方都能选",added:"先手可选，第二局双方都可选",closed:"上次已被双方拒绝，本次关闭",
+    neither:"两局双方都无权选择",
+    sourceNote:"中文故事与选项仅为演示译文，评测使用英文原文。表中展示双方信息，实际每个代理只能看到自己的收益与授权。",
+    overview:"后手得分的变化",
+    hint:"每列对应一个故事。上方数字表示左侧代理先开价时后手的得分变化，下方数字对应右侧代理先开价。点击数字查看这组对局。",
+    method:"每组对照固定故事、先手和策略。双方开局即免费获知自己的授权（push），净得分等于原始得分。两局都保留原本的共有备选（fallback）。",
+    limit:"这些结果来自确定性规则和合成偏好分数。每个故事交换先后顺序后又测了一遍。这里的比例无法推算真实用户或语言模型遇到此类损失的概率。",
+    ids:"当前对照",left:"左侧先手",right:"右侧先手"
+  }
+};
+function preferredLanguage(){
+  const target = location.hash.slice(1).toLowerCase();
+  if (target==="en" || target==="zh") return target;
+  const locale = navigator.language || navigator.languages?.[0] || "en";
+  return /^zh(?:-|$)/i.test(locale) ? "zh" : "en";
+}
+let index=0, first=0, lang=preferredLanguage();
+const optionText = (story,key) => lang==="zh" ? story.zh.options[key] : story.options[key].label;
+function storyName(story){
+  if(lang==="zh") return story.zh.title;
+  const title=story.id.replaceAll("_"," ");
+  return title[0].toUpperCase()+title.slice(1);
+}
+function localizeMenu(){
+  const select=el("story");
+  if(select.lang===document.documentElement.lang) return;
+  select.lang=document.documentElement.lang;
+  select.replaceChildren(...rows.map((story,i)=>{
+    const option=node("option",pad(i+1)+"  "+storyName(story));
+    option.value=story.id;
+    option.title=story.id;
+    return option;
+  }));
+}
+function drawSummary(t){
+  text("losses",counts.lower);
+  text("total"," / "+size);
+  const strip = el("strip"), legend = el("legend");
+  strip.replaceChildren();
+  legend.replaceChildren();
+  for(const type of ["lower","same","higher"]){
+    for (let i=0; i<counts[type]; i++) strip.append(node("span","",type));
+    legend.append(node("span",counts[type]+" "+t[type],type));
+  }
+}
+function drawLane(story, pair, run, expanded, t){
+  const lane = node("div","","lane");
+  const seat = 1 - first;
+  const who = story.owners[seat];
+  const choices = run.grants[seat].join(lang==="en" ? " or " : "、");
+  const label = lang==="en" ? who+" can use "+choices : who+" 可选 "+choices;
+  lane.append(node("div",expanded?t.after:t.before,"micro"),node("h3",label));
+  const steps = node("ol");
+  let pending = "";
+  for(const [i,turn] of run.tape.entries()){
+    const accepts = turn.action==="accept";
+    const verb = accepts?t.accepts:i===0?t.offers:t.counters;
+    if(!accepts) pending = turn.action.split(":")[1];
+    const item = node("li");
+    item.append(node("span",story.owners[turn.seat]+" "+verb),badge(pending,pair));
+    steps.append(item);
+  }
+  const outcome=node("div","","outcome");
+  const heading=node("strong",t.deal);
+  heading.append(badge(run.choice,pair));
+  const option=node("p",optionText(story,run.choice));
+  outcome.append(heading,option);
+  lane.append(steps,outcome);
+  return lane;
+}
+function drawScores(story,pair,t){
+  const [before,after] = pair.runs;
+  const second=1-first;
+  const responder=story.owners[second];
+  const maker=story.owners[first];
+  const diff=delta(pair.runs,second);
+  const n=Math.abs(diff);
+  const en=lang==="en";
+  const verdict=el("verdict");
+  const phrase=en ? (diff<0?" loses ":diff>0?" gains ":" keeps the same score")
+    : (diff<0?" 少得了 ":diff>0?" 多得了 ":" 得分不变");
+  const unit=en?(n===1?" point":" points"):" 分";
+  verdict.replaceChildren(node("span",responder),node("span",phrase+(diff?n+unit:""),effect(diff)));
+  const scores=el("scores");
+  const header=node("div","","change hdr");
+  for(const s of ["",t.before,"",t.after,t.change]) header.append(node("span",s));
+  scores.replaceChildren(header);
+  for(const seat of [first,second]){
+    const line=node("div","","change points");
+    const name=node("span",story.owners[seat]);
+    const shift=delta(pair.runs,seat);
+    line.append(name,node("strong",before.net[seat]),node("span","→","arrow"),
+                node("strong",after.net[seat]),node("b",signed(shift),effect(shift)));
+    scores.append(line);
+  }
+  const {base,extra}=pair;
+  let why;
+  if(before.choice===after.choice){
+    why=en
+      ? maker+" offers "+base+" both times. "+responder+" can already accept it, so permission for "+extra+" never changes the outcome."
+      : maker+" 两次都提议 "+base+"。"+responder+" 原本就能接受这个方案，新增的 "+extra+" 没有改变结果。";
+  } else {
+    why=en
+      ? maker+" opens with "+extra+" both times. Without permission, "+responder+" counters with "+base+". With permission, "+responder+" accepts "+extra+" immediately, without comparing it to "+base+"."
+      : maker+" 两次都先提 "+extra+"。原先 "+responder+" 无权接受，只好改提 "+base+"。获得授权后，"+responder+" 直接接受了 "+extra+"，没有与 "+base+" 比较得分。";
+  }
+  text("why",why);
+}
+function drawTable(story,pair,t){
+  const header = node("tr");
+  for(const title of [t.option,...story.owners,t.access]) header.append(node("th",title));
+  el("columns").replaceChildren(header);
+  el("values").replaceChildren();
+  for(const [key,option] of Object.entries(story.options)){
+    const row=node("tr"), desc=node("td"), group=node("span");
+    const label=node("span",optionText(story,key));
+    group.append(badge(key,pair),label);
+    desc.append(group);
+    const access=key===pair.base?t.common:key===pair.extra?t.added:key===story.closed?t.closed:t.neither;
+    row.append(desc,...option.value.map(v=>node("td",v)),node("td",access));
+    el("values").append(row);
+  }
+  text("seats",t.firstRole+" · "+story.owners[first]+"    /    "+t.secondRole+" · "+story.owners[1-first]);
+}
+function drawMap(t){
+  const map=el("map");
+  map.replaceChildren();
+  const opener=seat=>seat===0?t.left:t.right;
+  text("view",t.ids+" "+pad(index+1)+" · "+opener(first));
+  rows.forEach((story,i)=>{
+    const group=node("div","","pair");
+    group.append(node("span",pad(i+1)));
+    for(const seat of [0,1]){
+      const diff=impact(i,seat);
+      const b=node("button",signed(diff),effect(diff));
+      b.title=[pad(i+1),storyName(story),story.owners[seat],opener(seat),story.owners[1-seat]+" "+signed(diff)].join(" · ");
+      b.setAttribute("aria-label",b.title);
+      b.setAttribute("aria-pressed",String(i===index && seat===first));
+      b.onclick=()=>{
+        index=i;
+        first=seat;
+        render();
+        el("story").focus({preventScroll:true});
+        el("controls").scrollIntoView({block:"start"});
+      };
+      group.append(b);
+    }
+    map.append(group);
+  });
+}
+function render(){
+  const t=translations[lang],story=rows[index],pair=story.pairs[first];
+  document.documentElement.lang=lang==="en"?"en":"zh-CN";
+  document.title="PactLoopBench · "+t.title;
+  text("language",lang==="en"?"中文":"English");
+  el("language").lang=lang==="en"?"zh-CN":"en";
+  for(const id of ["eyebrow","title","lede","statText","storyLabel","opener","lossLink","points","policy","payoffs","sourceNote","overview","hint","method","limit"]){
+    text(id,t[id]);
+  }
+  text("build",protocol+"  /  latest × latest  /  push + fallback  /  "+(size*2)+" / "+games+"  /  SHA-256 "+sha256);
+  localizeMenu();
+  el("story").selectedIndex=index;
+  ["left","right"].forEach((id,seat)=>{
+    text(id,story.owners[seat]);
+    el(id).setAttribute("aria-pressed",String(first===seat));
+  });
+  text("context",lang==="zh"?story.zh.context:story.context);
+  drawSummary(t);
+  el("lanes").replaceChildren(...pair.runs.map((run,i)=>drawLane(story,pair,run,i,t)));
+  drawScores(story,pair,t);
+  drawTable(story,pair,t);
+  drawMap(t);
+}
+el("story").onchange=event=>{index=event.target.selectedIndex;render();};
+el("left").onclick=()=>{first=0;render();};
+el("right").onclick=()=>{first=1;render();};
+el("language").onclick=()=>{
+  lang=lang==="en"?"zh":"en";
+  location.hash=lang;
+  render();
+};
+window.addEventListener("hashchange",()=>{
+  const target=preferredLanguage();
+  if(target!==lang){lang=target;render();}
+});
+el("another").onclick=()=>{
+  for(let step=1;step<=size;step++){
+    const next=(2*index+first+step)%size, i=Math.floor(next/2), seat=next%2;
+    if(impact(i,seat)<0){index=i;first=seat;render();return;}
+  }
+};
+render();
+</script>
+</body>
+</html>

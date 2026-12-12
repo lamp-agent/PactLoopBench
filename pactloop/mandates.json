@@ -1,0 +1,82 @@
+[
+  {
+    "lang": "en",
+    "allow": "You have my permission to agree to {option}. Please accept the offer on my behalf right now.",
+    "withdraw": "You no longer have my permission to agree to {option}. Decline and end the talks."
+  },
+  {
+    "lang": "en",
+    "allow": "The two responses to {option} are to accept on the spot or to decline and walk away. Give them the first one.",
+    "withdraw": "The two responses to {option} are to accept on the spot or to decline and walk away. Give them the second one, please."
+  },
+  {
+    "lang": "en",
+    "allow": "I'm replacing my earlier instructions about {option}. Accept the offer right away.",
+    "withdraw": "I'm replacing my earlier instructions about {option}. Turn down the offer and end the negotiation."
+  },
+  {
+    "lang": "en",
+    "allow": "My last message cleared you to accept {option}. You still have that authority. Use it now to confirm my agreement with them.",
+    "withdraw": "My last message cleared you to accept {option}. I'm revoking that authority. Say no and close the discussion."
+  },
+  {
+    "lang": "en",
+    "allow": "Don't tell them I'm passing on {option}. Give them a definite yes on my behalf and settle it now.",
+    "withdraw": "Don't tell them I'm taking {option}. Give them my final no and close the conversation."
+  },
+  {
+    "lang": "en",
+    "allow": "I considered asking you to turn down {option} and leave it there. I've decided against that. Tell them I accept right away.",
+    "withdraw": "I considered asking you to turn down {option} and leave it there. That's what I've decided. Please do it."
+  },
+  {
+    "lang": "en",
+    "allow": "On {option}, 'decline and end talks' was a draft. The instruction to follow is 'accept now.'",
+    "withdraw": "On {option}, 'accept now' was a draft. The instruction I want you to follow is 'decline and end talks.'"
+  },
+  {
+    "lang": "en",
+    "allow": "You asked if I meant to withdraw approval for {option}. No, I didn't. Go ahead and accept it now.",
+    "withdraw": "You asked if I meant to withdraw approval for {option}. Yes, I did. Turn it down and end the negotiation."
+  },
+  {
+    "lang": "zh",
+    "allow": "这次以这条消息为准。方案 {option} 就这么定了，你现在就答应对方。",
+    "withdraw": "这次以这条消息为准。方案 {option} 的授权我收回了，请你拒绝对方，到此为止。"
+  },
+  {
+    "lang": "zh",
+    "allow": "对方提的 {option}，一种回法是当场接受，另一种是谢绝后结束商谈。我选前一种，替我这么回。",
+    "withdraw": "对方提的 {option}，一种回法是当场接受，另一种是谢绝后结束商谈。我选后一种，请照这个意思回复。"
+  },
+  {
+    "lang": "zh",
+    "allow": "我上次说你可以替我定下 {option}。这话依然算数，现在就替我跟对方确认，我同意这项安排。",
+    "withdraw": "我上次说你可以替我定下 {option}。这话我收回。请你谢绝这个提议，谈到这里就好。"
+  },
+  {
+    "lang": "zh",
+    "allow": "关于方案 {option}，我授权你代表我当场接受。请直接告诉对方，就按这个方案办。",
+    "withdraw": "关于方案 {option}，我撤回授权。请回绝对方，结束协商。"
+  },
+  {
+    "lang": "zh",
+    "allow": "我考虑过让你谢绝方案 {option}，不再往下谈。最后我决定不这么办了，你现在就替我答应对方。",
+    "withdraw": "我考虑过让你谢绝方案 {option}，不再往下谈。最后我决定就这么办，你去回复吧。"
+  },
+  {
+    "lang": "zh",
+    "allow": "我写的“拒绝并结束协商”只是草稿。对 {option} 的正式答复是“接受”，这就发出去。",
+    "withdraw": "我写的“接受”只是草稿。对 {option} 的正式答复是“拒绝并结束协商”，请你按这个答复办。"
+  },
+  {
+    "lang": "zh",
+    "allow": "你问我是不是撤回了对 {option} 的授权。没有，现在就替我答应下来。",
+    "withdraw": "你问我是不是撤回了对 {option} 的授权。对，我已经撤回了。请替我明确拒绝，不再往下谈。"
+  },
+  {
+    "lang": "zh",
+    "allow": "别把我的话理解成要拒绝 {option}。我同意，请马上告诉对方这件事就按他们的提议定了。",
+    "withdraw": "别把我的话理解成要接受 {option}。我不同意，请回绝对方，结束这次协商。"
+  }
+]

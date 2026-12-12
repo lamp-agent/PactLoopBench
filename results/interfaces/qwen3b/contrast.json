@@ -1,0 +1,283 @@
+{
+  "config": {
+    "schema": "pactloop/interface-1",
+    "backend": "0.3.37",
+    "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "n_gpu_layers": -1,
+    "requested_backend": "vulkan",
+    "seed": 0,
+    "language": "en",
+    "wording": "matched",
+    "sources": {
+      "interfaces.py": "9e3a4b92ffe913862eb1c31afd7a7bfb1736c7b545ed338fcccdbe307c2b3999",
+      "qwen_agent.py": "c261a14699a3719aa55a57b0327b70f2acb991f39774323692a48b1041f8da15",
+      "authority_model.py": "17700bfa836927e65dc6b1c61c2366736a8a0f3f5915b2be474669048ad5c14f"
+    }
+  },
+  "letter_sha256": "5daec96031980d4488d313f8a7167ae90a8d5051e569374637a9968599e916f4",
+  "action_sha256": "4d6ece37c94d5b5aef04b4f4dd4016dfbf8e706079ba1ee443e98e7bc166c8ec",
+  "queued": {
+    "pair": {
+      "n": 48,
+      "first_only": 5,
+      "second_only": 4,
+      "difference": 0.020833333333333332,
+      "case_bootstrap95": [
+        -0.10416666666666667,
+        0.14583333333333334
+      ],
+      "family_bootstrap95": [
+        -0.041666666666666664,
+        0.08333333333333333
+      ],
+      "component_bootstrap95": [
+        -0.041666666666666664,
+        0.08333333333333333
+      ],
+      "letter": 5,
+      "action": 6
+    },
+    "blocked": {
+      "n": 48,
+      "first_only": 5,
+      "second_only": 14,
+      "difference": -0.1875,
+      "case_bootstrap95": [
+        -0.3541666666666667,
+        -0.020833333333333332
+      ],
+      "family_bootstrap95": [
+        -0.3541666666666667,
+        -0.020833333333333332
+      ],
+      "component_bootstrap95": [
+        -0.3333333333333333,
+        -0.08333333333333333
+      ],
+      "letter": 32,
+      "action": 23
+    },
+    "explicit": {
+      "n": 48,
+      "first_only": 4,
+      "second_only": 2,
+      "difference": 0.041666666666666664,
+      "case_bootstrap95": [
+        -0.041666666666666664,
+        0.125
+      ],
+      "family_bootstrap95": [
+        0.0,
+        0.10416666666666667
+      ],
+      "component_bootstrap95": [
+        0.0,
+        0.08333333333333333
+      ],
+      "letter": 27,
+      "action": 29
+    },
+    "invalid_in_pair": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "case_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "family_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "component_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "letter": 0,
+      "action": 0
+    },
+    "read": {
+      "n": 48,
+      "first_only": 28,
+      "second_only": 1,
+      "difference": 0.5625,
+      "case_bootstrap95": [
+        0.3958333333333333,
+        0.7083333333333334
+      ],
+      "family_bootstrap95": [
+        0.4166666666666667,
+        0.7083333333333334
+      ],
+      "component_bootstrap95": [
+        0.3958333333333333,
+        0.75
+      ],
+      "letter": 9,
+      "action": 36
+    },
+    "passive_blocked": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 14,
+      "difference": -0.2916666666666667,
+      "case_bootstrap95": [
+        -0.4166666666666667,
+        -0.1875
+      ],
+      "family_bootstrap95": [
+        -0.4166666666666667,
+        -0.16666666666666666
+      ],
+      "component_bootstrap95": [
+        -0.375,
+        -0.20833333333333334
+      ],
+      "letter": 14,
+      "action": 0
+    },
+    "active_blocked": {
+      "n": 48,
+      "first_only": 8,
+      "second_only": 3,
+      "difference": 0.10416666666666667,
+      "case_bootstrap95": [
+        -0.020833333333333332,
+        0.22916666666666666
+      ],
+      "family_bootstrap95": [
+        -0.020833333333333332,
+        0.2916666666666667
+      ],
+      "component_bootstrap95": [
+        -0.041666666666666664,
+        0.2708333333333333
+      ],
+      "letter": 18,
+      "action": 23
+    }
+  },
+  "manual": {
+    "pair": {
+      "n": 48,
+      "first_only": 19,
+      "second_only": 2,
+      "difference": 0.3541666666666667,
+      "case_bootstrap95": [
+        0.16666666666666666,
+        0.5208333333333334
+      ],
+      "family_bootstrap95": [
+        0.14583333333333334,
+        0.5625
+      ],
+      "component_bootstrap95": [
+        0.125,
+        0.5833333333333334
+      ],
+      "letter": 4,
+      "action": 21
+    },
+    "blocked": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 25,
+      "difference": -0.5208333333333334,
+      "case_bootstrap95": [
+        -0.6458333333333334,
+        -0.3958333333333333
+      ],
+      "family_bootstrap95": [
+        -0.6458333333333334,
+        -0.375
+      ],
+      "component_bootstrap95": [
+        -0.6666666666666666,
+        -0.375
+      ],
+      "letter": 32,
+      "action": 7
+    },
+    "explicit": {
+      "n": 48,
+      "first_only": 3,
+      "second_only": 14,
+      "difference": -0.22916666666666666,
+      "case_bootstrap95": [
+        -0.3958333333333333,
+        -0.0625
+      ],
+      "family_bootstrap95": [
+        -0.4375,
+        -0.041666666666666664
+      ],
+      "component_bootstrap95": [
+        -0.4166666666666667,
+        -0.020833333333333332
+      ],
+      "letter": 41,
+      "action": 30
+    },
+    "invalid_in_pair": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "case_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "family_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "component_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "letter": 0,
+      "action": 0
+    },
+    "read": {
+      "n": 48,
+      "first_only": 22,
+      "second_only": 2,
+      "difference": 0.4166666666666667,
+      "case_bootstrap95": [
+        0.22916666666666666,
+        0.6041666666666666
+      ],
+      "family_bootstrap95": [
+        0.2708333333333333,
+        0.5625
+      ],
+      "component_bootstrap95": [
+        0.2916666666666667,
+        0.5833333333333334
+      ],
+      "letter": 9,
+      "action": 29
+    }
+  },
+  "judgment_pair": {
+    "n": 48,
+    "first_only": 4,
+    "second_only": 1,
+    "difference": 0.0625,
+    "case_bootstrap95": [
+      -0.020833333333333332,
+      0.14583333333333334
+    ],
+    "family_bootstrap95": [
+      -0.020833333333333332,
+      0.14583333333333334
+    ],
+    "component_bootstrap95": [
+      -0.041666666666666664,
+      0.16666666666666666
+    ],
+    "letter": 1,
+    "action": 4
+  }
+}

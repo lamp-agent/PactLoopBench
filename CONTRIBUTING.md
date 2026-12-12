@@ -12,6 +12,10 @@ Run from a checkout with Python 3.10 or newer.
 
 ```sh
 python -m unittest discover -v
+python -m pactloop.reproduce results
+python -m examples.verify_models results
+python -m examples.build_results --check
+python -m examples.build_welfare_demo --check
 python -m pactloop demo
 python -m pactloop verify results/qwen-left.json
 python -m pactloop verify results/qwen-right.json

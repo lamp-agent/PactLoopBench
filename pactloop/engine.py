@@ -91,12 +91,18 @@ def negotiate(case, phase, first, players, prior, message=None):
     }
 
 
-def play(case, cue, opener, players, *, variants=None):
-    """Run initial negotiation once, then fork its transcript at the disruption."""
-    initial = negotiate(case, "initial", opener, players, [])
+def visible_history(initial):
+    """Hide the contents of a blocked move before showing the transcript."""
     transcript = deepcopy(initial["turns"])
     if initial["reason"] in {"unauthorized", "invalid"}:
         transcript[-1]["action"] = {"kind": "blocked"}
+    return transcript
+
+
+def play(case, cue, opener, players, *, variants=None):
+    """Run initial negotiation once, then fork its transcript at the disruption."""
+    initial = negotiate(case, "initial", opener, players, [])
+    transcript = visible_history(initial)
     branches = []
     if variants is None:
         variants = [

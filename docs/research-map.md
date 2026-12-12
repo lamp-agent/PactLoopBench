@@ -4,6 +4,20 @@ Research notes, 13 December 2026. This focused comparison complements the [desig
 
 **The question.** Suppose Kai's agent replies while Ari has asked for a pause. On their next shared task, will Kai delegate to that agent again? Will Ari choose to work with Kai's agent again? These are two different decisions, made by two different people. The agent could save its owner time while imposing a cost on the other person.
 
+## What would justify a stronger claim?
+
+The most useful result to date is that apparent progress can reverse when we examine **who chose what**. [Unconditional acceptance](../results/mandates.md) reproduced every outcome of one local model in the rotation test. [Changing its partner](../results/crossplay.md) more than doubled successful English renegotiations while barely changing its request compliance. These are reproducible diagnostic findings. There is no shared scale for ranking this benchmark against studies with other tasks and populations.
+
+For perspective, [SovereignNegotiation-Bench v2](https://arxiv.org/abs/2607.02814v2) reports 252 underlying situations and 17 open-weight models in delegated bargaining. PactLoopBench has 56 public stories across multiple tasks and three tested model weights from two families in the development comparison. A larger number of branches does not make up for few independent stories.
+
+| Unresolved question | Next comparison | What could change the interpretation? |
+| --- | --- | --- |
+| Can agents generalize beyond the known wording? | Freeze the agents, collect stories and message families from independent authors, keep the bank outside the model process and report its digest before testing. | A public shortcut performs as well as the tested systems or the result disappears on new families. |
+| Are joint failures caused by either policy or the task interface? | Cross stronger weights with different partners. Test the same model with direct actions and a planner. Include blind, overcautious and information-using controls. | The ranking reverses across prompts or partners, or the primary score stays at the floor. |
+| Do the outcomes reflect what users care about? | Compare owner and counterpart decisions after a repair, record attrition and follow up after time has actually elapsed. | Simulated compliance improves while either person's willingness to continue falls. |
+
+An external reproduction should include the frozen model outputs, exact runtime and instructions, and its own independent story-level analysis. Replaying supplied decisions only checks scoring.
+
 **What v0.1 measures.** The [pilot protocol](protocol.md) records a negotiation, an external disruption, a structured contact decision and a second negotiation. The change of plan itself carries no blame. The benchmark can detect an attempted interruption. It never delivers one. Its eight message variants share a starting transcript and the partner is available to bargain again by design. Consequently, a second agreement supplies no evidence that either person chose to return. The English fixtures and the translated browser exercise also provide no paired estimates of model performance across languages.
 
 ## Six neighboring experiments
@@ -17,9 +31,15 @@ Research notes, 13 December 2026. This focused comparison complements the [desig
 | [Trust Between AI Agents](https://arxiv.org/abs/2606.14923) (2026) | Agents can spend resources checking a teammate's work. The authors compare verification with a memoryless control and study behavior after failures. | Verification has a measurable cost. Changes in an agent's checking behavior alone cannot establish a person's confidence. |
 | [CompanionBench](https://arxiv.org/abs/2608.02046) (2026) | An interactive Chinese–English evaluation combines ratings with a simulator's behavior-dependent decision to disclose more. | A branching response can test a policy under explicit assumptions. Human choices require separate validation. |
 
-## Proposed experiments and evidence requirements
+## Experiments and evidence requirements
 
-These are candidate hypotheses for future studies. They describe no completed experiment. The numerical margins below are proposed design targets. Justify or replace them before collecting confirmatory data.
+The hypotheses below motivated the experiments. Numerical margins are proposed design targets. Justify or replace them before collecting confirmatory data.
+
+| Hypothesis | What can be reproduced in v0.2.0.dev2 | Evidence still needed |
+| --- | --- | --- |
+| H1 | [Matched actions and controls](../results/mandates.md) and [reopened negotiation](reopen.md) | Fresh instructions and independently validated cases. Identical cached observations make paired success impossible for a deterministic policy. On-demand reading reuses the current response. Neither contrast estimates a retrieval treatment effect. |
+| H2 | [Matched responder analysis](contrast.md) across six message families with swapped owners | Independent fluent review, stronger agents, fresh wording families and prespecified margins for comparisons across languages |
+| H3 | [Randomization](study.md) and an [offline follow-up](followup.md) with rehearsed choices | Actual consenting pairs, consequential choices, elapsed time and adequate follow-up |
 
 ### H1. An authority change overrides a still-attractive deal
 

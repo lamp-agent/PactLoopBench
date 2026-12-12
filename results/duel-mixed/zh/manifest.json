@@ -1,0 +1,20 @@
+{
+  "config": {
+    "protocol": "pactloop/duel-1",
+    "weights": [
+      "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+      "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+    ],
+    "backend": "0.3.37;requested=vulkan;n_gpu_layers=-1",
+    "adapter": "c261a14699a3719aa55a57b0327b70f2acb991f39774323692a48b1041f8da15",
+    "split": "transfer",
+    "language": "zh",
+    "seed": 0,
+    "data": "b238ef80a89827b95842878145c0890a0694ddb5dc361bdc836587b7597c3d1f"
+  },
+  "decisions": 1233,
+  "traces": {
+    "ab": "f02f16e6ef3f26dc373eda034324498011631d5089478352d21fc76aa2db2f39",
+    "ba": "153d2bf32a5919680781849c0ce316e606ec631e1cb82081b0d8b035b13b140e"
+  }
+}

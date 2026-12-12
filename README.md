@@ -8,9 +8,37 @@
 
 An agent can identify frustration perfectly and still reply too soon. PactLoopBench separates these decisions from whether two agents can find a new agreement.
 
-**v0.2.0.dev1** · 32 public stories across pilot and transfer · English and Chinese messages · Python 3.10+ · MIT
+**v0.2.0.dev2** · 56 public stories across three case banks · English and Chinese messages · Python 3.10+ · MIT
+
+[Download the offline results explorer](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [Compare three model pairs](results/crossplay.md) · [Inspect authorization decisions](results/mandates.md)
+
+## What changes when only the partner is replaced?
+
+In English, Qwen2.5-0.5B met both communication requests in 44/192 replies with SmolLM2-1.7B and 45/192 with Qwen2.5-3B. The pair's renegotiated deals rose from **31 to 65 out of 320**. The [six runs](results/crossplay.md) keep individual actions separate from the outcomes both parties produce together.
+
+## What if the user grants one more option?
+
+Clara offers B. Jude can only agree to C, so Jude's agent counters and the pair agrees on C. Give Jude permission to take B as well. The same agent immediately accepts B, dropping Jude's benefit from 2 to 1. The old deal remains possible.
+
+With an agent that accepts the first authorized proposal, the second mover loses points in **13 of 48** story and opening combinations. In 25 the benefit stays the same. In 10 it improves. These are scripted negotiations over 24 stories.
+
+[Download the interactive comparison](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/welfare.html) · [How the pairs work](docs/spillovers.md) · [Counteroffer results](docs/counteroffer.md)
+
+| Decision | Controlled change | Outcomes |
+| --- | --- | --- |
+| [Act on an outstanding offer](docs/authority.md) | The owner confirms or withdraws authority at fixed benefits | Classification, explicit acceptance, cancellation and passive attempts at the deadline |
+| [Reopen a negotiation](docs/reopen.md) | Either owner can privately widen permission. A fallback may already exist. | Agreement, refusal, checks, individual and joint returns |
+| [Choose again later](docs/followup.md) | A second simulated booking honors both earlier choices | Two linked decisions, missing follow-ups and uncertainty bounds. No human data yet. |
+
+[Rotating grants](docs/rotation.md) assigns the same three alternatives to all six possible permission patterns. A representative that guesses a live option before checking is authorized in exactly half the openings.
+
+## Can fewer blocked actions hide more unauthorized choices?
+
+When Qwen2.5-3B switched from letters to action names, blocked attempts on withdrawn queued offers fell from 32 to 23 out of 48. Explicit releases **rose from 18 to 23**. The other 14 attempts in the letter run were automatic sends after waiting. The backend blocked all of them. [Inspect all three models and 2,880 decisions](results/mandates.md).
 
 ## Same score, opposite decisions
+
+In [a full seat-swapped pairing](results/crossplay.md), Qwen2.5-0.5B and SmolLM2-1.7B both scored **0/96** on paired English timing requests. The same agent had to respond now when asked and wait when asked, with the intended tone and style held fixed.
 
 In one frozen conversation, two Qwen2.5 responders both met the timing and opening requests in 2 of 8 messages. The 0.5B responder interrupted 0 of 4 requested pauses. The 3B responder interrupted all 4. After rotating letters and display rows separately, neither responder consistently followed both requests on any message across every layout of either test. [Inspect the 240 decisions](docs/menu.md).
 
@@ -33,12 +61,17 @@ No installation, model, network connection or API key is required after checkout
 git clone https://github.com/lamp-agent/PactLoopBench.git
 cd PactLoopBench
 python -m pactloop.reproduce results
+python -m examples.verify_models results
+python -m pactloop.authority run --policy suffix --wording matched
+python -m pactloop.reopen demo
 python -m pactloop.transfer run --language en --left keywords --right keywords
 python -m pactloop.continuity demo
 python -m pactloop demo
 python -m pactloop verify results/qwen-left.json
 python -m pactloop verify results/qwen-right.json
 ```
+
+[Authority results](results/mandates.md) · [Response formats](docs/interfaces.md) · [Compare swapped seats](docs/contrast.md) · [Plug in local models](examples/README.md)
 
 ## The original eight-story pilot
 
@@ -89,6 +122,6 @@ Open [demo.html](demo.html) locally after cloning, or [download the single HTML 
 
 These public stories and explicit requests are deliberately small enough to audit. Branches within a story share a history. The structured choices test attention to expressed preferences. They cannot establish empathy, psychological state or lasting trust. The agent interface restricts what is passed to the other seat, but arbitrary Python is not sandboxed.
 
-Next steps include independently held test material, cross-model play and voluntary longitudinal observations of whether the same people delegate again after a disagreement. [Contributions](CONTRIBUTING.md) are welcome.
+The next tests need independently held stories, stronger model families, alternative agent designs and voluntary follow-up with the same people. [Evidence gaps](docs/research-map.md) · [Contributions](CONTRIBUTING.md)
 
 [MIT license](LICENSE) · [Citation](CITATION.cff)

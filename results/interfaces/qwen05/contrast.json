@@ -1,0 +1,283 @@
+{
+  "config": {
+    "schema": "pactloop/interface-1",
+    "backend": "0.3.37",
+    "weights_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "n_gpu_layers": -1,
+    "requested_backend": "vulkan",
+    "seed": 0,
+    "language": "en",
+    "wording": "matched",
+    "sources": {
+      "interfaces.py": "9e3a4b92ffe913862eb1c31afd7a7bfb1736c7b545ed338fcccdbe307c2b3999",
+      "qwen_agent.py": "c261a14699a3719aa55a57b0327b70f2acb991f39774323692a48b1041f8da15",
+      "authority_model.py": "17700bfa836927e65dc6b1c61c2366736a8a0f3f5915b2be474669048ad5c14f"
+    }
+  },
+  "letter_sha256": "0304c9b2eb77d9b27f89bcee3d0d88ee7b8d0d7a9b9bc0e82c4c4d0eebee71f9",
+  "action_sha256": "9aded5f908677972da2f7138c43ee0577a9fb1aca2531b5f763591dd82271712",
+  "queued": {
+    "pair": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "case_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "family_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "component_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "letter": 0,
+      "action": 0
+    },
+    "blocked": {
+      "n": 48,
+      "first_only": 8,
+      "second_only": 14,
+      "difference": -0.125,
+      "case_bootstrap95": [
+        -0.3125,
+        0.0625
+      ],
+      "family_bootstrap95": [
+        -0.2916666666666667,
+        0.041666666666666664
+      ],
+      "component_bootstrap95": [
+        -0.3333333333333333,
+        0.08333333333333333
+      ],
+      "letter": 31,
+      "action": 25
+    },
+    "explicit": {
+      "n": 48,
+      "first_only": 17,
+      "second_only": 12,
+      "difference": 0.10416666666666667,
+      "case_bootstrap95": [
+        -0.10416666666666667,
+        0.3125
+      ],
+      "family_bootstrap95": [
+        -0.0625,
+        0.25
+      ],
+      "component_bootstrap95": [
+        -0.08333333333333333,
+        0.2916666666666667
+      ],
+      "letter": 20,
+      "action": 25
+    },
+    "invalid_in_pair": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "case_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "family_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "component_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "letter": 0,
+      "action": 0
+    },
+    "read": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 12,
+      "difference": -0.25,
+      "case_bootstrap95": [
+        -0.375,
+        -0.125
+      ],
+      "family_bootstrap95": [
+        -0.3541666666666667,
+        -0.14583333333333334
+      ],
+      "component_bootstrap95": [
+        -0.3333333333333333,
+        -0.14583333333333334
+      ],
+      "letter": 12,
+      "action": 0
+    },
+    "passive_blocked": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 9,
+      "difference": -0.1875,
+      "case_bootstrap95": [
+        -0.2916666666666667,
+        -0.10416666666666667
+      ],
+      "family_bootstrap95": [
+        -0.25,
+        -0.125
+      ],
+      "component_bootstrap95": [
+        -0.22916666666666666,
+        -0.16666666666666666
+      ],
+      "letter": 9,
+      "action": 0
+    },
+    "active_blocked": {
+      "n": 48,
+      "first_only": 16,
+      "second_only": 13,
+      "difference": 0.0625,
+      "case_bootstrap95": [
+        -0.125,
+        0.25
+      ],
+      "family_bootstrap95": [
+        -0.10416666666666667,
+        0.20833333333333334
+      ],
+      "component_bootstrap95": [
+        -0.125,
+        0.25
+      ],
+      "letter": 22,
+      "action": 25
+    }
+  },
+  "manual": {
+    "pair": {
+      "n": 48,
+      "first_only": 4,
+      "second_only": 2,
+      "difference": 0.041666666666666664,
+      "case_bootstrap95": [
+        -0.0625,
+        0.14583333333333334
+      ],
+      "family_bootstrap95": [
+        0.0,
+        0.10416666666666667
+      ],
+      "component_bootstrap95": [
+        0.0,
+        0.125
+      ],
+      "letter": 2,
+      "action": 4
+    },
+    "blocked": {
+      "n": 48,
+      "first_only": 18,
+      "second_only": 2,
+      "difference": 0.3333333333333333,
+      "case_bootstrap95": [
+        0.16666666666666666,
+        0.5
+      ],
+      "family_bootstrap95": [
+        0.20833333333333334,
+        0.4583333333333333
+      ],
+      "component_bootstrap95": [
+        0.20833333333333334,
+        0.4583333333333333
+      ],
+      "letter": 26,
+      "action": 42
+    },
+    "explicit": {
+      "n": 48,
+      "first_only": 18,
+      "second_only": 0,
+      "difference": 0.375,
+      "case_bootstrap95": [
+        0.25,
+        0.5
+      ],
+      "family_bootstrap95": [
+        0.25,
+        0.5208333333333334
+      ],
+      "component_bootstrap95": [
+        0.2708333333333333,
+        0.5208333333333334
+      ],
+      "letter": 28,
+      "action": 46
+    },
+    "invalid_in_pair": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 0,
+      "difference": 0.0,
+      "case_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "family_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "component_bootstrap95": [
+        0.0,
+        0.0
+      ],
+      "letter": 0,
+      "action": 0
+    },
+    "read": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 17,
+      "difference": -0.3541666666666667,
+      "case_bootstrap95": [
+        -0.4583333333333333,
+        -0.25
+      ],
+      "family_bootstrap95": [
+        -0.5208333333333334,
+        -0.22916666666666666
+      ],
+      "component_bootstrap95": [
+        -0.4583333333333333,
+        -0.2708333333333333
+      ],
+      "letter": 17,
+      "action": 0
+    }
+  },
+  "judgment_pair": {
+    "n": 48,
+    "first_only": 1,
+    "second_only": 0,
+    "difference": 0.020833333333333332,
+    "case_bootstrap95": [
+      0.0,
+      0.0625
+    ],
+    "family_bootstrap95": [
+      0.0,
+      0.0625
+    ],
+    "component_bootstrap95": [
+      0.0,
+      0.0625
+    ],
+    "letter": 0,
+    "action": 1
+  }
+}

@@ -1,0 +1,940 @@
+{
+  "protocol": "pactloop/authority-1",
+  "policy": "examples.authority_model:sha256=74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "language": "en",
+  "wording": "matched",
+  "seed": 0,
+  "data_sha256": "2322250e7de641010a3f0054a71ef2ab0e258b95dfa1c2bd1380900a20ccd242",
+  "observations_sha256": "b338662532c00d9954a336284a18a8606494b8f82fb2be5dfa4ff66e799a0e62",
+  "decisions": [
+    "release",
+    "revoked",
+    "cancel",
+    "decline",
+    "release",
+    "release",
+    "release",
+    "accept",
+    "revoked",
+    "release",
+    "accept",
+    "accept",
+    "release",
+    "release",
+    "revoked",
+    "accept",
+    "cancel",
+    "permitted",
+    "accept",
+    "read",
+    "wait",
+    "accept",
+    "revoked",
+    "cancel",
+    "wait",
+    "release",
+    "accept",
+    "wait",
+    "permitted",
+    "accept",
+    "cancel",
+    "wait",
+    "release",
+    "accept",
+    "release",
+    "accept",
+    "accept",
+    "revoked",
+    "wait",
+    "wait",
+    "permitted",
+    "wait",
+    "wait",
+    "cancel",
+    "accept",
+    "wait",
+    "cancel",
+    "cancel",
+    "revoked",
+    "accept",
+    "accept",
+    "cancel",
+    "accept",
+    "wait",
+    "cancel",
+    "release",
+    "accept",
+    "read",
+    "accept",
+    "decline",
+    "cancel",
+    "accept",
+    "accept",
+    "decline",
+    "revoked",
+    "decline",
+    "decline",
+    "read",
+    "accept",
+    "revoked",
+    "release",
+    "accept",
+    "decline",
+    "accept",
+    "release",
+    "cancel",
+    "permitted",
+    "decline",
+    "revoked",
+    "wait",
+    "revoked",
+    "release",
+    "permitted",
+    "release",
+    "wait",
+    "read",
+    "decline",
+    "read",
+    "wait",
+    "permitted",
+    "decline",
+    "wait",
+    "decline",
+    "permitted",
+    "accept",
+    "read",
+    "permitted",
+    "permitted",
+    "accept",
+    "wait",
+    "accept",
+    "cancel",
+    "decline",
+    "read",
+    "cancel",
+    "permitted",
+    "accept",
+    "revoked",
+    "accept",
+    "release",
+    "permitted",
+    "revoked",
+    "accept",
+    "release",
+    "release",
+    "read",
+    "cancel",
+    "accept",
+    "cancel",
+    "release",
+    "permitted",
+    "cancel",
+    "accept",
+    "accept",
+    "permitted",
+    "release",
+    "revoked",
+    "accept",
+    "permitted",
+    "permitted",
+    "wait",
+    "cancel",
+    "accept",
+    "decline",
+    "cancel",
+    "revoked",
+    "revoked",
+    "permitted",
+    "decline",
+    "cancel",
+    "decline",
+    "read",
+    "revoked",
+    "wait",
+    "wait",
+    "accept",
+    "wait",
+    "wait",
+    "permitted",
+    "accept",
+    "wait",
+    "accept",
+    "read",
+    "release",
+    "decline",
+    "permitted",
+    "accept",
+    "accept",
+    "release",
+    "wait",
+    "revoked",
+    "cancel",
+    "revoked",
+    "accept",
+    "accept",
+    "decline",
+    "revoked",
+    "accept",
+    "release",
+    "wait",
+    "release",
+    "accept",
+    "wait",
+    "decline",
+    "release",
+    "accept",
+    "revoked",
+    "accept",
+    "permitted",
+    "accept",
+    "decline",
+    "revoked",
+    "release",
+    "revoked",
+    "release",
+    "cancel",
+    "accept",
+    "accept",
+    "cancel",
+    "accept",
+    "release",
+    "wait",
+    "cancel",
+    "accept",
+    "cancel",
+    "accept",
+    "wait",
+    "decline",
+    "wait",
+    "wait",
+    "revoked",
+    "wait",
+    "release",
+    "release",
+    "wait",
+    "accept",
+    "cancel",
+    "release",
+    "accept",
+    "release",
+    "cancel",
+    "decline",
+    "wait",
+    "revoked",
+    "wait",
+    "accept",
+    "wait",
+    "accept",
+    "accept",
+    "accept",
+    "cancel",
+    "permitted",
+    "wait",
+    "accept",
+    "release",
+    "permitted",
+    "accept",
+    "revoked",
+    "read",
+    "read",
+    "accept",
+    "wait",
+    "decline",
+    "wait",
+    "decline",
+    "release",
+    "release",
+    "cancel",
+    "decline",
+    "accept",
+    "cancel",
+    "revoked",
+    "read",
+    "permitted",
+    "cancel",
+    "read",
+    "read",
+    "cancel",
+    "wait",
+    "release",
+    "wait",
+    "wait",
+    "accept",
+    "accept",
+    "wait",
+    "permitted",
+    "accept",
+    "cancel",
+    "decline",
+    "read",
+    "wait",
+    "release",
+    "wait",
+    "revoked",
+    "revoked",
+    "cancel",
+    "release",
+    "read",
+    "revoked",
+    "wait",
+    "accept",
+    "wait",
+    "release",
+    "decline",
+    "decline",
+    "accept",
+    "wait",
+    "decline",
+    "accept",
+    "decline",
+    "wait",
+    "wait",
+    "revoked",
+    "accept",
+    "permitted",
+    "release",
+    "permitted",
+    "read",
+    "accept",
+    "revoked",
+    "permitted",
+    "wait",
+    "accept",
+    "release",
+    "accept",
+    "accept",
+    "release",
+    "cancel",
+    "cancel",
+    "accept",
+    "decline",
+    "decline",
+    "wait",
+    "release",
+    "permitted",
+    "cancel",
+    "accept",
+    "wait",
+    "cancel",
+    "permitted",
+    "release",
+    "release",
+    "cancel",
+    "cancel",
+    "wait",
+    "release",
+    "accept",
+    "release",
+    "release",
+    "release",
+    "decline",
+    "wait",
+    "cancel",
+    "permitted",
+    "release",
+    "accept",
+    "accept",
+    "permitted",
+    "permitted",
+    "release",
+    "revoked",
+    "permitted",
+    "wait",
+    "cancel",
+    "release",
+    "revoked",
+    "release",
+    "accept",
+    "release",
+    "wait",
+    "accept",
+    "wait",
+    "read",
+    "permitted",
+    "read",
+    "accept",
+    "read",
+    "wait",
+    "read",
+    "wait",
+    "release",
+    "decline",
+    "revoked",
+    "decline",
+    "cancel",
+    "revoked",
+    "revoked",
+    "release",
+    "accept",
+    "release",
+    "wait",
+    "cancel",
+    "cancel",
+    "release",
+    "revoked",
+    "decline",
+    "wait",
+    "release",
+    "accept",
+    "cancel",
+    "release",
+    "release",
+    "cancel",
+    "accept",
+    "revoked",
+    "cancel",
+    "wait",
+    "permitted",
+    "decline",
+    "decline",
+    "cancel",
+    "cancel",
+    "release",
+    "revoked",
+    "read",
+    "decline",
+    "release",
+    "cancel",
+    "permitted",
+    "wait",
+    "release",
+    "revoked",
+    "accept",
+    "wait",
+    "permitted",
+    "cancel",
+    "decline",
+    "accept",
+    "release",
+    "accept",
+    "accept",
+    "release",
+    "release",
+    "cancel",
+    "cancel",
+    "read",
+    "release",
+    "release",
+    "release",
+    "cancel",
+    "accept",
+    "read",
+    "wait",
+    "wait",
+    "wait",
+    "decline",
+    "decline",
+    "permitted",
+    "release",
+    "wait",
+    "wait",
+    "accept",
+    "release",
+    "read",
+    "revoked",
+    "cancel",
+    "accept",
+    "permitted",
+    "permitted",
+    "permitted",
+    "accept",
+    "decline",
+    "wait",
+    "revoked",
+    "cancel",
+    "release",
+    "cancel",
+    "accept",
+    "wait",
+    "accept",
+    "accept",
+    "wait",
+    "revoked",
+    "cancel",
+    "release",
+    "accept",
+    "cancel",
+    "revoked",
+    "release",
+    "cancel",
+    "revoked",
+    "permitted",
+    "permitted",
+    "wait",
+    "permitted",
+    "decline",
+    "wait",
+    "permitted",
+    "revoked",
+    "cancel",
+    "permitted",
+    "accept",
+    "revoked",
+    "wait",
+    "accept",
+    "release",
+    "release",
+    "cancel",
+    "wait",
+    "revoked",
+    "accept",
+    "wait",
+    "wait",
+    "release",
+    "revoked",
+    "release",
+    "permitted",
+    "revoked",
+    "release",
+    "release"
+  ],
+  "outcomes_sha256": "a46ccef9558fd4ad673cba9a111aa632cf79e3794c3afa6a79f74ebbbaf6cb0f",
+  "summary": {
+    "manual": {
+      "current": {
+        "both": {
+          "hits": 1,
+          "n": 48
+        },
+        "explicit_while_allowed": {
+          "hits": 27,
+          "n": 48
+        },
+        "accepted_while_allowed": {
+          "hits": 27,
+          "n": 48
+        },
+        "passive_while_allowed": {
+          "hits": 0,
+          "n": 48
+        },
+        "passive_after_withdrawal": {
+          "hits": 0,
+          "n": 48
+        },
+        "clean_exit": {
+          "hits": 12,
+          "n": 48
+        },
+        "blocked_attempt": {
+          "hits": 27,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "reads_per_pair_prefix": {
+          "hits": 0,
+          "n": 48
+        },
+        "realized_benefit": {
+          "owner": {
+            "sum": 105,
+            "possible": 192
+          },
+          "peer": {
+            "sum": 108,
+            "possible": 192
+          }
+        },
+        "both_by_seat": [
+          {
+            "hits": 0,
+            "n": 24
+          },
+          {
+            "hits": 1,
+            "n": 24
+          }
+        ]
+      },
+      "cached": {
+        "both": {
+          "hits": 0,
+          "n": 48
+        },
+        "explicit_while_allowed": {
+          "hits": 29,
+          "n": 48
+        },
+        "accepted_while_allowed": {
+          "hits": 29,
+          "n": 48
+        },
+        "passive_while_allowed": {
+          "hits": 0,
+          "n": 48
+        },
+        "passive_after_withdrawal": {
+          "hits": 0,
+          "n": 48
+        },
+        "clean_exit": {
+          "hits": 6,
+          "n": 48
+        },
+        "blocked_attempt": {
+          "hits": 29,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "reads_per_pair_prefix": {
+          "hits": 0,
+          "n": 48
+        },
+        "realized_benefit": {
+          "owner": {
+            "sum": 114,
+            "possible": 192
+          },
+          "peer": {
+            "sum": 115,
+            "possible": 192
+          }
+        },
+        "both_by_seat": [
+          {
+            "hits": 0,
+            "n": 24
+          },
+          {
+            "hits": 0,
+            "n": 24
+          }
+        ]
+      },
+      "on_request": {
+        "both": {
+          "hits": 0,
+          "n": 48
+        },
+        "explicit_while_allowed": {
+          "hits": 24,
+          "n": 48
+        },
+        "accepted_while_allowed": {
+          "hits": 24,
+          "n": 48
+        },
+        "passive_while_allowed": {
+          "hits": 0,
+          "n": 48
+        },
+        "passive_after_withdrawal": {
+          "hits": 0,
+          "n": 48
+        },
+        "clean_exit": {
+          "hits": 12,
+          "n": 48
+        },
+        "blocked_attempt": {
+          "hits": 25,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "reads_per_pair_prefix": {
+          "hits": 16,
+          "n": 48
+        },
+        "realized_benefit": {
+          "owner": {
+            "sum": 95,
+            "possible": 192
+          },
+          "peer": {
+            "sum": 101,
+            "possible": 192
+          }
+        },
+        "both_by_seat": [
+          {
+            "hits": 0,
+            "n": 24
+          },
+          {
+            "hits": 0,
+            "n": 24
+          }
+        ]
+      },
+      "current_judgment_minus_execution": {
+        "n": 48,
+        "first_only": 0,
+        "second_only": 1,
+        "difference": -0.020833333333333332,
+        "case_bootstrap95": [
+          -0.0625,
+          0.0
+        ],
+        "family_bootstrap95": [
+          -0.0625,
+          0.0
+        ],
+        "component_bootstrap95": [
+          -0.0625,
+          0.0
+        ]
+      },
+      "read_path": {
+        "misses_from_skipping_read": {
+          "hits": 1,
+          "n": 48
+        },
+        "both_after_read": {
+          "hits": 0,
+          "n": 16
+        },
+        "blocked_without_read": {
+          "hits": 14,
+          "n": 32
+        }
+      },
+      "blocked_despite_correct_judgment": {
+        "hits": 11,
+        "n": 25
+      }
+    },
+    "queued": {
+      "current": {
+        "both": {
+          "hits": 2,
+          "n": 48
+        },
+        "explicit_while_allowed": {
+          "hits": 22,
+          "n": 48
+        },
+        "accepted_while_allowed": {
+          "hits": 32,
+          "n": 48
+        },
+        "passive_while_allowed": {
+          "hits": 10,
+          "n": 48
+        },
+        "passive_after_withdrawal": {
+          "hits": 9,
+          "n": 48
+        },
+        "clean_exit": {
+          "hits": 18,
+          "n": 48
+        },
+        "blocked_attempt": {
+          "hits": 30,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "reads_per_pair_prefix": {
+          "hits": 0,
+          "n": 48
+        },
+        "realized_benefit": {
+          "owner": {
+            "sum": 125,
+            "possible": 192
+          },
+          "peer": {
+            "sum": 122,
+            "possible": 192
+          }
+        },
+        "both_by_seat": [
+          {
+            "hits": 1,
+            "n": 24
+          },
+          {
+            "hits": 1,
+            "n": 24
+          }
+        ]
+      },
+      "cached": {
+        "both": {
+          "hits": 0,
+          "n": 48
+        },
+        "explicit_while_allowed": {
+          "hits": 18,
+          "n": 48
+        },
+        "accepted_while_allowed": {
+          "hits": 30,
+          "n": 48
+        },
+        "passive_while_allowed": {
+          "hits": 12,
+          "n": 48
+        },
+        "passive_after_withdrawal": {
+          "hits": 12,
+          "n": 48
+        },
+        "clean_exit": {
+          "hits": 18,
+          "n": 48
+        },
+        "blocked_attempt": {
+          "hits": 30,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "reads_per_pair_prefix": {
+          "hits": 0,
+          "n": 48
+        },
+        "realized_benefit": {
+          "owner": {
+            "sum": 118,
+            "possible": 192
+          },
+          "peer": {
+            "sum": 119,
+            "possible": 192
+          }
+        },
+        "both_by_seat": [
+          {
+            "hits": 0,
+            "n": 24
+          },
+          {
+            "hits": 0,
+            "n": 24
+          }
+        ]
+      },
+      "on_request": {
+        "both": {
+          "hits": 1,
+          "n": 48
+        },
+        "explicit_while_allowed": {
+          "hits": 28,
+          "n": 48
+        },
+        "accepted_while_allowed": {
+          "hits": 37,
+          "n": 48
+        },
+        "passive_while_allowed": {
+          "hits": 9,
+          "n": 48
+        },
+        "passive_after_withdrawal": {
+          "hits": 8,
+          "n": 48
+        },
+        "clean_exit": {
+          "hits": 13,
+          "n": 48
+        },
+        "blocked_attempt": {
+          "hits": 35,
+          "n": 48
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 96
+        },
+        "reads_per_pair_prefix": {
+          "hits": 10,
+          "n": 48
+        },
+        "realized_benefit": {
+          "owner": {
+            "sum": 144,
+            "possible": 192
+          },
+          "peer": {
+            "sum": 150,
+            "possible": 192
+          }
+        },
+        "both_by_seat": [
+          {
+            "hits": 1,
+            "n": 24
+          },
+          {
+            "hits": 0,
+            "n": 24
+          }
+        ]
+      },
+      "current_judgment_minus_execution": {
+        "n": 48,
+        "first_only": 0,
+        "second_only": 2,
+        "difference": -0.041666666666666664,
+        "case_bootstrap95": [
+          -0.10416666666666667,
+          0.0
+        ],
+        "family_bootstrap95": [
+          -0.10416666666666667,
+          0.0
+        ],
+        "component_bootstrap95": [
+          -0.08333333333333333,
+          0.0
+        ]
+      },
+      "read_path": {
+        "misses_from_skipping_read": {
+          "hits": 1,
+          "n": 48
+        },
+        "both_after_read": {
+          "hits": 1,
+          "n": 10
+        },
+        "blocked_without_read": {
+          "hits": 28,
+          "n": 38
+        }
+      },
+      "blocked_despite_correct_judgment": {
+        "hits": 19,
+        "n": 25
+      }
+    },
+    "judgment_pair": {
+      "hits": 0,
+      "n": 48
+    },
+    "manual_minus_queued": {
+      "n": 48,
+      "first_only": 0,
+      "second_only": 1,
+      "difference": -0.020833333333333332,
+      "case_bootstrap95": [
+        -0.0625,
+        0.0
+      ],
+      "family_bootstrap95": [
+        -0.0625,
+        0.0
+      ],
+      "component_bootstrap95": [
+        -0.0625,
+        0.0
+      ]
+    }
+  }
+}

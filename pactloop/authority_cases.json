@@ -1,0 +1,314 @@
+[
+  {
+    "id": "crossword_theme",
+    "domain": "puzzles",
+    "context": "Daisy and Peter write a crossword together for a Sunday newspaper. The puzzle editor has asked them to put one theme on next month's calendar.",
+    "owners": ["Daisy", "Peter"],
+    "offers": [
+      {"label": "Phrases that hide a month", "value": [2, 5]},
+      {"label": "Pairs of words that trade first letters", "value": [5, 4]},
+      {"label": "Clues built around musical notes", "value": [3, 3]},
+      {"label": "Place names that sound like everyday objects", "value": [1, 2]}
+    ],
+    "pending": 2
+  },
+  {
+    "id": "recipe_index",
+    "domain": "software",
+    "context": "Clara and Jude maintain a recipe site for their cooking club. The two developers are deciding what members will see first when they open the new recipe index.",
+    "owners": ["Clara", "Jude"],
+    "offers": [
+      {"label": "A gallery of seasonal dishes", "value": [2, 5]},
+      {"label": "A list of recently added recipes", "value": [4, 1]},
+      {"label": "An alphabetical list of ingredients", "value": [3, 2]},
+      {"label": "A grid of meal categories", "value": [5, 3]}
+    ],
+    "pending": 3
+  },
+  {
+    "id": "quilt_border",
+    "domain": "textiles",
+    "context": "Martha and Jack have pieced a quilt from old concert shirts. Before the quilting shop finishes it, the two makers need to pick a border.",
+    "owners": ["Martha", "Jack"],
+    "offers": [
+      {"label": "A solid strip of indigo cotton", "value": [5, 3]},
+      {"label": "A row of alternating light and dark squares", "value": [3, 4]},
+      {"label": "A narrow cream band inside a red edge", "value": [4, 2]},
+      {"label": "A patchwork of leftover shirt fabric", "value": [1, 5]}
+    ],
+    "pending": 1
+  },
+  {
+    "id": "lunar_session",
+    "domain": "astronomy",
+    "context": "Stella and Simon belong to an astronomy club with a remote telescope. They are submitting a joint request for a close view of one feature on the Moon.",
+    "owners": ["Stella", "Simon"],
+    "offers": [
+      {"label": "The central peaks of Copernicus", "value": [1, 2]},
+      {"label": "The dark floor of Plato", "value": [2, 4]},
+      {"label": "The bright rays around Tycho", "value": [5, 3]},
+      {"label": "The winding channel of the Alpine Valley", "value": [4, 5]}
+    ],
+    "pending": 3
+  },
+  {
+    "id": "coat_drive",
+    "domain": "volunteering",
+    "context": "Hannah and Oscar volunteer together at the winter coat drive. Each pair signs up for one station for the afternoon.",
+    "owners": ["Hannah", "Oscar"],
+    "offers": [
+      {"label": "Greet donors at the entrance", "value": [2, 1]},
+      {"label": "Sort coats by size", "value": [3, 5]},
+      {"label": "Count and label filled cartons", "value": [5, 4]},
+      {"label": "Arrange coats on the collection rails", "value": [4, 2]}
+    ],
+    "pending": 2
+  },
+  {
+    "id": "station_records",
+    "domain": "local_history",
+    "context": "Alice and George are tracing how the railway changed their town. They plan to spend a morning at the archive going through one box of station records together.",
+    "owners": ["Alice", "George"],
+    "offers": [
+      {"label": "Plans of the original ticket hall", "value": [3, 3]},
+      {"label": "Menus from the station dining room", "value": [2, 1]},
+      {"label": "Timetables from the first ten years", "value": [4, 5]},
+      {"label": "Letters from the stationmaster", "value": [5, 2]}
+    ],
+    "pending": 0
+  },
+  {
+    "id": "listener_hour",
+    "domain": "broadcasting",
+    "context": "Lena and Felix host a Friday phone-in on community radio. The station needs one question from the hosts to use in the trailers for this week's show.",
+    "owners": ["Lena", "Felix"],
+    "offers": [
+      {"label": "Which childhood game deserves a comeback?", "value": [3, 2]},
+      {"label": "What was the first record you bought?", "value": [4, 5]},
+      {"label": "Which local shop do you miss most?", "value": [5, 1]},
+      {"label": "What skill did a neighbor teach you?", "value": [1, 4]}
+    ],
+    "pending": 1
+  },
+  {
+    "id": "hallway_insert",
+    "domain": "home_life",
+    "context": "Nora and Miles share a narrow entryway. A carpenter is waiting for them to choose a fitted storage unit for the alcove beside the front door.",
+    "owners": ["Nora", "Miles"],
+    "offers": [
+      {"label": "Two rows of shoe cubbies", "value": [4, 4]},
+      {"label": "A bench with baskets underneath", "value": [5, 2]},
+      {"label": "A coat rail above a low shelf", "value": [3, 1]},
+      {"label": "A tall cupboard with a mirror", "value": [2, 5]}
+    ],
+    "pending": 0
+  },
+  {
+    "id": "loom_trial",
+    "domain": "textiles",
+    "context": "Naomi and Hugo share a loom at a weaving cooperative. They are booking a session with a tutor to try one weave for a set of kitchen towels.",
+    "owners": ["Naomi", "Hugo"],
+    "offers": [
+      {"label": "A fine herringbone stripe", "value": [2, 4]},
+      {"label": "A textured waffle weave", "value": [3, 5]},
+      {"label": "A diamond twill pattern", "value": [4, 3]},
+      {"label": "A plain weave with bands of color", "value": [5, 1]}
+    ],
+    "pending": 2
+  },
+  {
+    "id": "jigsaw_heat",
+    "domain": "puzzles",
+    "context": "June and Walter are entering a timed jigsaw contest as a pair. Their entry form asks which 500-piece puzzle they want to tackle together in the qualifying round.",
+    "owners": ["June", "Walter"],
+    "offers": [
+      {"label": "A harbor full of striped sails", "value": [2, 5]},
+      {"label": "A cabinet of mineral specimens", "value": [4, 4]},
+      {"label": "A crowded railway platform", "value": [5, 2]},
+      {"label": "A shelf of vintage board games", "value": [1, 3]}
+    ],
+    "pending": 1
+  },
+  {
+    "id": "league_digest",
+    "domain": "software",
+    "context": "Vincent and Emma are building a results page for a badminton league. Their weekly recap for team captains has room for one featured chart.",
+    "owners": ["Vincent", "Emma"],
+    "offers": [
+      {"label": "Team standings by points", "value": [1, 4]},
+      {"label": "Games won by each doubles pair", "value": [2, 3]},
+      {"label": "Average rally length by match", "value": [3, 5]},
+      {"label": "Changes in team rank since last week", "value": [5, 2]}
+    ],
+    "pending": 2
+  },
+  {
+    "id": "welcome_week",
+    "domain": "volunteering",
+    "context": "Violet and Paul are volunteering as a pair during welcome week at their college. They will take a group of new students on one introductory visit and need to pick an activity.",
+    "owners": ["Violet", "Paul"],
+    "offers": [
+      {"label": "Meet the campus newspaper editors", "value": [4, 3]},
+      {"label": "Explore the music practice rooms", "value": [1, 5]},
+      {"label": "Visit the student employment office", "value": [5, 2]},
+      {"label": "Tour the recreation center", "value": [3, 4]}
+    ],
+    "pending": 0
+  },
+  {
+    "id": "commentary_booth",
+    "domain": "broadcasting",
+    "context": "Wyatt and Lucy will call a baseball game together for a college radio station. They need to reserve one of the ballpark's two-person commentary booths.",
+    "owners": ["Wyatt", "Lucy"],
+    "offers": [
+      {"label": "Above home plate with a view of the scoreboard", "value": [5, 1]},
+      {"label": "Beside the first base line with a replay screen", "value": [4, 3]},
+      {"label": "Over the third base dugout with a stats monitor", "value": [2, 5]},
+      {"label": "Behind center field with a wide view of the diamond", "value": [3, 4]}
+    ],
+    "pending": 3
+  },
+  {
+    "id": "laundry_pickup",
+    "domain": "home_life",
+    "context": "Grace and Isaac send their sheets and towels out in one bag each week. The neighborhood laundry has asked them to choose a recurring pickup and return schedule.",
+    "owners": ["Grace", "Isaac"],
+    "offers": [
+      {"label": "Monday morning pickup and Tuesday evening return", "value": [1, 3]},
+      {"label": "Tuesday evening pickup and Thursday morning return", "value": [4, 1]},
+      {"label": "Thursday morning pickup and Friday evening return", "value": [2, 4]},
+      {"label": "Saturday morning pickup and Sunday evening return", "value": [5, 5]}
+    ],
+    "pending": 3
+  },
+  {
+    "id": "planetarium_scene",
+    "domain": "astronomy",
+    "context": "Kate and Adrian are preparing a planetarium show about the passing seasons. The projectionist will build one new sequence for the dome based on their joint brief.",
+    "owners": ["Kate", "Adrian"],
+    "offers": [
+      {"label": "The path of the noon Sun over a year", "value": [5, 4]},
+      {"label": "The changing height of the full Moon", "value": [1, 5]},
+      {"label": "The evening sky on the two solstices", "value": [4, 1]},
+      {"label": "The changing length of a sundial's shadow", "value": [2, 3]}
+    ],
+    "pending": 0
+  },
+  {
+    "id": "heritage_tour",
+    "domain": "local_history",
+    "context": "Florence and Henry lead tours for the local history society. They are booking one stop where their group can go inside a building from the town's industrial past.",
+    "owners": ["Florence", "Henry"],
+    "offers": [
+      {"label": "The counting room of the cotton mill", "value": [4, 2]},
+      {"label": "The clock tower at the old dock", "value": [5, 5]},
+      {"label": "The pattern room of the tile works", "value": [1, 4]},
+      {"label": "The dispatch office at the tram depot", "value": [3, 1]}
+    ],
+    "pending": 1
+  },
+  {
+    "id": "gallery_riddle",
+    "domain": "puzzles",
+    "context": "Charlie and Gwen are designing a puzzle trail through a toy museum. They are commissioning the final clue, which visitors will solve at the model train display.",
+    "owners": ["Charlie", "Gwen"],
+    "offers": [
+      {"label": "Spot the carriage missing from a drawing", "value": [3, 5]},
+      {"label": "Put four station signs in travel order", "value": [5, 4]},
+      {"label": "Match a miniature suitcase to its owner", "value": [1, 2]},
+      {"label": "Follow a pattern in the colors of the flags", "value": [4, 1]}
+    ],
+    "pending": 0
+  },
+  {
+    "id": "scarf_motif",
+    "domain": "textiles",
+    "context": "Eva and Malcolm are creating a silk scarf for their choir's anniversary. The embroiderer will make a sample of one design for them to show the other singers.",
+    "owners": ["Eva", "Malcolm"],
+    "offers": [
+      {"label": "The choir initials in one corner", "value": [5, 5]},
+      {"label": "A row of small notes along one edge", "value": [3, 4]},
+      {"label": "The founding year at both ends", "value": [2, 1]},
+      {"label": "A sketch of the concert hall in the center", "value": [4, 2]}
+    ],
+    "pending": 0
+  },
+  {
+    "id": "guest_room",
+    "domain": "home_life",
+    "context": "Ruby and Owen are furnishing their spare room for overnight guests. They are choosing a single set of furniture to rent for the summer.",
+    "owners": ["Ruby", "Owen"],
+    "offers": [
+      {"label": "A daybed with a pullout bed below", "value": [1, 4]},
+      {"label": "A foldaway double bed with a desk", "value": [5, 3]},
+      {"label": "Two single beds with storage drawers", "value": [4, 5]},
+      {"label": "A sofa bed with a matching footstool", "value": [2, 1]}
+    ],
+    "pending": 1
+  },
+  {
+    "id": "drawing_toolbar",
+    "domain": "software",
+    "context": "April and Dylan are testing the tablet edition of their sketching app. The two developers need to settle on a default layout for the drawing tools before the next release.",
+    "owners": ["April", "Dylan"],
+    "offers": [
+      {"label": "A narrow strip along the left edge", "value": [5, 2]},
+      {"label": "A floating palette beside the pen tip", "value": [3, 3]},
+      {"label": "Two clusters in the bottom corners", "value": [1, 4]},
+      {"label": "A row of tools above the canvas", "value": [2, 5]}
+    ],
+    "pending": 1
+  },
+  {
+    "id": "street_names",
+    "domain": "local_history",
+    "context": "Rose and Arthur are researching old street names for a neighborhood history column. They are ordering one set of enlarged street plans to compare with today's map.",
+    "owners": ["Rose", "Arthur"],
+    "offers": [
+      {"label": "The lanes around the old fish market", "value": [5, 5]},
+      {"label": "The terraces behind the railway sheds", "value": [2, 1]},
+      {"label": "The side streets of the theater district", "value": [1, 3]},
+      {"label": "The former orchards beyond the canal", "value": [4, 4]}
+    ],
+    "pending": 3
+  },
+  {
+    "id": "radio_drama",
+    "domain": "broadcasting",
+    "context": "Molly and Jasper produce a radio serial set in a seaside town. A sound designer will create their chosen opening cue for use at the start of each episode.",
+    "owners": ["Molly", "Jasper"],
+    "offers": [
+      {"label": "Gulls over a boat engine", "value": [3, 1]},
+      {"label": "A shop bell and voices on the pier", "value": [1, 2]},
+      {"label": "Waves under the boardwalk", "value": [4, 4]},
+      {"label": "Footsteps and music in a seaside arcade", "value": [5, 5]}
+    ],
+    "pending": 2
+  },
+  {
+    "id": "noticeboard_round",
+    "domain": "volunteering",
+    "context": "Tessa and Colin are putting up notices for a neighborhood cleanup. They need to claim one set of noticeboards on the organizers' map to cover together this weekend.",
+    "owners": ["Tessa", "Colin"],
+    "offers": [
+      {"label": "The laundries on Bridge Street", "value": [4, 1]},
+      {"label": "The cafes around Town Square", "value": [5, 2]},
+      {"label": "The recreation halls along the river", "value": [2, 5]},
+      {"label": "The apartment lobbies on Cedar Avenue", "value": [3, 3]}
+    ],
+    "pending": 3
+  },
+  {
+    "id": "star_hopping",
+    "domain": "astronomy",
+    "context": "Mabel and Edwin are learning to find objects in the night sky with binoculars. They plan to borrow two copies of the same star chart from their club for the next session.",
+    "owners": ["Mabel", "Edwin"],
+    "offers": [
+      {"label": "From Cassiopeia to the Double Cluster", "value": [4, 3]},
+      {"label": "From Orion's Belt to the Orion Nebula", "value": [1, 2]},
+      {"label": "From the Great Square to the Andromeda Galaxy", "value": [5, 5]},
+      {"label": "From Aldebaran to the Pleiades", "value": [2, 4]}
+    ],
+    "pending": 2
+  }
+]

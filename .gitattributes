@@ -1,2 +1,6 @@
 * text=auto eol=lf
 *.png binary
+results/**/*.json linguist-generated=true
+results/*.json linguist-generated=true
+welfare.html linguist-generated=true
+results.html linguist-generated=true

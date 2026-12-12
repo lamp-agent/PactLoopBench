@@ -24,6 +24,13 @@ jobs:
       - run: python -m pactloop verify results/qwen-left.json
       - run: python -m pactloop verify results/qwen-right.json
       - run: python -m pactloop.reproduce results
+      - run: python -m examples.verify_models results
+      - run: python -m examples.build_welfare_demo --check
+      - run: python -m examples.build_results --check
+      - run: python -m pactloop.authority run --policy suffix --wording matched --language zh --out runs/authorization.json
+      - run: python -m pactloop.authority verify runs/authorization.json
+      - run: python -m pactloop.reopen run --out runs/reopen.json
+      - run: python -m pactloop.spillovers runs/reopen.json --out runs/effects.json
       - run: python -m pactloop.continuity run --policy forget --out runs/continuity.json
       - run: python -m pactloop.continuity verify runs/continuity.json
       - run: python -m pip install .
@@ -32,4 +39,6 @@ jobs:
       - run: python -m pactloop.transfer run --language zh --left menu-c --right keywords --out trial.json
         working-directory: ${{ runner.temp }}
       - run: python -m pactloop.transfer verify trial.json
+        working-directory: ${{ runner.temp }}
+      - run: python -m pactloop.authority run --wording matched --language zh
         working-directory: ${{ runner.temp }}

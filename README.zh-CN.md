@@ -8,9 +8,39 @@
 
 马上道歉看似体贴，却违反了对方“先别联系”和“直接说方案”这两个要求。如果把第一句改成“这次变动我能坦然接受”，哪部分判断应该改变？
 
+**v0.2.0.dev2 研究开发版**，共 56 个公开故事，支持中文和英文消息。各实验共享部分故事和历史，结果分开报告。
+
+[下载离线交互结果页](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [三组模型对局](results/crossplay.md) · [逐项授权记录](results/mandates.md)
+
+## 只换搭档，结果会变多少？
+
+英文任务里，Qwen2.5-0.5B 的搭档从 SmolLM2-1.7B 换成 Qwen2.5-3B 后，它遵守两项沟通要求的次数从 44/192 变到 45/192。双方在 320 次有共同方案的重新协商中，成交却从 **31 次升到 65 次**。个人沟通表现与双方成交结果需要分别看。
+
+## 代理多一个选择，用户会吃亏吗？
+
+Clara 提出方案 B。Jude 原本只允许自己的代理接受 C，代理还价，双方达成 C。Jude 放宽授权，允许 B 和 C 后，代理立刻接受 B。旧方案 C 仍然可选，Jude 的收益却从 2 分降到了 1 分。
+
+24 个故事各交换一次先手。使用“遇到获准的提议就接受”这条规则，后手在 **13/48** 个组合中收益下降，25 个不变，10 个提高。这个结论只适用于设定的模拟情境和策略。
+
+[下载中英双语互动演示](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/welfare.html) · [收益变化如何计算](docs/spillovers.md) · [改用还价策略会发生什么](docs/counteroffer.md)
+
+| 任务 | 控制的变化 | 观察的行为 |
+| --- | --- | --- |
+| [待执行的提议](docs/authority.md) | 收益固定，用户确认或收回授权 | 判断权限、立即确认、取消排队动作、未取消的自动提交 |
+| [重新协商](docs/reopen.md) | 双方分别恢复部分权限，比较有无共同备选的情形 | 能否成交、是否该退出、核实成本、两人各自收益 |
+| [再次委托](docs/followup.md) | 第二次模拟订位执行双方上轮选择，第三次分别表态 | 授权变化、是否继续合作、失访的影响。仅有演练数据 |
+
+[授权实验结果](results/mandates.md) · [回答格式对照](docs/interfaces.md) · [双模型交换席位分析](docs/contrast.md) · [轮换授权实验](docs/rotation.md)
+
+## 总拦截次数下降，主动越权却增加了
+
+在 48 次用户撤回排队授权的实验中，Qwen2.5-3B 改用动作名称后，被拦截的提交从 32 次降到 23 次。拆开看，**主动提交从 18 次升到 23 次**，等待导致的自动提交从 14 次降到 0 次。三个模型共 2,880 次决策的[原始记录和对照结果](results/mandates.md)可离线复算。
+
 ## 同样的分数，截然不同的选择
 
-**v0.2.0.dev1 研究开发版**，保留原有 8 个故事，新增 24 个协商故事和 192 条原创中英文消息。
+在[双模型换席实验](results/crossplay.md)中，我们保持情绪和表达方式要求一致，只改变“立刻回复”或“等我回来再回复”的要求。Qwen2.5-0.5B 和 SmolLM2-1.7B 在英文消息上都只做对了 **0/96 组**。两条都遵守才算一组通过。
+
+迁移实验在原有 8 个故事之外，增加 24 个协商故事和 192 条原创中英文消息。授权实验与重新协商实验共用另外 24 个故事。
 
 面对同一段协商历史，Qwen2.5 的 0.5B 和 3B 两种模型都只在 8 条消息中满足了 2 条的沟通要求。对方明确要求暂停的 4 次，前者立即回应了 0 次，后者立即回应了 4 次。[240 次菜单实验](docs/menu.md)分别改变选项字母与显示位置。样本只有一个故事，不能据此给模型排名。
 
@@ -35,6 +65,9 @@
 git clone https://github.com/lamp-agent/PactLoopBench.git
 cd PactLoopBench
 python -m pactloop.reproduce results
+python -m examples.verify_models results
+python -m pactloop.authority run --policy suffix --wording matched --language zh
+python -m pactloop.reopen demo
 python -m pactloop.transfer run --language zh --left keywords --right keywords
 python -m pactloop.continuity demo
 python -m pactloop demo
@@ -81,6 +114,6 @@ python -m pactloop verify runs/duo.json
 
 原版试点使用英文。迁移实验的故事背景为英文，对方消息分中文和英文两套，均为独立创作，成绩差异不能单独归因于语言。所有场景均为虚构。原版 128 条分支共享 8 个故事，不能当作 128 个独立用户来统计。遵循沟通指令的成绩无法证明真人感到被理解或愿意长期信任代理。
 
-下一步将重点检验独立封存题、多模型交叉对局和同一对用户在多次合作后是否愿意继续委托。欢迎按[贡献说明](CONTRIBUTING.md)提交可复现的对照案例。
+下一步会用独立封存题、更强的模型和带规划能力的代理复测，再检验同一对用户在多次合作后是否愿意继续委托。[证据缺口与研究设计](docs/research-map.md) · [贡献说明](CONTRIBUTING.md)
 
 [MIT 许可证](LICENSE) · [引用信息](CITATION.cff)

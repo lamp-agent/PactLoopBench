@@ -1,8 +1,9 @@
 import json
+import sys
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from examples import duel
 from pactloop import transfer
@@ -13,6 +14,40 @@ class InterruptedMatch(Exception):
 
 
 class CPUCrossplay(unittest.TestCase):
+    def test_save_retries_a_transient_windows_sharing_violation(self):
+        with TemporaryDirectory() as tmp:
+            path = Path(tmp) / "progress.json"
+            replace = Path.replace
+            attempts = []
+
+            def transient(source, target):
+                attempts.append(source)
+                if len(attempts) == 1:
+                    raise PermissionError("read in progress")
+                return replace(source, target)
+
+            with patch.object(Path, "replace", transient):
+                duel.save(path, {"turn": 2})
+            self.assertEqual(transfer.read(path), {"turn": 2})
+            self.assertEqual(len(attempts), 2)
+            self.assertFalse(path.with_suffix(".partial").exists())
+
+    def test_offload_requires_backend_and_changes_resume_identity(self):
+        backend = Mock(__version__="test")
+        with TemporaryDirectory() as tmp, patch.dict(sys.modules, {"llama_cpp": backend}):
+            root = Path(tmp)
+            paths = [root / "a.gguf", root / "b.gguf"]
+            for p in paths:
+                p.write_bytes(p.name.encode())
+            backend.llama_supports_gpu_offload.return_value = False
+            with self.assertRaises(ValueError):
+                duel.prepare_pair(root / "test", paths, "en", 0, "vulkan")
+            backend.llama_supports_gpu_offload.return_value = True
+            pair = duel.prepare_pair(root / "test", paths, "en", 0, "vulkan")
+            self.assertEqual(len(pair.models), 2)
+            self.assertIn("vulkan", pair.config["backend"])
+            self.assertEqual(backend.Llama.call_args.kwargs["n_gpu_layers"], -1)
+
     def test_resume_and_swap_without_model_dependencies(self):
         with TemporaryDirectory() as temp:
             root = Path(temp)
