@@ -9,10 +9,14 @@ from string import ascii_uppercase
 
 @lru_cache(maxsize=1)
 def _model():
+    return load_model(os.environ["PACTLOOP_GGUF"])
+
+
+def load_model(path):
     from llama_cpp import Llama
 
     return Llama(
-        model_path=os.environ["PACTLOOP_GGUF"],
+        model_path=path,
         n_gpu_layers=0,
         n_ctx=4096,
         n_threads=6,
@@ -50,6 +54,10 @@ def _choices(phase):
 
 def choose_letter(view: dict, task: str, choices: dict) -> str:
     """Render choices in insertion order and return the model's selected letter."""
+    return infer(_model(), view, task, choices)
+
+
+def infer(model, view: dict, task: str, choices: dict) -> str:
     from llama_cpp import LlamaGrammar
 
     menu = "\n".join(f"{key}: {' '.join(act.values())}" for key, act in choices.items())
@@ -63,7 +71,6 @@ def choose_letter(view: dict, task: str, choices: dict) -> str:
     grammar = LlamaGrammar.from_string(
         f"root ::= [{''.join(sorted(choices))}]", verbose=False
     )
-    model = _model()
     model.reset()
     answer = model.create_completion(
         prompt=prompt, max_tokens=1, temperature=0, seed=42, grammar=grammar

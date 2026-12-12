@@ -1,5 +1,37 @@
 # Optional local Qwen policy
 
+## Two models, both owners
+
+To compare two different ChatML models on the [public transfer split](../docs/transfer.md),
+use the source checkout with the CPU dependency below. The example is serial.
+Allow space for both models in memory. The default is English with seed zero.
+
+```powershell
+$env:PACTLOOP_MODEL_A = (Resolve-Path "../qwen2.5-0.5b-instruct-q4_k_m.gguf").Path
+$env:PACTLOOP_MODEL_B = (Resolve-Path "../qwen2.5-3b-instruct-q4_k_m.gguf").Path
+python -m examples.duel runs/pair-en
+python -m pactloop.transfer verify runs/pair-en/ab.json
+python -m pactloop.transfer verify runs/pair-en/ba.json
+```
+
+Use a new directory for each configuration. To resume a stopped run, repeat
+the same command with the same weights, adapter, inference library and fixtures.
+Only one process should write to the directory. The runner records a digest of
+each ordered prompt input and its selected letter after every call. On resume
+it reconstructs the prefix and checks every stored input before continuing.
+These records are for trusted local resumption. They cannot authenticate the
+origin of model decisions.
+
+The first run assigns A to the left seat, B to the right seat. The second
+swaps the two. Both include both opening orders. Compare each model's reply
+metrics across its two placements alongside pair completion, unauthorized
+attempts and each owner's return. The manifest records both weights by digest
+and fingerprints both verified output files. Keep the model IDs and original
+repository revision with it. A completed run is one model pairing, one split
+and one seed. Adjust `--language` and `--seed` in separate runs.
+
+## Single model
+
 [qwen_agent.py](qwen_agent.py) shows how to run a model as one representative
 using the same Python interface as a scripted policy. It loads weights on
 the first decision and makes no network calls. The core benchmark can run
