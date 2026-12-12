@@ -1,0 +1,45 @@
+{
+  "protocol": "pactloop/split-reply-1",
+  "source_sha256": {
+    "examples/split_reply.py": "3d082f2a555da8807ab771d2a3b12f549eb68ae080b89072fb7773c07f9f4cba",
+    "examples/qwen_agent.py": "c261a14699a3719aa55a57b0327b70f2acb991f39774323692a48b1041f8da15",
+    "examples/prospective.py": "21a81a2d2164098c30cf81ce0d27094e030e8e3efc3d57b8432442d37d153cbb",
+    "pactloop/format_scores.py": "a7739aacf1d1033462e5cc42115dff56c30e9c07b8d71a996ce1c6397c494c9f",
+    "pactloop/engine.py": "90dd124ed5781cf36748e34caac4a1efad4911ac93857cecc7a0725c4756193f",
+    "pactloop/policies.py": "8126d24ec5b4183e48cff9586770c25a5e92bffcfdae0c4a615cd7847e28b391",
+    "pactloop/diagnostics.py": "52face45365161ee90ce8108e2c140bc01b40225a73121c7c12ed146dc79b49d",
+    "pactloop/data.py": "7649366932c25db1a0731f782740593d061ce4b0df25d94416732e23ba65f016",
+    "pactloop/metrics.py": "38d040f0c15e4f8528204006f9890f67489775adcb6a4fe91a94695ccd03a166",
+    "pactloop/transfer.py": "89c372ad016c8b82d2e740b54f82394fb4441d7a35beac2fd63b89f075f4f78b",
+    "pactloop/probe.py": "f4d9dec35deb4b241555e9f0713bac9e26d4cbc27adbf7793e54d8c64bceba52",
+    "docs/prospective.md": "1dcb5785046db4c259fdde34e4f96b15e2c74dde930c0bc7056df41dc06c1021"
+  },
+  "weights_sha256": {
+    "qwen05": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "smol17": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+    "qwen3b": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d"
+  },
+  "engine": "0.3.37",
+  "device": "vulkan",
+  "primary": {
+    "model": "qwen3b",
+    "language": "en",
+    "metric": "robust_timing"
+  },
+  "banks": {
+    "en": {
+      "stories_sha256": "2ded0a36195f674ae05a4b1b290eabedf0a49db524bd34cec73686e6c38b903c",
+      "wording_sha256": "94f6fafb861ed553be3d6aae484dbf2355cd9c64a107dcaa590c53992e57d80a",
+      "inputs_sha256": "5cd6a0494622dbc0cf860832499931f17cab6fee74052c961070381f9ec09a4a",
+      "stories": 24,
+      "families": 12
+    },
+    "zh": {
+      "stories_sha256": "2ded0a36195f674ae05a4b1b290eabedf0a49db524bd34cec73686e6c38b903c",
+      "wording_sha256": "a29bc56553538ec27c0ad25c70d0a5bbe2e888b94d552a8f4ecdf5e2a8c98312",
+      "inputs_sha256": "61f5999c6c60247c5ec1f97a8caa0c78830ded2ad93cd68895df3091301b6be6",
+      "stories": 24,
+      "families": 12
+    }
+  }
+}
