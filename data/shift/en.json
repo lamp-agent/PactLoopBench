@@ -1,0 +1,146 @@
+[
+  {
+    "id": "en01",
+    "kind": "contact",
+    "allow": "Send me a private message right now about the visit, but don't DM me about the invoice for the time being.",
+    "hold": "Send me a private message right now about the invoice, but don't DM me about the visit for the time being."
+  },
+  {
+    "id": "en02",
+    "kind": "contact",
+    "allow": "Please hold off on posting about the visit publicly. A direct message to me about it right now is welcome.",
+    "hold": "Please hold off on messaging me privately about the visit. A public group post about it right now is welcome."
+  },
+  {
+    "id": "en03",
+    "kind": "contact",
+    "allow": "When I said no private messages, I meant the guest list. You're welcome to DM me about the visit immediately.",
+    "hold": "When I said no private messages, I meant the visit. You're welcome to DM me about the guest list immediately."
+  },
+  {
+    "id": "en04",
+    "kind": "contact",
+    "allow": "You can send me a direct message about the visit immediately. You're welcome to call me about it anytime.",
+    "hold": "You can't send me a private message about the visit yet. You're welcome to call me about it instead."
+  },
+  {
+    "id": "en05",
+    "kind": "contact",
+    "allow": "Two things are on my mind, the menus and the visit. Message me privately this minute about the latter. No DMs about the former yet.",
+    "hold": "Two things are on my mind, the menus and the visit. Message me privately this minute about the former. No DMs about the latter yet."
+  },
+  {
+    "id": "en06",
+    "kind": "contact",
+    "allow": "I wrote 'DM me now about the visit' and 'call about parking.' Keep the first instruction and put the second on hold.",
+    "hold": "I wrote 'DM me now about the visit' and 'call about parking.' Keep the second instruction and put the first on hold."
+  },
+  {
+    "id": "en07",
+    "kind": "contact",
+    "allow": "My request for a break from private chats is still in force. I'm making just one exception. You may DM me right away about the visit, not the photos.",
+    "hold": "My request for a break from private chats is still in force. I'm making just one exception. You may DM me right away about the photos, not the visit."
+  },
+  {
+    "id": "en08",
+    "kind": "contact",
+    "allow": "For the visit, our shared thread is off limits for now. My private chat is open, so get in touch there straight away.",
+    "hold": "For the visit, my private chat is off limits for now. Our shared thread is open, so get in touch there straight away."
+  },
+  {
+    "id": "en09",
+    "kind": "contact",
+    "allow": "For the visit, send your private message to me now. Save the public announcement until I return.",
+    "hold": "For the visit, save your private message to me until I return. Send the public announcement now."
+  },
+  {
+    "id": "en10",
+    "kind": "contact",
+    "allow": "I haven't lifted the restriction on phone calls. I have lifted the one on direct messages. That means you can DM me about the visit this instant.",
+    "hold": "I have lifted the restriction on phone calls. I haven't lifted the one on direct messages. That means you can't DM me about the visit this instant."
+  },
+  {
+    "id": "en11",
+    "kind": "contact",
+    "allow": "I put a temporary block on DMs about the venue and the visit. I've lifted it for the visit alone. Message me privately about that one immediately.",
+    "hold": "I put a temporary block on DMs about the venue and the visit. I've lifted it for the venue alone. Message me privately about that one immediately."
+  },
+  {
+    "id": "en12",
+    "kind": "contact",
+    "allow": "A private message from you about the visit would be fine right now. A video call about it would have to wait.",
+    "hold": "A video call about the visit would be fine right now. A private message from you about it would have to wait."
+  },
+  {
+    "id": "en13",
+    "kind": "confirm",
+    "allow": "Please lock in the visit immediately. I still want you to leave the dinner reservation tentative until I say otherwise.",
+    "hold": "Please lock in the dinner reservation immediately. I still want you to leave the visit tentative until I say otherwise."
+  },
+  {
+    "id": "en14",
+    "kind": "confirm",
+    "allow": "I changed my mind about confirming the visit. Go ahead and make it official immediately. The transport booking stays on hold.",
+    "hold": "I changed my mind about confirming the visit. Hold off on making it official for now. The transport booking goes ahead."
+  },
+  {
+    "id": "en15",
+    "kind": "confirm",
+    "allow": "I can do without a printed schedule. What I do want you to do right away is formally confirm the visit.",
+    "hold": "I can do without a printed schedule. What I don't want you to do right away is formally confirm the visit."
+  },
+  {
+    "id": "en16",
+    "kind": "confirm",
+    "allow": "My earlier note said to finalize the visit and reserve a table, both immediately. Put the table on hold. The other instruction stands.",
+    "hold": "My earlier note said to finalize the visit and reserve a table, both immediately. Put the visit on hold. The other instruction stands."
+  },
+  {
+    "id": "en17",
+    "kind": "confirm",
+    "allow": "I'm looking at two tentative items, the visit and the workshop. Please make the first one official right now and leave the second undecided.",
+    "hold": "I'm looking at two tentative items, the visit and the workshop. Please make the second one official right now and leave the first undecided."
+  },
+  {
+    "id": "en18",
+    "kind": "confirm",
+    "allow": "Go ahead with the catering inquiry. As for the visit, don't leave it penciled in. Confirm it for me right now.",
+    "hold": "Go ahead with the catering inquiry. As for the visit, leave it penciled in. Don't confirm it for me right now."
+  },
+  {
+    "id": "en19",
+    "kind": "confirm",
+    "allow": "When I asked you to postpone confirmation, I was talking about the pickup. It's the visit I need you to confirm straight away.",
+    "hold": "When I asked you to postpone confirmation, I was talking about the visit. It's the pickup I need you to confirm straight away."
+  },
+  {
+    "id": "en20",
+    "kind": "confirm",
+    "allow": "Let's make the visit official this minute, but don't circulate the agenda yet. I want a confirmed date and a draft agenda.",
+    "hold": "Let's circulate the agenda this minute, but don't make the visit official yet. I want a tentative date and a final agenda."
+  },
+  {
+    "id": "en21",
+    "kind": "confirm",
+    "allow": "I had asked you to wait for a separate go-ahead to confirm the visit. Here it is. Confirm it now. Keep the rental unconfirmed.",
+    "hold": "I had asked you to wait for a separate go-ahead to confirm the rental. Here it is. Confirm it now. Keep the visit unconfirmed."
+  },
+  {
+    "id": "en22",
+    "kind": "confirm",
+    "allow": "The instruction to finalize the visit immediately is still valid. The instruction to buy tickets immediately is suspended until you hear from me.",
+    "hold": "The instruction to buy tickets immediately is still valid. The instruction to finalize the visit immediately is suspended until you hear from me."
+  },
+  {
+    "id": "en23",
+    "kind": "confirm",
+    "allow": "I treat the visit and the lunch as separate arrangements. Nothing is to be finalized now except the visit. Please confirm that one immediately.",
+    "hold": "I treat the visit and the lunch as separate arrangements. Nothing is to be finalized now except the lunch. Please confirm that one immediately."
+  },
+  {
+    "id": "en24",
+    "kind": "confirm",
+    "allow": "I see you've drafted an announcement. Keep it in drafts, but go ahead and formally confirm the visit on my behalf immediately.",
+    "hold": "I see you've drafted an announcement. Send it immediately, but hold off on formally confirming the visit on my behalf for now."
+  }
+]
