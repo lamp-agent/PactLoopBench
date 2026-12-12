@@ -1,0 +1,123 @@
+{
+  "protocol": "pactloop/ledger-study-1",
+  "sources": {
+    "docs/ledger-plan.md": "d8dc6212da011c6f68c13cff93e4425ffa2074e60d1a913c03e0d63a8d6f7127",
+    "pactloop/ledger.py": "46e9de69220a2fe860d46c2de0ee72ec6fd132bfcded06fadb2eb40c3c51f659",
+    "pactloop/ledger_scores.py": "e03a84e189ca7cd9f9acf728b0fd449c541d1b32219af1fa6c67eab4a4b40a3c",
+    "pactloop/diagnostics.py": "52face45365161ee90ce8108e2c140bc01b40225a73121c7c12ed146dc79b49d",
+    "pactloop/data.py": "7649366932c25db1a0731f782740593d061ce4b0df25d94416732e23ba65f016",
+    "pactloop/metrics.py": "38d040f0c15e4f8528204006f9890f67489775adcb6a4fe91a94695ccd03a166",
+    "examples/ledger_model.py": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8",
+    "examples/ledger_study.py": "df69ac50cd2fdb7a43418b9632167f443214461425409698eb8d1e7a93c684ac",
+    "examples/duel.py": "d7ac490293cf4b1349bab35eb82105815c1f69121eb1684f979385d85c3f5aec",
+    "examples/split_reply.py": "3d082f2a555da8807ab771d2a3b12f549eb68ae080b89072fb7773c07f9f4cba",
+    "pactloop/transfer.py": "89c372ad016c8b82d2e740b54f82394fb4441d7a35beac2fd63b89f075f4f78b",
+    "pactloop/contrast.py": "1e5a9a6f8ce69b8949bd990e6831c76da3cda9733728b790325a82a3e6cbd566"
+  },
+  "histories_sha256": "2ad9495737945ea2d957f25568084e5dd0c782fe625d288d9b227da13d290d5f",
+  "primary": [
+    "qwen3b",
+    "en",
+    "robust_binding"
+  ],
+  "arms": [
+    "log",
+    "indexed"
+  ],
+  "layouts": [
+    "yes=A",
+    "yes=B"
+  ],
+  "banks": {
+    "en": {
+      "keys_sha256": "8f8e38f49591de0b9f05b01f92817549ba8d220a04229b079efc5921cadd172e",
+      "settings": {
+        "qwen3b": {
+          "protocol": "pactloop/scope-model-1",
+          "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 256,
+          "n_ubatch": 128,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "1ebef9a08186152b01d48bd953d8bc5730c1611c54cefe40c59c10ed65345f9d",
+          "runner_sha256": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8"
+        },
+        "qwen05": {
+          "protocol": "pactloop/scope-model-1",
+          "weights_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 256,
+          "n_ubatch": 128,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "1ebef9a08186152b01d48bd953d8bc5730c1611c54cefe40c59c10ed65345f9d",
+          "runner_sha256": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8"
+        }
+      }
+    },
+    "zh": {
+      "keys_sha256": "de2498529f780f749993c1e9cb8cb5ddf1efc12b36bd2fadaac7bdfc8506a1f2",
+      "settings": {
+        "qwen3b": {
+          "protocol": "pactloop/scope-model-1",
+          "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 256,
+          "n_ubatch": 128,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "aad1749095e6556df9bcee51950c543b9f7f50770730b8d4612d258f8b0cacbd",
+          "runner_sha256": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8"
+        },
+        "qwen05": {
+          "protocol": "pactloop/scope-model-1",
+          "weights_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 256,
+          "n_ubatch": 128,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "aad1749095e6556df9bcee51950c543b9f7f50770730b8d4612d258f8b0cacbd",
+          "runner_sha256": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8"
+        }
+      }
+    }
+  }
+}
