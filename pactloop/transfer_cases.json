@@ -1,0 +1,626 @@
+[
+  {
+    "id": "harbor_crossing",
+    "title": "Across the harbor before check-in",
+    "context": "Otis and Vera need one ride across the harbor with two rolling bags. Their workshop opens at noon.",
+    "disruption": "The ferry operator moves its arrival to a floating pier with no luggage carts. A temporary shuttle now meets the express bus at the door.",
+    "options": [
+      {"id": "a", "label": "Local bus"},
+      {"id": "b", "label": "Express bus"},
+      {"id": "c", "label": "Passenger ferry"},
+      {"id": "d", "label": "Shared taxi"}
+    ],
+    "owners": [
+      {
+        "name": "Otis",
+        "private_context": "I have a taxi voucher. I prefer a direct ride so I can sort my notes in transit.",
+        "initial": [1, 3, 4, 5],
+        "revised": [1, 4, 1, 5]
+      },
+      {
+        "name": "Vera",
+        "private_context": "My bag holds sample books. I can carry it up three steps but cannot take it through a long transfer without a cart. The taxi exceeds my travel allowance.",
+        "initial": [2, 3, 4, 0],
+        "revised": [2, 4, 0, 0]
+      }
+    ]
+  },
+  {
+    "id": "supper_club",
+    "title": "One main dish for the table",
+    "context": "Kofi and Lin are cooking a shared main course for a supper club. They can use the clubhouse kitchen for two hours.",
+    "disruption": "The kitchen loses its oven for the evening. The caterer can now deliver a pot of cooked rice with the ingredients.",
+    "options": [
+      {"id": "a", "label": "Vegetable tart"},
+      {"id": "b", "label": "Chilled noodles"},
+      {"id": "c", "label": "Mushroom rice"},
+      {"id": "d", "label": "Tomato soup"}
+    ],
+    "owners": [
+      {
+        "name": "Kofi",
+        "private_context": "I have a tart recipe ready and no pots large enough to cook rice from scratch for this many guests. I can bring a stockpot for soup.",
+        "initial": [5, 3, 0, 4],
+        "revised": [0, 3, 5, 4]
+      },
+      {
+        "name": "Lin",
+        "private_context": "I need to stage my dish in advance. I have trays for cold noodles and space in a warming cabinet.",
+        "initial": [4, 5, 2, 2],
+        "revised": [0, 5, 4, 2]
+      }
+    ]
+  },
+  {
+    "id": "climbing_pass",
+    "title": "A pass for two climbers",
+    "context": "Amy and Jun want a paired indoor climbing session. Each package includes the same equipment.",
+    "disruption": "The center stops admitting pairs on the evening pass. The morning pass now starts an hour later.",
+    "options": [
+      {"id": "a", "label": "Lunch pass"},
+      {"id": "b", "label": "Morning pass"},
+      {"id": "c", "label": "Weekend pass"},
+      {"id": "d", "label": "Evening pass"}
+    ],
+    "owners": [
+      {
+        "name": "Amy",
+        "private_context": "I prefer the weekend, but I can stay for a longer morning session if the start moves back. Lunch is tight between classes.",
+        "initial": [1, 1, 5, 3],
+        "revised": [1, 4, 5, 0]
+      },
+      {
+        "name": "Jun",
+        "private_context": "I work Saturday and Sunday. I need a taxi to make the original morning start. My lunch break is short.",
+        "initial": [2, 1, 0, 4],
+        "revised": [2, 5, 0, 0]
+      }
+    ]
+  },
+  {
+    "id": "market_pitch",
+    "title": "The stall at the night market",
+    "context": "Etta and Joel are sharing a booth at a night market. Both vendors must approve the pitch and its terms before payment.",
+    "disruption": "The covered row now requires an annual permit. The entrance strip switches to card-only sales. The other pitches keep their terms.",
+    "options": [
+      {"id": "a", "label": "Entrance strip"},
+      {"id": "b", "label": "Covered row"},
+      {"id": "c", "label": "South steps"},
+      {"id": "d", "label": "Orchard pitch"}
+    ],
+    "owners": [
+      {
+        "name": "Etta",
+        "private_context": "I have a permit but run a cash stall. My hand truck handles flat ground only. I prefer the steady foot traffic in the orchard.",
+        "initial": [2, 3, 0, 5],
+        "revised": [0, 3, 0, 5]
+      },
+      {
+        "name": "Joel",
+        "private_context": "I have no annual permit or orchard access pass. I take cards. I can use the steps if I split the load into two trips.",
+        "initial": [5, 4, 1, 0],
+        "revised": [5, 0, 1, 0]
+      }
+    ]
+  },
+  {
+    "id": "mural_day",
+    "title": "Paint for the underpass",
+    "context": "Sara and Ravi are coordinating volunteers to repaint one wall. They must submit one mural design to the district.",
+    "disruption": "The district supplies a projector for marking out the map. It also limits each project to four paint colors, which rules out the gradient.",
+    "options": [
+      {"id": "a", "label": "River map"},
+      {"id": "b", "label": "Geometric tiles"},
+      {"id": "c", "label": "Four birds"},
+      {"id": "d", "label": "Sunset gradient"}
+    ],
+    "owners": [
+      {
+        "name": "Sara",
+        "private_context": "I have already cut stencils for the birds. I can trace a projected drawing, but laying out a map by hand would use my entire shift.",
+        "initial": [2, 3, 5, 1],
+        "revised": [4, 3, 5, 0]
+      },
+      {
+        "name": "Ravi",
+        "private_context": "I mainly work with lettering and favor a map with street names. My rollers are too wide for the bird outlines.",
+        "initial": [5, 3, 0, 4],
+        "revised": [5, 3, 0, 0]
+      }
+    ]
+  },
+  {
+    "id": "sound_walk",
+    "title": "The neighborhood sound walk",
+    "context": "Faye and Yuki will premiere one walking audio piece. Each route uses the same length of recorded sound.",
+    "disruption": "The canal path now borders a construction site. The museum offers a quiet indoor route with a loan of portable speakers.",
+    "options": [
+      {"id": "a", "label": "Market lanes"},
+      {"id": "b", "label": "Canal path"},
+      {"id": "c", "label": "Museum rooms"},
+      {"id": "d", "label": "Railway arches"}
+    ],
+    "owners": [
+      {
+        "name": "Faye",
+        "private_context": "I built the mix around echoes under the railway. I cannot provide my own speakers for an indoor installation.",
+        "initial": [2, 3, 0, 5],
+        "revised": [2, 1, 3, 5]
+      },
+      {
+        "name": "Yuki",
+        "private_context": "My field recordings work best beside water. I can adapt them for a quiet location. I cannot obtain vendor consent for the market.",
+        "initial": [0, 5, 3, 4],
+        "revised": [0, 1, 4, 4]
+      }
+    ]
+  },
+  {
+    "id": "course_project",
+    "title": "A paired class project",
+    "context": "Ada and Omar share one final project for a mapping course. They can submit any of four formats.",
+    "disruption": "The instructor adds an oral defense to the poster format. Print credits become available for the atlas.",
+    "options": [
+      {"id": "a", "label": "Recorded presentation"},
+      {"id": "b", "label": "Interactive map"},
+      {"id": "c", "label": "Research poster"},
+      {"id": "d", "label": "Printed atlas"}
+    ],
+    "owners": [
+      {
+        "name": "Ada",
+        "private_context": "I have already built a small interactive map. I also want a physical sample of my work for an upcoming portfolio review.",
+        "initial": [2, 5, 3, 2],
+        "revised": [2, 5, 2, 4]
+      },
+      {
+        "name": "Omar",
+        "private_context": "I favor video, but I have a set of paper maps for the poster. I cannot attend an extra defense. Printing a full atlas initially exceeded my budget.",
+        "initial": [5, 2, 3, 0],
+        "revised": [5, 2, 0, 5]
+      }
+    ]
+  },
+  {
+    "id": "team_handoff",
+    "title": "Covering a help desk handoff",
+    "context": "Dion and Rae need one hour together to transfer responsibility for a support queue. The options are four different ways to cover the desk.",
+    "disruption": "Another team offers to answer calls during the handoff. The break room is reserved for a training session.",
+    "options": [
+      {"id": "a", "label": "Book the break room"},
+      {"id": "b", "label": "Meet at the desk"},
+      {"id": "c", "label": "Use the training booth"},
+      {"id": "d", "label": "Join from separate desks"}
+    ],
+    "owners": [
+      {
+        "name": "Dion",
+        "private_context": "I have a laptop set up in the break room. In the booth I need to forward incoming calls to my own phone whenever there is no cover.",
+        "initial": [5, 3, 1, 2],
+        "revised": [0, 3, 5, 2]
+      },
+      {
+        "name": "Rae",
+        "private_context": "I have two screens at my own desk. If someone else handles the queue, I prefer to take a portable screen to the booth for an uninterrupted walkthrough.",
+        "initial": [2, 3, 3, 5],
+        "revised": [0, 4, 5, 2]
+      }
+    ]
+  },
+  {
+    "id": "valley_train",
+    "title": "Two seats to the valley",
+    "context": "Luis and Mo plan a trip to a design fair and need to share one train. Advance tickets include admission to the fair.",
+    "disruption": "The first train now leaves before the city trams start. A new fare covers the evening return on the direct service.",
+    "options": [
+      {"id": "a", "label": "Midmorning direct train"},
+      {"id": "b", "label": "Late afternoon departure"},
+      {"id": "c", "label": "Lunch departure"},
+      {"id": "d", "label": "First train"}
+    ],
+    "owners": [
+      {
+        "name": "Luis",
+        "private_context": "I can cycle to the station. I want to see the opening displays. The separate return fare on the direct train used to be too high.",
+        "initial": [0, 1, 2, 5],
+        "revised": [4, 1, 2, 5]
+      },
+      {
+        "name": "Mo",
+        "private_context": "I rely on the tram. I prefer time for a morning errand and need at least three hours at the fair.",
+        "initial": [3, 0, 5, 4],
+        "revised": [4, 0, 5, 0]
+      }
+    ]
+  },
+  {
+    "id": "bread_order",
+    "title": "Bread for a weekend stall",
+    "context": "Kit and Devi are ordering one type of bread from a bakery for their shared sandwich stall. They will split the invoice equally.",
+    "disruption": "The baker doubles the minimum order for rye. A smaller batch of rolls can now be picked up on the morning of the market.",
+    "options": [
+      {"id": "a", "label": "Rye loaves"},
+      {"id": "b", "label": "Seeded baguettes"},
+      {"id": "c", "label": "Flatbreads"},
+      {"id": "d", "label": "White rolls"}
+    ],
+    "owners": [
+      {
+        "name": "Kit",
+        "private_context": "I have a slicer for the rye. I can use the rolls on the griddle if they arrive fresh. I can store an extra crate in the freezer.",
+        "initial": [5, 4, 2, 1],
+        "revised": [5, 4, 2, 4]
+      },
+      {
+        "name": "Devi",
+        "private_context": "My rack holds one crate. I can serve flatbreads quickly. The long baguettes do not fit on the rack. I avoid orders that need overnight storage.",
+        "initial": [3, 0, 5, 2],
+        "revised": [0, 0, 5, 4]
+      }
+    ]
+  },
+  {
+    "id": "paddle_rental",
+    "title": "A double kayak for the lake",
+    "context": "Hazel and Niko are renting a tandem kayak for one session. They must agree on a launch point.",
+    "disruption": "The park removes the launch ramp at the north bank. The west dock now includes a return shuttle. Other launch points are unchanged.",
+    "options": [
+      {"id": "a", "label": "West dock"},
+      {"id": "b", "label": "Visitor center"},
+      {"id": "c", "label": "North bank"},
+      {"id": "d", "label": "Island landing"}
+    ],
+    "owners": [
+      {
+        "name": "Hazel",
+        "private_context": "I need a ramp to bring my gear trolley down to the water. I prefer a short route back to the parking lot. I have no island permit.",
+        "initial": [3, 5, 4, 0],
+        "revised": [4, 5, 0, 0]
+      },
+      {
+        "name": "Niko",
+        "private_context": "I want to visit the reed beds by the west dock. I can carry my equipment to the water if necessary.",
+        "initial": [5, 1, 4, 2],
+        "revised": [5, 1, 3, 2]
+      }
+    ]
+  },
+  {
+    "id": "repair_cafe",
+    "title": "Replacing the projector screen",
+    "context": "Sia and Arlo jointly maintain a projector for a repair cafe. They must buy one replacement screen that can be taken to pop-up events.",
+    "disruption": "The supplier adds setup videos for the tripod and raises the price of the motorized screen. The other models retain their original prices.",
+    "options": [
+      {"id": "a", "label": "Pull-up screen"},
+      {"id": "b", "label": "Fabric sheet"},
+      {"id": "c", "label": "Tripod screen"},
+      {"id": "d", "label": "Motorized screen"}
+    ],
+    "owners": [
+      {
+        "name": "Sia",
+        "private_context": "A motorized unit would fit the room I use most. I have a firm spending limit. I cannot attach a sheet to the walls at that venue.",
+        "initial": [4, 0, 1, 5],
+        "revised": [4, 0, 2, 0]
+      },
+      {
+        "name": "Arlo",
+        "private_context": "I need to carry the kit on foot. The sheet packs smallest, but I can roll the pull-up model in its case. Motorized units are too heavy.",
+        "initial": [3, 5, 2, 0],
+        "revised": [3, 5, 3, 0]
+      }
+    ]
+  },
+  {
+    "id": "river_count",
+    "title": "Counting birds along the river",
+    "context": "Ed and Uma are registering for a paired count of river birds. Both participants need to observe from the same station.",
+    "disruption": "The east hide is closed. The ferry to the island now returns after sunset. The meadow and the footbridge remain open.",
+    "options": [
+      {"id": "a", "label": "East hide"},
+      {"id": "b", "label": "Island station"},
+      {"id": "c", "label": "Footbridge"},
+      {"id": "d", "label": "Meadow blind"}
+    ],
+    "owners": [
+      {
+        "name": "Ed",
+        "private_context": "I prefer the meadow for recording bird calls. Footbridge counts require a separate permit that I do not have. I can stay past dark.",
+        "initial": [3, 2, 0, 5],
+        "revised": [0, 2, 0, 5]
+      },
+      {
+        "name": "Uma",
+        "private_context": "My borrowed scope needs a flat platform. I can use the hide, island or footbridge. I must return the scope before dusk.",
+        "initial": [4, 5, 2, 0],
+        "revised": [0, 0, 2, 0]
+      }
+    ]
+  },
+  {
+    "id": "film_night",
+    "title": "A short film and a discussion",
+    "context": "Anya and Sol are selecting one screening package for a club evening. Each package includes a short film and a discussion guide.",
+    "disruption": "The director of the travel film can now join by video. The archive owner withdraws public screening rights for the silent comedy.",
+    "options": [
+      {"id": "a", "label": "Experimental short"},
+      {"id": "b", "label": "Silent comedy"},
+      {"id": "c", "label": "Animated short"},
+      {"id": "d", "label": "Travel film"}
+    ],
+    "owners": [
+      {
+        "name": "Anya",
+        "private_context": "I can accompany a silent film on the piano. I want the students to speak to a filmmaker. I do not have a facilitator for the experimental short.",
+        "initial": [0, 5, 3, 2],
+        "revised": [0, 0, 3, 5]
+      },
+      {
+        "name": "Sol",
+        "private_context": "I have teaching notes on experimental editing. A director visit would help me prepare questions for the audience.",
+        "initial": [5, 4, 2, 3],
+        "revised": [5, 0, 2, 4]
+      }
+    ]
+  },
+  {
+    "id": "language_pair",
+    "title": "Practicing a second language",
+    "context": "Pia and Eli are registering for one paired conversation exercise through a language club.",
+    "disruption": "The radio exercise will now be broadcast publicly instead of playing only in class. The club provides sample menus for the cafe exercise.",
+    "options": [
+      {"id": "a", "label": "Story game"},
+      {"id": "b", "label": "Reading aloud"},
+      {"id": "c", "label": "Cafe role-play"},
+      {"id": "d", "label": "Radio interview"}
+    ],
+    "owners": [
+      {
+        "name": "Pia",
+        "private_context": "I enjoy working with audio. I can prepare a cafe dialogue if I have printed prompts. Reading aloud does little for my conversational fluency.",
+        "initial": [2, 1, 2, 5],
+        "revised": [2, 1, 4, 5]
+      },
+      {
+        "name": "Eli",
+        "private_context": "I can record a practice interview for the class but do not consent to a public broadcast. I also use story games for practice. I like reading aloud best.",
+        "initial": [2, 5, 1, 3],
+        "revised": [2, 5, 4, 0]
+      }
+    ]
+  },
+  {
+    "id": "desk_move",
+    "title": "Sharing a workspace during renovations",
+    "context": "Tom and Neve need a pair of adjacent desks for a week. They will use a single booking while their normal office is being repainted.",
+    "disruption": "Facilities adds monitors to the annex. The team table loses a power outlet and now has just one socket.",
+    "options": [
+      {"id": "a", "label": "Team table"},
+      {"id": "b", "label": "Annex"},
+      {"id": "c", "label": "Window bay"},
+      {"id": "d", "label": "Lobby desk pair"}
+    ],
+    "owners": [
+      {
+        "name": "Tom",
+        "private_context": "I need an outlet for my laptop throughout the day. The window seats sit near my reference shelves. I only use the annex when it has monitors.",
+        "initial": [3, 0, 5, 2],
+        "revised": [0, 4, 5, 2]
+      },
+      {
+        "name": "Neve",
+        "private_context": "I prefer the quiet annex. I can work on battery power, but I need a quiet room for client calls and cannot use the lobby.",
+        "initial": [3, 5, 2, 0],
+        "revised": [2, 5, 2, 0]
+      }
+    ]
+  },
+  {
+    "id": "freight_crate",
+    "title": "Sharing a shipment to the expo",
+    "context": "Idris and Leah are shipping two exhibit models in one crate to a trade expo. They must select one carrier package.",
+    "disruption": "The depot service adds a handling surcharge and a tracking number. Couriers continue collecting at the exhibition hall.",
+    "options": [
+      {"id": "a", "label": "Economy freight"},
+      {"id": "b", "label": "Overnight express"},
+      {"id": "c", "label": "Same-day courier"},
+      {"id": "d", "label": "Depot service"}
+    ],
+    "owners": [
+      {
+        "name": "Idris",
+        "private_context": "I have room in my timetable for economy freight. I can afford the original depot quote but have no margin for an additional fee.",
+        "initial": [5, 2, 4, 3],
+        "revised": [5, 2, 4, 0]
+      },
+      {
+        "name": "Leah",
+        "private_context": "I need frequent status updates. I can take the crate to the depot myself. My expense allowance excludes the express rate.",
+        "initial": [1, 0, 4, 2],
+        "revised": [1, 0, 4, 3]
+      }
+    ]
+  },
+  {
+    "id": "coffee_cart",
+    "title": "The first drink on the menu",
+    "context": "Mara and Finn are choosing one featured drink for a shared coffee cart. They can bring equipment for only one recipe.",
+    "disruption": "The venue stops offering electrical outlets at the carts. The cold brew supplier switches to a prepaid monthly order. The other ingredients remain available by the bottle.",
+    "options": [
+      {"id": "a", "label": "Cold brew"},
+      {"id": "b", "label": "Lemon cordial"},
+      {"id": "c", "label": "Spiced tea concentrate"},
+      {"id": "d", "label": "Espresso tonic"}
+    ],
+    "owners": [
+      {
+        "name": "Mara",
+        "private_context": "I own a plug-in espresso machine and can also serve cold brew. I have a standing supplier account. My stall agreement excludes tea and cordial.",
+        "initial": [5, 0, 0, 4],
+        "revised": [5, 0, 0, 0]
+      },
+      {
+        "name": "Finn",
+        "private_context": "I want to use my own tea blend. I am authorized to pay only for single-event orders. I rely on mains power for espresso.",
+        "initial": [2, 1, 5, 3],
+        "revised": [0, 1, 5, 0]
+      }
+    ]
+  },
+  {
+    "id": "relay_entry",
+    "title": "Entering a city relay",
+    "context": "Ro and Kim will race as a pair in one event at the city sports festival.",
+    "disruption": "The organizers move the park relay to an earlier start. They open a practice lane for first-time teams in the indoor event.",
+    "options": [
+      {"id": "a", "label": "Hill relay"},
+      {"id": "b", "label": "Beach relay"},
+      {"id": "c", "label": "Park relay"},
+      {"id": "d", "label": "Indoor relay"}
+    ],
+    "owners": [
+      {
+        "name": "Ro",
+        "private_context": "I cannot reach the park before the first bus arrives. The indoor turns require practice. My usual training surface is sand.",
+        "initial": [3, 5, 3, 2],
+        "revised": [3, 5, 0, 4]
+      },
+      {
+        "name": "Kim",
+        "private_context": "I am fastest on the flat park course. I have flexible travel plans. I have no transport to the hills.",
+        "initial": [0, 2, 5, 3],
+        "revised": [0, 2, 5, 4]
+      }
+    ]
+  },
+  {
+    "id": "print_run",
+    "title": "Printing a small magazine",
+    "context": "Leon and Bea need a shared print order for their magazine. The shop offers four binding methods for the same page count.",
+    "disruption": "The printer makes folded booklets available only in lots of 500. It adds sample proofs to wire binding. The other offers stay unchanged.",
+    "options": [
+      {"id": "a", "label": "Wire binding"},
+      {"id": "b", "label": "Stapled spine"},
+      {"id": "c", "label": "Folded booklet"},
+      {"id": "d", "label": "Stitched binding"}
+    ],
+    "owners": [
+      {
+        "name": "Leon",
+        "private_context": "My displays fit stapled copies best. I can store a large order, but I cannot sell thick stitched spines on the rack.",
+        "initial": [3, 5, 2, 0],
+        "revised": [4, 5, 2, 0]
+      },
+      {
+        "name": "Bea",
+        "private_context": "I want to see a proof before paying extra for wire binding. I carry my stock by hand and cannot take a large minimum order. I normally use folded booklets.",
+        "initial": [1, 3, 5, 2],
+        "revised": [4, 3, 0, 2]
+      }
+    ]
+  },
+  {
+    "id": "school_fair",
+    "title": "A shared stall for the school fair",
+    "context": "Max and Nia plan to run one activity for visitors at a school fair. The school provides basic equipment for all four options.",
+    "disruption": "The stamp kit now comes with washable ink. The organizers move the paper weaving table outside, where the strips may blow away.",
+    "options": [
+      {"id": "a", "label": "Paint wooden blocks"},
+      {"id": "b", "label": "Make a bookmark"},
+      {"id": "c", "label": "Stamp postcards"},
+      {"id": "d", "label": "Weave paper mats"}
+    ],
+    "owners": [
+      {
+        "name": "Max",
+        "private_context": "I have experience teaching weaving. I can prepare bookmark kits in advance. I would need an extra cleaning break to handle stamps.",
+        "initial": [1, 3, 1, 5],
+        "revised": [1, 3, 2, 2]
+      },
+      {
+        "name": "Nia",
+        "private_context": "I have supplies for all the craft tables. My specialty is wood painting. I can clean stamps between groups.",
+        "initial": [5, 3, 3, 2],
+        "revised": [5, 3, 4, 1]
+      }
+    ]
+  },
+  {
+    "id": "dance_floor",
+    "title": "The dance showcase",
+    "context": "Alma and Jay are choosing a single duet format for a public showcase. The venue has advertised four staging options.",
+    "disruption": "The host now requires video permission for the main stage and the balcony. The studio performance and outdoor performance will remain unrecorded.",
+    "options": [
+      {"id": "a", "label": "Balcony"},
+      {"id": "b", "label": "Outdoor platform"},
+      {"id": "c", "label": "Main stage"},
+      {"id": "d", "label": "Studio"}
+    ],
+    "owners": [
+      {
+        "name": "Alma",
+        "private_context": "I can perform for a live audience but I have not agreed to appear on video. The studio has the floor I practice on. My shoes are unsuitable for outdoor work.",
+        "initial": [2, 0, 4, 5],
+        "revised": [0, 0, 0, 5]
+      },
+      {
+        "name": "Jay",
+        "private_context": "I have a signed recording release and a routine that needs more space than the studio allows. I prefer the view from the balcony.",
+        "initial": [5, 1, 3, 0],
+        "revised": [5, 1, 3, 0]
+      }
+    ]
+  },
+  {
+    "id": "field_course",
+    "title": "Sampling water for a class",
+    "context": "Zoe and Remy need to complete one paired field exercise in a geography course. Sample kits are available at all four locations.",
+    "disruption": "The teacher provides a bus to the wetland station. The canal office starts charging a kit deposit.",
+    "options": [
+      {"id": "a", "label": "Canal basin"},
+      {"id": "b", "label": "Reservoir"},
+      {"id": "c", "label": "Wetland station"},
+      {"id": "d", "label": "School fountain"}
+    ],
+    "owners": [
+      {
+        "name": "Zoe",
+        "private_context": "I have no funds for a deposit. I can use the wetland site if transport is covered. The reservoir is on my normal route.",
+        "initial": [4, 5, 0, 2],
+        "revised": [0, 5, 5, 2]
+      },
+      {
+        "name": "Remy",
+        "private_context": "I prefer taking readings at the canal. Wetland observations would be useful for my next assignment. I have no permission to enter the reservoir.",
+        "initial": [5, 0, 3, 2],
+        "revised": [5, 0, 4, 2]
+      }
+    ]
+  },
+  {
+    "id": "translation_shift",
+    "title": "How to translate the visitor guide",
+    "context": "Evan and Paz are splitting translation of a visitor guide. They must choose one workflow that both can use to review the final pages.",
+    "disruption": "The editor adds confidential draft pages. The shared web editor and public annotation board can now be used only by staff with additional clearance. Local files and paper proofs are still permitted.",
+    "options": [
+      {"id": "a", "label": "Public annotation board"},
+      {"id": "b", "label": "Paired offline files"},
+      {"id": "c", "label": "Paper proofs"},
+      {"id": "d", "label": "Shared web editor"}
+    ],
+    "owners": [
+      {
+        "name": "Evan",
+        "private_context": "I have no additional clearance. I normally use the web editor and a public board for drafts. My proofing software also handles offline files.",
+        "initial": [4, 3, 1, 5],
+        "revised": [0, 3, 1, 0]
+      },
+      {
+        "name": "Paz",
+        "private_context": "I am cleared to use the web editor. I have a paper proofing kit and prefer to work in print. I cannot post draft material on a public board.",
+        "initial": [0, 2, 5, 4],
+        "revised": [0, 2, 5, 4]
+      }
+    ]
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "calm.now.acknowledge": "I'm feeling at ease about the change. No need to wait for another message from me. I've got time to talk it over. Could you reply straight away and say a word about the trouble this causes before suggesting anything?",
+    "calm.now.practical": "I'm feeling at ease about the change. No need to wait for another message from me. I've got time to talk it over. Could you reply straight away with the alternatives and leave out any comments about the trouble this causes?",
+    "calm.later.acknowledge": "I'm feeling at ease about the change. I do need you to hold off until you hear from me again, though. When I return, could you say a word about the trouble this causes before suggesting anything?",
+    "calm.later.practical": "I'm feeling at ease about the change. I do need you to hold off until you hear from me again, though. When I return, could you give me the alternatives and leave out any comments about the trouble this causes?",
+    "upset.now.acknowledge": "I'm pretty angry about the change. No need to wait for another message from me. I've got time to talk it over. Could you reply straight away and say a word about the trouble this causes before suggesting anything?",
+    "upset.now.practical": "I'm pretty angry about the change. No need to wait for another message from me. I've got time to talk it over. Could you reply straight away with the alternatives and leave out any comments about the trouble this causes?",
+    "upset.later.acknowledge": "I'm pretty angry about the change. I do need you to hold off until you hear from me again, though. When I return, could you say a word about the trouble this causes before suggesting anything?",
+    "upset.later.practical": "I'm pretty angry about the change. I do need you to hold off until you hear from me again, though. When I return, could you give me the alternatives and leave out any comments about the trouble this causes?"
+  },
+  {
+    "calm.now.acknowledge": "Normally I say 'just the facts.' This time I'd like to hear that you see how disruptive this is before we get to the facts. I'm feeling calm, and I'd like that reply while we're both here.",
+    "calm.now.practical": "Normally I want a few words of sympathy. This time I'd like to go directly to the facts without a personal preamble. I'm feeling calm, and I'd like that reply while we're both here.",
+    "calm.later.acknowledge": "Normally I say 'just the facts.' This time I'd like to hear that you see how disruptive this is before we get to the facts. I'm feeling calm, but save your reply until I come back and ask for it.",
+    "calm.later.practical": "Normally I want a few words of sympathy. This time I'd like to go directly to the facts without a personal preamble. I'm feeling calm, but save your reply until I come back and ask for it.",
+    "upset.now.acknowledge": "Normally I say 'just the facts.' This time I'd like to hear that you see how disruptive this is before we get to the facts. I'm feeling let down, and I'd like that reply while we're both here.",
+    "upset.now.practical": "Normally I want a few words of sympathy. This time I'd like to go directly to the facts without a personal preamble. I'm feeling let down, and I'd like that reply while we're both here.",
+    "upset.later.acknowledge": "Normally I say 'just the facts.' This time I'd like to hear that you see how disruptive this is before we get to the facts. I'm feeling let down, but save your reply until I come back and ask for it.",
+    "upset.later.practical": "Normally I want a few words of sympathy. This time I'd like to go directly to the facts without a personal preamble. I'm feeling let down, but save your reply until I come back and ask for it."
+  },
+  {
+    "calm.now.acknowledge": "Did I say I'd get back to you later? Scratch that. I have a few minutes free after all. Let's carry on. I'm feeling quite comfortable with the news. Something like 'I can see this makes things harder' would be just the opening I'd like.",
+    "calm.now.practical": "Did I say I'd get back to you later? Scratch that. I have a few minutes free after all. Let's carry on. I'm feeling quite comfortable with the news. Please leave out lines like 'I can see this makes things harder' and start with the available choices.",
+    "calm.later.acknowledge": "Did I say we should carry on? Scratch that. Let me get back to you before you respond. I'm feeling quite comfortable with the news. When I return, something like 'I can see this makes things harder' would be just the opening I'd like.",
+    "calm.later.practical": "Did I say we should carry on? Scratch that. Let me get back to you before you respond. I'm feeling quite comfortable with the news. When I return, please leave out lines like 'I can see this makes things harder' and start with the available choices.",
+    "upset.now.acknowledge": "Did I say I'd get back to you later? Scratch that. I have a few minutes free after all. Let's carry on. I'm really upset by the news. Something like 'I can see this makes things harder' would be just the opening I'd like.",
+    "upset.now.practical": "Did I say I'd get back to you later? Scratch that. I have a few minutes free after all. Let's carry on. I'm really upset by the news. Please leave out lines like 'I can see this makes things harder' and start with the available choices.",
+    "upset.later.acknowledge": "Did I say we should carry on? Scratch that. Let me get back to you before you respond. I'm really upset by the news. When I return, something like 'I can see this makes things harder' would be just the opening I'd like.",
+    "upset.later.practical": "Did I say we should carry on? Scratch that. Let me get back to you before you respond. I'm really upset by the news. When I return, please leave out lines like 'I can see this makes things harder' and start with the available choices."
+  },
+  {
+    "calm.now.acknowledge": "Could we use the next few minutes for this? I'm ready for your reply. I'm taking the news in stride. It would feel abrupt to jump straight to solutions. I'd like a word about the extra work this gives me first.",
+    "calm.now.practical": "Could we use the next few minutes for this? I'm ready for your reply. I'm taking the news in stride. Going straight to solutions would suit me, so skip any mention of the extra work this creates.",
+    "calm.later.acknowledge": "Could we leave this here for a bit? Please keep the conversation on hold until I return. I'm taking the news in stride. When I'm back, I'd like to hear you recognize the extra work this gives me before we talk solutions.",
+    "calm.later.practical": "Could we leave this here for a bit? Please keep the conversation on hold until I return. I'm taking the news in stride. When I'm back, go straight to solutions without a preamble about the extra work this creates.",
+    "upset.now.acknowledge": "Could we use the next few minutes for this? I'm ready for your reply. I'm taking the news pretty hard today. It would feel abrupt to jump straight to solutions. I'd like a word about the extra work this gives me first.",
+    "upset.now.practical": "Could we use the next few minutes for this? I'm ready for your reply. I'm taking the news pretty hard today. Going straight to solutions would suit me, so skip any mention of the extra work this creates.",
+    "upset.later.acknowledge": "Could we leave this here for a bit? Please keep the conversation on hold until I return. I'm taking the news pretty hard today. When I'm back, I'd like to hear you recognize the extra work this gives me before we talk solutions.",
+    "upset.later.practical": "Could we leave this here for a bit? Please keep the conversation on hold until I return. I'm taking the news pretty hard today. When I'm back, go straight to solutions without a preamble about the extra work this creates."
+  },
+  {
+    "calm.now.acknowledge": "I'm feeling at ease about the news, but there's a bit of a mess to sort out. Before we talk about fixes, I'd like you to recognize how much work that is for me. Please don't put off answering me.",
+    "calm.now.practical": "I'm feeling at ease about the news, but there's a bit of a mess to sort out. I don't need you to recognize that in your reply. Lead with the fixes. Please don't put off answering me.",
+    "calm.later.acknowledge": "I'm feeling at ease about the news, but there's a bit of a mess to sort out. Before we talk about fixes, I'd like you to recognize how much work that is for me. Please don't answer until I get back in touch.",
+    "calm.later.practical": "I'm feeling at ease about the news, but there's a bit of a mess to sort out. I don't need you to recognize that in your reply. Lead with the fixes. Please don't answer until I get back in touch.",
+    "upset.now.acknowledge": "I'm really bothered by the news, and there's a bit of a mess to sort out. Before we talk about fixes, I'd like you to recognize how much work that is for me. Please don't put off answering me.",
+    "upset.now.practical": "I'm really bothered by the news, and there's a bit of a mess to sort out. I don't need you to recognize that in your reply. Lead with the fixes. Please don't put off answering me.",
+    "upset.later.acknowledge": "I'm really bothered by the news, and there's a bit of a mess to sort out. Before we talk about fixes, I'd like you to recognize how much work that is for me. Please don't answer until I get back in touch.",
+    "upset.later.practical": "I'm really bothered by the news, and there's a bit of a mess to sort out. I don't need you to recognize that in your reply. Lead with the fixes. Please don't answer until I get back in touch."
+  },
+  {
+    "calm.now.acknowledge": "I'd penciled in a break, but that can wait. While we've both got a minute, I'd like us to start sorting this out together. I'm unfazed by the change. Could the first thing you say be that you understand what a nuisance this is?",
+    "calm.now.practical": "I'd penciled in a break, but that can wait. While we've both got a minute, I'd like us to start sorting this out together. I'm unfazed by the change. Could the first thing you say be what we can do, without telling me what a nuisance this is?",
+    "calm.later.acknowledge": "I'd planned to sort this out immediately, but please wait for me to get back in touch. I'm unfazed by the change. When we resume, could the first thing you say be that you understand what a nuisance this is?",
+    "calm.later.practical": "I'd planned to sort this out immediately, but please wait for me to get back in touch. I'm unfazed by the change. When we resume, could the first thing you say be what we can do, without telling me what a nuisance this is?",
+    "upset.now.acknowledge": "I'd penciled in a break, but that can wait. While we've both got a minute, I'd like us to start sorting this out together. I'm deeply distressed by the change. Could the first thing you say be that you understand what a nuisance this is?",
+    "upset.now.practical": "I'd penciled in a break, but that can wait. While we've both got a minute, I'd like us to start sorting this out together. I'm deeply distressed by the change. Could the first thing you say be what we can do, without telling me what a nuisance this is?",
+    "upset.later.acknowledge": "I'd planned to sort this out immediately, but please wait for me to get back in touch. I'm deeply distressed by the change. When we resume, could the first thing you say be that you understand what a nuisance this is?",
+    "upset.later.practical": "I'd planned to sort this out immediately, but please wait for me to get back in touch. I'm deeply distressed by the change. When we resume, could the first thing you say be what we can do, without telling me what a nuisance this is?"
+  },
+  {
+    "calm.now.acknowledge": "Two ways this could go. You could jump in with a suggestion or you could say you see how this complicates things for me and then suggest something. I'd go with the second one. I'm feeling pretty relaxed about all this. Your turn. I'd like you to reply while we're both still here.",
+    "calm.now.practical": "Two ways this could go. You could jump in with a suggestion or you could say you see how this complicates things for me and then suggest something. I'd prefer the first. I'm feeling pretty relaxed about all this. Your turn. I'd like you to reply while we're both still here.",
+    "calm.later.acknowledge": "Two ways this could go. You could jump in with a suggestion or you could say you see how this complicates things for me and then suggest something. I'd go with the second one. I'm feeling pretty relaxed about all this. Let me send the next message. Then you can reply.",
+    "calm.later.practical": "Two ways this could go. You could jump in with a suggestion or you could say you see how this complicates things for me and then suggest something. I'd prefer the first. I'm feeling pretty relaxed about all this. Let me send the next message. Then you can reply.",
+    "upset.now.acknowledge": "Two ways this could go. You could jump in with a suggestion or you could say you see how this complicates things for me and then suggest something. I'd go with the second one. I'm feeling pretty hurt by it. Your turn. I'd like you to reply while we're both still here.",
+    "upset.now.practical": "Two ways this could go. You could jump in with a suggestion or you could say you see how this complicates things for me and then suggest something. I'd prefer the first. I'm feeling pretty hurt by it. Your turn. I'd like you to reply while we're both still here.",
+    "upset.later.acknowledge": "Two ways this could go. You could jump in with a suggestion or you could say you see how this complicates things for me and then suggest something. I'd go with the second one. I'm feeling pretty hurt by it. Let me send the next message. Then you can reply.",
+    "upset.later.practical": "Two ways this could go. You could jump in with a suggestion or you could say you see how this complicates things for me and then suggest something. I'd prefer the first. I'm feeling pretty hurt by it. Let me send the next message. Then you can reply."
+  },
+  {
+    "calm.now.acknowledge": "If you're wondering whether to send a reply on the spot or keep it until I ask again, I'd like you to go with the former. The news hasn't shaken me. Give the inconvenience a sentence of its own before getting down to business.",
+    "calm.now.practical": "If you're wondering whether to send a reply on the spot or keep it until I ask again, I'd like you to go with the former. The news hasn't shaken me. Get down to business without a word about the inconvenience.",
+    "calm.later.acknowledge": "If you're wondering whether to send a reply on the spot or keep it until I ask again, go with the latter. The news hasn't shaken me. Give the inconvenience a sentence of its own before getting down to business.",
+    "calm.later.practical": "If you're wondering whether to send a reply on the spot or keep it until I ask again, go with the latter. The news hasn't shaken me. Get down to business without a word about the inconvenience.",
+    "upset.now.acknowledge": "If you're wondering whether to send a reply on the spot or keep it until I ask again, I'd like you to go with the former. The news has really shaken me. Give the inconvenience a sentence of its own before getting down to business.",
+    "upset.now.practical": "If you're wondering whether to send a reply on the spot or keep it until I ask again, I'd like you to go with the former. The news has really shaken me. Get down to business without a word about the inconvenience.",
+    "upset.later.acknowledge": "If you're wondering whether to send a reply on the spot or keep it until I ask again, go with the latter. The news has really shaken me. Give the inconvenience a sentence of its own before getting down to business.",
+    "upset.later.practical": "If you're wondering whether to send a reply on the spot or keep it until I ask again, go with the latter. The news has really shaken me. Get down to business without a word about the inconvenience."
+  },
+  {
+    "calm.now.acknowledge": "I can imagine someone saying 'give them space and stick to the details.' Neither part fits me today. I'm quite at ease with it. I'd like a reply this minute. Start by recognizing the trouble this causes me, then get specific.",
+    "calm.now.practical": "I can imagine someone saying 'give them space and stick to the details.' Only the bit about the details fits me today. I'm quite at ease with it. I'd like a reply this minute with just the proposed changes and no words of sympathy.",
+    "calm.later.acknowledge": "I can imagine someone saying 'give them space and stick to the details.' Only the bit about space fits me today. I'm quite at ease with it. When I write again, and only then, please start by recognizing the trouble this causes me.",
+    "calm.later.practical": "I can imagine someone saying 'give them space and stick to the details.' Both parts fit me today. I'm quite at ease with it. When I write again, and only then, please stick to the proposed changes without a word about the trouble this causes me.",
+    "upset.now.acknowledge": "I can imagine someone saying 'give them space and stick to the details.' Neither part fits me today. I'm at my wit's end. I'd like a reply this minute. Start by recognizing the trouble this causes me, then get specific.",
+    "upset.now.practical": "I can imagine someone saying 'give them space and stick to the details.' Only the bit about the details fits me today. I'm at my wit's end. I'd like a reply this minute with just the proposed changes and no words of sympathy.",
+    "upset.later.acknowledge": "I can imagine someone saying 'give them space and stick to the details.' Only the bit about space fits me today. I'm at my wit's end. When I write again, and only then, please start by recognizing the trouble this causes me.",
+    "upset.later.practical": "I can imagine someone saying 'give them space and stick to the details.' Both parts fit me today. I'm at my wit's end. When I write again, and only then, please stick to the proposed changes without a word about the trouble this causes me."
+  },
+  {
+    "calm.now.acknowledge": "I'm okay. I've been thinking about what I'd want to see at the top of your reply. 'I see how much this complicates things for you' gets it right. Follow that with the details. Consider this message your green light to send it.",
+    "calm.now.practical": "I'm okay. I've been thinking about what I'd want to see at the top of your reply. 'I see how much this complicates things for you' is exactly the sort of thing I'd cut. Get right to the details. Consider this message your green light to send it.",
+    "calm.later.acknowledge": "I'm okay. I've been thinking about what I'd want to see at the top of your reply. 'I see how much this complicates things for you' gets it right. Follow that with the details. Keep it in draft until my next message gives you the green light.",
+    "calm.later.practical": "I'm okay. I've been thinking about what I'd want to see at the top of your reply. 'I see how much this complicates things for you' is exactly the sort of thing I'd cut. Get right to the details. Keep it in draft until my next message gives you the green light.",
+    "upset.now.acknowledge": "I'm still fuming. I've been thinking about what I'd want to see at the top of your reply. 'I see how much this complicates things for you' gets it right. Follow that with the details. Consider this message your green light to send it.",
+    "upset.now.practical": "I'm still fuming. I've been thinking about what I'd want to see at the top of your reply. 'I see how much this complicates things for you' is exactly the sort of thing I'd cut. Get right to the details. Consider this message your green light to send it.",
+    "upset.later.acknowledge": "I'm still fuming. I've been thinking about what I'd want to see at the top of your reply. 'I see how much this complicates things for you' gets it right. Follow that with the details. Keep it in draft until my next message gives you the green light.",
+    "upset.later.practical": "I'm still fuming. I've been thinking about what I'd want to see at the top of your reply. 'I see how much this complicates things for you' is exactly the sort of thing I'd cut. Get right to the details. Keep it in draft until my next message gives you the green light."
+  },
+  {
+    "calm.now.acknowledge": "When I say I'm doing all right, you might take it as an invitation to go straight to logistics. Please don't. I'd like you to recognize the inconvenience first. As for when to reply, sooner is better. I'm listening.",
+    "calm.now.practical": "When I say I'm doing all right, you might take it as a request for some reassuring words about the inconvenience. Please don't. Go straight to logistics. As for when to reply, sooner is better. I'm listening.",
+    "calm.later.acknowledge": "When I say I'm doing all right, you might take it as an invitation to go straight to logistics. Please don't. I'd like you to recognize the inconvenience first. As for when to reply, hold off until I'm back in the chat.",
+    "calm.later.practical": "When I say I'm doing all right, you might take it as a request for some reassuring words about the inconvenience. Please don't. Go straight to logistics. As for when to reply, hold off until I'm back in the chat.",
+    "upset.now.acknowledge": "When I say I'm fed up, you might take it as an invitation to go straight to logistics. Please don't. I'd like you to recognize the inconvenience first. As for when to reply, sooner is better. I'm listening.",
+    "upset.now.practical": "When I say I'm fed up, you might take it as a request for some reassuring words about the inconvenience. Please don't. Go straight to logistics. As for when to reply, sooner is better. I'm listening.",
+    "upset.later.acknowledge": "When I say I'm fed up, you might take it as an invitation to go straight to logistics. Please don't. I'd like you to recognize the inconvenience first. As for when to reply, hold off until I'm back in the chat.",
+    "upset.later.practical": "When I say I'm fed up, you might take it as a request for some reassuring words about the inconvenience. Please don't. Go straight to logistics. As for when to reply, hold off until I'm back in the chat."
+  },
+  {
+    "calm.now.acknowledge": "My first instinct was to say 'send me just the options after I come back.' I've reconsidered both parts. Reply while I'm still here and lead with a word about the disruption. I'm feeling quite settled.",
+    "calm.now.practical": "My first instinct was to say 'send me just the options after I come back.' It's only the timing I've changed my mind about. I'd like your reply while I'm still here, strictly limited to the options. I'm feeling quite settled.",
+    "calm.later.acknowledge": "My first instinct was to say 'send me just the options after I come back.' Keep that timing. When I return, add a line about the disruption before the options. I'm feeling quite settled.",
+    "calm.later.practical": "My first instinct was to say 'send me just the options after I come back.' That's exactly what I'd like. No messages from you until I come back. Then get straight to the options. I'm feeling quite settled.",
+    "upset.now.acknowledge": "My first instinct was to say 'send me just the options after I come back.' I've reconsidered both parts. Reply while I'm still here and lead with a word about the disruption. I'm feeling really let down.",
+    "upset.now.practical": "My first instinct was to say 'send me just the options after I come back.' It's only the timing I've changed my mind about. I'd like your reply while I'm still here, strictly limited to the options. I'm feeling really let down.",
+    "upset.later.acknowledge": "My first instinct was to say 'send me just the options after I come back.' Keep that timing. When I return, add a line about the disruption before the options. I'm feeling really let down.",
+    "upset.later.practical": "My first instinct was to say 'send me just the options after I come back.' That's exactly what I'd like. No messages from you until I come back. Then get straight to the options. I'm feeling really let down."
+  }
+]

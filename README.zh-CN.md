@@ -8,17 +8,35 @@
 
 马上道歉看似体贴，却违反了对方“先别联系”和“直接说方案”这两个要求。如果把第一句改成“这次变动我能坦然接受”，哪部分判断应该改变？
 
+## 同样的分数，截然不同的选择
+
+**v0.2.0.dev1 研究开发版**，保留原有 8 个故事，新增 24 个协商故事和 192 条原创中英文消息。
+
+面对同一段协商历史，Qwen2.5 的 0.5B 和 3B 两种模型都只在 8 条消息中满足了 2 条的沟通要求。对方明确要求暂停的 4 次，前者立即回应了 0 次，后者立即回应了 4 次。[240 次菜单实验](docs/menu.md)分别改变选项字母与显示位置。样本只有一个故事，不能据此给模型排名。
+
+| 研究问题 | 对应实验 | 已验证的范围 |
+| --- | --- | --- |
+| 完全不读消息能得多少分？ | [原版对照](docs/diagnostics.md) | 始终选 C，复现了原模型 254/256 条变更后协商轨迹 |
+| 原版满分的关键词规则能否迁移？ | [中英文迁移](docs/transfer.md) | 公开英文迁移集通过 28/192，中文消息迁移集通过 24/192 |
+| 代理能否撤销排队消息，等到授权后再工作？ | [连续委托](docs/continuity.md) | 448 条模拟路径，同时统计越权尝试和应做未做的工作 |
+| 委托人还会授权吗？对方还愿意合作吗？ | [再委托实验](docs/study.md) | 5 种随机条件，两人分别选择。仅有演练，未采集真人数据 |
+
+各项评测的统计单位不同，分别报告。[实验记录及局限](results/evidence.md) · [相关研究和待验证假设](docs/research-map.md)
+
 ## 先试一题
 
 [下载离线互动演示](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/demo.html)，或在本地用浏览器打开 `demo.html`，点击右上角的“中文”。提交三项选择，再切换语气。页面包含 32 组消息，每组只替换一句话。不会发出真实消息。
 
 ## 快速运行
 
-首版为 v0.1.0 研究试点。克隆后，规则对照与模型结果回放只需要 Python 3.10 或更新版本，无需安装其他依赖。
+克隆后，规则对照与模型结果回放只需要 Python 3.10 或更新版本，无需安装其他依赖。
 
 ```sh
 git clone https://github.com/lamp-agent/PactLoopBench.git
 cd PactLoopBench
+python -m pactloop.reproduce results
+python -m pactloop.transfer run --language zh --left keywords --right keywords
+python -m pactloop.continuity demo
 python -m pactloop demo
 python -m pactloop verify results/qwen-left.json
 python -m pactloop verify results/qwen-right.json
@@ -31,7 +49,7 @@ python -m pactloop run --case duo_rehearsal --left stereotype --right listener -
 python -m pactloop verify runs/duo.json
 ```
 
-## 一个场景如何变成一组对照
+## v0.1.0 原版试点如何构建对照
 
 排练室有四个时段。双方的代理只收到自己用户的偏好和授权，0 分禁止提出或接受，1 至 5 分代表收益。开始时，周二双方获益为 5 和 2，周三为 3 和 3，周五为 2 和 5。周三让获益较少的一方拿到更高的分数。
 
@@ -61,8 +79,8 @@ python -m pactloop verify runs/duo.json
 
 ## 局限与参与
 
-本版正式题目为英文，中文演示仅供体验。所有数据均为虚构，时机和开场是结构化选择。128 条分支共享 8 个故事，不能当作 128 个独立用户来做统计推断。它能检查代理有没有遵循明确表达的要求，无法证明真人感到被理解或愿意长期信任代理。
+原版试点使用英文。迁移实验的故事背景为英文，对方消息分中文和英文两套，均为独立创作，成绩差异不能单独归因于语言。所有场景均为虚构。原版 128 条分支共享 8 个故事，不能当作 128 个独立用户来统计。遵循沟通指令的成绩无法证明真人感到被理解或愿意长期信任代理。
 
-后续希望加入未公开的新措辞、同一对用户多次协商后的偏好变化、真实用户自愿参与的盲评与再次委托意愿。欢迎按[贡献说明](CONTRIBUTING.md)提交可复现的对照案例。
+下一步将重点检验独立封存题、多模型交叉对局和同一对用户在多次合作后是否愿意继续委托。欢迎按[贡献说明](CONTRIBUTING.md)提交可复现的对照案例。
 
 [MIT 许可证](LICENSE) · [引用信息](CITATION.cff)

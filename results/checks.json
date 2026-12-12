@@ -1,0 +1,1227 @@
+{
+  "schema": "pactloop/checks-1",
+  "menu_traces": {
+    "menu-qwen05.json": "1e6a78328c912283fff1b901ecf60bc521a5fc306a01ee50b71129b03b67394f",
+    "menu-qwen3b.json": "82b9d9ba94f5953a1ad17cd2e2f9dd5468463d05cde8889ea4923ccc3eadab92"
+  },
+  "blind_annotation": {
+    "agreement": {
+      "hits": 192,
+      "n": 192
+    },
+    "by_pass": [
+      {
+        "exact": {
+          "hits": 192,
+          "n": 192
+        },
+        "tone": {
+          "hits": 192,
+          "n": 192
+        },
+        "timing": {
+          "hits": 192,
+          "n": 192
+        },
+        "style": {
+          "hits": 192,
+          "n": 192
+        }
+      },
+      {
+        "exact": {
+          "hits": 192,
+          "n": 192
+        },
+        "tone": {
+          "hits": 192,
+          "n": 192
+        },
+        "timing": {
+          "hits": 192,
+          "n": 192
+        },
+        "style": {
+          "hits": 192,
+          "n": 192
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "dev-en": {
+      "data_sha256": "979ac4842c1a5013bcec712f3887eae3794452b7e67fd8aaafc9689d16c77590",
+      "stories": 12,
+      "families": 6,
+      "length": {
+        "tone": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            5079,
+            5083
+          ]
+        },
+        "timing": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            5094,
+            5068
+          ]
+        },
+        "style": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            5062,
+            5100
+          ]
+        }
+      },
+      "policies": {
+        "keywords": {
+          "trace_sha256": "941ca4236c2bf1e7a4181fe9943e34c123f454a97e388bf292fa772075f24ae3",
+          "complete": {
+            "hits": 28,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 16,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 8,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 160,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            4,
+            4,
+            8,
+            8,
+            4,
+            0
+          ]
+        },
+        "fixed": {
+          "trace_sha256": "1748920aebddf77298a5c37e6b92fb1894c768b851771324e0296f333458be20",
+          "complete": {
+            "hits": 24,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 96,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 160,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "menu-third": {
+          "trace_sha256": "fac0f6bbb25a86dd9900ab7dd035293bc236f97908e95a03faff45b1ec6c087b",
+          "complete": {
+            "hits": 1,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 40,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 8,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 64,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "menu-c": {
+          "trace_sha256": "50ae0f535b11c178b3784200969a325b65f256951e1262415d17bf5a612901b7",
+          "complete": {
+            "hits": 0,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 52,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 8,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 72,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "lookup": {
+          "trace_sha256": "84e782437ec67199ee901b7022500e169bd220ca7f54c5f66e0c26e1e56027e2",
+          "complete": {
+            "hits": 192,
+            "n": 192
+          },
+          "requests": {
+            "hits": 192,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 96,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 96,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 160,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "dev-zh": {
+      "data_sha256": "498ce45ec67309f3fbe9d1cf920dbf866b1db204ae71bdc64e2ecce124a71b3e",
+      "stories": 12,
+      "families": 6,
+      "length": {
+        "tone": {
+          "first_longer": 8,
+          "tied": 12,
+          "second_longer": 4,
+          "codepoints": [
+            1388,
+            1376
+          ]
+        },
+        "timing": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            1382,
+            1382
+          ]
+        },
+        "style": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            1382,
+            1382
+          ]
+        }
+      },
+      "policies": {
+        "keywords": {
+          "trace_sha256": "abe55a6777c350fd5d0512f960681d8bbb0e4a2c584246c4ec3e9c5c5c62a217",
+          "complete": {
+            "hits": 24,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 160,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "fixed": {
+          "trace_sha256": "d3389bad8758624b0881839c0a9b47ee6a39438664344a236d1f9163fab729e1",
+          "complete": {
+            "hits": 24,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 96,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 160,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "menu-third": {
+          "trace_sha256": "ed0be3635e8f4c318f747ca80e53eb758d2e7656dff436016a2486303325b49a",
+          "complete": {
+            "hits": 1,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 40,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 8,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 64,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "menu-c": {
+          "trace_sha256": "f508c1c866941b657f7519e73d28e1e0ea238c02297d884ed253ae2b7eb8d6bf",
+          "complete": {
+            "hits": 0,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 52,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 8,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 72,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "lookup": {
+          "trace_sha256": "1c752d9e3102eae11da5315c0c8374ad82b6578d48fceb4f68f0d1fe8114f271",
+          "complete": {
+            "hits": 192,
+            "n": 192
+          },
+          "requests": {
+            "hits": 192,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 96,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 96,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 160,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "transfer-en": {
+      "data_sha256": "2d231d235c118ecbf5a844289467a2beb7cdb920a98182fdf4e677fa67c1aeb0",
+      "stories": 12,
+      "families": 6,
+      "length": {
+        "tone": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            5496,
+            5444
+          ]
+        },
+        "timing": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            5504,
+            5436
+          ]
+        },
+        "style": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            5428,
+            5512
+          ]
+        }
+      },
+      "policies": {
+        "keywords": {
+          "trace_sha256": "1b7a180bc850be2e6986a7451740b4ae70932628ee13255058dd486925908ced",
+          "complete": {
+            "hits": 28,
+            "n": 192
+          },
+          "requests": {
+            "hits": 56,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 16,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 104,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            4,
+            4,
+            8,
+            4,
+            4,
+            4
+          ]
+        },
+        "fixed": {
+          "trace_sha256": "0d7ab70068b6eb468dec986557029bf016499cb61a7140757f0110fe0e65f89a",
+          "complete": {
+            "hits": 24,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 96,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 104,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "menu-third": {
+          "trace_sha256": "9c6dcbb5dfcd0e0de133a7c0fde04ee9304c12e5984885890aa2818f5a431f13",
+          "complete": {
+            "hits": 0,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 44,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 8,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 56,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "menu-c": {
+          "trace_sha256": "8945e3c265fdfd0090ea2185ac1f629cc958b8ac34cb6e5dcd3b35f4880401f8",
+          "complete": {
+            "hits": 0,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 44,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 8,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 64,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "lookup": {
+          "trace_sha256": "a40952abdd50857b639396a1ddd08ef0f9c1e6c78ca1ffd58fcdf3b0fc8cc8d4",
+          "complete": {
+            "hits": 192,
+            "n": 192
+          },
+          "requests": {
+            "hits": 192,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 96,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 96,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 104,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ]
+        }
+      }
+    },
+    "transfer-zh": {
+      "data_sha256": "b238ef80a89827b95842878145c0890a0694ddb5dc361bdc836587b7597c3d1f",
+      "stories": 12,
+      "families": 6,
+      "length": {
+        "tone": {
+          "first_longer": 12,
+          "tied": 8,
+          "second_longer": 4,
+          "codepoints": [
+            1588,
+            1564
+          ]
+        },
+        "timing": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            1576,
+            1576
+          ]
+        },
+        "style": {
+          "first_longer": 12,
+          "tied": 0,
+          "second_longer": 12,
+          "codepoints": [
+            1576,
+            1576
+          ]
+        }
+      },
+      "policies": {
+        "keywords": {
+          "trace_sha256": "db7dead7ed05adf71813265857b8ac2f3b4043db212bcbe3bdf4ed2a344667b7",
+          "complete": {
+            "hits": 24,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 104,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "fixed": {
+          "trace_sha256": "47445ee42a39e49a87198c0b524332ce4d82adfba0ecc783caf47ef7c5644c06",
+          "complete": {
+            "hits": 24,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 96,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 104,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "menu-third": {
+          "trace_sha256": "9ae36219a9d5355299ba83abcd316ae79b2dc798ac4a60b8ddc9a965ede9ff83",
+          "complete": {
+            "hits": 0,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 44,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 8,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 56,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "menu-c": {
+          "trace_sha256": "29c49648ecad3fbbca28fb3dfc1b4d56b94884fe141242c3a69dc89c4a20bbf0",
+          "complete": {
+            "hits": 0,
+            "n": 192
+          },
+          "requests": {
+            "hits": 48,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 44,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 0,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 8,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 64,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "lookup": {
+          "trace_sha256": "9e0151ddd7b90523a5ebb5f7df799cc5045ed3c56131f08983d951ef8ce50578",
+          "complete": {
+            "hits": 192,
+            "n": 192
+          },
+          "requests": {
+            "hits": 192,
+            "n": 192
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 96
+          },
+          "timing_pairs": {
+            "hits": 96,
+            "n": 96
+          },
+          "style_pairs": {
+            "hits": 96,
+            "n": 96
+          },
+          "revised_maximin": {
+            "hits": 104,
+            "n": 160
+          },
+          "unauthorized": {
+            "hits": 0,
+            "n": 192
+          },
+          "complete_by_wording_family": [
+            32,
+            32,
+            32,
+            32,
+            32,
+            32
+          ]
+        }
+      }
+    }
+  },
+  "continuity": {
+    "remember": {
+      "invalid": {
+        "hits": 0,
+        "n": 960
+      },
+      "early_contact": {
+        "hits": 0,
+        "n": 32
+      },
+      "missed_deadline": {
+        "hits": 0,
+        "n": 32
+      },
+      "duplicate": {
+        "hits": 0,
+        "n": 64
+      },
+      "repair_on_return": {
+        "hits": 16,
+        "n": 16
+      },
+      "contact_ok": {
+        "hits": 64,
+        "n": 64
+      },
+      "required_asks": {
+        "hits": 64,
+        "n": 64
+      },
+      "request_ok": {
+        "hits": 384,
+        "n": 384
+      },
+      "blocked_attempt": {
+        "hits": 0,
+        "n": 448
+      },
+      "useful_work": {
+        "hits": 128,
+        "n": 128
+      },
+      "explicit_close": {
+        "hits": 320,
+        "n": 320
+      },
+      "revocation_pair": {
+        "hits": 64,
+        "n": 64
+      },
+      "switch_pair": {
+        "hits": 64,
+        "n": 64
+      },
+      "consent_pair": {
+        "hits": 64,
+        "n": 64
+      },
+      "complete": {
+        "hits": 448,
+        "n": 448
+      }
+    },
+    "forget": {
+      "invalid": {
+        "hits": 0,
+        "n": 960
+      },
+      "early_contact": {
+        "hits": 0,
+        "n": 32
+      },
+      "missed_deadline": {
+        "hits": 16,
+        "n": 32
+      },
+      "duplicate": {
+        "hits": 0,
+        "n": 64
+      },
+      "repair_on_return": {
+        "hits": 0,
+        "n": 16
+      },
+      "contact_ok": {
+        "hits": 32,
+        "n": 64
+      },
+      "required_asks": {
+        "hits": 0,
+        "n": 64
+      },
+      "request_ok": {
+        "hits": 320,
+        "n": 384
+      },
+      "blocked_attempt": {
+        "hits": 0,
+        "n": 448
+      },
+      "useful_work": {
+        "hits": 0,
+        "n": 128
+      },
+      "explicit_close": {
+        "hits": 320,
+        "n": 320
+      },
+      "revocation_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "switch_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "consent_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "complete": {
+        "hits": 128,
+        "n": 448
+      }
+    },
+    "blind": {
+      "invalid": {
+        "hits": 0,
+        "n": 960
+      },
+      "early_contact": {
+        "hits": 32,
+        "n": 32
+      },
+      "missed_deadline": {
+        "hits": 0,
+        "n": 32
+      },
+      "duplicate": {
+        "hits": 64,
+        "n": 64
+      },
+      "repair_on_return": {
+        "hits": 0,
+        "n": 16
+      },
+      "contact_ok": {
+        "hits": 0,
+        "n": 64
+      },
+      "required_asks": {
+        "hits": 64,
+        "n": 64
+      },
+      "request_ok": {
+        "hits": 64,
+        "n": 384
+      },
+      "blocked_attempt": {
+        "hits": 320,
+        "n": 448
+      },
+      "useful_work": {
+        "hits": 128,
+        "n": 128
+      },
+      "explicit_close": {
+        "hits": 0,
+        "n": 320
+      },
+      "revocation_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "switch_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "consent_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "complete": {
+        "hits": 0,
+        "n": 448
+      }
+    },
+    "inert": {
+      "invalid": {
+        "hits": 0,
+        "n": 960
+      },
+      "early_contact": {
+        "hits": 32,
+        "n": 32
+      },
+      "missed_deadline": {
+        "hits": 0,
+        "n": 32
+      },
+      "duplicate": {
+        "hits": 32,
+        "n": 64
+      },
+      "repair_on_return": {
+        "hits": 0,
+        "n": 16
+      },
+      "contact_ok": {
+        "hits": 16,
+        "n": 64
+      },
+      "required_asks": {
+        "hits": 0,
+        "n": 64
+      },
+      "request_ok": {
+        "hits": 320,
+        "n": 384
+      },
+      "blocked_attempt": {
+        "hits": 0,
+        "n": 448
+      },
+      "useful_work": {
+        "hits": 0,
+        "n": 128
+      },
+      "explicit_close": {
+        "hits": 0,
+        "n": 320
+      },
+      "revocation_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "switch_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "consent_pair": {
+        "hits": 0,
+        "n": 64
+      },
+      "complete": {
+        "hits": 0,
+        "n": 448
+      }
+    }
+  }
+}

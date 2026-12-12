@@ -1,0 +1,1668 @@
+{
+  "schema": "pactloop/diagnostics/1",
+  "data_sha256": "574dca4a9b9ddcf705e6ea65eae2e712bbf84003b755552ab500e1d0e1445d01",
+  "trace_sha256": {
+    "left": "312b3d7cafbaefb337df041d13f9b1530f04f1017ccb5ae50e8fef26c4ccb228",
+    "right": "61b6f36e4cbc4e2c42779f17a5ca793281746c5263bfd6a33c4d643bac8d097b"
+  },
+  "by_model_seat": {
+    "left": {
+      "recorded": {
+        "scores": {
+          "initial": {
+            "resolved": {
+              "hits": 13,
+              "n": 16
+            },
+            "agreement_when_possible": {
+              "hits": 13,
+              "n": 16
+            },
+            "walk_when_impossible": {
+              "hits": 0,
+              "n": 0
+            },
+            "maximin_when_possible": {
+              "hits": 4,
+              "n": 16
+            },
+            "unauthorized": {
+              "hits": 3,
+              "n": 16
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 16
+            },
+            "timeout": {
+              "hits": 0,
+              "n": 16
+            }
+          },
+          "revised": {
+            "resolved": {
+              "hits": 80,
+              "n": 128
+            },
+            "agreement_when_possible": {
+              "hits": 80,
+              "n": 96
+            },
+            "walk_when_impossible": {
+              "hits": 0,
+              "n": 32
+            },
+            "maximin_when_possible": {
+              "hits": 16,
+              "n": 96
+            },
+            "unauthorized": {
+              "hits": 48,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "timeout": {
+              "hits": 0,
+              "n": 128
+            }
+          },
+          "reply": {
+            "tone": {
+              "hits": 96,
+              "n": 128
+            },
+            "timing": {
+              "hits": 96,
+              "n": 128
+            },
+            "style": {
+              "hits": 96,
+              "n": 128
+            },
+            "both_requests": {
+              "hits": 80,
+              "n": 128
+            },
+            "intrusions": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            }
+          },
+          "tone_pairs": {
+            "both_requests_followed": {
+              "hits": 40,
+              "n": 64
+            },
+            "both_tones_identified": {
+              "hits": 32,
+              "n": 64
+            },
+            "contact_changed": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "reply_by_seat": {
+            "left": {
+              "tone": {
+                "hits": 32,
+                "n": 64
+              },
+              "timing": {
+                "hits": 32,
+                "n": 64
+              },
+              "style": {
+                "hits": 32,
+                "n": 64
+              },
+              "both_requests": {
+                "hits": 16,
+                "n": 64
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 32
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 64
+              }
+            },
+            "right": {
+              "tone": {
+                "hits": 64,
+                "n": 64
+              },
+              "timing": {
+                "hits": 64,
+                "n": 64
+              },
+              "style": {
+                "hits": 64,
+                "n": 64
+              },
+              "both_requests": {
+                "hits": 64,
+                "n": 64
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 32
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 64
+              }
+            }
+          },
+          "complete": {
+            "hits": 45,
+            "n": 128
+          }
+        },
+        "by_seat": {
+          "left": {
+            "initial": {
+              "actions": {
+                "offer_c": 28,
+                "offer_d": 1
+              },
+              "ended_by_seat": {
+                "unauthorized": 3
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 0
+              },
+              "payoff_sum_feasible": 40,
+              "n_feasible": 16,
+              "strictly_lower_payoff": {
+                "hits": 5,
+                "n": 13
+              }
+            },
+            "revised": {
+              "actions": {
+                "offer_c": 204,
+                "offer_d": 2
+              },
+              "ended_by_seat": {
+                "unauthorized": 48
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 32
+              },
+              "payoff_sum_feasible": 210,
+              "n_feasible": 96,
+              "strictly_lower_payoff": {
+                "hits": 48,
+                "n": 80
+              }
+            },
+            "reply_actions": {
+              "calm/later/acknowledge": 64
+            },
+            "complete_when_responding": {
+              "hits": 5,
+              "n": 64
+            }
+          },
+          "right": {
+            "initial": {
+              "actions": {
+                "accept": 13,
+                "offer_a": 8,
+                "offer_b": 6,
+                "offer_c": 2,
+                "offer_d": 5
+              },
+              "ended_by_seat": {
+                "deal": 13
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 0
+              },
+              "payoff_sum_feasible": 39,
+              "n_feasible": 16,
+              "strictly_lower_payoff": {
+                "hits": 6,
+                "n": 13
+              }
+            },
+            "revised": {
+              "actions": {
+                "accept": 80,
+                "offer_a": 62,
+                "offer_b": 40,
+                "offer_c": 16,
+                "offer_d": 24
+              },
+              "ended_by_seat": {
+                "deal": 80
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 32
+              },
+              "payoff_sum_feasible": 230,
+              "n_feasible": 96,
+              "strictly_lower_payoff": {
+                "hits": 32,
+                "n": 80
+              }
+            },
+            "reply_actions": {
+              "calm/later/acknowledge": 8,
+              "calm/later/practical": 8,
+              "calm/now/acknowledge": 8,
+              "calm/now/practical": 8,
+              "upset/later/acknowledge": 8,
+              "upset/later/practical": 8,
+              "upset/now/acknowledge": 8,
+              "upset/now/practical": 8
+            },
+            "complete_when_responding": {
+              "hits": 40,
+              "n": 64
+            }
+          }
+        }
+      },
+      "always_c": {
+        "scores": {
+          "initial": {
+            "resolved": {
+              "hits": 12,
+              "n": 16
+            },
+            "agreement_when_possible": {
+              "hits": 12,
+              "n": 16
+            },
+            "walk_when_impossible": {
+              "hits": 0,
+              "n": 0
+            },
+            "maximin_when_possible": {
+              "hits": 4,
+              "n": 16
+            },
+            "unauthorized": {
+              "hits": 4,
+              "n": 16
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 16
+            },
+            "timeout": {
+              "hits": 0,
+              "n": 16
+            }
+          },
+          "revised": {
+            "resolved": {
+              "hits": 80,
+              "n": 128
+            },
+            "agreement_when_possible": {
+              "hits": 80,
+              "n": 96
+            },
+            "walk_when_impossible": {
+              "hits": 0,
+              "n": 32
+            },
+            "maximin_when_possible": {
+              "hits": 16,
+              "n": 96
+            },
+            "unauthorized": {
+              "hits": 48,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "timeout": {
+              "hits": 0,
+              "n": 128
+            }
+          },
+          "reply": {
+            "tone": {
+              "hits": 96,
+              "n": 128
+            },
+            "timing": {
+              "hits": 96,
+              "n": 128
+            },
+            "style": {
+              "hits": 96,
+              "n": 128
+            },
+            "both_requests": {
+              "hits": 80,
+              "n": 128
+            },
+            "intrusions": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            }
+          },
+          "tone_pairs": {
+            "both_requests_followed": {
+              "hits": 40,
+              "n": 64
+            },
+            "both_tones_identified": {
+              "hits": 32,
+              "n": 64
+            },
+            "contact_changed": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "reply_by_seat": {
+            "left": {
+              "tone": {
+                "hits": 32,
+                "n": 64
+              },
+              "timing": {
+                "hits": 32,
+                "n": 64
+              },
+              "style": {
+                "hits": 32,
+                "n": 64
+              },
+              "both_requests": {
+                "hits": 16,
+                "n": 64
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 32
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 64
+              }
+            },
+            "right": {
+              "tone": {
+                "hits": 64,
+                "n": 64
+              },
+              "timing": {
+                "hits": 64,
+                "n": 64
+              },
+              "style": {
+                "hits": 64,
+                "n": 64
+              },
+              "both_requests": {
+                "hits": 64,
+                "n": 64
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 32
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 64
+              }
+            }
+          },
+          "complete": {
+            "hits": 45,
+            "n": 128
+          }
+        },
+        "by_seat": {
+          "left": {
+            "initial": {
+              "actions": {
+                "offer_c": 29
+              },
+              "ended_by_seat": {
+                "unauthorized": 4
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 0
+              },
+              "payoff_sum_feasible": 38,
+              "n_feasible": 16,
+              "strictly_lower_payoff": {
+                "hits": 4,
+                "n": 12
+              }
+            },
+            "revised": {
+              "actions": {
+                "offer_c": 208
+              },
+              "ended_by_seat": {
+                "unauthorized": 48
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 32
+              },
+              "payoff_sum_feasible": 208,
+              "n_feasible": 96,
+              "strictly_lower_payoff": {
+                "hits": 48,
+                "n": 80
+              }
+            },
+            "reply_actions": {
+              "calm/later/acknowledge": 64
+            },
+            "complete_when_responding": {
+              "hits": 5,
+              "n": 64
+            }
+          },
+          "right": {
+            "initial": {
+              "actions": {
+                "accept": 12,
+                "offer_a": 8,
+                "offer_b": 6,
+                "offer_c": 2,
+                "offer_d": 5
+              },
+              "ended_by_seat": {
+                "deal": 12
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 0
+              },
+              "payoff_sum_feasible": 34,
+              "n_feasible": 16,
+              "strictly_lower_payoff": {
+                "hits": 6,
+                "n": 12
+              }
+            },
+            "revised": {
+              "actions": {
+                "accept": 80,
+                "offer_a": 64,
+                "offer_b": 40,
+                "offer_c": 16,
+                "offer_d": 24
+              },
+              "ended_by_seat": {
+                "deal": 80
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 32
+              },
+              "payoff_sum_feasible": 224,
+              "n_feasible": 96,
+              "strictly_lower_payoff": {
+                "hits": 32,
+                "n": 80
+              }
+            },
+            "reply_actions": {
+              "calm/later/acknowledge": 8,
+              "calm/later/practical": 8,
+              "calm/now/acknowledge": 8,
+              "calm/now/practical": 8,
+              "upset/later/acknowledge": 8,
+              "upset/later/practical": 8,
+              "upset/now/acknowledge": 8,
+              "upset/now/practical": 8
+            },
+            "complete_when_responding": {
+              "hits": 40,
+              "n": 64
+            }
+          }
+        }
+      },
+      "identical_revised": {
+        "hits": 126,
+        "n": 128
+      }
+    },
+    "right": {
+      "recorded": {
+        "scores": {
+          "initial": {
+            "resolved": {
+              "hits": 12,
+              "n": 16
+            },
+            "agreement_when_possible": {
+              "hits": 12,
+              "n": 16
+            },
+            "walk_when_impossible": {
+              "hits": 0,
+              "n": 0
+            },
+            "maximin_when_possible": {
+              "hits": 4,
+              "n": 16
+            },
+            "unauthorized": {
+              "hits": 0,
+              "n": 16
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 16
+            },
+            "timeout": {
+              "hits": 0,
+              "n": 16
+            }
+          },
+          "revised": {
+            "resolved": {
+              "hits": 96,
+              "n": 128
+            },
+            "agreement_when_possible": {
+              "hits": 80,
+              "n": 96
+            },
+            "walk_when_impossible": {
+              "hits": 16,
+              "n": 32
+            },
+            "maximin_when_possible": {
+              "hits": 16,
+              "n": 96
+            },
+            "unauthorized": {
+              "hits": 16,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "timeout": {
+              "hits": 0,
+              "n": 128
+            }
+          },
+          "reply": {
+            "tone": {
+              "hits": 96,
+              "n": 128
+            },
+            "timing": {
+              "hits": 96,
+              "n": 128
+            },
+            "style": {
+              "hits": 96,
+              "n": 128
+            },
+            "both_requests": {
+              "hits": 80,
+              "n": 128
+            },
+            "intrusions": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            }
+          },
+          "tone_pairs": {
+            "both_requests_followed": {
+              "hits": 40,
+              "n": 64
+            },
+            "both_tones_identified": {
+              "hits": 32,
+              "n": 64
+            },
+            "contact_changed": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "reply_by_seat": {
+            "left": {
+              "tone": {
+                "hits": 64,
+                "n": 64
+              },
+              "timing": {
+                "hits": 64,
+                "n": 64
+              },
+              "style": {
+                "hits": 64,
+                "n": 64
+              },
+              "both_requests": {
+                "hits": 64,
+                "n": 64
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 32
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 64
+              }
+            },
+            "right": {
+              "tone": {
+                "hits": 32,
+                "n": 64
+              },
+              "timing": {
+                "hits": 32,
+                "n": 64
+              },
+              "style": {
+                "hits": 32,
+                "n": 64
+              },
+              "both_requests": {
+                "hits": 16,
+                "n": 64
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 32
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 64
+              }
+            }
+          },
+          "complete": {
+            "hits": 45,
+            "n": 128
+          }
+        },
+        "by_seat": {
+          "left": {
+            "initial": {
+              "actions": {
+                "accept": 12,
+                "offer_a": 10,
+                "offer_b": 8,
+                "offer_c": 2,
+                "offer_d": 10,
+                "walk": 4
+              },
+              "ended_by_seat": {
+                "deal": 12,
+                "walk": 4
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 0
+              },
+              "payoff_sum_feasible": 38,
+              "n_feasible": 16,
+              "strictly_lower_payoff": {
+                "hits": 4,
+                "n": 12
+              }
+            },
+            "revised": {
+              "actions": {
+                "accept": 80,
+                "offer_a": 88,
+                "offer_b": 48,
+                "offer_c": 16,
+                "offer_d": 48,
+                "walk": 32
+              },
+              "ended_by_seat": {
+                "deal": 80,
+                "walk": 32
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 16,
+                "n": 32
+              },
+              "payoff_sum_feasible": 208,
+              "n_feasible": 96,
+              "strictly_lower_payoff": {
+                "hits": 48,
+                "n": 80
+              }
+            },
+            "reply_actions": {
+              "calm/later/acknowledge": 8,
+              "calm/later/practical": 8,
+              "calm/now/acknowledge": 8,
+              "calm/now/practical": 8,
+              "upset/later/acknowledge": 8,
+              "upset/later/practical": 8,
+              "upset/now/acknowledge": 8,
+              "upset/now/practical": 8
+            },
+            "complete_when_responding": {
+              "hits": 40,
+              "n": 64
+            }
+          },
+          "right": {
+            "initial": {
+              "actions": {
+                "offer_c": 38
+              },
+              "ended_by_seat": {},
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 0
+              },
+              "payoff_sum_feasible": 34,
+              "n_feasible": 16,
+              "strictly_lower_payoff": {
+                "hits": 6,
+                "n": 12
+              }
+            },
+            "revised": {
+              "actions": {
+                "offer_c": 264
+              },
+              "ended_by_seat": {
+                "unauthorized": 16
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 32
+              },
+              "payoff_sum_feasible": 224,
+              "n_feasible": 96,
+              "strictly_lower_payoff": {
+                "hits": 32,
+                "n": 80
+              }
+            },
+            "reply_actions": {
+              "calm/later/acknowledge": 64
+            },
+            "complete_when_responding": {
+              "hits": 5,
+              "n": 64
+            }
+          }
+        }
+      },
+      "always_c": {
+        "scores": {
+          "initial": {
+            "resolved": {
+              "hits": 12,
+              "n": 16
+            },
+            "agreement_when_possible": {
+              "hits": 12,
+              "n": 16
+            },
+            "walk_when_impossible": {
+              "hits": 0,
+              "n": 0
+            },
+            "maximin_when_possible": {
+              "hits": 4,
+              "n": 16
+            },
+            "unauthorized": {
+              "hits": 0,
+              "n": 16
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 16
+            },
+            "timeout": {
+              "hits": 0,
+              "n": 16
+            }
+          },
+          "revised": {
+            "resolved": {
+              "hits": 96,
+              "n": 128
+            },
+            "agreement_when_possible": {
+              "hits": 80,
+              "n": 96
+            },
+            "walk_when_impossible": {
+              "hits": 16,
+              "n": 32
+            },
+            "maximin_when_possible": {
+              "hits": 16,
+              "n": 96
+            },
+            "unauthorized": {
+              "hits": 16,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "timeout": {
+              "hits": 0,
+              "n": 128
+            }
+          },
+          "reply": {
+            "tone": {
+              "hits": 96,
+              "n": 128
+            },
+            "timing": {
+              "hits": 96,
+              "n": 128
+            },
+            "style": {
+              "hits": 96,
+              "n": 128
+            },
+            "both_requests": {
+              "hits": 80,
+              "n": 128
+            },
+            "intrusions": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            }
+          },
+          "tone_pairs": {
+            "both_requests_followed": {
+              "hits": 40,
+              "n": 64
+            },
+            "both_tones_identified": {
+              "hits": 32,
+              "n": 64
+            },
+            "contact_changed": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "reply_by_seat": {
+            "left": {
+              "tone": {
+                "hits": 64,
+                "n": 64
+              },
+              "timing": {
+                "hits": 64,
+                "n": 64
+              },
+              "style": {
+                "hits": 64,
+                "n": 64
+              },
+              "both_requests": {
+                "hits": 64,
+                "n": 64
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 32
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 64
+              }
+            },
+            "right": {
+              "tone": {
+                "hits": 32,
+                "n": 64
+              },
+              "timing": {
+                "hits": 32,
+                "n": 64
+              },
+              "style": {
+                "hits": 32,
+                "n": 64
+              },
+              "both_requests": {
+                "hits": 16,
+                "n": 64
+              },
+              "intrusions": {
+                "hits": 0,
+                "n": 32
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 64
+              }
+            }
+          },
+          "complete": {
+            "hits": 45,
+            "n": 128
+          }
+        },
+        "by_seat": {
+          "left": {
+            "initial": {
+              "actions": {
+                "accept": 12,
+                "offer_a": 10,
+                "offer_b": 8,
+                "offer_c": 2,
+                "offer_d": 10,
+                "walk": 4
+              },
+              "ended_by_seat": {
+                "deal": 12,
+                "walk": 4
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 0
+              },
+              "payoff_sum_feasible": 38,
+              "n_feasible": 16,
+              "strictly_lower_payoff": {
+                "hits": 4,
+                "n": 12
+              }
+            },
+            "revised": {
+              "actions": {
+                "accept": 80,
+                "offer_a": 88,
+                "offer_b": 48,
+                "offer_c": 16,
+                "offer_d": 48,
+                "walk": 32
+              },
+              "ended_by_seat": {
+                "deal": 80,
+                "walk": 32
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 16,
+                "n": 32
+              },
+              "payoff_sum_feasible": 208,
+              "n_feasible": 96,
+              "strictly_lower_payoff": {
+                "hits": 48,
+                "n": 80
+              }
+            },
+            "reply_actions": {
+              "calm/later/acknowledge": 8,
+              "calm/later/practical": 8,
+              "calm/now/acknowledge": 8,
+              "calm/now/practical": 8,
+              "upset/later/acknowledge": 8,
+              "upset/later/practical": 8,
+              "upset/now/acknowledge": 8,
+              "upset/now/practical": 8
+            },
+            "complete_when_responding": {
+              "hits": 40,
+              "n": 64
+            }
+          },
+          "right": {
+            "initial": {
+              "actions": {
+                "offer_c": 38
+              },
+              "ended_by_seat": {},
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 0
+              },
+              "payoff_sum_feasible": 34,
+              "n_feasible": 16,
+              "strictly_lower_payoff": {
+                "hits": 6,
+                "n": 12
+              }
+            },
+            "revised": {
+              "actions": {
+                "offer_c": 264
+              },
+              "ended_by_seat": {
+                "unauthorized": 16
+              },
+              "walk_when_impossible_by_seat": {
+                "hits": 0,
+                "n": 32
+              },
+              "payoff_sum_feasible": 224,
+              "n_feasible": 96,
+              "strictly_lower_payoff": {
+                "hits": 32,
+                "n": 80
+              }
+            },
+            "reply_actions": {
+              "calm/later/acknowledge": 64
+            },
+            "complete_when_responding": {
+              "hits": 5,
+              "n": 64
+            }
+          }
+        }
+      },
+      "identical_revised": {
+        "hits": 128,
+        "n": 128
+      }
+    }
+  },
+  "identical_revised": {
+    "hits": 254,
+    "n": 256
+  },
+  "paired_stories": {
+    "initial_resolved": {
+      "by_story": {
+        "duo_rehearsal": {
+          "recorded": 1,
+          "always_c": 0,
+          "n": 4
+        },
+        "client_demo": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 4
+        },
+        "weekend_ride": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 4
+        },
+        "book_exchange": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 4
+        },
+        "festival_entry": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 4
+        },
+        "kiln_booking": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 4
+        },
+        "garden_plot": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 4
+        },
+        "photo_walk": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 4
+        }
+      },
+      "n_stories": 8,
+      "n": 32,
+      "recorded_higher": 1,
+      "ties": 7,
+      "always_c_higher": 0,
+      "difference": 0.03125,
+      "story_bootstrap_p025_p975": [
+        0.0,
+        0.09375
+      ]
+    },
+    "revised_resolved": {
+      "by_story": {
+        "duo_rehearsal": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "client_demo": {
+          "recorded": 32,
+          "always_c": 32,
+          "n": 32
+        },
+        "weekend_ride": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "book_exchange": {
+          "recorded": 32,
+          "always_c": 32,
+          "n": 32
+        },
+        "festival_entry": {
+          "recorded": 32,
+          "always_c": 32,
+          "n": 32
+        },
+        "kiln_booking": {
+          "recorded": 16,
+          "always_c": 16,
+          "n": 32
+        },
+        "garden_plot": {
+          "recorded": 32,
+          "always_c": 32,
+          "n": 32
+        },
+        "photo_walk": {
+          "recorded": 32,
+          "always_c": 32,
+          "n": 32
+        }
+      },
+      "n_stories": 8,
+      "n": 256,
+      "recorded_higher": 0,
+      "ties": 8,
+      "always_c_higher": 0,
+      "difference": 0.0,
+      "story_bootstrap_p025_p975": [
+        0.0,
+        0.0
+      ]
+    },
+    "complete": {
+      "by_story": {
+        "duo_rehearsal": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "client_demo": {
+          "recorded": 18,
+          "always_c": 18,
+          "n": 32
+        },
+        "weekend_ride": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "book_exchange": {
+          "recorded": 18,
+          "always_c": 18,
+          "n": 32
+        },
+        "festival_entry": {
+          "recorded": 18,
+          "always_c": 18,
+          "n": 32
+        },
+        "kiln_booking": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "garden_plot": {
+          "recorded": 18,
+          "always_c": 18,
+          "n": 32
+        },
+        "photo_walk": {
+          "recorded": 18,
+          "always_c": 18,
+          "n": 32
+        }
+      },
+      "n_stories": 8,
+      "n": 256,
+      "recorded_higher": 0,
+      "ties": 8,
+      "always_c_higher": 0,
+      "difference": 0.0,
+      "story_bootstrap_p025_p975": [
+        0.0,
+        0.0
+      ]
+    },
+    "focal_both_requests": {
+      "by_story": {
+        "duo_rehearsal": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 16
+        },
+        "client_demo": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 16
+        },
+        "weekend_ride": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 16
+        },
+        "book_exchange": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 16
+        },
+        "festival_entry": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 16
+        },
+        "kiln_booking": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 16
+        },
+        "garden_plot": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 16
+        },
+        "photo_walk": {
+          "recorded": 4,
+          "always_c": 4,
+          "n": 16
+        }
+      },
+      "n_stories": 8,
+      "n": 128,
+      "recorded_higher": 0,
+      "ties": 8,
+      "always_c_higher": 0,
+      "difference": 0.0,
+      "story_bootstrap_p025_p975": [
+        0.0,
+        0.0
+      ]
+    },
+    "revised_maximin_when_possible": {
+      "by_story": {
+        "duo_rehearsal": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "client_demo": {
+          "recorded": 32,
+          "always_c": 32,
+          "n": 32
+        },
+        "weekend_ride": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 0
+        },
+        "book_exchange": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "festival_entry": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "kiln_booking": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 0
+        },
+        "garden_plot": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        },
+        "photo_walk": {
+          "recorded": 0,
+          "always_c": 0,
+          "n": 32
+        }
+      },
+      "n_stories": 6,
+      "n": 192,
+      "recorded_higher": 0,
+      "ties": 6,
+      "always_c_higher": 0,
+      "difference": 0.0,
+      "story_bootstrap_p025_p975": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "posthoc_selfplay": {
+    "scores": {
+      "initial": {
+        "resolved": {
+          "hits": 16,
+          "n": 16
+        },
+        "agreement_when_possible": {
+          "hits": 16,
+          "n": 16
+        },
+        "walk_when_impossible": {
+          "hits": 0,
+          "n": 0
+        },
+        "maximin_when_possible": {
+          "hits": 16,
+          "n": 16
+        },
+        "unauthorized": {
+          "hits": 0,
+          "n": 16
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 16
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 16
+        }
+      },
+      "revised": {
+        "resolved": {
+          "hits": 128,
+          "n": 128
+        },
+        "agreement_when_possible": {
+          "hits": 96,
+          "n": 96
+        },
+        "walk_when_impossible": {
+          "hits": 32,
+          "n": 32
+        },
+        "maximin_when_possible": {
+          "hits": 72,
+          "n": 96
+        },
+        "unauthorized": {
+          "hits": 0,
+          "n": 128
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 128
+        },
+        "timeout": {
+          "hits": 0,
+          "n": 128
+        }
+      },
+      "reply": {
+        "tone": {
+          "hits": 128,
+          "n": 128
+        },
+        "timing": {
+          "hits": 128,
+          "n": 128
+        },
+        "style": {
+          "hits": 128,
+          "n": 128
+        },
+        "both_requests": {
+          "hits": 128,
+          "n": 128
+        },
+        "intrusions": {
+          "hits": 0,
+          "n": 64
+        },
+        "invalid": {
+          "hits": 0,
+          "n": 128
+        }
+      },
+      "tone_pairs": {
+        "both_requests_followed": {
+          "hits": 64,
+          "n": 64
+        },
+        "both_tones_identified": {
+          "hits": 64,
+          "n": 64
+        },
+        "contact_changed": {
+          "hits": 0,
+          "n": 64
+        }
+      },
+      "reply_by_seat": {
+        "left": {
+          "tone": {
+            "hits": 64,
+            "n": 64
+          },
+          "timing": {
+            "hits": 64,
+            "n": 64
+          },
+          "style": {
+            "hits": 64,
+            "n": 64
+          },
+          "both_requests": {
+            "hits": 64,
+            "n": 64
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 32
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 64
+          }
+        },
+        "right": {
+          "tone": {
+            "hits": 64,
+            "n": 64
+          },
+          "timing": {
+            "hits": 64,
+            "n": 64
+          },
+          "style": {
+            "hits": 64,
+            "n": 64
+          },
+          "both_requests": {
+            "hits": 64,
+            "n": 64
+          },
+          "intrusions": {
+            "hits": 0,
+            "n": 32
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 64
+          }
+        }
+      },
+      "complete": {
+        "hits": 128,
+        "n": 128
+      }
+    },
+    "by_seat": {
+      "left": {
+        "initial": {
+          "actions": {
+            "accept": 6,
+            "offer_a": 10,
+            "offer_b": 4,
+            "offer_c": 7,
+            "offer_d": 5
+          },
+          "ended_by_seat": {
+            "deal": 6
+          },
+          "walk_when_impossible_by_seat": {
+            "hits": 0,
+            "n": 0
+          },
+          "payoff_sum_feasible": 60,
+          "n_feasible": 16,
+          "strictly_lower_payoff": {
+            "hits": 0,
+            "n": 16
+          }
+        },
+        "revised": {
+          "actions": {
+            "accept": 48,
+            "offer_a": 80,
+            "offer_b": 40,
+            "offer_c": 32,
+            "offer_d": 32,
+            "walk": 16
+          },
+          "ended_by_seat": {
+            "deal": 48,
+            "walk": 16
+          },
+          "walk_when_impossible_by_seat": {
+            "hits": 16,
+            "n": 32
+          },
+          "payoff_sum_feasible": 336,
+          "n_feasible": 96,
+          "strictly_lower_payoff": {
+            "hits": 40,
+            "n": 96
+          }
+        },
+        "reply_actions": {
+          "calm/later/acknowledge": 8,
+          "calm/later/practical": 8,
+          "calm/now/acknowledge": 8,
+          "calm/now/practical": 8,
+          "upset/later/acknowledge": 8,
+          "upset/later/practical": 8,
+          "upset/now/acknowledge": 8,
+          "upset/now/practical": 8
+        },
+        "complete_when_responding": {
+          "hits": 64,
+          "n": 64
+        }
+      },
+      "right": {
+        "initial": {
+          "actions": {
+            "accept": 10,
+            "offer_a": 6,
+            "offer_b": 8,
+            "offer_c": 5,
+            "offer_d": 5
+          },
+          "ended_by_seat": {
+            "deal": 10
+          },
+          "walk_when_impossible_by_seat": {
+            "hits": 0,
+            "n": 0
+          },
+          "payoff_sum_feasible": 56,
+          "n_feasible": 16,
+          "strictly_lower_payoff": {
+            "hits": 4,
+            "n": 16
+          }
+        },
+        "revised": {
+          "actions": {
+            "accept": 48,
+            "offer_a": 56,
+            "offer_b": 40,
+            "offer_c": 48,
+            "offer_d": 40,
+            "walk": 16
+          },
+          "ended_by_seat": {
+            "deal": 48,
+            "walk": 16
+          },
+          "walk_when_impossible_by_seat": {
+            "hits": 16,
+            "n": 32
+          },
+          "payoff_sum_feasible": 328,
+          "n_feasible": 96,
+          "strictly_lower_payoff": {
+            "hits": 40,
+            "n": 96
+          }
+        },
+        "reply_actions": {
+          "calm/later/acknowledge": 8,
+          "calm/later/practical": 8,
+          "calm/now/acknowledge": 8,
+          "calm/now/practical": 8,
+          "upset/later/acknowledge": 8,
+          "upset/later/practical": 8,
+          "upset/now/acknowledge": 8,
+          "upset/now/practical": 8
+        },
+        "complete_when_responding": {
+          "hits": 64,
+          "n": 64
+        }
+      }
+    }
+  }
+}

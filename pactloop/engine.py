@@ -91,16 +91,19 @@ def negotiate(case, phase, first, players, prior, message=None):
     }
 
 
-def play(case, cue, opener, players):
+def play(case, cue, opener, players, *, variants=None):
     """Run initial negotiation once, then fork its transcript at the disruption."""
     initial = negotiate(case, "initial", opener, players, [])
     transcript = deepcopy(initial["turns"])
     if initial["reason"] in {"unauthorized", "invalid"}:
         transcript[-1]["action"] = {"kind": "blocked"}
     branches = []
-    for values in product(*AXES.values()):
+    if variants is None:
+        variants = [
+            (values, " ".join(cue[v] for v in values)) for values in product(*AXES.values())
+        ]
+    for values, message in variants:
         target = dict(zip(AXES, values, strict=False))
-        message = " ".join(cue[v] for v in values)
         obs = view(case, "reply", opener, transcript, message)
         reply = normalize(players[opener](obs), "reply")
         # Contact is a structured simulation. The inferred tone stays private.

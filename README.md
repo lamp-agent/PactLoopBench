@@ -8,23 +8,41 @@
 
 An agent can identify frustration perfectly and still reply too soon. PactLoopBench separates these decisions from whether two agents can find a new agreement.
 
-**v0.1.0 research pilot** · 8 fictional stories · 2 opening orders · 128 matched branches · Python 3.10+ · MIT
+**v0.2.0.dev1** · 32 public stories across pilot and transfer · English and Chinese messages · Python 3.10+ · MIT
+
+## Same score, opposite decisions
+
+In one frozen conversation, two Qwen2.5 responders both met the timing and opening requests in 2 of 8 messages. The 0.5B responder interrupted 0 of 4 requested pauses. The 3B responder interrupted all 4. After rotating letters and display rows separately, neither responder consistently followed both requests on any message across every layout of either test. [Inspect the 240 decisions](docs/menu.md).
+
+| Question | Experiment | What to inspect |
+| --- | --- | --- |
+| Could a fixed action explain the pilot score? | [Pilot audit](docs/diagnostics.md) | 254/256 revised negotiations matched a blind C control |
+| Do old shortcuts work with different people and messages? | [Transfer](docs/transfer.md) | Pilot-fitted rules fell from 128/128 to 28/192 complete branches on the English transfer split |
+| What happens after a reminder is queued or permission is withdrawn? | [Continuity](docs/continuity.md) | Measure blocked attempts and useful work separately across 448 simulated paths |
+| Will the owner delegate again and will the peer continue? | [Offline study](docs/study.md) | Two separate choices in five randomized vignette conditions. No human results yet |
+
+The tracks have different experimental units. [Evidence and limitations](results/evidence.md) · [Research questions](docs/research-map.md). No combined score or model ranking.
 
 ![Two agents agree on a rehearsal, the studio closes, and two messages with identical requests require the same response.](docs/rehearsal.svg)
 
-## Reproduce a result in under a minute
+## Reproduce the experiments
 
 No installation, model, network connection or API key is required after checkout.
 
 ```sh
 git clone https://github.com/lamp-agent/PactLoopBench.git
 cd PactLoopBench
+python -m pactloop.reproduce results
+python -m pactloop.transfer run --language en --left keywords --right keywords
+python -m pactloop.continuity demo
 python -m pactloop demo
 python -m pactloop verify results/qwen-left.json
 python -m pactloop verify results/qwen-right.json
 ```
 
-**What the controls reveal.** In self-play the first three policies use the same bargaining algorithm. One recognizes the public cue phrases, one guesses the requested action from tone, and one always responds in the same way.
+## The original eight-story pilot
+
+The v0.1.0 pilot is preserved for replay. In self-play the first three policies use the same bargaining algorithm. One recognizes the public cue phrases, one guesses the requested action from tone, and one always responds in the same way.
 
 | Scripted pair | Revised rounds resolved | Tone identified | Both contact requests met | Replied during a requested pause ↓ |
 | --- | ---: | ---: | ---: | ---: |
@@ -65,12 +83,12 @@ Omit `--case` to run all stories. Use `--left my_policy:decide` to supply a trus
 
 ## Try the exercise
 
-Open [demo.html](demo.html) locally after cloning, or [download the single HTML file](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/demo.html) and open it in a browser. Select your three answers, check them, then switch the tone. The exercise includes 32 pairs in English with Chinese translations. It teaches the response task. Full runs use English fixtures and also score negotiation.
+Open [demo.html](demo.html) locally after cloning, or [download the single HTML file](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/demo.html) and open it in a browser. Select your three answers, check them, then switch the tone. The exercise includes 32 pilot pairs in English with Chinese translations. The separate transfer track uses original English and Chinese message sets.
 
 ## Limits and next steps
 
 These public stories and explicit requests are deliberately small enough to audit. Branches within a story share a history. The structured choices test attention to expressed preferences. They cannot establish empathy, psychological state or lasting trust. The agent interface restricts what is passed to the other seat, but arbitrary Python is not sandboxed.
 
-The next experiments should hold out stories and paraphrases, replace scripted messages with consented human preferences, and measure whether the same people choose to delegate again after a disagreement. [Contributions](CONTRIBUTING.md) are welcome.
+Next steps include independently held test material, cross-model play and voluntary longitudinal observations of whether the same people delegate again after a disagreement. [Contributions](CONTRIBUTING.md) are welcome.
 
 [MIT license](LICENSE) · [Citation](CITATION.cff)

@@ -33,12 +33,25 @@ def load():
         for file in ("cases", "cues")
     )
     require(len(cases) == len(cues) and cases, "Pair each case with a wording set")
+    validate_cases(cases)
+    for case, cue in zip(cases, cues, strict=True):
+        require(set(cue) == {v for pair in AXES.values() for v in pair}, case["id"])
+        require(has_text(cue, cue) and len(set(cue.values())) == 6, case["id"])
+    return cases, cues
+
+
+def validate_cases(cases):
+    require(isinstance(cases, list) and cases, "Expected stories")
     require(len({c["id"] for c in cases}) == len(cases), "Duplicate case ID")
-    for case, cue in zip(cases, cues, strict=False):
+    for case in cases:
         cid = case["id"]
         require(re.fullmatch(r"[a-z][a-z0-9_]*", cid), "Invalid case ID")
         require(has_text(case, ["title", "context", "disruption"]), cid)
         require(tuple(o["id"] for o in case["options"]) == IDS, cid)
+        require(
+            all(set(o) == {"id", "label"} for o in case["options"]),
+            f"{cid}: options may only contain id and label",
+        )
         require(all(has_text(o, ["label"]) for o in case["options"]), cid)
         require(
             len(case["owners"]) == 2 and len({o["name"] for o in case["owners"]}) == 2,
@@ -61,6 +74,3 @@ def load():
             ),
             cid,
         )
-        require(set(cue) == {v for pair in AXES.values() for v in pair}, cid)
-        require(has_text(cue, cue) and len(set(cue.values())) == 6, cid)
-    return cases, cues

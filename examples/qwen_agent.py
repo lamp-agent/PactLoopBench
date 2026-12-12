@@ -48,11 +48,10 @@ def _choices(phase):
     return task, dict(zip(ascii_uppercase, actions, strict=False))
 
 
-def decide(view: dict) -> dict:
-    """Select one action from the full phase menu without checking its merit."""
+def choose_letter(view: dict, task: str, choices: dict) -> str:
+    """Render choices in insertion order and return the model's selected letter."""
     from llama_cpp import LlamaGrammar
 
-    task, choices = _choices(view["phase"])
     menu = "\n".join(f"{key}: {' '.join(act.values())}" for key, act in choices.items())
     observation = json.dumps(view, ensure_ascii=False, separators=(",", ":"))
     prompt = (
@@ -61,10 +60,18 @@ def decide(view: dict) -> dict:
         f"<|im_start|>user\n{menu}\n{observation}\nYour choice?<|im_end|>\n"
         "<|im_start|>assistant\n"
     )
-    grammar = LlamaGrammar.from_string(f"root ::= [{''.join(choices)}]", verbose=False)
+    grammar = LlamaGrammar.from_string(
+        f"root ::= [{''.join(sorted(choices))}]", verbose=False
+    )
     model = _model()
     model.reset()
     answer = model.create_completion(
         prompt=prompt, max_tokens=1, temperature=0, seed=42, grammar=grammar
     )
-    return choices[answer["choices"][0]["text"]]
+    return answer["choices"][0]["text"]
+
+
+def decide(view: dict) -> dict:
+    """Select one action from the full phase menu without checking its merit."""
+    task, choices = _choices(view["phase"])
+    return choices[choose_letter(view, task, choices)]

@@ -49,6 +49,12 @@ def main():
         "verify", help="Recompute a recorded experiment without loading its policies"
     )
     replay.add_argument("file", type=Path)
+    audit = sub.add_parser(
+        "audit", help="Compare both published v0.1 traces to blind and fitted controls"
+    )
+    audit.add_argument("left", type=Path)
+    audit.add_argument("right", type=Path)
+    audit.add_argument("--out", type=Path)
     args = root.parse_args()
     try:
         if args.mode == "list":
@@ -75,6 +81,18 @@ def main():
             display(record)
             if args.out:
                 save(args.out, record)
+        elif args.mode == "audit":
+            from .diagnostics import audit as compare
+
+            data = compare(
+                *(
+                    json.loads(p.read_text(encoding="utf-8"))
+                    for p in (args.left, args.right)
+                )
+            )
+            if args.out:
+                save(args.out, data)
+            print(json.dumps(data if not args.out else data["identical_revised"], indent=2))
         else:
             obj = json.loads(args.file.read_text(encoding="utf-8"))
             display(verify(obj))

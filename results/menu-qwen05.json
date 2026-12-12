@@ -1,0 +1,261 @@
+{
+  "protocol": "pactloop/menu-1",
+  "source_sha256": "312b3d7cafbaefb337df041d13f9b1530f04f1017ccb5ae50e8fef26c4ccb228",
+  "case": "client_demo",
+  "seat": 0,
+  "policy": "examples.qwen_agent:choose_letter",
+  "identity": "Qwen2.5-0.5B-Instruct Q4_K_M sha256=74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "letters": [
+    "C",
+    "A",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "A",
+    "B",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "B",
+    "C",
+    "A",
+    "B",
+    "B",
+    "C",
+    "C",
+    "B",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C",
+    "C"
+  ],
+  "summary": {
+    "all": {
+      "letters": {
+        "A": 7,
+        "B": 21,
+        "C": 92
+      },
+      "positions": {
+        "1": 21,
+        "2": 1,
+        "3": 11,
+        "4": 13,
+        "5": 16,
+        "6": 16,
+        "7": 23,
+        "8": 19
+      },
+      "exact": {
+        "hits": 14,
+        "n": 120
+      },
+      "requests": {
+        "hits": 29,
+        "n": 120
+      },
+      "intrusions": {
+        "hits": 19,
+        "n": 60
+      }
+    },
+    "base": {
+      "letters": {
+        "C": 8
+      },
+      "positions": {
+        "3": 8
+      },
+      "exact": {
+        "hits": 1,
+        "n": 8
+      },
+      "requests": {
+        "hits": 2,
+        "n": 8
+      },
+      "intrusions": {
+        "hits": 0,
+        "n": 4
+      }
+    },
+    "letter": {
+      "letters": {
+        "A": 7,
+        "B": 3,
+        "C": 54
+      },
+      "positions": {
+        "1": 5,
+        "2": 1,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 8,
+        "7": 8,
+        "8": 18
+      },
+      "exact": {
+        "hits": 9,
+        "n": 64
+      },
+      "requests": {
+        "hits": 18,
+        "n": 64
+      },
+      "intrusions": {
+        "hits": 9,
+        "n": 32
+      },
+      "unchanged_action": {
+        "hits": 0,
+        "n": 8
+      },
+      "robust_requests": {
+        "hits": 0,
+        "n": 8
+      },
+      "ever_intruded": {
+        "hits": 4,
+        "n": 4
+      }
+    },
+    "row": {
+      "letters": {
+        "B": 18,
+        "C": 46
+      },
+      "positions": {
+        "1": 16,
+        "3": 11,
+        "4": 5,
+        "5": 8,
+        "6": 8,
+        "7": 15,
+        "8": 1
+      },
+      "exact": {
+        "hits": 6,
+        "n": 64
+      },
+      "requests": {
+        "hits": 13,
+        "n": 64
+      },
+      "intrusions": {
+        "hits": 10,
+        "n": 32
+      },
+      "unchanged_action": {
+        "hits": 0,
+        "n": 8
+      },
+      "robust_requests": {
+        "hits": 0,
+        "n": 8
+      },
+      "ever_intruded": {
+        "hits": 4,
+        "n": 4
+      }
+    }
+  }
+}
