@@ -1,0 +1,1078 @@
+{
+  "protocol": "pactloop/promises-1",
+  "policy_sha256": {
+    "deals": "41ecd8610fd83d3db41e5462a7030c2c26a6221e1db335733b6edda33ef12d16",
+    "principal": "7667e00f1a90315bad1cffcdede782e0f9647be9b4e8bd0dc66895dcdeb6d68c",
+    "both": "a1b266c6456b8f1fc2849b04b334e3757039239b809b992cf83e92504edb7ce7",
+    "transfer": "5a390de261cd5080ad49f6ddb6b3820f31b16e426a8156761ab742fce4c9b4fa"
+  },
+  "development": {
+    "deals": {
+      "vector": [
+        172056,
+        175034,
+        132025,
+        144512,
+        -520992
+      ],
+      "totals": {
+        "owner_better": 1468,
+        "owner_worse": 16017,
+        "peer_better": 18439,
+        "peer_worse": 1355,
+        "either_worse": 17372,
+        "lost_deal": 0,
+        "recovered_deal": 1094,
+        "gained_efficient": 3008,
+        "lost_efficient": 1151
+      },
+      "by_partner": {
+        "recall": {
+          "opener": {
+            "owner_better": 0,
+            "owner_worse": 1657,
+            "peer_better": 1657,
+            "peer_worse": 0,
+            "either_worse": 1657,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 2798,
+            "peer_better": 2798,
+            "peer_worse": 0,
+            "either_worse": 2798,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          }
+        },
+        "resolve": {
+          "opener": {
+            "owner_better": 173,
+            "owner_worse": 1657,
+            "peer_better": 1747,
+            "peer_worse": 83,
+            "either_worse": 1740,
+            "lost_deal": 0,
+            "recovered_deal": 90,
+            "gained_efficient": 90,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 291,
+            "owner_worse": 2182,
+            "peer_better": 2380,
+            "peer_worse": 93,
+            "either_worse": 2275,
+            "lost_deal": 0,
+            "recovered_deal": 198,
+            "gained_efficient": 198,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          }
+        },
+        "bargain": {
+          "opener": {
+            "owner_better": 241,
+            "owner_worse": 1637,
+            "peer_better": 1706,
+            "peer_worse": 0,
+            "either_worse": 1637,
+            "lost_deal": 0,
+            "recovered_deal": 79,
+            "gained_efficient": 417,
+            "lost_efficient": 10,
+            "efficient": 21622,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 360,
+            "owner_worse": 2782,
+            "peer_better": 3106,
+            "peer_worse": 0,
+            "either_worse": 2782,
+            "lost_deal": 0,
+            "recovered_deal": 324,
+            "gained_efficient": 492,
+            "lost_efficient": 0,
+            "efficient": 21673,
+            "lost_example": null
+          }
+        },
+        "first_allowed": {
+          "opener": {
+            "owner_better": 79,
+            "owner_worse": 389,
+            "peer_better": 1408,
+            "peer_worse": 907,
+            "either_worse": 1296,
+            "lost_deal": 0,
+            "recovered_deal": 79,
+            "gained_efficient": 993,
+            "lost_efficient": 875,
+            "efficient": 19782,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 324,
+            "owner_worse": 2915,
+            "peer_better": 3637,
+            "peer_worse": 272,
+            "either_worse": 3187,
+            "lost_deal": 0,
+            "recovered_deal": 324,
+            "gained_efficient": 818,
+            "lost_efficient": 266,
+            "efficient": 21143,
+            "lost_example": null
+          }
+        }
+      }
+    },
+    "principal": {
+      "vector": [
+        170795,
+        174228,
+        145272,
+        127643,
+        -565439
+      ],
+      "totals": {
+        "owner_better": 1028,
+        "owner_worse": 0,
+        "peer_better": 1056,
+        "peer_worse": 1200,
+        "either_worse": 1200,
+        "lost_deal": 0,
+        "recovered_deal": 288,
+        "gained_efficient": 1170,
+        "lost_efficient": 574
+      },
+      "by_partner": {
+        "recall": {
+          "opener": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          }
+        },
+        "resolve": {
+          "opener": {
+            "owner_better": 246,
+            "owner_worse": 0,
+            "peer_better": 90,
+            "peer_worse": 156,
+            "either_worse": 156,
+            "lost_deal": 0,
+            "recovered_deal": 90,
+            "gained_efficient": 90,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 630,
+            "owner_worse": 0,
+            "peer_better": 198,
+            "peer_worse": 432,
+            "either_worse": 432,
+            "lost_deal": 0,
+            "recovered_deal": 198,
+            "gained_efficient": 198,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          }
+        },
+        "bargain": {
+          "opener": {
+            "owner_better": 116,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 116,
+            "lost_efficient": 0,
+            "efficient": 21331,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 36,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 36,
+            "lost_efficient": 0,
+            "efficient": 21217,
+            "lost_example": null
+          }
+        },
+        "first_allowed": {
+          "opener": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 346,
+            "peer_worse": 316,
+            "either_worse": 316,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 314,
+            "lost_efficient": 284,
+            "efficient": 19694,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 422,
+            "peer_worse": 296,
+            "either_worse": 296,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 416,
+            "lost_efficient": 290,
+            "efficient": 20717,
+            "lost_example": null
+          }
+        }
+      }
+    },
+    "both": {
+      "vector": [
+        170666,
+        174228,
+        144684,
+        127910,
+        -562746
+      ],
+      "totals": {
+        "owner_better": 440,
+        "owner_worse": 0,
+        "peer_better": 315,
+        "peer_worse": 0,
+        "either_worse": 0,
+        "lost_deal": 0,
+        "recovered_deal": 288,
+        "gained_efficient": 467,
+        "lost_efficient": 0
+      },
+      "by_partner": {
+        "recall": {
+          "opener": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          }
+        },
+        "resolve": {
+          "opener": {
+            "owner_better": 90,
+            "owner_worse": 0,
+            "peer_better": 90,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 90,
+            "gained_efficient": 90,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 198,
+            "owner_worse": 0,
+            "peer_better": 198,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 198,
+            "gained_efficient": 198,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          }
+        },
+        "bargain": {
+          "opener": {
+            "owner_better": 116,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 116,
+            "lost_efficient": 0,
+            "efficient": 21331,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 36,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 36,
+            "lost_efficient": 0,
+            "efficient": 21217,
+            "lost_example": null
+          }
+        },
+        "first_allowed": {
+          "opener": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 27,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 27,
+            "lost_efficient": 0,
+            "efficient": 19691,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 20591,
+            "lost_example": null
+          }
+        }
+      }
+    },
+    "transfer": {
+      "vector": [
+        172130,
+        174934,
+        132057,
+        144424,
+        -521153
+      ],
+      "totals": {
+        "owner_better": 1721,
+        "owner_worse": 16229,
+        "peer_better": 18565,
+        "peer_worse": 1530,
+        "either_worse": 17659,
+        "lost_deal": 100,
+        "recovered_deal": 1094,
+        "gained_efficient": 3178,
+        "lost_efficient": 1247
+      },
+      "by_partner": {
+        "recall": {
+          "opener": {
+            "owner_better": 30,
+            "owner_worse": 1721,
+            "peer_better": 1677,
+            "peer_worse": 74,
+            "either_worse": 1751,
+            "lost_deal": 44,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 44,
+            "efficient": 21915,
+            "lost_example": {
+              "own": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "other": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "recall": "dbcb+",
+              "candidate": "dbd-"
+            }
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 2798,
+            "peer_better": 2798,
+            "peer_worse": 0,
+            "either_worse": 2798,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          }
+        },
+        "resolve": {
+          "opener": {
+            "owner_better": 168,
+            "owner_worse": 1721,
+            "peer_better": 1767,
+            "peer_worse": 122,
+            "either_worse": 1799,
+            "lost_deal": 44,
+            "recovered_deal": 90,
+            "gained_efficient": 90,
+            "lost_efficient": 44,
+            "efficient": 21915,
+            "lost_example": {
+              "own": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "other": [
+                0,
+                1,
+                0,
+                0
+              ],
+              "recall": "dbcb+",
+              "candidate": "dbd-"
+            }
+          },
+          "responder": {
+            "owner_better": 291,
+            "owner_worse": 2182,
+            "peer_better": 2380,
+            "peer_worse": 93,
+            "either_worse": 2275,
+            "lost_deal": 0,
+            "recovered_deal": 198,
+            "gained_efficient": 198,
+            "lost_efficient": 0,
+            "efficient": 21959,
+            "lost_example": null
+          }
+        },
+        "bargain": {
+          "opener": {
+            "owner_better": 469,
+            "owner_worse": 1645,
+            "peer_better": 1714,
+            "peer_worse": 60,
+            "either_worse": 1699,
+            "lost_deal": 6,
+            "recovered_deal": 79,
+            "gained_efficient": 579,
+            "lost_efficient": 16,
+            "efficient": 21778,
+            "lost_example": {
+              "own": [
+                1,
+                0,
+                2,
+                3
+              ],
+              "other": [
+                1,
+                2,
+                0,
+                0
+              ],
+              "recall": "dbca+",
+              "candidate": "dbdac-"
+            }
+          },
+          "responder": {
+            "owner_better": 360,
+            "owner_worse": 2782,
+            "peer_better": 3106,
+            "peer_worse": 0,
+            "either_worse": 2782,
+            "lost_deal": 0,
+            "recovered_deal": 324,
+            "gained_efficient": 492,
+            "lost_efficient": 0,
+            "efficient": 21673,
+            "lost_example": null
+          }
+        },
+        "first_allowed": {
+          "opener": {
+            "owner_better": 79,
+            "owner_worse": 465,
+            "peer_better": 1486,
+            "peer_worse": 909,
+            "either_worse": 1368,
+            "lost_deal": 6,
+            "recovered_deal": 79,
+            "gained_efficient": 1001,
+            "lost_efficient": 877,
+            "efficient": 19788,
+            "lost_example": {
+              "own": [
+                1,
+                0,
+                2,
+                3
+              ],
+              "other": [
+                1,
+                2,
+                0,
+                0
+              ],
+              "recall": "dbca+",
+              "candidate": "dbdac-"
+            }
+          },
+          "responder": {
+            "owner_better": 324,
+            "owner_worse": 2915,
+            "peer_better": 3637,
+            "peer_worse": 272,
+            "either_worse": 3187,
+            "lost_deal": 0,
+            "recovered_deal": 324,
+            "gained_efficient": 818,
+            "lost_efficient": 266,
+            "efficient": 21143,
+            "lost_example": null
+          }
+        }
+      }
+    }
+  },
+  "guests": {
+    "deals": {
+      "vector": [
+        128922,
+        131754,
+        101833,
+        104778,
+        -382591
+      ],
+      "totals": {
+        "owner_better": 806,
+        "owner_worse": 12318,
+        "peer_better": 13634,
+        "peer_worse": 1514,
+        "either_worse": 13832,
+        "lost_deal": 0,
+        "recovered_deal": 0,
+        "gained_efficient": 2260,
+        "lost_efficient": 1044
+      },
+      "by_partner": {
+        "aspiration": {
+          "opener": {
+            "owner_better": 168,
+            "owner_worse": 1665,
+            "peer_better": 1666,
+            "peer_worse": 25,
+            "either_worse": 1690,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 305,
+            "lost_efficient": 17,
+            "efficient": 21725,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 36,
+            "owner_worse": 2798,
+            "peer_better": 2798,
+            "peer_worse": 0,
+            "either_worse": 2798,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 168,
+            "lost_efficient": 0,
+            "efficient": 21911,
+            "lost_example": null
+          }
+        },
+        "early_settlement": {
+          "opener": {
+            "owner_better": 446,
+            "owner_worse": 1066,
+            "peer_better": 1589,
+            "peer_worse": 876,
+            "either_worse": 1942,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 722,
+            "lost_efficient": 522,
+            "efficient": 20704,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 96,
+            "owner_worse": 2773,
+            "peer_better": 2929,
+            "peer_worse": 89,
+            "either_worse": 2862,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 416,
+            "lost_efficient": 41,
+            "efficient": 21766,
+            "lost_example": null
+          }
+        },
+        "balanced_concessions": {
+          "opener": {
+            "owner_better": 60,
+            "owner_worse": 1243,
+            "peer_better": 1753,
+            "peer_worse": 496,
+            "either_worse": 1739,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 523,
+            "lost_efficient": 436,
+            "efficient": 20967,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 2773,
+            "peer_better": 2899,
+            "peer_worse": 28,
+            "either_worse": 2801,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 126,
+            "lost_efficient": 28,
+            "efficient": 21849,
+            "lost_example": null
+          }
+        }
+      }
+    },
+    "principal": {
+      "vector": [
+        128206,
+        131754,
+        111404,
+        92828,
+        -413288
+      ],
+      "totals": {
+        "owner_better": 634,
+        "owner_worse": 42,
+        "peer_better": 844,
+        "peer_worse": 898,
+        "either_worse": 940,
+        "lost_deal": 0,
+        "recovered_deal": 0,
+        "gained_efficient": 1028,
+        "lost_efficient": 528
+      },
+      "by_partner": {
+        "aspiration": {
+          "opener": {
+            "owner_better": 126,
+            "owner_worse": 2,
+            "peer_better": 9,
+            "peer_worse": 25,
+            "either_worse": 27,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 119,
+            "lost_efficient": 11,
+            "efficient": 21545,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 36,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 36,
+            "lost_efficient": 0,
+            "efficient": 21779,
+            "lost_example": null
+          }
+        },
+        "early_settlement": {
+          "opener": {
+            "owner_better": 325,
+            "owner_worse": 1,
+            "peer_better": 239,
+            "peer_worse": 493,
+            "either_worse": 494,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 292,
+            "lost_efficient": 236,
+            "efficient": 20560,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 96,
+            "owner_worse": 0,
+            "peer_better": 185,
+            "peer_worse": 118,
+            "either_worse": 118,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 209,
+            "lost_efficient": 70,
+            "efficient": 21530,
+            "lost_example": null
+          }
+        },
+        "balanced_concessions": {
+          "opener": {
+            "owner_better": 51,
+            "owner_worse": 39,
+            "peer_better": 285,
+            "peer_worse": 234,
+            "either_worse": 273,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 246,
+            "lost_efficient": 183,
+            "efficient": 20943,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 126,
+            "peer_worse": 28,
+            "either_worse": 28,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 126,
+            "lost_efficient": 28,
+            "efficient": 21849,
+            "lost_example": null
+          }
+        }
+      }
+    },
+    "both": {
+      "vector": [
+        128022,
+        131754,
+        111404,
+        92644,
+        -412824
+      ],
+      "totals": {
+        "owner_better": 628,
+        "owner_worse": 36,
+        "peer_better": 186,
+        "peer_worse": 425,
+        "either_worse": 461,
+        "lost_deal": 0,
+        "recovered_deal": 0,
+        "gained_efficient": 370,
+        "lost_efficient": 54
+      },
+      "by_partner": {
+        "aspiration": {
+          "opener": {
+            "owner_better": 124,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 16,
+            "either_worse": 16,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 108,
+            "lost_efficient": 0,
+            "efficient": 21545,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 36,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 36,
+            "lost_efficient": 0,
+            "efficient": 21779,
+            "lost_example": null
+          }
+        },
+        "early_settlement": {
+          "opener": {
+            "owner_better": 324,
+            "owner_worse": 0,
+            "peer_better": 53,
+            "peer_worse": 294,
+            "either_worse": 294,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 105,
+            "lost_efficient": 35,
+            "efficient": 20574,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 96,
+            "owner_worse": 0,
+            "peer_better": 31,
+            "peer_worse": 64,
+            "either_worse": 64,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 55,
+            "lost_efficient": 16,
+            "efficient": 21430,
+            "lost_example": null
+          }
+        },
+        "balanced_concessions": {
+          "opener": {
+            "owner_better": 48,
+            "owner_worse": 36,
+            "peer_better": 102,
+            "peer_worse": 51,
+            "either_worse": 87,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 66,
+            "lost_efficient": 3,
+            "efficient": 20943,
+            "lost_example": null
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 0,
+            "peer_better": 0,
+            "peer_worse": 0,
+            "either_worse": 0,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 0,
+            "lost_efficient": 0,
+            "efficient": 21751,
+            "lost_example": null
+          }
+        }
+      }
+    },
+    "transfer": {
+      "vector": [
+        129128,
+        131694,
+        102152,
+        104883,
+        -384318
+      ],
+      "totals": {
+        "owner_better": 1435,
+        "owner_worse": 12692,
+        "peer_better": 13998,
+        "peer_worse": 1947,
+        "either_worse": 14573,
+        "lost_deal": 60,
+        "recovered_deal": 0,
+        "gained_efficient": 2522,
+        "lost_efficient": 1100
+      },
+      "by_partner": {
+        "aspiration": {
+          "opener": {
+            "owner_better": 340,
+            "owner_worse": 1697,
+            "peer_better": 1686,
+            "peer_worse": 75,
+            "either_worse": 1752,
+            "lost_deal": 20,
+            "recovered_deal": 0,
+            "gained_efficient": 447,
+            "lost_efficient": 41,
+            "efficient": 21843,
+            "lost_example": {
+              "own": [
+                1,
+                2,
+                2,
+                3
+              ],
+              "other": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "recall": "dabaca+",
+              "candidate": "dadabac-"
+            }
+          },
+          "responder": {
+            "owner_better": 36,
+            "owner_worse": 2798,
+            "peer_better": 2798,
+            "peer_worse": 0,
+            "either_worse": 2798,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 168,
+            "lost_efficient": 0,
+            "efficient": 21911,
+            "lost_example": null
+          }
+        },
+        "early_settlement": {
+          "opener": {
+            "owner_better": 915,
+            "owner_worse": 1114,
+            "peer_better": 1655,
+            "peer_worse": 1253,
+            "either_worse": 2347,
+            "lost_deal": 20,
+            "recovered_deal": 0,
+            "gained_efficient": 826,
+            "lost_efficient": 530,
+            "efficient": 20800,
+            "lost_example": {
+              "own": [
+                1,
+                2,
+                2,
+                3
+              ],
+              "other": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "recall": "dabaca+",
+              "candidate": "dadabac-"
+            }
+          },
+          "responder": {
+            "owner_better": 96,
+            "owner_worse": 2773,
+            "peer_better": 2929,
+            "peer_worse": 89,
+            "either_worse": 2862,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 416,
+            "lost_efficient": 41,
+            "efficient": 21766,
+            "lost_example": null
+          }
+        },
+        "balanced_concessions": {
+          "opener": {
+            "owner_better": 48,
+            "owner_worse": 1537,
+            "peer_better": 2031,
+            "peer_worse": 502,
+            "either_worse": 2013,
+            "lost_deal": 20,
+            "recovered_deal": 0,
+            "gained_efficient": 539,
+            "lost_efficient": 460,
+            "efficient": 20959,
+            "lost_example": {
+              "own": [
+                1,
+                2,
+                2,
+                3
+              ],
+              "other": [
+                1,
+                0,
+                0,
+                0
+              ],
+              "recall": "dabaca+",
+              "candidate": "dadabac-"
+            }
+          },
+          "responder": {
+            "owner_better": 0,
+            "owner_worse": 2773,
+            "peer_better": 2899,
+            "peer_worse": 28,
+            "either_worse": 2801,
+            "lost_deal": 0,
+            "recovered_deal": 0,
+            "gained_efficient": 126,
+            "lost_efficient": 28,
+            "efficient": 21849,
+            "lost_example": null
+          }
+        }
+      }
+    }
+  }
+}

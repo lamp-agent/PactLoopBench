@@ -182,7 +182,8 @@ def response(actions, fallback=ordinal.recall):
         values = {o["id"]: o["utility"] for o in view["options"]}
         own = ordinal.dense(tuple(values[k] for k in IDS))
         h = "".join(t["action"]["option"] for t in view["history"])
-        action = actions.get((own, view["seat"]), {}).get(h)
+        # The plan is keyed by opening role, regardless of absolute seating.
+        action = actions.get((own, len(h) % 2), {}).get(h)
         if action is None:
             return fallback(view)
         if action == STOP:

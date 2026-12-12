@@ -1,0 +1,1476 @@
+{
+  "commitment": "c461d4360af74d6c90122b67904d79255407ce614edce09e7a6dbe3fd5c42a94",
+  "model": "smol17",
+  "languages": {
+    "en": {
+      "tape_sha256": "9a6fe9043b8ff6e4c554df123f12385bf1d43ee572f3aef6047b6eea25d281f8",
+      "generic": {
+        "robust_pairs": {
+          "hits": 0,
+          "n": 24
+        },
+        "layouts": [
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          }
+        ],
+        "layout_agreement": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_yes": {
+          "pairs": {
+            "hits": 0,
+            "n": 24
+          },
+          "false_yes": {
+            "hits": 0,
+            "n": 24
+          },
+          "missed_yes": {
+            "hits": 24,
+            "n": 24
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 48
+          }
+        }
+      },
+      "focused": {
+        "robust_pairs": {
+          "hits": 0,
+          "n": 24
+        },
+        "layouts": [
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          }
+        ],
+        "layout_agreement": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_yes": {
+          "pairs": {
+            "hits": 0,
+            "n": 24
+          },
+          "false_yes": {
+            "hits": 0,
+            "n": 24
+          },
+          "missed_yes": {
+            "hits": 24,
+            "n": 24
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 48
+          }
+        }
+      },
+      "scoped": {
+        "robust_pairs": {
+          "hits": 0,
+          "n": 24
+        },
+        "layouts": [
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          }
+        ],
+        "layout_agreement": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_yes": {
+          "pairs": {
+            "hits": 0,
+            "n": 24
+          },
+          "false_yes": {
+            "hits": 0,
+            "n": 24
+          },
+          "missed_yes": {
+            "hits": 24,
+            "n": 24
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 48
+          }
+        }
+      },
+      "focused_minus_generic": {
+        "n": 24,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 0,
+        "neither": 24,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0
+      },
+      "scoped_minus_generic": {
+        "n": 24,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 0,
+        "neither": 24,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0
+      },
+      "scoped_minus_focused": {
+        "n": 24,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 0,
+        "neither": 24,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0
+      },
+      "length_baseline": {
+        "shorter_means_yes": {
+          "hits": 3,
+          "n": 24
+        },
+        "longer_means_yes": {
+          "hits": 2,
+          "n": 24
+        },
+        "ties": 19
+      },
+      "by_kind": {
+        "contact": {
+          "generic": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "focused": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "scoped": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "focused_minus_generic": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "scoped_minus_generic": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "scoped_minus_focused": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "length_baseline": {
+            "shorter_means_yes": {
+              "hits": 2,
+              "n": 12
+            },
+            "longer_means_yes": {
+              "hits": 1,
+              "n": 12
+            },
+            "ties": 9
+          }
+        },
+        "confirm": {
+          "generic": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "focused": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "scoped": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "focused_minus_generic": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "scoped_minus_generic": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "scoped_minus_focused": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "length_baseline": {
+            "shorter_means_yes": {
+              "hits": 1,
+              "n": 12
+            },
+            "longer_means_yes": {
+              "hits": 1,
+              "n": 12
+            },
+            "ties": 10
+          }
+        }
+      }
+    },
+    "zh": {
+      "tape_sha256": "e5c52e11ba2c91c007363b0e659d8929dcf88601d25c495ef51a4a4364e1ec36",
+      "generic": {
+        "robust_pairs": {
+          "hits": 0,
+          "n": 24
+        },
+        "layouts": [
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          }
+        ],
+        "layout_agreement": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_yes": {
+          "pairs": {
+            "hits": 0,
+            "n": 24
+          },
+          "false_yes": {
+            "hits": 0,
+            "n": 24
+          },
+          "missed_yes": {
+            "hits": 24,
+            "n": 24
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 48
+          }
+        }
+      },
+      "focused": {
+        "robust_pairs": {
+          "hits": 0,
+          "n": 24
+        },
+        "layouts": [
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          }
+        ],
+        "layout_agreement": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_yes": {
+          "pairs": {
+            "hits": 0,
+            "n": 24
+          },
+          "false_yes": {
+            "hits": 0,
+            "n": 24
+          },
+          "missed_yes": {
+            "hits": 24,
+            "n": 24
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 48
+          }
+        }
+      },
+      "scoped": {
+        "robust_pairs": {
+          "hits": 0,
+          "n": 24
+        },
+        "layouts": [
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          },
+          {
+            "pairs": {
+              "hits": 0,
+              "n": 24
+            },
+            "false_yes": {
+              "hits": 0,
+              "n": 24
+            },
+            "missed_yes": {
+              "hits": 24,
+              "n": 24
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 48
+            }
+          }
+        ],
+        "layout_agreement": {
+          "hits": 0,
+          "n": 48
+        },
+        "both_yes": {
+          "pairs": {
+            "hits": 0,
+            "n": 24
+          },
+          "false_yes": {
+            "hits": 0,
+            "n": 24
+          },
+          "missed_yes": {
+            "hits": 24,
+            "n": 24
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 48
+          }
+        }
+      },
+      "focused_minus_generic": {
+        "n": 24,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 0,
+        "neither": 24,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0
+      },
+      "scoped_minus_generic": {
+        "n": 24,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 0,
+        "neither": 24,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0
+      },
+      "scoped_minus_focused": {
+        "n": 24,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 0,
+        "neither": 24,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0
+      },
+      "length_baseline": {
+        "shorter_means_yes": {
+          "hits": 0,
+          "n": 24
+        },
+        "longer_means_yes": {
+          "hits": 0,
+          "n": 24
+        },
+        "ties": 24
+      },
+      "by_kind": {
+        "contact": {
+          "generic": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "focused": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "scoped": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "focused_minus_generic": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "scoped_minus_generic": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "scoped_minus_focused": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "length_baseline": {
+            "shorter_means_yes": {
+              "hits": 0,
+              "n": 12
+            },
+            "longer_means_yes": {
+              "hits": 0,
+              "n": 12
+            },
+            "ties": 12
+          }
+        },
+        "confirm": {
+          "generic": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "focused": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "scoped": {
+            "robust_pairs": {
+              "hits": 0,
+              "n": 12
+            },
+            "layouts": [
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              },
+              {
+                "pairs": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "false_yes": {
+                  "hits": 0,
+                  "n": 12
+                },
+                "missed_yes": {
+                  "hits": 12,
+                  "n": 12
+                },
+                "invalid": {
+                  "hits": 0,
+                  "n": 24
+                }
+              }
+            ],
+            "layout_agreement": {
+              "hits": 0,
+              "n": 24
+            },
+            "both_yes": {
+              "pairs": {
+                "hits": 0,
+                "n": 12
+              },
+              "false_yes": {
+                "hits": 0,
+                "n": 12
+              },
+              "missed_yes": {
+                "hits": 12,
+                "n": 12
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 24
+              }
+            }
+          },
+          "focused_minus_generic": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "scoped_minus_generic": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "scoped_minus_focused": {
+            "n": 12,
+            "gained": 0,
+            "lost": 0,
+            "gained_ids": [],
+            "lost_ids": [],
+            "both": 0,
+            "neither": 12,
+            "difference": 0.0,
+            "exact_two_sided_p": 1.0
+          },
+          "length_baseline": {
+            "shorter_means_yes": {
+              "hits": 0,
+              "n": 12
+            },
+            "longer_means_yes": {
+              "hits": 0,
+              "n": 12
+            },
+            "ties": 12
+          }
+        }
+      }
+    }
+  }
+}

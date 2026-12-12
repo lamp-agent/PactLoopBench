@@ -8,15 +8,27 @@
 
 An agent can identify frustration perfectly and still reply too soon. PactLoopBench separates these decisions from whether two agents can find a new agreement.
 
-**v0.2.0.dev4** · 80 public stories across four case banks · English and Chinese messages · Python 3.10+ · MIT
+**v0.2.0.dev5** · 80 public stories across four case banks · English and Chinese messages · Python 3.10+ · MIT
 
 [Download the offline results explorer](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [Compare three model pairs](results/crossplay.md) · [Inspect authorization decisions](results/mandates.md)
+
+## Would you keep an agent that negotiates better but gives you less?
+
+Against three new partner rules, a policy frozen before testing reached **1,422 more efficient agreements** than Recall. Its own principal received a lower rank in **12,692** games. A follow-up reduced those losses to 36. That repair still made the other party worse off in 425 games. These are ordinal simulations, with each role and pair of rankings checked separately.
+
+[Explore both seats offline](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/strangers.html) · [Study and exact ceilings](results/strangers.md) · [When a guarantee is impossible](docs/universal.md) · [Five related studies](docs/cross-play-research.md)
+
+## Did better instructions work on new messages?
+
+In a [prespecified bilingual follow-up](results/scope-shift.md), Qwen2.5-3B improved from 5 to 11 of 24 English pairs. The primary comparison missed its threshold (two-sided p = 0.0703). The 27B checkpoint passed 23 of 24 Chinese pairs with a more specific question. It would still have sent a message during a requested pause, with both answer layouts.
 
 ## Can two private agents implement the same agreement as a central planner?
 
 **Yes, within seven actions in this four-option game.** Each agent sees its own preferences and the public offers. They reproduce the symmetric choice table on all 22,201 ordered pairs. Seven is the shortest worst-case budget when first offers must use a unique favorite if one exists. Without that convention, six remains open.
 
 Exactly the same deal can leave **51 possible rankings or just one** for the other person, depending on how the agents negotiate. [Try the bilingual replay](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/signals.html) · [Compare protocols and privacy](docs/protocols.md) · [Check the seven-action bound](docs/top-first.md)
+
+For that same table, the minimum extra information revealed by deterministic public offers lies between **2.8718 and 3.8848 bits** on average across the two observers, with independent uniform rankings. [Verify the lower bound](docs/privacy-dual.md) · [Try the improved protocol](docs/quieter.md)
 
 ## Whose permission changed?
 

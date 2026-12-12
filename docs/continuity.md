@@ -17,6 +17,7 @@ To evaluate your own policy, pass `--policy mymodule:choose`. Import only truste
 ```python
 from pactloop.continuity import remember
 
+
 def choose(view):
     return remember(view)
 ```

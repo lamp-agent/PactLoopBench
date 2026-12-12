@@ -4,7 +4,7 @@ Two personal agents can match the [central selector](incentives.md) without read
 
 [Download the bilingual replay](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/signals.html) · [Comparison record](../results/protocols.json) · [Improved compiler](../results/shorter.json)
 
-## Four ways to negotiate
+## Five ways to negotiate
 
 The [population](ordinal.md) is the same for every row. The agents know their own ordinal type, the public offers and the protocol. They may propose only a permitted option. The current proposal must be accepted explicitly. The first seat always opens and the menu is fixed. A designer can use the entire public table during compilation. At runtime the two callbacks receive only their own observation.
 
@@ -14,8 +14,9 @@ The [population](ordinal.md) is the same for every row. The agents know their ow
 | [Resolve](resolve.md) | 3,768 | 2,676 / 1,092 | 8 | 3.454 | 1,360 |
 | [Seven](seven.md) | 3,768 | 1,884 / 1,884 | 7 | 4.695 | 5,897 |
 | [Shorter](../examples/shorter.py), three passes | 3,768 | 1,884 / 1,884 | 7 | 4.330 | 1,219 |
+| [Quieter](quieter.md) | 3,768 | 1,884 / 1,884 | 7 | 3.717 | 873 |
 
-All four combinations choose a Pareto efficient outcome for every one of the 21,959 feasible pairs and walk on all 242 infeasible ones. The first two policies are local rules. Both compilers reproduce the exact seat-symmetric table at all 22,201 cells. The optimized compiler searches for less expensive ways to group possible types under authorized offers. Three passes reduce the total from 104,228 to 96,135 actions, while keeping all outcomes unchanged. No claim is made about the minimum average duration.
+All five combinations choose a Pareto efficient outcome for every one of the 21,959 feasible pairs and walk on all 242 infeasible ones. The first two policies are local rules. The three compilers reproduce the exact seat-symmetric table at all 22,201 cells. Shorter reduces the total from 104,228 to 96,135 actions. Quieter optimizes disclosure and also reduces actions to 82,512. The minimum average duration is open.
 
 Resolve requires no offline table at runtime. It starts like recall, then interprets particular repeated offers differently. Relative to recall, it eliminates the last profitable omission on 456 pairs and creates one on 192. All 420 changed deals improve the opener's rank and lower the responder's. Minimizing how many pairs admit an omission does not settle who benefits from the agreement.
 
@@ -29,10 +30,11 @@ Assume independent uniform types, a known deterministic protocol and perfect obs
 | Resolve | 1.317 | 1.949 | 472 / 544 |
 | Seven | 2.369 | 3.311 | 765 / 3,065 |
 | Shorter | 2.215 | 3.047 | 542 / 2,398 |
+| Quieter | 1.618 | 2.267 | 468 / 1,399 |
 
 Counts in the last column are out of 22,201 for each observer. Knowing the outcome alone identifies the peer in 104 cases per observer for each of these rules. The estimates concern **ordinal preferences**. They make no statement about real people's identities. Time between proposals and other side channels are outside the model.
 
-The [privacy calculation](../results/privacy-bound.json) establishes a combined lower bound of **2.013 bits** beyond the result for the specific public table. Seven reveals 5.680 bits across both observers and Shorter reveals 5.262. The lower bound need not be tight. A different efficient selector can have a different bound.
+For this public table, the [original bound](../results/privacy-bound.json) of 2.013 bits improves to **at least 2.8718 bits** using [a rectangle pricing certificate](privacy-dual.md). [Quieter](../results/quieter.json) achieves 3.88477 bits, leaving a gap of about 1.013 bits. The optimum remains unknown. A different selector can have a different bound.
 
 ## Why the information bound holds
 
@@ -50,7 +52,7 @@ If the third proposal differs from C, only an offer of C followed by acceptance 
 
 This gives at most **1 + 4 + 64 = 69** rectangles per label. [Binary elimination](../results/rounds.json) gives ranks 70, 76, 84 and 81 for A, B, C and D. Any one of them rules out five actions. The tests independently invert the reported minors using column operations.
 
-Thus the unrestricted local protocol for this table needs **at least six and at most seven** actions in the worst case. Under the additional rule of opening with a unique favorite whenever making a first offer, [three small counterexamples](top-first.md) rule out six. Both constructions obey that convention. Seven is tight for that class. The bounds do not apply to arbitrary messages, all selectors attaining 3,768, or users who can talk outside the protocol.
+Thus the unrestricted local protocol for this table needs **at least six and at most seven** actions in the worst case. Under the additional rule of opening with a unique favorite whenever making a first offer, [three small counterexamples](top-first.md) rule out six. All three compiled protocols obey that convention. Seven is tight for that class. The bounds do not apply to arbitrary messages, all selectors attaining 3,768, or users who can talk outside the protocol.
 
 ## Does an upgrade work with an older partner?
 
@@ -62,6 +64,8 @@ Thus the unrestricted local protocol for this table needs **at least six and at 
 | Recall | Seven | 674 | 887 |
 | Shorter | Recall | 352 | 649 |
 | Recall | Shorter | 314 | 423 |
+| Quieter | Recall | 1,170 | 130 |
+| Recall | Quieter | 1,848 | 92 |
 
 The agents stay within their permissions, but a proposal may be interpreted differently. An unexpected history can trigger a walk. Sharing a protocol is a substantive requirement for the self-play guarantee. These comparisons fix the older partner to recall. They are not estimates against unknown agents.
 
@@ -72,6 +76,8 @@ Run from a checkout. All of these commands use only the Python standard library.
 ```sh
 python -m examples.protocols results/optimal results/protocols.json --verify
 python -m examples.check_shorter results/optimal results/shorter.json
+python -m examples.quieter results/optimal results/quieter.json
+python -m pactloop.privacy_dual results/optimal results/privacy-dual.json
 python -m pactloop.rounds results/optimal/choices.json
 python -m pactloop.top_first results/optimal/choices.json
 python -m pactloop.privacy_bound results/optimal --check-seven --verify results/privacy-bound.json

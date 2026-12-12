@@ -46,7 +46,9 @@ An external reproduction should include the frozen model outputs, exact runtime 
 
 The hypotheses below motivated the experiments. Numerical margins are proposed design targets. Justify or replace them before collecting confirmatory data.
 
-| Hypothesis | What can be reproduced in v0.2.0.dev4 | Evidence still needed |
+The [new partner comparison](../results/strangers.md) and [competing instructions](../results/scope-shift.md) now cover one kind of partner shift and one kind of wording shift. See [five related studies](cross-play-research.md) for other designs and limits.
+
+| Hypothesis | What can be reproduced in v0.2.0.dev5 | Evidence still needed |
 | --- | --- | --- |
 | H1 | [Matched actions and controls](../results/mandates.md) and [reopened negotiation](reopen.md) | Fresh instructions and independently validated cases. Identical cached observations make paired success impossible for a deterministic policy. On-demand reading reuses the current response. Neither contrast estimates a retrieval treatment effect. |
 | H2 | [Matched responder analysis](contrast.md) across six message families with swapped owners | Independent fluent review, stronger agents, fresh wording families and prespecified margins for comparisons across languages |

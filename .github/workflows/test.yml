@@ -31,6 +31,16 @@ jobs:
       - run: python -m examples.build_results --check
       - run: python -m examples.build_omission_demo --check
       - run: python -m examples.build_signals --check
+      - run: python -m examples.build_strangers --check
+      - run: python -m examples.scope_shift check data/shift results/shift
+      - run: python -m pactloop.privacy_dual results/optimal results/privacy-dual.json
+      - if: matrix.os == 'ubuntu-latest' && matrix.python == '3.14'
+        run: |
+          python -m examples.strangers results/strangers.json --verify
+          python -m examples.check_response results/strangers.json
+          python -m examples.guarantees results/guarantees.json --verify
+          python -m examples.check_promises results/universal.json --verify
+          python -m examples.quieter results/optimal results/quieter.json
       - run: python -m examples.ledger_study check data/ledger results/ledger-lock.json
       - run: python -m pactloop.privacy_bound results/optimal --check-seven --verify results/privacy-bound.json
       - run: python -m pactloop.top_first results/optimal/choices.json

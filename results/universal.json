@@ -1,0 +1,131 @@
+{
+  "protocol": "pactloop/universal-1",
+  "candidates": {
+    "recall": {
+      "preserves_both": true,
+      "compared": 11965,
+      "safe_first_differences": 0,
+      "unsafe_first_differences": 0,
+      "witness": null
+    },
+    "retry": {
+      "preserves_both": true,
+      "compared": 11965,
+      "safe_first_differences": 388,
+      "unsafe_first_differences": 0,
+      "witness": null
+    },
+    "deals": {
+      "preserves_both": false,
+      "compared": 4945,
+      "safe_first_differences": 6,
+      "unsafe_first_differences": 675,
+      "witness": {
+        "seat": 1,
+        "own": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "partner": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "prefix": "bcb",
+        "recall": "d",
+        "candidate": null,
+        "partner_ranks": [
+          2,
+          0
+        ]
+      }
+    },
+    "principal": {
+      "preserves_both": false,
+      "compared": 8309,
+      "safe_first_differences": 6,
+      "unsafe_first_differences": 642,
+      "witness": {
+        "seat": 1,
+        "own": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "partner": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "prefix": "bcb",
+        "recall": "d",
+        "candidate": null,
+        "partner_ranks": [
+          2,
+          0
+        ]
+      }
+    },
+    "both": {
+      "preserves_both": false,
+      "compared": 9169,
+      "safe_first_differences": 15,
+      "unsafe_first_differences": 409,
+      "witness": {
+        "seat": 1,
+        "own": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "partner": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "prefix": "bcb",
+        "recall": "d",
+        "candidate": null,
+        "partner_ranks": [
+          2,
+          0
+        ]
+      }
+    },
+    "transfer": {
+      "preserves_both": false,
+      "compared": 4665,
+      "safe_first_differences": 6,
+      "unsafe_first_differences": 677,
+      "witness": {
+        "seat": 1,
+        "own": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "partner": [
+          1,
+          1,
+          1,
+          2
+        ],
+        "prefix": "bcb",
+        "recall": "d",
+        "candidate": null,
+        "partner_ranks": [
+          2,
+          0
+        ]
+      }
+    }
+  }
+}
