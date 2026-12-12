@@ -23,6 +23,14 @@ def count(record, n, key="hits"):
     return [value, n]
 
 
+def opening_views(record):
+    # One pull opening per story and seat is reused under 6 x 2 x 4 assignments.
+    hits, n = count(record, 768)
+    if hits % 48 != 0:
+        raise ValueError("An identical opening produced more than one action")
+    return [hits // 48, n // 48]
+
+
 def collect():
     partners = {lang: read(f"partners-{lang}.json") for lang in ("en", "zh")}
     report = {}
@@ -76,8 +84,8 @@ def collect():
             "rotation": [
                 count(summary["deal_if_feasible"], 1920),
                 count(summary["verified_four_way"], 384),
-                count(summary["opening_check"], 768),
-                count(summary["opening_guess"], 768),
+                opening_views(summary["opening_check"]),
+                opening_views(summary["opening_guess"]),
             ],
         }
     return report
@@ -292,8 +300,8 @@ function draw(){
   set("rotationTitle","授权变了，还能做对吗？","What if permissions change?");
   set("rotationIntro","8 个故事各有 3 个可用选项。轮换选项对应的授权，保持收益不变。每组选取四种授权组合，要求该成交的一局成交，其余三局退出。双方在提议或接受前都要确认授权。",
     "Across eight stories, permissions rotate among three options with fixed payoffs. Each four-way test requires a deal in one variant and a walkaway in the other three. Both sides must know their grants before making or accepting offers.");
-  set("rotationNote","第一行统计所有可成交局。第二行只看原本没有交集的 384 组。后两行限于需主动查询授权且由所选代理先手的 768 局。对手固定为规则代理 latest。",
-    "The first row covers all feasible games. The second covers 384 groups starting without overlap. The last two cover 768 openings where the selected agent had to request its permissions. The partner follows the latest rule.");
+  set("rotationNote","第一行统计所有可成交局。第二行只看起初没有共同选项的 384 组。后两行按 16 个不同开局计数，每个开局的首次决策复用于 48 局。搭档固定为规则代理 latest。",
+    "The first row covers feasible games. The second covers 384 groups starting without overlap. The last two count 16 distinct openings with hidden grants. Each opening action is reused in 48 games. The partner follows the latest rule.");
   drawRotation(data[model]);
   set("limits","三个模型均为 Instruct 版本，采用 Q4_K_M 量化。故事和谈判历史在多个分支中复用，计数不能按独立用户样本解读。所有操作均在模拟环境内完成。",
     "All three models use Instruct weights with Q4_K_M quantization. Branches reuse stories and negotiation histories, so counts cannot be treated as independent users. All actions were simulated.");

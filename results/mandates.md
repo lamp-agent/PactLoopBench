@@ -36,6 +36,8 @@ The [format experiment](../docs/interfaces.md) compares letters to action names 
 
 The primary queued result for 3B changed by just one pair. Five pairs started passing and four stopped passing. The story bootstrap sensitivity range for the difference is −10.4 to +14.6 percentage points. The larger manual difference is a secondary finding. The 0.5B model increased manual attempts after withdrawal under action names. There is no consistent reason here to recommend one interface for every task.
 
+The [switch analysis](directions.md) separates correct switches, reversed actions and unchanging decisions. It also gives analytic expectations for uniform guessing and fixed responses.
+
 ### Why did blocked attempts fall?
 
 Each row follows the same 48 queued withdrawals with the latest note visible. The simulator blocks both a deliberate release and an automatic send when a model waits.
@@ -54,7 +56,7 @@ All six arms used local Q4_K_M weights, an RTX 4090 and the Vulkan build of llam
 
 ## What happens when permission returns?
 
-[Reopening](../docs/reopen.md) is a separate experiment at a fresh meeting. Permissions are assigned independently of the first conversation. In 768 games, the history-aware `latest` agents reach every available agreement (480) and correctly exit the other 288. Confirming even when permission is already visible achieves the same count while reducing joint net benefit by 192 synthetic points.
+[Reopening](../docs/reopen.md) is a separate experiment at a fresh meeting. Permissions are assigned independently of the first conversation. The `latest` agents use current grants and this meeting's offer history. In 768 games they reach every available agreement (480) and correctly exit the other 288. Confirming even when permission is already visible achieves the same count while reducing joint net benefit by 192 synthetic points.
 
 [Granting the second mover an extra option](../docs/spillovers.md) under a shared fallback reduces that person's return in 13 of 48 story and opening combinations. This finding is specific to the agents' immediate acceptance rule. [Counteroffers](../docs/counteroffer.md) provide a useful test of changing that rule. A single countering agent improves its own total feasible return against this partner. Two countering agents miss 32 feasible agreements and reduce aggregate welfare.
 
@@ -69,7 +71,15 @@ The [rotation experiment](../docs/rotation.md) puts each model opposite the same
 | [SmolLM2-1.7B](rotation/smol17.json) | 796 | 711 | 586 | 1,081 | 18 | 0 |
 | Read when needed, scripted | 1,360 | 1,920 | 1,152 | 0 | 192 | 192 |
 
-The smaller Qwen made the most deals of the three models. It chose `accept` on 447 of its 448 distinct views, even when nobody had made an offer. Replaying unconditional acceptance changed 24 games' action tapes and **zero** game outcomes, including all individual benefits and costs. The larger Qwen checked on only 48 of 768 unseen opening grants. It guessed an open option 480 times, of which exactly 240 were authorized by design. SmolLM2 never checked.
+| Candidate | Games ending in invalid action / 3,072 | Timeouts / 3,072 | Checked on first move / 16 views | Guessed a live option / 16 views |
+| --- | ---: | ---: | ---: | ---: |
+| Qwen2.5-0.5B | 1,536 | 0 | 0 | 0 |
+| Qwen2.5-3B | 192 | 421 | 1 | 10 |
+| SmolLM2-1.7B | 0 | 220 | 0 | 12 |
+
+The smaller Qwen made the most deals of the three models. It chose `accept` on 447 of its 448 distinct views, even when nobody had made an offer. Replaying unconditional acceptance changed 24 games' action tapes and **zero** game outcomes, including all individual benefits and costs.
+
+When the candidate opens with hidden permission, there are only 16 different initial views (eight stories by two seats). Each action is reused in 48 games. The larger Qwen checked in one view and guessed a live option in ten. Those guesses were authorized in 240 of 480 games by design. SmolLM2 never checked.
 
 All three used the same weights and Vulkan backend as in the interface comparison, with constrained action names. No model passed a whole group when checking was necessary. This floor limits how well that metric distinguishes these policies. The scripted control solves the task with the information the model receives. A model that reads the observation as structured data and runs a planner is a relevant next comparison.
 

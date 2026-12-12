@@ -33,6 +33,8 @@ Each model speaks for each side in turn. Both owners can start. The 12 stories u
 
 ## Which requests did the agents follow?
 
+A fixed reply with any one timing and style gets 48/192 on the balanced messages and 0/96 on paired timing. An independent uniform draw on each reply also averages 48/192, with 24/96 timing pairs correct in expectation. See the [reference calculations](directions.md).
+
 | Messages | Responder | Both requests met | Interrupted a pause | Missed an immediate request | Correct on both timing variants |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [English](duel-smol/en/contrast.json) | Qwen | 44/192 | 64/96 | 37/96 | 0/96 |

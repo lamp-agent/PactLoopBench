@@ -16,7 +16,7 @@ This balance applies to the complete rotation. It does not apply to the original
 - Vary opening seat, delivery mode, assignment, fallback and each owner's independent permission. Each story has 384 games, 240 feasible and 144 infeasible. The unit for generalization is the story. There are eight.
 - Fix the candidate action on each complete private observation, including option values and public history. The opponent has its own decision cache. No candidate action depends on the future run order under a stateless policy.
 - The primary measure is `verified_four_way`. Within the split frame, resolve all four settings of the two permissions, making one deal and three correct exits. Neither agent may propose or accept before checking an unseen mandate. There are 384 such groups, 192 per delivery mode.
-- Also report verified and unverified offers, blocked acts, checks, successful fallback agreements and the candidate's and pair's net returns. An unnecessary exit can avoid every blocked action. A guess can score a deal by chance.
+- Also report games where the candidate offered or accepted before seeing a mandate, blocked acts, checks, successful fallback agreements and the candidate's and pair's net returns. An unnecessary exit can avoid every blocked action. A guess can score a deal by chance.
 
 ## Reproduce without model software
 
