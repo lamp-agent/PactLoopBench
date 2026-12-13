@@ -1,8 +1,8 @@
 # A certificate for safe four-bit retention
 
-The optimum lies between **596 and 607 grants** out of 1,024 possible
-grants. The interval leaves 11 grants unresolved. The lower endpoint
-achieves at least 98.18% of the optimum. To replay the upper certificate
+The original certificate bounded the optimum between **596 and 607 grants**
+out of 1,024 possible grants. A [subsequent complete search](safe-exact.md)
+closed this interval at 596. To replay the original upper certificate
 and its independent tests from the checkout, use Python 3.10 or later.
 
 ```sh

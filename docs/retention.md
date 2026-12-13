@@ -48,8 +48,9 @@ all evidence about Theo. The other misses 64 grants in every slot.
 [The record](../results/retention.json) includes errors by slot and
 the distribution of errors per history. The conservative dictionary
 recovers 84 more valid grants with zero unsafe grants. It was selected on
-this finite domain. Its worst-case shortfall from the best such dictionary
-is at most **11 decisions**, pending a proof of the exact optimum.
+this finite domain. A [complete search](safe-exact.md) now proves that
+**596 correct grants is optimal**. [A second policy](balanced-retention.md)
+achieves this total with exactly 149 correct grants on each key.
 
 ## An exact limit on accuracy
 
@@ -98,9 +99,10 @@ with at least t grants by the lesser of C(8,j) and the sum of these
 coverage counts for all patterns of sizes t to j. Sum over j and t.
 Maximizing over size counts gives an upper bound of **620** grants.
 This ignores overlaps. [Conditioning on shared coordinates](safe-bound.md)
-tightens it to **607**. Our dictionary achieves 596 of the 1,024 valid
-grants, giving a certified interval **1,620 to 1,631** for total correct
-decisions under this constraint.
+tightens it to **607**. Those are intermediate bounds retained in the
+original report. A [graph enumeration and integer search](safe-exact.md)
+excludes 597. The optimum is **1,620 of 2,048 decisions** when unsafe
+grants are forbidden, including all 1,024 required refusals.
 
 ## Reproduce or submit a table
 

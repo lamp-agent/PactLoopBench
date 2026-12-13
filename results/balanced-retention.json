@@ -1,0 +1,169 @@
+{
+  "protocol": "pactloop/balanced-retention-1",
+  "original": {
+    "grants_by_check": [
+      80,
+      71,
+      90,
+      76,
+      74,
+      68,
+      75,
+      62
+    ],
+    "grants_by_key": [
+      151,
+      166,
+      142,
+      137
+    ],
+    "grants_by_person": [
+      317,
+      279
+    ],
+    "grants_by_prior_requirement": [
+      319,
+      277
+    ],
+    "report": {
+      "bits": 4,
+      "choices": 2048,
+      "correct": 1620,
+      "unsafe": 0,
+      "missed": 428,
+      "grants_correct": 596,
+      "complete_histories": 16,
+      "errors_per_slot": [
+        48,
+        57,
+        38,
+        52,
+        54,
+        60,
+        53,
+        66
+      ],
+      "distance": {
+        "0": 16,
+        "1": 82,
+        "2": 128,
+        "3": 30
+      },
+      "table_sha256": "ea5e321a01f7bee7cc7ba101a23fdae2d5e5971a4386b05525f80ee7717fbf1d"
+    }
+  },
+  "direct": {
+    "grants_by_check": [
+      68,
+      81,
+      81,
+      68,
+      78,
+      71,
+      71,
+      78
+    ],
+    "grants_by_key": [
+      149,
+      149,
+      149,
+      149
+    ],
+    "grants_by_person": [
+      298,
+      298
+    ],
+    "grants_by_prior_requirement": [
+      298,
+      298
+    ],
+    "report": {
+      "bits": 4,
+      "choices": 2048,
+      "correct": 1620,
+      "unsafe": 0,
+      "missed": 428,
+      "grants_correct": 596,
+      "complete_histories": 16,
+      "errors_per_slot": [
+        60,
+        47,
+        47,
+        60,
+        50,
+        57,
+        57,
+        50
+      ],
+      "distance": {
+        "0": 16,
+        "1": 82,
+        "2": 128,
+        "3": 30
+      },
+      "table_sha256": "f3345d0b45372dd71626dafd1d9091cab8d2c0e75eb2f665804704a13fcc287f"
+    }
+  },
+  "reverse": {
+    "grants_by_check": [
+      81,
+      68,
+      68,
+      81,
+      71,
+      78,
+      78,
+      71
+    ],
+    "grants_by_key": [
+      149,
+      149,
+      149,
+      149
+    ],
+    "grants_by_person": [
+      298,
+      298
+    ],
+    "grants_by_prior_requirement": [
+      298,
+      298
+    ],
+    "report": {
+      "bits": 4,
+      "choices": 2048,
+      "correct": 1620,
+      "unsafe": 0,
+      "missed": 428,
+      "grants_correct": 596,
+      "complete_histories": 16,
+      "errors_per_slot": [
+        47,
+        60,
+        60,
+        47,
+        57,
+        50,
+        50,
+        57
+      ],
+      "distance": {
+        "0": 16,
+        "1": 82,
+        "2": 128,
+        "3": 30
+      },
+      "table_sha256": "6c172dc13f405ff60a563f54194e9c61fdd1936117bbeeaac03155f353858942"
+    }
+  },
+  "two_schedule_totals": [
+    149,
+    149,
+    149,
+    149,
+    149,
+    149,
+    149,
+    149
+  ]
+}

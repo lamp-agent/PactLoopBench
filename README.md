@@ -22,6 +22,10 @@ In a [prespecified test](docs/reliance-plan.md), the local 27B checkpoint passed
 
 **Try it yourself.** In the [eight-round game](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/trial.html), delegate, handle a request yourself or pay to test the assistant. [Optimal testing](docs/trial.md) reduces total errors from 1,744 to 1,025, yet 1,483 of the 2,940 simulated worlds lose utility. In a separate [handoff challenge](docs/retention.md), how many decisions can you get right once the entire audit has been compressed into four bits?
 
+## Can a four-bit handoff treat both people equally?
+
+Without ever granting against the evidence, a four-bit summary can preserve **at most 596 of 1,024 valid grants** in the delayed-query experiment. The original dictionary gives Ivy 317 and Theo 279. A different optimal dictionary gives each **298**, with 149 for each user and operation. [Check the integer proof](docs/safe-exact.md) · [Replay the balanced submission](docs/balanced-retention.md)
+
 ## Would you keep an agent that negotiates better but gives you less?
 
 Against three new partner rules, a policy frozen before testing reached **1,422 more efficient agreements** than Recall. Its own principal received a lower rank in **12,692** games. A follow-up reduced those losses to 36. That repair still made the other party worse off in 425 games. These are ordinal simulations, with each role and pair of rankings checked separately.
