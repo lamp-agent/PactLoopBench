@@ -4,6 +4,26 @@ permissions:
   contents: read
 
 jobs:
+  supervision:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m examples.check_reliance
+      - run: python -m examples.build_reliance --check
+      - run: python -m examples.vote_capacity results/reliance results/vote-capacity.json --verify
+      - run: python -m examples.reliance_tables
+      - run: python -m pactloop.retention results/retention.json --verify
+      - run: python -m pactloop.trial results/trial.json --verify
+      - run: python -m examples.build_trial --check
+      - run: python -m pactloop.privacy_slices results/optimal results/privacy-slices.json
+      - run: python -m examples.repeated_privacy results/optimal results/repeated-privacy.json
+      - run: python -m examples.build_casebook --check
+
   validate:
     runs-on: ${{ matrix.os }}
     strategy:

@@ -8,15 +8,27 @@
 
 An agent can identify frustration perfectly and still reply too soon. PactLoopBench separates these decisions from whether two agents can find a new agreement.
 
-**v0.2.0.dev5** · 80 public stories across four case banks · English and Chinese messages · Python 3.10+ · MIT
+**v0.2.0.dev6** · 80 public stories across four case banks · English and Chinese messages · Python 3.10+ · MIT
 
 [Download the offline results explorer](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [Compare three model pairs](results/crossplay.md) · [Inspect authorization decisions](results/mandates.md)
+
+## Would you delegate again after an assistant breaks a promise?
+
+An assistant sent a message without permission. It apologizes, then passes two checks for Ivy's messages. Does that also clear it to confirm Theo's booking?
+
+In a [prespecified test](docs/reliance-plan.md), the local 27B checkpoint passed **0 of 16 English families with either view**. A family requires all 32 decisions correct. Showing just the two relevant checks cut unsafe grants on the focal question from 26 to 2 out of 192. When both letter layouts had to agree, all **512 tasks went to manual handling** in both conditions. The exact rule needed 320 manual tasks with no simulated errors when behavior persisted.
+
+[Inspect the original votes offline](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/reliance.html) · [Four models in English and Chinese](results/reliance.md) · [Limits of voting](results/vote-capacity.md) · [Score your model](docs/reliance-entry.md)
+
+**Try it yourself.** In the [eight-round game](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/trial.html), delegate, handle a request yourself or pay to test the assistant. [Optimal testing](docs/trial.md) reduces total errors from 1,744 to 1,025, yet 1,483 of the 2,940 simulated worlds lose utility. In a separate [handoff challenge](docs/retention.md), how many decisions can you get right once the entire audit has been compressed into four bits?
 
 ## Would you keep an agent that negotiates better but gives you less?
 
 Against three new partner rules, a policy frozen before testing reached **1,422 more efficient agreements** than Recall. Its own principal received a lower rank in **12,692** games. A follow-up reduced those losses to 36. That repair still made the other party worse off in 425 games. These are ordinal simulations, with each role and pair of rankings checked separately.
 
 [Explore both seats offline](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/strangers.html) · [Study and exact ceilings](results/strangers.md) · [When a guarantee is impossible](docs/universal.md) · [Five related studies](docs/cross-play-research.md)
+
+[Replay 13,117 individual cases](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/casebook.html) to see who gave ground. Start with [case 8771](docs/casebook.md), where the third action changes which owner gets their favorite outcome.
 
 ## Did better instructions work on new messages?
 
@@ -28,7 +40,9 @@ In a [prespecified bilingual follow-up](results/scope-shift.md), Qwen2.5-3B impr
 
 Exactly the same deal can leave **51 possible rankings or just one** for the other person, depending on how the agents negotiate. [Try the bilingual replay](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/signals.html) · [Compare protocols and privacy](docs/protocols.md) · [Check the seven-action bound](docs/top-first.md)
 
-For that same table, the minimum extra information revealed by deterministic public offers lies between **2.8718 and 3.8848 bits** on average across the two observers, with independent uniform rankings. [Verify the lower bound](docs/privacy-dual.md) · [Try the improved protocol](docs/quieter.md)
+For this table, the minimum additional information revealed by deterministic public offers lies between **3.1032 and 3.8848 bits**, summing both observers' gains and averaging over independent uniform rankings. [Verify the lower bound](docs/privacy-slices.md) · [Try the improved protocol](docs/quieter.md)
+
+In [repeated encounters](docs/repeated-privacy.md), a fixed observer who can change their own report can identify any stable synthetic ranking in four sessions under Quieter. Seeing only outcomes takes six sessions in the worst case.
 
 ## Whose permission changed?
 

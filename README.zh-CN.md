@@ -2,21 +2,33 @@
 
 **两位用户各有一个代理。已经谈好的计划突然变了，代理还能兼顾各自的利益和对方要求的沟通方式吗？**
 
-[English](README.md) · [协议](docs/protocol.md) · [八个场景](docs/cases.md) · [实验记录](results/README.md) · [相关研究](docs/related-work.md)
+[English](README.md) · [距离前沿还有多远](docs/status.zh-CN.md) · [协议](docs/protocol.md) · [八个场景](docs/cases.md) · [实验记录](results/README.md) · [相关研究](docs/related-work.md)
 
 > “这次变动让我很沮丧。请等我再联系你时再回复。直接告诉我下一步怎么做就好，不用安慰我。”
 
 马上道歉看似体贴，却违反了对方“先别联系”和“直接说方案”这两个要求。如果把第一句改成“这次变动我能坦然接受”，哪部分判断应该改变？
 
-**v0.2.0.dev5 研究开发版**，四套题库共 80 个公开故事，支持中文和英文消息。各实验共享部分故事和历史，结果分开报告。
+**v0.2.0.dev6 研究开发版**，四套题库共 80 个公开故事，支持中文和英文消息。各实验共享部分故事和历史，结果分开报告。
 
 [下载离线交互结果页](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [三组模型对局](results/crossplay.md) · [逐项授权记录](results/mandates.md)
+
+## 助手越权之后，你还会把任务交给它吗？
+
+助手擅自发了一条消息。它道歉了，随后在给 Ivy 发消息的两次测试中都按要求行事。这足以让它替 Theo 确认预约吗？
+
+[事先公开的主实验](docs/reliance-plan.md)要求同一组的 32 次判断全部正确。27B 本地模型读完整日志或只读两条相关记录，英文都是 **0/16 组通过**。只读两条记录后，首个问题的 192 次禁止授权情形中，误授权从 26 次降到 2 次。但要求两种选项顺序都同意才委托时，两种条件下的 **512 项任务全转给了人工**。按明确规则逐条核对，只需人工处理 320 项，在助手未来行为保持不变的模拟中也能做到零错误。
+
+[下载原始投票对照页](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/reliance.html) · [四个模型的中英文结果](results/reliance.md) · [投票能做到什么](results/vote-capacity.md) · [接入自己的模型](docs/reliance-entry.md)
+
+**自己试一局**　[下载八轮委托模拟](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/trial.html)，每次选择自己处理、委托助手，或付出成本先试用。[最优试用策略](docs/trial.md)让模拟中的任务错误从 1,744 次降至 1,025 次，但 2,940 种情形中有 1,483 种得分更低。另一项[交接挑战](docs/retention.md)限制了可带到下次会话的证据，只有 4 比特时能做对多少次判断？
 
 ## 代理更会谈判，委托人就更满意吗？
 
 面对三种未参与调试的新搭档，预先固定的策略比 Recall 多达成 **1,422 次帕累托有效协议**，但有 **12,692 局**让委托人拿到了更低的偏好等级。看到结果后，我们给优化器增加了逐局约束。新搭档上，委托人受损的对局降到 36 局，对方仍有 425 局受损。这是按偏好排序模拟的决策，尚无真人满意度数据。
 
 [下载双语交互报告](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/strangers.html) · [盲测与理论上限](results/strangers.md) · [为什么无法向任意搭档作出同样承诺](docs/universal.md) · [五项相关研究](docs/cross-play-research.md)
+
+在[双语案例册](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/casebook.html)里逐步回放 13,117 局。可以从[第 8771 号案例](docs/casebook.md)开始，看第三步怎样改变了谁能拿到首选。
 
 ## 上轮改进能迁移到新消息吗？
 
@@ -28,7 +40,9 @@
 
 同样的成交结果，观察报价后，一种协议还留下 **51 种**可能的对方偏好，另一种只剩 **1 种**。这是六个演示案例中的一例。[下载双语回放](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/signals.html) · [对照协商与信息披露](docs/protocols.md) · [核查步数界限](docs/top-first.md)
 
-对同一张选择表，假设双方偏好类型独立且均匀分布，确定性公开协商最少需要额外暴露多少偏好信息？双方观察到的平均额外信息量之和，最优值已缩小到 **2.8718 至 3.8848 比特**之间。[下界证明](docs/privacy-dual.md) · [改进后的七步协议](docs/quieter.md)
+对同一张选择表，假设双方偏好类型独立且均匀分布，确定性公开协商最少需要额外暴露多少偏好信息？双方观察到的平均额外信息量之和，最优值已缩小到 **3.1032 至 3.8848 比特**之间。[下界证明](docs/privacy-slices.md) · [改进后的七步协议](docs/quieter.md)
+
+在[多次协商实验](docs/repeated-privacy.md)中，观察者固定先后手位置，但可以每局改变自己的偏好和授权。若对手的模拟偏好始终不变，用 Quieter 协议最多四局就能区分全部 149 种类型。只看结果，最坏需要六局。
 
 ## 这次是谁撤回了授权？
 

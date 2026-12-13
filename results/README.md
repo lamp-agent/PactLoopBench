@@ -2,6 +2,11 @@
 
 | Development experiment | Record and scope |
 | --- | --- |
+| Does an apology or a corrected action change the next delegation? | [Recorded decisions](reliance.md), [frozen plan](../docs/reliance-plan.md), [routing limits](vote-capacity.md) and [external submissions](../docs/reliance-entry.md). |
+| Is a trial worth paying for? | [Exact dynamic program](../docs/trial.md) and [scripts](trial.json) for 2,940 simulated worlds. |
+| Which checks must survive a handoff? | [Storage bounds](../docs/retention.md), [zero unsafe grants](../docs/safe-bound.md) and [six policies](retention.json). |
+| What changes with repeated negotiation? | [Identification across sessions](../docs/repeated-privacy.md), [decision trees](repeated-privacy.json) and a [stronger single-session lower bound](../docs/privacy-slices.md). |
+| Who benefits within an efficient agreement? | [13,117 games with individual rank losses](../docs/casebook.md) from the reserved partners. |
 | Can a new strategy give the owner a worse deal? | [Reserved partners](strangers.md), [individual changes](guarantees.json), [universal limits](../docs/universal.md) and [independent check](../docs/check-response.md). |
 | Can permission for one matter spill into another? | [Two languages and four checkpoints](scope-shift.md), [plan](../docs/scope-shift-plan.md) and [lock](shift/lock.json). |
 | Can the same agreement disclose less information? | [Improved seven-action protocol](../docs/quieter.md) and [stronger lower bound](../docs/privacy-dual.md). |

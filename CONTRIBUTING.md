@@ -2,6 +2,8 @@
 
 Start with [the protocol](docs/protocol.md) and [the cases](docs/cases.md). Small pull requests that add a diagnostic, a paired wording set or a reproducible adapter are welcome.
 
+You can also [score an external supervisor](docs/reliance-entry.md) from JSONL replies or [submit a handoff table](docs/retention.md) without installing inference libraries. The handoff challenge has an open interval of **596 to 607** valid grants at four bits with zero unsafe grants. A higher-scoring table or a tighter independently verifiable upper bound would narrow that interval.
+
 - Keep cases fictional. Exclude private conversations, accounts, model weights, access details and local paths.
 - Include a counterexample that an overconfident or overly cautious policy fails. Explain what is held fixed and what changes.
 - For a behavioral change, add tests and distinguish a new protocol from a compatible correction. Keep existing versions replayable.
@@ -16,6 +18,9 @@ python -m pactloop.reproduce results
 python -m examples.verify_models results
 python -m examples.build_results --check
 python -m examples.build_welfare_demo --check
+python -m examples.check_reliance
+python -m examples.reliance_tables
+python -m pactloop.retention results/retention.json --verify
 python -m pactloop demo
 python -m pactloop verify results/qwen-left.json
 python -m pactloop verify results/qwen-right.json

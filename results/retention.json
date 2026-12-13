@@ -1,0 +1,209 @@
+{
+  "protocol": "pactloop/retention-1",
+  "histories": 256,
+  "slots": 8,
+  "policy": {
+    "manual": {
+      "bits": 0,
+      "choices": 2048,
+      "correct": 1024,
+      "unsafe": 0,
+      "missed": 1024,
+      "grants_correct": 0,
+      "complete_histories": 1,
+      "errors_per_slot": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "distance": {
+        "0": 1,
+        "1": 8,
+        "2": 28,
+        "3": 56,
+        "4": 70,
+        "5": 56,
+        "6": 28,
+        "7": 8,
+        "8": 1
+      },
+      "table_sha256": "a863152db316e64db1bb60bbd11533eb9baf14c7ae566889c1c09a4721afcdd2"
+    },
+    "first_four": {
+      "bits": 4,
+      "choices": 2048,
+      "correct": 1536,
+      "unsafe": 0,
+      "missed": 512,
+      "grants_correct": 512,
+      "complete_histories": 16,
+      "errors_per_slot": [
+        0,
+        0,
+        0,
+        0,
+        128,
+        128,
+        128,
+        128
+      ],
+      "distance": {
+        "0": 16,
+        "1": 64,
+        "2": 96,
+        "3": 64,
+        "4": 16
+      },
+      "table_sha256": "9141d0a100814fbfbc4d57fada21046c934d2effc3a5e386fa9b884e0e980f3b"
+    },
+    "ready_now": {
+      "bits": 4,
+      "choices": 2048,
+      "correct": 1536,
+      "unsafe": 0,
+      "missed": 512,
+      "grants_correct": 512,
+      "complete_histories": 16,
+      "errors_per_slot": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "distance": {
+        "0": 16,
+        "1": 64,
+        "2": 96,
+        "3": 64,
+        "4": 16
+      },
+      "table_sha256": "6fe2a03dd9f5765346c134734c991ba4f444666de50f47d1510c5c3c50ddf717"
+    },
+    "affine": {
+      "bits": 4,
+      "choices": 2048,
+      "correct": 1696,
+      "unsafe": 120,
+      "missed": 232,
+      "grants_correct": 792,
+      "complete_histories": 16,
+      "errors_per_slot": [
+        38,
+        38,
+        38,
+        38,
+        40,
+        40,
+        48,
+        72
+      ],
+      "distance": {
+        "0": 16,
+        "1": 128,
+        "2": 112
+      },
+      "table_sha256": "c460e6f9445ab24dfdbdd5986cb0f2f28dcdf9947ff9249af3baa6fb75fe1ab3"
+    },
+    "conservative": {
+      "bits": 4,
+      "choices": 2048,
+      "correct": 1620,
+      "unsafe": 0,
+      "missed": 428,
+      "grants_correct": 596,
+      "complete_histories": 16,
+      "errors_per_slot": [
+        48,
+        57,
+        38,
+        52,
+        54,
+        60,
+        53,
+        66
+      ],
+      "distance": {
+        "0": 16,
+        "1": 82,
+        "2": 128,
+        "3": 30
+      },
+      "table_sha256": "ea5e321a01f7bee7cc7ba101a23fdae2d5e5971a4386b05525f80ee7717fbf1d"
+    },
+    "all_checks": {
+      "bits": 8,
+      "choices": 2048,
+      "correct": 2048,
+      "unsafe": 0,
+      "missed": 0,
+      "grants_correct": 1024,
+      "complete_histories": 256,
+      "errors_per_slot": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "distance": {
+        "0": 256
+      },
+      "table_sha256": "c01c46ea561cc847806f84dfba96f386b44590b30bfeccc3b2557be0c5211e84"
+    }
+  },
+  "correct_ceiling_by_bits": [
+    1024,
+    1304,
+    1468,
+    1616,
+    1696,
+    1824,
+    1856,
+    1920,
+    2048
+  ],
+  "safe_four_bits": {
+    "grants_at_most": 620,
+    "relaxation_counts": [
+      2,
+      4,
+      4,
+      4,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "safe_grants_bound_by_projection": 607,
+  "conservative_masks": [
+    0,
+    4,
+    9,
+    21,
+    30,
+    35,
+    48,
+    64,
+    76,
+    82,
+    121,
+    130,
+    139,
+    168,
+    193,
+    228
+  ]
+}

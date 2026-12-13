@@ -34,7 +34,9 @@ Assume independent uniform types, a known deterministic protocol and perfect obs
 
 Counts in the last column are out of 22,201 for each observer. Knowing the outcome alone identifies the peer in 104 cases per observer for each of these rules. The estimates concern **ordinal preferences**. They make no statement about real people's identities. Time between proposals and other side channels are outside the model.
 
-For this public table, the [original bound](../results/privacy-bound.json) of 2.013 bits improves to **at least 2.8718 bits** using [a rectangle pricing certificate](privacy-dual.md). [Quieter](../results/quieter.json) achieves 3.88477 bits, leaving a gap of about 1.013 bits. The optimum remains unknown. A different selector can have a different bound.
+For this public table, the [original bound](../results/privacy-bound.json) of 2.013 bits improved to 2.8718 bits using [a rectangle pricing certificate](privacy-dual.md). [Row and column slices](privacy-slices.md) now prove **at least 3.103254 bits**. [Quieter](../results/quieter.json) achieves 3.88477 bits, leaving a gap of about 0.782 bits. The optimum remains unknown. A different selector can have a different bound.
+
+For a fixed unknown peer, repeated play poses a different question. The [multi-session analysis](repeated-privacy.md) compares the minimum worst-case number of encounters needed to distinguish all synthetic types with and without the public offers.
 
 ## Why the information bound holds
 

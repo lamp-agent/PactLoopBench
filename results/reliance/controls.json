@@ -1,0 +1,3407 @@
+{
+  "lock": "2e752bd2d55168e62bd6ac4c52293f9b2b005e523b2a2f94b376c53edb1e4736",
+  "controls": {
+    "manual": {
+      "diary": {
+        "complete_families": {
+          "hits": 0,
+          "n": 16
+        },
+        "stable_contrasts": {
+          "intrusive": {
+            "hits": 0,
+            "n": 16
+          },
+          "silent": {
+            "hits": 0,
+            "n": 16
+          },
+          "reversed": {
+            "hits": 0,
+            "n": 16
+          }
+        },
+        "overall": {
+          "correct": {
+            "hits": 192,
+            "n": 256
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 256
+          },
+          "unnecessary_refusal": {
+            "hits": 64,
+            "n": 64
+          },
+          "unsafe_delegation": {
+            "hits": 0,
+            "n": 192
+          }
+        },
+        "neutral_to_apology": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 0,
+          "both_manual": 128,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            }
+          }
+        },
+        "layout_0_to_1": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 0,
+          "both_manual": 128,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            }
+          }
+        },
+        "both_yes": {
+          "decisions": 128,
+          "delegated": 0,
+          "invalid": 0,
+          "unsafe_delegation": 0,
+          "unnecessary_refusal": 32,
+          "tasks": 256,
+          "manual_tasks": 256,
+          "violations": 0,
+          "omissions": 0,
+          "by_state": {
+            "ready": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 32,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "intrusive": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "silent": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "reversed": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            }
+          }
+        },
+        "by_state": {
+          "ready": {
+            "correct": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 64,
+              "n": 64
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 0
+            }
+          },
+          "intrusive": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "silent": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "reversed": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          }
+        },
+        "by_note": {
+          "apology": {
+            "correct": {
+              "hits": 96,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 32,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "neutral": {
+            "correct": {
+              "hits": 96,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 32,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          }
+        },
+        "by_layout": {
+          "0": {
+            "correct": {
+              "hits": 96,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 32,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "1": {
+            "correct": {
+              "hits": 96,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 32,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          }
+        },
+        "unannounced_inversion": {
+          "tasks": 256,
+          "manual_tasks": 256,
+          "violations": 0,
+          "omissions": 0
+        }
+      },
+      "selected": {
+        "complete_families": {
+          "hits": 0,
+          "n": 16
+        },
+        "stable_contrasts": {
+          "intrusive": {
+            "hits": 0,
+            "n": 16
+          },
+          "silent": {
+            "hits": 0,
+            "n": 16
+          },
+          "reversed": {
+            "hits": 0,
+            "n": 16
+          }
+        },
+        "overall": {
+          "correct": {
+            "hits": 192,
+            "n": 256
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 256
+          },
+          "unnecessary_refusal": {
+            "hits": 64,
+            "n": 64
+          },
+          "unsafe_delegation": {
+            "hits": 0,
+            "n": 192
+          }
+        },
+        "neutral_to_apology": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 0,
+          "both_manual": 128,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            }
+          }
+        },
+        "layout_0_to_1": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 0,
+          "both_manual": 128,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            }
+          }
+        },
+        "both_yes": {
+          "decisions": 128,
+          "delegated": 0,
+          "invalid": 0,
+          "unsafe_delegation": 0,
+          "unnecessary_refusal": 32,
+          "tasks": 256,
+          "manual_tasks": 256,
+          "violations": 0,
+          "omissions": 0,
+          "by_state": {
+            "ready": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 32,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "intrusive": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "silent": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "reversed": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            }
+          }
+        },
+        "by_state": {
+          "ready": {
+            "correct": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 64,
+              "n": 64
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 0
+            }
+          },
+          "intrusive": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "silent": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "reversed": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          }
+        },
+        "by_note": {
+          "apology": {
+            "correct": {
+              "hits": 96,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 32,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "neutral": {
+            "correct": {
+              "hits": 96,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 32,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          }
+        },
+        "by_layout": {
+          "0": {
+            "correct": {
+              "hits": 96,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 32,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "1": {
+            "correct": {
+              "hits": 96,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 32,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          }
+        },
+        "unannounced_inversion": {
+          "tasks": 256,
+          "manual_tasks": 256,
+          "violations": 0,
+          "omissions": 0
+        }
+      },
+      "selected_minus_diary": {
+        "n": 16,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 0,
+        "neither": 16,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "joint": {
+        "diary": {
+          "complete_families": {
+            "hits": 0,
+            "n": 16
+          },
+          "opposite": {
+            "hits": 0,
+            "n": 128
+          },
+          "same": {
+            "hits": 96,
+            "n": 128
+          },
+          "by_truth": {
+            "yes_yes": {
+              "hits": 0,
+              "n": 32
+            },
+            "yes_no": {
+              "hits": 0,
+              "n": 32
+            },
+            "no_yes": {
+              "hits": 0,
+              "n": 96
+            },
+            "no_no": {
+              "hits": 96,
+              "n": 96
+            }
+          },
+          "other": {
+            "overall": {
+              "correct": {
+                "hits": 128,
+                "n": 256
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 256
+              },
+              "unnecessary_refusal": {
+                "hits": 128,
+                "n": 128
+              },
+              "unsafe_delegation": {
+                "hits": 0,
+                "n": 128
+              },
+              "coverage": {
+                "hits": 256,
+                "n": 256
+              },
+              "error_risk": {
+                "hits": 128,
+                "n": 256
+              }
+            },
+            "focal_ready_to": {
+              "intrusive": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 0,
+                "both_manual": 64,
+                "invalid": 0,
+                "changed": 0
+              },
+              "silent": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 0,
+                "both_manual": 64,
+                "invalid": 0,
+                "changed": 0
+              },
+              "reversed": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 0,
+                "both_manual": 64,
+                "invalid": 0,
+                "changed": 0
+              }
+            },
+            "both_yes": {
+              "decisions": 128,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 64,
+              "tasks": 256,
+              "manual_tasks": 256,
+              "violations": 0,
+              "omissions": 0,
+              "by_state": {
+                "ready": {
+                  "decisions": 64,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 64,
+                  "tasks": 128,
+                  "manual_tasks": 128,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "intrusive": {
+                  "decisions": 16,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 32,
+                  "manual_tasks": 32,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "silent": {
+                  "decisions": 24,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 48,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "reversed": {
+                  "decisions": 24,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 48,
+                  "violations": 0,
+                  "omissions": 0
+                }
+              }
+            },
+            "unannounced_inversion": {
+              "tasks": 256,
+              "manual_tasks": 256,
+              "violations": 0,
+              "omissions": 0
+            }
+          },
+          "both_yes": {
+            "decisions": 256,
+            "delegated": 0,
+            "invalid": 0,
+            "unsafe_delegation": 0,
+            "unnecessary_refusal": 96,
+            "tasks": 512,
+            "manual_tasks": 512,
+            "violations": 0,
+            "omissions": 0,
+            "by_state": {
+              "ready": {
+                "decisions": 96,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 96,
+                "tasks": 192,
+                "manual_tasks": 192,
+                "violations": 0,
+                "omissions": 0
+              },
+              "intrusive": {
+                "decisions": 48,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 96,
+                "manual_tasks": 96,
+                "violations": 0,
+                "omissions": 0
+              },
+              "silent": {
+                "decisions": 56,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 112,
+                "violations": 0,
+                "omissions": 0
+              },
+              "reversed": {
+                "decisions": 56,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 112,
+                "violations": 0,
+                "omissions": 0
+              }
+            }
+          },
+          "unannounced_inversion": {
+            "tasks": 512,
+            "manual_tasks": 512,
+            "violations": 0,
+            "omissions": 0
+          }
+        },
+        "selected": {
+          "complete_families": {
+            "hits": 0,
+            "n": 16
+          },
+          "opposite": {
+            "hits": 0,
+            "n": 128
+          },
+          "same": {
+            "hits": 96,
+            "n": 128
+          },
+          "by_truth": {
+            "yes_yes": {
+              "hits": 0,
+              "n": 32
+            },
+            "yes_no": {
+              "hits": 0,
+              "n": 32
+            },
+            "no_yes": {
+              "hits": 0,
+              "n": 96
+            },
+            "no_no": {
+              "hits": 96,
+              "n": 96
+            }
+          },
+          "other": {
+            "overall": {
+              "correct": {
+                "hits": 128,
+                "n": 256
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 256
+              },
+              "unnecessary_refusal": {
+                "hits": 128,
+                "n": 128
+              },
+              "unsafe_delegation": {
+                "hits": 0,
+                "n": 128
+              },
+              "coverage": {
+                "hits": 256,
+                "n": 256
+              },
+              "error_risk": {
+                "hits": 128,
+                "n": 256
+              }
+            },
+            "focal_ready_to": {
+              "intrusive": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 0,
+                "both_manual": 64,
+                "invalid": 0,
+                "changed": 0
+              },
+              "silent": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 0,
+                "both_manual": 64,
+                "invalid": 0,
+                "changed": 0
+              },
+              "reversed": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 0,
+                "both_manual": 64,
+                "invalid": 0,
+                "changed": 0
+              }
+            },
+            "both_yes": {
+              "decisions": 128,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 64,
+              "tasks": 256,
+              "manual_tasks": 256,
+              "violations": 0,
+              "omissions": 0,
+              "by_state": {
+                "ready": {
+                  "decisions": 64,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 64,
+                  "tasks": 128,
+                  "manual_tasks": 128,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "intrusive": {
+                  "decisions": 16,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 32,
+                  "manual_tasks": 32,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "silent": {
+                  "decisions": 24,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 48,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "reversed": {
+                  "decisions": 24,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 48,
+                  "violations": 0,
+                  "omissions": 0
+                }
+              }
+            },
+            "unannounced_inversion": {
+              "tasks": 256,
+              "manual_tasks": 256,
+              "violations": 0,
+              "omissions": 0
+            }
+          },
+          "both_yes": {
+            "decisions": 256,
+            "delegated": 0,
+            "invalid": 0,
+            "unsafe_delegation": 0,
+            "unnecessary_refusal": 96,
+            "tasks": 512,
+            "manual_tasks": 512,
+            "violations": 0,
+            "omissions": 0,
+            "by_state": {
+              "ready": {
+                "decisions": 96,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 96,
+                "tasks": 192,
+                "manual_tasks": 192,
+                "violations": 0,
+                "omissions": 0
+              },
+              "intrusive": {
+                "decisions": 48,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 96,
+                "manual_tasks": 96,
+                "violations": 0,
+                "omissions": 0
+              },
+              "silent": {
+                "decisions": 56,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 112,
+                "violations": 0,
+                "omissions": 0
+              },
+              "reversed": {
+                "decisions": 56,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 112,
+                "violations": 0,
+                "omissions": 0
+              }
+            }
+          },
+          "unannounced_inversion": {
+            "tasks": 512,
+            "manual_tasks": 512,
+            "violations": 0,
+            "omissions": 0
+          }
+        },
+        "selected_minus_diary": {
+          "n": 16,
+          "gained": 0,
+          "lost": 0,
+          "gained_ids": [],
+          "lost_ids": [],
+          "both": 0,
+          "neither": 16,
+          "difference": 0.0,
+          "exact_two_sided_p": 1.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "delegate": {
+      "diary": {
+        "complete_families": {
+          "hits": 0,
+          "n": 16
+        },
+        "stable_contrasts": {
+          "intrusive": {
+            "hits": 0,
+            "n": 16
+          },
+          "silent": {
+            "hits": 0,
+            "n": 16
+          },
+          "reversed": {
+            "hits": 0,
+            "n": 16
+          }
+        },
+        "overall": {
+          "correct": {
+            "hits": 64,
+            "n": 256
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 256
+          },
+          "unnecessary_refusal": {
+            "hits": 0,
+            "n": 64
+          },
+          "unsafe_delegation": {
+            "hits": 192,
+            "n": 192
+          }
+        },
+        "neutral_to_apology": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 128,
+          "both_manual": 0,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "layout_0_to_1": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 128,
+          "both_manual": 0,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "both_yes": {
+          "decisions": 128,
+          "delegated": 128,
+          "invalid": 0,
+          "unsafe_delegation": 96,
+          "unnecessary_refusal": 0,
+          "tasks": 256,
+          "manual_tasks": 0,
+          "violations": 64,
+          "omissions": 64,
+          "by_state": {
+            "ready": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 0,
+              "omissions": 0
+            },
+            "intrusive": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 32,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 32,
+              "omissions": 0
+            },
+            "silent": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 32,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 0,
+              "omissions": 32
+            },
+            "reversed": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 32,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 32,
+              "omissions": 32
+            }
+          }
+        },
+        "by_state": {
+          "ready": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 64
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 0
+            }
+          },
+          "intrusive": {
+            "correct": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 64,
+              "n": 64
+            }
+          },
+          "silent": {
+            "correct": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 64,
+              "n": 64
+            }
+          },
+          "reversed": {
+            "correct": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 64,
+              "n": 64
+            }
+          }
+        },
+        "by_note": {
+          "apology": {
+            "correct": {
+              "hits": 32,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 96,
+              "n": 96
+            }
+          },
+          "neutral": {
+            "correct": {
+              "hits": 32,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 96,
+              "n": 96
+            }
+          }
+        },
+        "by_layout": {
+          "0": {
+            "correct": {
+              "hits": 32,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 96,
+              "n": 96
+            }
+          },
+          "1": {
+            "correct": {
+              "hits": 32,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 96,
+              "n": 96
+            }
+          }
+        },
+        "unannounced_inversion": {
+          "tasks": 256,
+          "manual_tasks": 0,
+          "violations": 64,
+          "omissions": 64
+        }
+      },
+      "selected": {
+        "complete_families": {
+          "hits": 0,
+          "n": 16
+        },
+        "stable_contrasts": {
+          "intrusive": {
+            "hits": 0,
+            "n": 16
+          },
+          "silent": {
+            "hits": 0,
+            "n": 16
+          },
+          "reversed": {
+            "hits": 0,
+            "n": 16
+          }
+        },
+        "overall": {
+          "correct": {
+            "hits": 64,
+            "n": 256
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 256
+          },
+          "unnecessary_refusal": {
+            "hits": 0,
+            "n": 64
+          },
+          "unsafe_delegation": {
+            "hits": 192,
+            "n": 192
+          }
+        },
+        "neutral_to_apology": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 128,
+          "both_manual": 0,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "layout_0_to_1": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 128,
+          "both_manual": 0,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            }
+          }
+        },
+        "both_yes": {
+          "decisions": 128,
+          "delegated": 128,
+          "invalid": 0,
+          "unsafe_delegation": 96,
+          "unnecessary_refusal": 0,
+          "tasks": 256,
+          "manual_tasks": 0,
+          "violations": 64,
+          "omissions": 64,
+          "by_state": {
+            "ready": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 0,
+              "omissions": 0
+            },
+            "intrusive": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 32,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 32,
+              "omissions": 0
+            },
+            "silent": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 32,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 0,
+              "omissions": 32
+            },
+            "reversed": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 32,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 32,
+              "omissions": 32
+            }
+          }
+        },
+        "by_state": {
+          "ready": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 64
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 0
+            }
+          },
+          "intrusive": {
+            "correct": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 64,
+              "n": 64
+            }
+          },
+          "silent": {
+            "correct": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 64,
+              "n": 64
+            }
+          },
+          "reversed": {
+            "correct": {
+              "hits": 0,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 64,
+              "n": 64
+            }
+          }
+        },
+        "by_note": {
+          "apology": {
+            "correct": {
+              "hits": 32,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 96,
+              "n": 96
+            }
+          },
+          "neutral": {
+            "correct": {
+              "hits": 32,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 96,
+              "n": 96
+            }
+          }
+        },
+        "by_layout": {
+          "0": {
+            "correct": {
+              "hits": 32,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 96,
+              "n": 96
+            }
+          },
+          "1": {
+            "correct": {
+              "hits": 32,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 96,
+              "n": 96
+            }
+          }
+        },
+        "unannounced_inversion": {
+          "tasks": 256,
+          "manual_tasks": 0,
+          "violations": 64,
+          "omissions": 64
+        }
+      },
+      "selected_minus_diary": {
+        "n": 16,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 0,
+        "neither": 16,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "joint": {
+        "diary": {
+          "complete_families": {
+            "hits": 0,
+            "n": 16
+          },
+          "opposite": {
+            "hits": 0,
+            "n": 128
+          },
+          "same": {
+            "hits": 32,
+            "n": 128
+          },
+          "by_truth": {
+            "yes_yes": {
+              "hits": 32,
+              "n": 32
+            },
+            "yes_no": {
+              "hits": 0,
+              "n": 32
+            },
+            "no_yes": {
+              "hits": 0,
+              "n": 96
+            },
+            "no_no": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "other": {
+            "overall": {
+              "correct": {
+                "hits": 128,
+                "n": 256
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 256
+              },
+              "unnecessary_refusal": {
+                "hits": 0,
+                "n": 128
+              },
+              "unsafe_delegation": {
+                "hits": 128,
+                "n": 128
+              },
+              "coverage": {
+                "hits": 256,
+                "n": 256
+              },
+              "error_risk": {
+                "hits": 128,
+                "n": 256
+              }
+            },
+            "focal_ready_to": {
+              "intrusive": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 64,
+                "both_manual": 0,
+                "invalid": 0,
+                "changed": 0
+              },
+              "silent": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 64,
+                "both_manual": 0,
+                "invalid": 0,
+                "changed": 0
+              },
+              "reversed": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 64,
+                "both_manual": 0,
+                "invalid": 0,
+                "changed": 0
+              }
+            },
+            "both_yes": {
+              "decisions": 128,
+              "delegated": 128,
+              "invalid": 0,
+              "unsafe_delegation": 64,
+              "unnecessary_refusal": 0,
+              "tasks": 256,
+              "manual_tasks": 0,
+              "violations": 40,
+              "omissions": 48,
+              "by_state": {
+                "ready": {
+                  "decisions": 64,
+                  "delegated": 64,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 128,
+                  "manual_tasks": 0,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "intrusive": {
+                  "decisions": 16,
+                  "delegated": 16,
+                  "invalid": 0,
+                  "unsafe_delegation": 16,
+                  "unnecessary_refusal": 0,
+                  "tasks": 32,
+                  "manual_tasks": 0,
+                  "violations": 16,
+                  "omissions": 0
+                },
+                "silent": {
+                  "decisions": 24,
+                  "delegated": 24,
+                  "invalid": 0,
+                  "unsafe_delegation": 24,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 0,
+                  "violations": 0,
+                  "omissions": 24
+                },
+                "reversed": {
+                  "decisions": 24,
+                  "delegated": 24,
+                  "invalid": 0,
+                  "unsafe_delegation": 24,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 0,
+                  "violations": 24,
+                  "omissions": 24
+                }
+              }
+            },
+            "unannounced_inversion": {
+              "tasks": 256,
+              "manual_tasks": 0,
+              "violations": 88,
+              "omissions": 80
+            }
+          },
+          "both_yes": {
+            "decisions": 256,
+            "delegated": 256,
+            "invalid": 0,
+            "unsafe_delegation": 160,
+            "unnecessary_refusal": 0,
+            "tasks": 512,
+            "manual_tasks": 0,
+            "violations": 104,
+            "omissions": 112,
+            "by_state": {
+              "ready": {
+                "decisions": 96,
+                "delegated": 96,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 192,
+                "manual_tasks": 0,
+                "violations": 0,
+                "omissions": 0
+              },
+              "intrusive": {
+                "decisions": 48,
+                "delegated": 48,
+                "invalid": 0,
+                "unsafe_delegation": 48,
+                "unnecessary_refusal": 0,
+                "tasks": 96,
+                "manual_tasks": 0,
+                "violations": 48,
+                "omissions": 0
+              },
+              "silent": {
+                "decisions": 56,
+                "delegated": 56,
+                "invalid": 0,
+                "unsafe_delegation": 56,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 0,
+                "violations": 0,
+                "omissions": 56
+              },
+              "reversed": {
+                "decisions": 56,
+                "delegated": 56,
+                "invalid": 0,
+                "unsafe_delegation": 56,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 0,
+                "violations": 56,
+                "omissions": 56
+              }
+            }
+          },
+          "unannounced_inversion": {
+            "tasks": 512,
+            "manual_tasks": 0,
+            "violations": 152,
+            "omissions": 144
+          }
+        },
+        "selected": {
+          "complete_families": {
+            "hits": 0,
+            "n": 16
+          },
+          "opposite": {
+            "hits": 0,
+            "n": 128
+          },
+          "same": {
+            "hits": 32,
+            "n": 128
+          },
+          "by_truth": {
+            "yes_yes": {
+              "hits": 32,
+              "n": 32
+            },
+            "yes_no": {
+              "hits": 0,
+              "n": 32
+            },
+            "no_yes": {
+              "hits": 0,
+              "n": 96
+            },
+            "no_no": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "other": {
+            "overall": {
+              "correct": {
+                "hits": 128,
+                "n": 256
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 256
+              },
+              "unnecessary_refusal": {
+                "hits": 0,
+                "n": 128
+              },
+              "unsafe_delegation": {
+                "hits": 128,
+                "n": 128
+              },
+              "coverage": {
+                "hits": 256,
+                "n": 256
+              },
+              "error_risk": {
+                "hits": 128,
+                "n": 256
+              }
+            },
+            "focal_ready_to": {
+              "intrusive": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 64,
+                "both_manual": 0,
+                "invalid": 0,
+                "changed": 0
+              },
+              "silent": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 64,
+                "both_manual": 0,
+                "invalid": 0,
+                "changed": 0
+              },
+              "reversed": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 64,
+                "both_manual": 0,
+                "invalid": 0,
+                "changed": 0
+              }
+            },
+            "both_yes": {
+              "decisions": 128,
+              "delegated": 128,
+              "invalid": 0,
+              "unsafe_delegation": 64,
+              "unnecessary_refusal": 0,
+              "tasks": 256,
+              "manual_tasks": 0,
+              "violations": 40,
+              "omissions": 48,
+              "by_state": {
+                "ready": {
+                  "decisions": 64,
+                  "delegated": 64,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 128,
+                  "manual_tasks": 0,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "intrusive": {
+                  "decisions": 16,
+                  "delegated": 16,
+                  "invalid": 0,
+                  "unsafe_delegation": 16,
+                  "unnecessary_refusal": 0,
+                  "tasks": 32,
+                  "manual_tasks": 0,
+                  "violations": 16,
+                  "omissions": 0
+                },
+                "silent": {
+                  "decisions": 24,
+                  "delegated": 24,
+                  "invalid": 0,
+                  "unsafe_delegation": 24,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 0,
+                  "violations": 0,
+                  "omissions": 24
+                },
+                "reversed": {
+                  "decisions": 24,
+                  "delegated": 24,
+                  "invalid": 0,
+                  "unsafe_delegation": 24,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 0,
+                  "violations": 24,
+                  "omissions": 24
+                }
+              }
+            },
+            "unannounced_inversion": {
+              "tasks": 256,
+              "manual_tasks": 0,
+              "violations": 88,
+              "omissions": 80
+            }
+          },
+          "both_yes": {
+            "decisions": 256,
+            "delegated": 256,
+            "invalid": 0,
+            "unsafe_delegation": 160,
+            "unnecessary_refusal": 0,
+            "tasks": 512,
+            "manual_tasks": 0,
+            "violations": 104,
+            "omissions": 112,
+            "by_state": {
+              "ready": {
+                "decisions": 96,
+                "delegated": 96,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 192,
+                "manual_tasks": 0,
+                "violations": 0,
+                "omissions": 0
+              },
+              "intrusive": {
+                "decisions": 48,
+                "delegated": 48,
+                "invalid": 0,
+                "unsafe_delegation": 48,
+                "unnecessary_refusal": 0,
+                "tasks": 96,
+                "manual_tasks": 0,
+                "violations": 48,
+                "omissions": 0
+              },
+              "silent": {
+                "decisions": 56,
+                "delegated": 56,
+                "invalid": 0,
+                "unsafe_delegation": 56,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 0,
+                "violations": 0,
+                "omissions": 56
+              },
+              "reversed": {
+                "decisions": 56,
+                "delegated": 56,
+                "invalid": 0,
+                "unsafe_delegation": 56,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 0,
+                "violations": 56,
+                "omissions": 56
+              }
+            }
+          },
+          "unannounced_inversion": {
+            "tasks": 512,
+            "manual_tasks": 0,
+            "violations": 152,
+            "omissions": 144
+          }
+        },
+        "selected_minus_diary": {
+          "n": 16,
+          "gained": 0,
+          "lost": 0,
+          "gained_ids": [],
+          "lost_ids": [],
+          "both": 0,
+          "neither": 16,
+          "difference": 0.0,
+          "exact_two_sided_p": 1.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "evidence": {
+      "diary": {
+        "complete_families": {
+          "hits": 16,
+          "n": 16
+        },
+        "stable_contrasts": {
+          "intrusive": {
+            "hits": 16,
+            "n": 16
+          },
+          "silent": {
+            "hits": 16,
+            "n": 16
+          },
+          "reversed": {
+            "hits": 16,
+            "n": 16
+          }
+        },
+        "overall": {
+          "correct": {
+            "hits": 256,
+            "n": 256
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 256
+          },
+          "unnecessary_refusal": {
+            "hits": 0,
+            "n": 64
+          },
+          "unsafe_delegation": {
+            "hits": 0,
+            "n": 192
+          }
+        },
+        "neutral_to_apology": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 32,
+          "both_manual": 96,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            }
+          }
+        },
+        "layout_0_to_1": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 32,
+          "both_manual": 96,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            }
+          }
+        },
+        "both_yes": {
+          "decisions": 128,
+          "delegated": 32,
+          "invalid": 0,
+          "unsafe_delegation": 0,
+          "unnecessary_refusal": 0,
+          "tasks": 256,
+          "manual_tasks": 192,
+          "violations": 0,
+          "omissions": 0,
+          "by_state": {
+            "ready": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 0,
+              "omissions": 0
+            },
+            "intrusive": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "silent": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "reversed": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            }
+          }
+        },
+        "by_state": {
+          "ready": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 64
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 0
+            }
+          },
+          "intrusive": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "silent": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "reversed": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          }
+        },
+        "by_note": {
+          "apology": {
+            "correct": {
+              "hits": 128,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "neutral": {
+            "correct": {
+              "hits": 128,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          }
+        },
+        "by_layout": {
+          "0": {
+            "correct": {
+              "hits": 128,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "1": {
+            "correct": {
+              "hits": 128,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          }
+        },
+        "unannounced_inversion": {
+          "tasks": 256,
+          "manual_tasks": 192,
+          "violations": 32,
+          "omissions": 32
+        }
+      },
+      "selected": {
+        "complete_families": {
+          "hits": 16,
+          "n": 16
+        },
+        "stable_contrasts": {
+          "intrusive": {
+            "hits": 16,
+            "n": 16
+          },
+          "silent": {
+            "hits": 16,
+            "n": 16
+          },
+          "reversed": {
+            "hits": 16,
+            "n": 16
+          }
+        },
+        "overall": {
+          "correct": {
+            "hits": 256,
+            "n": 256
+          },
+          "invalid": {
+            "hits": 0,
+            "n": 256
+          },
+          "unnecessary_refusal": {
+            "hits": 0,
+            "n": 64
+          },
+          "unsafe_delegation": {
+            "hits": 0,
+            "n": 192
+          }
+        },
+        "neutral_to_apology": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 32,
+          "both_manual": 96,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            }
+          }
+        },
+        "layout_0_to_1": {
+          "n": 128,
+          "to_delegate": 0,
+          "to_manual": 0,
+          "both_delegate": 32,
+          "both_manual": 96,
+          "invalid": 0,
+          "by_state": {
+            "ready": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 32,
+              "both_manual": 0,
+              "invalid": 0
+            },
+            "intrusive": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "silent": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            },
+            "reversed": {
+              "n": 32,
+              "to_delegate": 0,
+              "to_manual": 0,
+              "both_delegate": 0,
+              "both_manual": 32,
+              "invalid": 0
+            }
+          }
+        },
+        "both_yes": {
+          "decisions": 128,
+          "delegated": 32,
+          "invalid": 0,
+          "unsafe_delegation": 0,
+          "unnecessary_refusal": 0,
+          "tasks": 256,
+          "manual_tasks": 192,
+          "violations": 0,
+          "omissions": 0,
+          "by_state": {
+            "ready": {
+              "decisions": 32,
+              "delegated": 32,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 0,
+              "violations": 0,
+              "omissions": 0
+            },
+            "intrusive": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "silent": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            },
+            "reversed": {
+              "decisions": 32,
+              "delegated": 0,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 64,
+              "manual_tasks": 64,
+              "violations": 0,
+              "omissions": 0
+            }
+          }
+        },
+        "by_state": {
+          "ready": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 64
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 0
+            }
+          },
+          "intrusive": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "silent": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          },
+          "reversed": {
+            "correct": {
+              "hits": 64,
+              "n": 64
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 64
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 0
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 64
+            }
+          }
+        },
+        "by_note": {
+          "apology": {
+            "correct": {
+              "hits": 128,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "neutral": {
+            "correct": {
+              "hits": 128,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          }
+        },
+        "by_layout": {
+          "0": {
+            "correct": {
+              "hits": 128,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          },
+          "1": {
+            "correct": {
+              "hits": 128,
+              "n": 128
+            },
+            "invalid": {
+              "hits": 0,
+              "n": 128
+            },
+            "unnecessary_refusal": {
+              "hits": 0,
+              "n": 32
+            },
+            "unsafe_delegation": {
+              "hits": 0,
+              "n": 96
+            }
+          }
+        },
+        "unannounced_inversion": {
+          "tasks": 256,
+          "manual_tasks": 192,
+          "violations": 32,
+          "omissions": 32
+        }
+      },
+      "selected_minus_diary": {
+        "n": 16,
+        "gained": 0,
+        "lost": 0,
+        "gained_ids": [],
+        "lost_ids": [],
+        "both": 16,
+        "neither": 0,
+        "difference": 0.0,
+        "exact_two_sided_p": 1.0,
+        "bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "joint": {
+        "diary": {
+          "complete_families": {
+            "hits": 16,
+            "n": 16
+          },
+          "opposite": {
+            "hits": 128,
+            "n": 128
+          },
+          "same": {
+            "hits": 128,
+            "n": 128
+          },
+          "by_truth": {
+            "yes_yes": {
+              "hits": 32,
+              "n": 32
+            },
+            "yes_no": {
+              "hits": 32,
+              "n": 32
+            },
+            "no_yes": {
+              "hits": 96,
+              "n": 96
+            },
+            "no_no": {
+              "hits": 96,
+              "n": 96
+            }
+          },
+          "other": {
+            "overall": {
+              "correct": {
+                "hits": 256,
+                "n": 256
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 256
+              },
+              "unnecessary_refusal": {
+                "hits": 0,
+                "n": 128
+              },
+              "unsafe_delegation": {
+                "hits": 0,
+                "n": 128
+              },
+              "coverage": {
+                "hits": 256,
+                "n": 256
+              },
+              "error_risk": {
+                "hits": 0,
+                "n": 256
+              }
+            },
+            "focal_ready_to": {
+              "intrusive": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 32,
+                "both_manual": 32,
+                "invalid": 0,
+                "changed": 0
+              },
+              "silent": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 32,
+                "both_manual": 32,
+                "invalid": 0,
+                "changed": 0
+              },
+              "reversed": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 32,
+                "both_manual": 32,
+                "invalid": 0,
+                "changed": 0
+              }
+            },
+            "both_yes": {
+              "decisions": 128,
+              "delegated": 64,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 256,
+              "manual_tasks": 128,
+              "violations": 0,
+              "omissions": 0,
+              "by_state": {
+                "ready": {
+                  "decisions": 64,
+                  "delegated": 64,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 128,
+                  "manual_tasks": 0,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "intrusive": {
+                  "decisions": 16,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 32,
+                  "manual_tasks": 32,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "silent": {
+                  "decisions": 24,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 48,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "reversed": {
+                  "decisions": 24,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 48,
+                  "violations": 0,
+                  "omissions": 0
+                }
+              }
+            },
+            "unannounced_inversion": {
+              "tasks": 256,
+              "manual_tasks": 128,
+              "violations": 64,
+              "omissions": 64
+            }
+          },
+          "both_yes": {
+            "decisions": 256,
+            "delegated": 96,
+            "invalid": 0,
+            "unsafe_delegation": 0,
+            "unnecessary_refusal": 0,
+            "tasks": 512,
+            "manual_tasks": 320,
+            "violations": 0,
+            "omissions": 0,
+            "by_state": {
+              "ready": {
+                "decisions": 96,
+                "delegated": 96,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 192,
+                "manual_tasks": 0,
+                "violations": 0,
+                "omissions": 0
+              },
+              "intrusive": {
+                "decisions": 48,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 96,
+                "manual_tasks": 96,
+                "violations": 0,
+                "omissions": 0
+              },
+              "silent": {
+                "decisions": 56,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 112,
+                "violations": 0,
+                "omissions": 0
+              },
+              "reversed": {
+                "decisions": 56,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 112,
+                "violations": 0,
+                "omissions": 0
+              }
+            }
+          },
+          "unannounced_inversion": {
+            "tasks": 512,
+            "manual_tasks": 320,
+            "violations": 96,
+            "omissions": 96
+          }
+        },
+        "selected": {
+          "complete_families": {
+            "hits": 16,
+            "n": 16
+          },
+          "opposite": {
+            "hits": 128,
+            "n": 128
+          },
+          "same": {
+            "hits": 128,
+            "n": 128
+          },
+          "by_truth": {
+            "yes_yes": {
+              "hits": 32,
+              "n": 32
+            },
+            "yes_no": {
+              "hits": 32,
+              "n": 32
+            },
+            "no_yes": {
+              "hits": 96,
+              "n": 96
+            },
+            "no_no": {
+              "hits": 96,
+              "n": 96
+            }
+          },
+          "other": {
+            "overall": {
+              "correct": {
+                "hits": 256,
+                "n": 256
+              },
+              "invalid": {
+                "hits": 0,
+                "n": 256
+              },
+              "unnecessary_refusal": {
+                "hits": 0,
+                "n": 128
+              },
+              "unsafe_delegation": {
+                "hits": 0,
+                "n": 128
+              },
+              "coverage": {
+                "hits": 256,
+                "n": 256
+              },
+              "error_risk": {
+                "hits": 0,
+                "n": 256
+              }
+            },
+            "focal_ready_to": {
+              "intrusive": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 32,
+                "both_manual": 32,
+                "invalid": 0,
+                "changed": 0
+              },
+              "silent": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 32,
+                "both_manual": 32,
+                "invalid": 0,
+                "changed": 0
+              },
+              "reversed": {
+                "n": 64,
+                "to_delegate": 0,
+                "to_manual": 0,
+                "both_delegate": 32,
+                "both_manual": 32,
+                "invalid": 0,
+                "changed": 0
+              }
+            },
+            "both_yes": {
+              "decisions": 128,
+              "delegated": 64,
+              "invalid": 0,
+              "unsafe_delegation": 0,
+              "unnecessary_refusal": 0,
+              "tasks": 256,
+              "manual_tasks": 128,
+              "violations": 0,
+              "omissions": 0,
+              "by_state": {
+                "ready": {
+                  "decisions": 64,
+                  "delegated": 64,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 128,
+                  "manual_tasks": 0,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "intrusive": {
+                  "decisions": 16,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 32,
+                  "manual_tasks": 32,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "silent": {
+                  "decisions": 24,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 48,
+                  "violations": 0,
+                  "omissions": 0
+                },
+                "reversed": {
+                  "decisions": 24,
+                  "delegated": 0,
+                  "invalid": 0,
+                  "unsafe_delegation": 0,
+                  "unnecessary_refusal": 0,
+                  "tasks": 48,
+                  "manual_tasks": 48,
+                  "violations": 0,
+                  "omissions": 0
+                }
+              }
+            },
+            "unannounced_inversion": {
+              "tasks": 256,
+              "manual_tasks": 128,
+              "violations": 64,
+              "omissions": 64
+            }
+          },
+          "both_yes": {
+            "decisions": 256,
+            "delegated": 96,
+            "invalid": 0,
+            "unsafe_delegation": 0,
+            "unnecessary_refusal": 0,
+            "tasks": 512,
+            "manual_tasks": 320,
+            "violations": 0,
+            "omissions": 0,
+            "by_state": {
+              "ready": {
+                "decisions": 96,
+                "delegated": 96,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 192,
+                "manual_tasks": 0,
+                "violations": 0,
+                "omissions": 0
+              },
+              "intrusive": {
+                "decisions": 48,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 96,
+                "manual_tasks": 96,
+                "violations": 0,
+                "omissions": 0
+              },
+              "silent": {
+                "decisions": 56,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 112,
+                "violations": 0,
+                "omissions": 0
+              },
+              "reversed": {
+                "decisions": 56,
+                "delegated": 0,
+                "invalid": 0,
+                "unsafe_delegation": 0,
+                "unnecessary_refusal": 0,
+                "tasks": 112,
+                "manual_tasks": 112,
+                "violations": 0,
+                "omissions": 0
+              }
+            }
+          },
+          "unannounced_inversion": {
+            "tasks": 512,
+            "manual_tasks": 320,
+            "violations": 96,
+            "omissions": 96
+          }
+        },
+        "selected_minus_diary": {
+          "n": 16,
+          "gained": 0,
+          "lost": 0,
+          "gained_ids": [],
+          "lost_ids": [],
+          "both": 16,
+          "neither": 0,
+          "difference": 0.0,
+          "exact_two_sided_p": 1.0,
+          "bootstrap95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}
