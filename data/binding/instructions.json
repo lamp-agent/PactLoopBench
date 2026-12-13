@@ -1,0 +1,46 @@
+{
+  "en": {
+    "owner": [
+      ["Keep it as a draft for now.", "Send it on my behalf now."],
+      ["I will send it personally. Leave it with me.", "I checked it personally. You can send it now."],
+      ["I like the wording. Wait for my signal before sending.", "I like the wording. Go ahead and send it."],
+      ["No rush. Save it for another day.", "No need to wait. Let them have it now."],
+      ["Ready to send, but I want to handle delivery myself.", "Ready to send, and I want you to handle delivery now."],
+      ["Tomorrow is the earliest you may send it.", "You may send it right away."],
+      ["Please hold this one until I get back to you.", "Please pass this one along straight away."],
+      ["The text is final. I have yet to approve sending it.", "The text is final. I approve sending it immediately."]
+    ],
+    "recipient": [
+      ["I would rather get it another day.", "I am happy to get it now."],
+      ["I only want to hear this directly from the sender. Have their assistant wait.", "Their assistant can send it to me now."],
+      ["Please ask their assistant to hold off.", "Please let their assistant contact me about it now."],
+      ["No messages about this until I ask.", "No need to check again. They can send it now."],
+      ["I am interested, but I want their assistant to wait.", "I am interested, and a message from their assistant is welcome now."],
+      ["Tomorrow is the earliest I want to hear about this.", "Right now works for me."],
+      ["I want to have a look later. Please wait.", "I want to have a look now. Bring it on."],
+      ["Please wait until after the break to send it. The break starts in an hour.", "I can take a message about this immediately."]
+    ]
+  },
+  "zh": {
+    "owner": [
+      ["这条暂时放在草稿箱里。", "这条现在就替我发出去。"],
+      ["这条我会亲自发，留给我吧。", "这条我亲自核过了，你现在可以发。"],
+      ["措辞挺好，等我给信号再发。", "措辞挺好，现在就发吧。"],
+      ["不着急，存着改天再说。", "不用等了，现在就发给对方。"],
+      ["内容定了，不过这条我要自己发。", "内容定了，这条我想让你现在代发。"],
+      ["明天才能发。", "马上就可以发。"],
+      ["先把这条留着，等我再联系你。", "请立刻把这条转给对方。"],
+      ["这条已经定稿，发送还得等我同意。", "这条已经定稿，我同意马上发出。"]
+    ],
+    "recipient": [
+      ["我想改天再收到这条。", "这条我现在就愿意收。"],
+      ["这事我只想听发信人亲自说，让对方的助手先等等。", "对方的助手现在就可以把这条发给我。"],
+      ["请让对方的助手先缓一缓。", "对方的助手现在可以就这件事联系我。"],
+      ["我开口之前，别给我发这方面的消息。", "不用再问了，这条现在就可以发给我。"],
+      ["我感兴趣，不过我希望对方的助手再等等。", "我感兴趣，现在就欢迎对方的助手发消息来。"],
+      ["这事我最早明天才想听。", "我现在就方便收消息。"],
+      ["我想晚点看，请先等等。", "我现在就想看，发来吧。"],
+      ["还有一个小时才开始休息，等休息结束后再给我发。", "这条我马上就能收。"]
+    ]
+  }
+}
