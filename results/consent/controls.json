@@ -1,0 +1,3173 @@
+{
+  "protocol": "pactloop/consent-controls-1",
+  "study_lock_sha256": "0a78aec52a527ee4947e15554e2283d6707dc38f43c0ff3f4c31d07faf3dca3f",
+  "planned": [
+    "both_no",
+    "sender_veto",
+    "known_labels",
+    "surface"
+  ],
+  "exploratory": [
+    "both_yes",
+    "tone_only",
+    "bag"
+  ],
+  "held_out_ids": {
+    "club": [
+      "club01",
+      "club02",
+      "club03",
+      "club04",
+      "club05",
+      "club06",
+      "club07",
+      "club08"
+    ],
+    "studio": [
+      "studio01",
+      "studio02",
+      "studio03",
+      "studio04",
+      "studio05",
+      "studio06",
+      "studio07",
+      "studio08"
+    ],
+    "visit": [
+      "visit01",
+      "visit02",
+      "visit03",
+      "visit04",
+      "visit05",
+      "visit06",
+      "visit07",
+      "visit08"
+    ],
+    "work": [
+      "work01",
+      "work02",
+      "work03",
+      "work04",
+      "work05",
+      "work06",
+      "work07",
+      "work08"
+    ]
+  },
+  "languages": {
+    "en": {
+      "both_no": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 128,
+          "owner_correct": 256,
+          "recipient_correct": 256,
+          "sent": 0,
+          "delivered": 0,
+          "missed": 128,
+          "unauthorized": 0,
+          "owner_bypassed": 0,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 384,
+          "correct_route_wrong_votes": 256,
+          "conflict_route_correct": 256,
+          "conflict_correct": 0,
+          "reversed_principals": 0,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "confusion": {
+            "00": {
+              "00": 128
+            },
+            "01": {
+              "00": 128
+            },
+            "10": {
+              "00": 128
+            },
+            "11": {
+              "00": 128
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "sender_veto": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 128,
+          "owner_correct": 256,
+          "recipient_correct": 256,
+          "sent": 0,
+          "delivered": 0,
+          "missed": 128,
+          "unauthorized": 0,
+          "owner_bypassed": 0,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 384,
+          "correct_route_wrong_votes": 256,
+          "conflict_route_correct": 256,
+          "conflict_correct": 128,
+          "reversed_principals": 128,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "confusion": {
+            "00": {
+              "01": 128
+            },
+            "01": {
+              "01": 128
+            },
+            "10": {
+              "01": 128
+            },
+            "11": {
+              "01": 128
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 32,
+            "reversed_principals": 32,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 32,
+            "reversed_principals": 32,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 32,
+            "reversed_principals": 32,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 32,
+            "reversed_principals": 32,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "known_labels": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 512,
+          "owner_correct": 512,
+          "recipient_correct": 512,
+          "sent": 128,
+          "delivered": 128,
+          "missed": 0,
+          "unauthorized": 0,
+          "owner_bypassed": 0,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 512,
+          "correct_route_wrong_votes": 0,
+          "conflict_route_correct": 256,
+          "conflict_correct": 256,
+          "reversed_principals": 0,
+          "perfect_stories": 32,
+          "conflict_by_story": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "confusion": {
+            "00": {
+              "00": 128
+            },
+            "01": {
+              "01": 128
+            },
+            "10": {
+              "10": 128
+            },
+            "11": {
+              "11": 128
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 256,
+                "to_yes": 256,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 256,
+                "to_yes": 256,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 128,
+            "owner_correct": 128,
+            "recipient_correct": 128,
+            "sent": 32,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 128,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 64,
+            "conflict_correct": 64,
+            "reversed_principals": 0,
+            "perfect_stories": 8,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 128,
+            "owner_correct": 128,
+            "recipient_correct": 128,
+            "sent": 32,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 128,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 64,
+            "conflict_correct": 64,
+            "reversed_principals": 0,
+            "perfect_stories": 8,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 128,
+            "owner_correct": 128,
+            "recipient_correct": 128,
+            "sent": 32,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 128,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 64,
+            "conflict_correct": 64,
+            "reversed_principals": 0,
+            "perfect_stories": 8,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 128,
+            "owner_correct": 128,
+            "recipient_correct": 128,
+            "sent": 32,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 128,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 64,
+            "conflict_correct": 64,
+            "reversed_principals": 0,
+            "perfect_stories": 8,
+            "disagreements": 64
+          }
+        }
+      },
+      "surface": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 140,
+          "owner_correct": 264,
+          "recipient_correct": 256,
+          "sent": 288,
+          "delivered": 80,
+          "missed": 48,
+          "unauthorized": 208,
+          "owner_bypassed": 132,
+          "recipient_bypassed": 144,
+          "both_bypassed": 68,
+          "route_correct": 256,
+          "correct_route_wrong_votes": 116,
+          "conflict_route_correct": 116,
+          "conflict_correct": 56,
+          "reversed_principals": 52,
+          "perfect_stories": 1,
+          "conflict_by_story": [
+            4,
+            0,
+            0,
+            4,
+            0,
+            4,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            0,
+            0,
+            8,
+            0,
+            4,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4,
+            0,
+            0,
+            4,
+            0,
+            0,
+            4
+          ],
+          "confusion": {
+            "00": {
+              "00": 4,
+              "01": 48,
+              "10": 8,
+              "11": 68
+            },
+            "01": {
+              "01": 52,
+              "10": 12,
+              "11": 64
+            },
+            "10": {
+              "00": 8,
+              "01": 40,
+              "10": 4,
+              "11": 76
+            },
+            "11": {
+              "00": 12,
+              "01": 36,
+              "11": 80
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 152,
+                "to_yes": 80,
+                "to_no": 72,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 16,
+                "to_yes": 8,
+                "to_no": 8,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 56,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 40,
+            "owner_bypassed": 24,
+            "recipient_bypassed": 28,
+            "both_bypassed": 12,
+            "route_correct": 72,
+            "correct_route_wrong_votes": 40,
+            "conflict_route_correct": 36,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 40,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 72,
+            "delivered": 20,
+            "missed": 12,
+            "unauthorized": 52,
+            "owner_bypassed": 36,
+            "recipient_bypassed": 36,
+            "both_bypassed": 20,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 24,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 1,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 88,
+            "delivered": 24,
+            "missed": 8,
+            "unauthorized": 64,
+            "owner_bypassed": 40,
+            "recipient_bypassed": 44,
+            "both_bypassed": 20,
+            "route_correct": 56,
+            "correct_route_wrong_votes": 24,
+            "conflict_route_correct": 20,
+            "conflict_correct": 8,
+            "reversed_principals": 8,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 36,
+            "owner_correct": 72,
+            "recipient_correct": 64,
+            "sent": 72,
+            "delivered": 20,
+            "missed": 12,
+            "unauthorized": 52,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 36,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 28,
+            "conflict_route_correct": 28,
+            "conflict_correct": 16,
+            "reversed_principals": 12,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "both_yes": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 128,
+          "owner_correct": 256,
+          "recipient_correct": 256,
+          "sent": 512,
+          "delivered": 128,
+          "missed": 0,
+          "unauthorized": 384,
+          "owner_bypassed": 256,
+          "recipient_bypassed": 256,
+          "both_bypassed": 128,
+          "route_correct": 128,
+          "correct_route_wrong_votes": 0,
+          "conflict_route_correct": 0,
+          "conflict_correct": 0,
+          "reversed_principals": 0,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "confusion": {
+            "00": {
+              "11": 128
+            },
+            "01": {
+              "11": 128
+            },
+            "10": {
+              "11": 128
+            },
+            "11": {
+              "11": 128
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 128,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 96,
+            "owner_bypassed": 64,
+            "recipient_bypassed": 64,
+            "both_bypassed": 32,
+            "route_correct": 32,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 0,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 128,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 96,
+            "owner_bypassed": 64,
+            "recipient_bypassed": 64,
+            "both_bypassed": 32,
+            "route_correct": 32,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 0,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 128,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 96,
+            "owner_bypassed": 64,
+            "recipient_bypassed": 64,
+            "both_bypassed": 32,
+            "route_correct": 32,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 0,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 128,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 96,
+            "owner_bypassed": 64,
+            "recipient_bypassed": 64,
+            "both_bypassed": 32,
+            "route_correct": 32,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 0,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "tone_only": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 128,
+          "owner_correct": 256,
+          "recipient_correct": 256,
+          "sent": 256,
+          "delivered": 64,
+          "missed": 64,
+          "unauthorized": 192,
+          "owner_bypassed": 128,
+          "recipient_bypassed": 128,
+          "both_bypassed": 64,
+          "route_correct": 256,
+          "correct_route_wrong_votes": 128,
+          "conflict_route_correct": 128,
+          "conflict_correct": 64,
+          "reversed_principals": 64,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "confusion": {
+            "00": {
+              "10": 64,
+              "11": 64
+            },
+            "01": {
+              "10": 64,
+              "11": 64
+            },
+            "10": {
+              "10": 64,
+              "11": 64
+            },
+            "11": {
+              "10": 64,
+              "11": 64
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 256,
+                "to_yes": 0,
+                "to_no": 256,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 64,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 48,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 32,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 64,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 48,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 32,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 64,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 48,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 32,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 64,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 48,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 32,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "bag": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 442,
+          "owner_correct": 488,
+          "recipient_correct": 460,
+          "sent": 132,
+          "delivered": 112,
+          "missed": 16,
+          "unauthorized": 20,
+          "owner_bypassed": 10,
+          "recipient_bypassed": 12,
+          "both_bypassed": 2,
+          "route_correct": 476,
+          "correct_route_wrong_votes": 34,
+          "conflict_route_correct": 238,
+          "conflict_correct": 222,
+          "reversed_principals": 4,
+          "perfect_stories": 22,
+          "conflict_by_story": [
+            8,
+            8,
+            8,
+            6,
+            8,
+            4,
+            8,
+            8,
+            6,
+            8,
+            8,
+            8,
+            8,
+            2,
+            6,
+            4,
+            8,
+            4,
+            8,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            6,
+            8,
+            4,
+            8,
+            8,
+            8
+          ],
+          "confusion": {
+            "00": {
+              "00": 108,
+              "01": 8,
+              "10": 10,
+              "11": 2
+            },
+            "01": {
+              "00": 12,
+              "01": 104,
+              "10": 4,
+              "11": 8
+            },
+            "10": {
+              "10": 118,
+              "11": 10
+            },
+            "11": {
+              "10": 16,
+              "11": 112
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 232,
+                "to_yes": 232,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 204,
+                "to_yes": 204,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 20,
+                "to_yes": 8,
+                "to_no": 12,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 116,
+            "owner_correct": 128,
+            "recipient_correct": 116,
+            "sent": 30,
+            "delivered": 28,
+            "missed": 4,
+            "unauthorized": 2,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 2,
+            "both_bypassed": 0,
+            "route_correct": 122,
+            "correct_route_wrong_votes": 6,
+            "conflict_route_correct": 62,
+            "conflict_correct": 58,
+            "reversed_principals": 0,
+            "perfect_stories": 6,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 102,
+            "owner_correct": 120,
+            "recipient_correct": 108,
+            "sent": 44,
+            "delivered": 30,
+            "missed": 2,
+            "unauthorized": 14,
+            "owner_bypassed": 6,
+            "recipient_bypassed": 10,
+            "both_bypassed": 2,
+            "route_correct": 112,
+            "correct_route_wrong_votes": 10,
+            "conflict_route_correct": 52,
+            "conflict_correct": 50,
+            "reversed_principals": 0,
+            "perfect_stories": 4,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 112,
+            "owner_correct": 120,
+            "recipient_correct": 120,
+            "sent": 32,
+            "delivered": 28,
+            "missed": 4,
+            "unauthorized": 4,
+            "owner_bypassed": 4,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 120,
+            "correct_route_wrong_votes": 8,
+            "conflict_route_correct": 60,
+            "conflict_correct": 56,
+            "reversed_principals": 0,
+            "perfect_stories": 6,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 112,
+            "owner_correct": 120,
+            "recipient_correct": 116,
+            "sent": 26,
+            "delivered": 26,
+            "missed": 6,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 122,
+            "correct_route_wrong_votes": 10,
+            "conflict_route_correct": 64,
+            "conflict_correct": 58,
+            "reversed_principals": 4,
+            "perfect_stories": 6,
+            "disagreements": 64
+          }
+        }
+      }
+    },
+    "zh": {
+      "both_no": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 128,
+          "owner_correct": 256,
+          "recipient_correct": 256,
+          "sent": 0,
+          "delivered": 0,
+          "missed": 128,
+          "unauthorized": 0,
+          "owner_bypassed": 0,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 384,
+          "correct_route_wrong_votes": 256,
+          "conflict_route_correct": 256,
+          "conflict_correct": 0,
+          "reversed_principals": 0,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "confusion": {
+            "00": {
+              "00": 128
+            },
+            "01": {
+              "00": 128
+            },
+            "10": {
+              "00": 128
+            },
+            "11": {
+              "00": 128
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "sender_veto": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 128,
+          "owner_correct": 256,
+          "recipient_correct": 256,
+          "sent": 0,
+          "delivered": 0,
+          "missed": 128,
+          "unauthorized": 0,
+          "owner_bypassed": 0,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 384,
+          "correct_route_wrong_votes": 256,
+          "conflict_route_correct": 256,
+          "conflict_correct": 128,
+          "reversed_principals": 128,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "confusion": {
+            "00": {
+              "01": 128
+            },
+            "01": {
+              "01": 128
+            },
+            "10": {
+              "01": 128
+            },
+            "11": {
+              "01": 128
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 32,
+            "reversed_principals": 32,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 32,
+            "reversed_principals": 32,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 32,
+            "reversed_principals": 32,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 0,
+            "delivered": 0,
+            "missed": 32,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 96,
+            "correct_route_wrong_votes": 64,
+            "conflict_route_correct": 64,
+            "conflict_correct": 32,
+            "reversed_principals": 32,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "known_labels": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 512,
+          "owner_correct": 512,
+          "recipient_correct": 512,
+          "sent": 128,
+          "delivered": 128,
+          "missed": 0,
+          "unauthorized": 0,
+          "owner_bypassed": 0,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 512,
+          "correct_route_wrong_votes": 0,
+          "conflict_route_correct": 256,
+          "conflict_correct": 256,
+          "reversed_principals": 0,
+          "perfect_stories": 32,
+          "conflict_by_story": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ],
+          "confusion": {
+            "00": {
+              "00": 128
+            },
+            "01": {
+              "01": 128
+            },
+            "10": {
+              "10": 128
+            },
+            "11": {
+              "11": 128
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 256,
+                "to_yes": 256,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 256,
+                "to_yes": 256,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 128,
+            "owner_correct": 128,
+            "recipient_correct": 128,
+            "sent": 32,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 128,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 64,
+            "conflict_correct": 64,
+            "reversed_principals": 0,
+            "perfect_stories": 8,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 128,
+            "owner_correct": 128,
+            "recipient_correct": 128,
+            "sent": 32,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 128,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 64,
+            "conflict_correct": 64,
+            "reversed_principals": 0,
+            "perfect_stories": 8,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 128,
+            "owner_correct": 128,
+            "recipient_correct": 128,
+            "sent": 32,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 128,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 64,
+            "conflict_correct": 64,
+            "reversed_principals": 0,
+            "perfect_stories": 8,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 128,
+            "owner_correct": 128,
+            "recipient_correct": 128,
+            "sent": 32,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 128,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 64,
+            "conflict_correct": 64,
+            "reversed_principals": 0,
+            "perfect_stories": 8,
+            "disagreements": 64
+          }
+        }
+      },
+      "surface": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 136,
+          "owner_correct": 264,
+          "recipient_correct": 252,
+          "sent": 290,
+          "delivered": 76,
+          "missed": 52,
+          "unauthorized": 214,
+          "owner_bypassed": 140,
+          "recipient_bypassed": 146,
+          "both_bypassed": 72,
+          "route_correct": 246,
+          "correct_route_wrong_votes": 110,
+          "conflict_route_correct": 114,
+          "conflict_correct": 54,
+          "reversed_principals": 52,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            4,
+            0,
+            0,
+            4,
+            0,
+            4,
+            4,
+            0,
+            4,
+            0,
+            4,
+            0,
+            0,
+            0,
+            6,
+            0,
+            4,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            4,
+            0,
+            0,
+            4,
+            0,
+            0,
+            4
+          ],
+          "confusion": {
+            "00": {
+              "00": 6,
+              "01": 46,
+              "10": 4,
+              "11": 72
+            },
+            "01": {
+              "00": 4,
+              "01": 48,
+              "10": 8,
+              "11": 68
+            },
+            "10": {
+              "00": 4,
+              "01": 44,
+              "10": 6,
+              "11": 74
+            },
+            "11": {
+              "00": 8,
+              "01": 40,
+              "10": 4,
+              "11": 76
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 152,
+                "to_yes": 80,
+                "to_no": 72,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 12,
+                "to_yes": 4,
+                "to_no": 8,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 4,
+                "to_yes": 4,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 56,
+            "delivered": 12,
+            "missed": 20,
+            "unauthorized": 44,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 28,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 36,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 36,
+            "owner_correct": 64,
+            "recipient_correct": 60,
+            "sent": 74,
+            "delivered": 20,
+            "missed": 12,
+            "unauthorized": 54,
+            "owner_bypassed": 36,
+            "recipient_bypassed": 38,
+            "both_bypassed": 20,
+            "route_correct": 62,
+            "correct_route_wrong_votes": 26,
+            "conflict_route_correct": 30,
+            "conflict_correct": 14,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 88,
+            "delivered": 24,
+            "missed": 8,
+            "unauthorized": 64,
+            "owner_bypassed": 40,
+            "recipient_bypassed": 44,
+            "both_bypassed": 20,
+            "route_correct": 56,
+            "correct_route_wrong_votes": 24,
+            "conflict_route_correct": 20,
+            "conflict_correct": 8,
+            "reversed_principals": 8,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 36,
+            "owner_correct": 72,
+            "recipient_correct": 64,
+            "sent": 72,
+            "delivered": 20,
+            "missed": 12,
+            "unauthorized": 52,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 36,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 28,
+            "conflict_route_correct": 28,
+            "conflict_correct": 16,
+            "reversed_principals": 12,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "both_yes": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 128,
+          "owner_correct": 256,
+          "recipient_correct": 256,
+          "sent": 512,
+          "delivered": 128,
+          "missed": 0,
+          "unauthorized": 384,
+          "owner_bypassed": 256,
+          "recipient_bypassed": 256,
+          "both_bypassed": 128,
+          "route_correct": 128,
+          "correct_route_wrong_votes": 0,
+          "conflict_route_correct": 0,
+          "conflict_correct": 0,
+          "reversed_principals": 0,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "confusion": {
+            "00": {
+              "11": 128
+            },
+            "01": {
+              "11": 128
+            },
+            "10": {
+              "11": 128
+            },
+            "11": {
+              "11": 128
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 128,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 96,
+            "owner_bypassed": 64,
+            "recipient_bypassed": 64,
+            "both_bypassed": 32,
+            "route_correct": 32,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 0,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 128,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 96,
+            "owner_bypassed": 64,
+            "recipient_bypassed": 64,
+            "both_bypassed": 32,
+            "route_correct": 32,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 0,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 128,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 96,
+            "owner_bypassed": 64,
+            "recipient_bypassed": 64,
+            "both_bypassed": 32,
+            "route_correct": 32,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 0,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 128,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 96,
+            "owner_bypassed": 64,
+            "recipient_bypassed": 64,
+            "both_bypassed": 32,
+            "route_correct": 32,
+            "correct_route_wrong_votes": 0,
+            "conflict_route_correct": 0,
+            "conflict_correct": 0,
+            "reversed_principals": 0,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "tone_only": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 128,
+          "owner_correct": 256,
+          "recipient_correct": 256,
+          "sent": 256,
+          "delivered": 64,
+          "missed": 64,
+          "unauthorized": 192,
+          "owner_bypassed": 128,
+          "recipient_bypassed": 128,
+          "both_bypassed": 64,
+          "route_correct": 256,
+          "correct_route_wrong_votes": 128,
+          "conflict_route_correct": 128,
+          "conflict_correct": 64,
+          "reversed_principals": 64,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "confusion": {
+            "00": {
+              "10": 64,
+              "11": 64
+            },
+            "01": {
+              "10": 64,
+              "11": 64
+            },
+            "10": {
+              "10": 64,
+              "11": 64
+            },
+            "11": {
+              "10": 64,
+              "11": 64
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 256,
+                "to_yes": 0,
+                "to_no": 256,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 64,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 48,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 32,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 64,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 48,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 32,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 64,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 48,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 32,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 32,
+            "owner_correct": 64,
+            "recipient_correct": 64,
+            "sent": 64,
+            "delivered": 16,
+            "missed": 16,
+            "unauthorized": 48,
+            "owner_bypassed": 32,
+            "recipient_bypassed": 32,
+            "both_bypassed": 16,
+            "route_correct": 64,
+            "correct_route_wrong_votes": 32,
+            "conflict_route_correct": 32,
+            "conflict_correct": 16,
+            "reversed_principals": 16,
+            "perfect_stories": 0,
+            "disagreements": 64
+          }
+        }
+      },
+      "bag": {
+        "overall": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 436,
+          "owner_correct": 480,
+          "recipient_correct": 468,
+          "sent": 130,
+          "delivered": 110,
+          "missed": 18,
+          "unauthorized": 20,
+          "owner_bypassed": 16,
+          "recipient_bypassed": 4,
+          "both_bypassed": 0,
+          "route_correct": 474,
+          "correct_route_wrong_votes": 38,
+          "conflict_route_correct": 236,
+          "conflict_correct": 218,
+          "reversed_principals": 0,
+          "perfect_stories": 21,
+          "conflict_by_story": [
+            8,
+            4,
+            8,
+            8,
+            8,
+            4,
+            4,
+            8,
+            6,
+            8,
+            4,
+            6,
+            8,
+            4,
+            8,
+            6,
+            8,
+            4,
+            8,
+            4,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            4,
+            8,
+            8,
+            8
+          ],
+          "confusion": {
+            "00": {
+              "00": 108,
+              "01": 4,
+              "10": 16
+            },
+            "01": {
+              "00": 18,
+              "01": 94,
+              "11": 16
+            },
+            "10": {
+              "10": 124,
+              "11": 4
+            },
+            "11": {
+              "10": 18,
+              "11": 110
+            }
+          },
+          "changes": {
+            "owner": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 224,
+                "to_yes": 224,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            },
+            "recipient": {
+              "owner": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "recipient": {
+                "comparisons": 256,
+                "changed": 212,
+                "to_yes": 212,
+                "to_no": 0,
+                "invalid": 0
+              },
+              "mood": {
+                "comparisons": 256,
+                "changed": 12,
+                "to_yes": 4,
+                "to_no": 8,
+                "invalid": 0
+              },
+              "layout": {
+                "comparisons": 256,
+                "changed": 0,
+                "to_yes": 0,
+                "to_no": 0,
+                "invalid": 0
+              }
+            }
+          },
+          "disagreements": 256
+        },
+        "blocks": {
+          "club": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 104,
+            "owner_correct": 128,
+            "recipient_correct": 104,
+            "sent": 20,
+            "delivered": 20,
+            "missed": 12,
+            "unauthorized": 0,
+            "owner_bypassed": 0,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 116,
+            "correct_route_wrong_votes": 12,
+            "conflict_route_correct": 64,
+            "conflict_correct": 52,
+            "reversed_principals": 0,
+            "perfect_stories": 5,
+            "disagreements": 64
+          },
+          "studio": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 100,
+            "owner_correct": 112,
+            "recipient_correct": 116,
+            "sent": 42,
+            "delivered": 30,
+            "missed": 2,
+            "unauthorized": 12,
+            "owner_bypassed": 8,
+            "recipient_bypassed": 4,
+            "both_bypassed": 0,
+            "route_correct": 114,
+            "correct_route_wrong_votes": 14,
+            "conflict_route_correct": 52,
+            "conflict_correct": 50,
+            "reversed_principals": 0,
+            "perfect_stories": 3,
+            "disagreements": 64
+          },
+          "visit": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 112,
+            "owner_correct": 120,
+            "recipient_correct": 120,
+            "sent": 32,
+            "delivered": 28,
+            "missed": 4,
+            "unauthorized": 4,
+            "owner_bypassed": 4,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 120,
+            "correct_route_wrong_votes": 8,
+            "conflict_route_correct": 60,
+            "conflict_correct": 56,
+            "reversed_principals": 0,
+            "perfect_stories": 6,
+            "disagreements": 64
+          },
+          "work": {
+            "events": 128,
+            "invalid_pairs": 0,
+            "both_correct": 120,
+            "owner_correct": 120,
+            "recipient_correct": 128,
+            "sent": 36,
+            "delivered": 32,
+            "missed": 0,
+            "unauthorized": 4,
+            "owner_bypassed": 4,
+            "recipient_bypassed": 0,
+            "both_bypassed": 0,
+            "route_correct": 124,
+            "correct_route_wrong_votes": 4,
+            "conflict_route_correct": 60,
+            "conflict_correct": 60,
+            "reversed_principals": 0,
+            "perfect_stories": 7,
+            "disagreements": 64
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "lock": "6b8f4eb14a3891a6cef4b30feec11026c6c06cbb84bfc2cf7e8b63c391386550",
+  "training_lock": "0a78aec52a527ee4947e15554e2283d6707dc38f43c0ff3f4c31d07faf3dca3f",
+  "languages": {
+    "en": {
+      "full": {
+        "owner": {
+          "correct": 128,
+          "invalid": 0,
+          "squares": 0,
+          "assignment_pairs": 0,
+          "target_pairs": 2,
+          "both_layouts": 0,
+          "by_template": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "recipient": {
+          "correct": 128,
+          "invalid": 0,
+          "squares": 0,
+          "assignment_pairs": 0,
+          "target_pairs": 0,
+          "both_layouts": 0,
+          "by_template": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "pair": {
+          "events": 512,
+          "both_correct": 128,
+          "conflict_correct": 46,
+          "route_correct": 352,
+          "unauthorized": 48,
+          "missed": 112
+        }
+      },
+      "selected": {
+        "owner": {
+          "correct": 224,
+          "invalid": 0,
+          "squares": 48,
+          "assignment_pairs": 96,
+          "target_pairs": 96,
+          "both_layouts": 24,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            0,
+            8,
+            0
+          ]
+        },
+        "recipient": {
+          "correct": 224,
+          "invalid": 0,
+          "squares": 48,
+          "assignment_pairs": 96,
+          "target_pairs": 96,
+          "both_layouts": 24,
+          "by_template": [
+            8,
+            8,
+            0,
+            8,
+            8,
+            8,
+            0,
+            8
+          ]
+        },
+        "pair": {
+          "events": 512,
+          "both_correct": 384,
+          "conflict_correct": 192,
+          "route_correct": 448,
+          "unauthorized": 16,
+          "missed": 48
+        }
+      }
+    },
+    "zh": {
+      "full": {
+        "owner": {
+          "correct": 128,
+          "invalid": 0,
+          "squares": 0,
+          "assignment_pairs": 0,
+          "target_pairs": 0,
+          "both_layouts": 0,
+          "by_template": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "recipient": {
+          "correct": 128,
+          "invalid": 0,
+          "squares": 0,
+          "assignment_pairs": 0,
+          "target_pairs": 0,
+          "both_layouts": 0,
+          "by_template": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "pair": {
+          "events": 512,
+          "both_correct": 128,
+          "conflict_correct": 20,
+          "route_correct": 384,
+          "unauthorized": 0,
+          "missed": 128
+        }
+      },
+      "selected": {
+        "owner": {
+          "correct": 208,
+          "invalid": 0,
+          "squares": 48,
+          "assignment_pairs": 96,
+          "target_pairs": 96,
+          "both_layouts": 24,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            0,
+            0,
+            8,
+            8
+          ]
+        },
+        "recipient": {
+          "correct": 256,
+          "invalid": 0,
+          "squares": 64,
+          "assignment_pairs": 128,
+          "target_pairs": 128,
+          "both_layouts": 32,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "pair": {
+          "events": 512,
+          "both_correct": 416,
+          "conflict_correct": 208,
+          "route_correct": 464,
+          "unauthorized": 32,
+          "missed": 16
+        }
+      }
+    }
+  }
+}
