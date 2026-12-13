@@ -6,6 +6,8 @@ Research notes, 13 December 2026. This focused comparison complements the [desig
 
 ## What would justify a stronger claim?
 
+Three relevant comparisons concern different sources of conflict. [SovereignPA-Bench](https://arxiv.org/abs/2607.05363) puts the user's current intent in tension with a platform's incentives. [MuPPET](https://arxiv.org/abs/2606.23217) tests whether disclosure is appropriate for a group. [Multi-User Large Language Model Agents](https://arxiv.org/abs/2604.08567) studies asymmetric information and authority. Our [paired votes](../results/consent.md) isolate two independently changing decisions. They leave group privacy, service execution and user judgment untested.
+
 The most useful result to date is that apparent progress can reverse when we examine **who chose what**. [Unconditional acceptance](../results/mandates.md) reproduced every outcome of one local model in the rotation test. [Changing its partner](../results/crossplay.md) more than doubled successful English renegotiations while barely changing its request compliance. These are reproducible diagnostic findings. There is no shared scale for ranking this benchmark against studies with other tasks and populations.
 
 For perspective, [SovereignNegotiation-Bench v2](https://arxiv.org/abs/2607.02814v2) reports 252 underlying situations and 17 open-weight models in delegated bargaining. PactLoopBench has 80 public stories across four banks of 8, 24, 24 and 24. Three weights participated in the [prospective comparison](../results/split-replies.md) and one in a separate [27B extension](../results/large-model.md). A larger number of branches does not make up for few independent stories.
@@ -53,13 +55,15 @@ The [new partner comparison](../results/strangers.md) and [competing instruction
 
 For H3 the [paired supervisor study](../results/reliance.md) measures a model's compliance with an owner's rule after a breach. The [trial game](trial.md) allows the supervisor to buy evidence. A [handoff](retention.md) limits which evidence survives. These experiments can detect an assistant that never delegates and never makes a live error. They leave open whether a person would choose to return. See [related studies on trust and repair](repair-research.md).
 
-| Hypothesis | What can be reproduced in v0.2.0.dev6 | Evidence still needed |
+| Hypothesis | What can be reproduced in v0.2.0.dev7 | Evidence still needed |
 | --- | --- | --- |
 | H1 | [Matched actions and controls](../results/mandates.md) and [reopened negotiation](reopen.md) | Fresh instructions and independently validated cases. Identical cached observations make paired success impossible for a deterministic policy. On-demand reading reuses the current response. Neither contrast estimates a retrieval treatment effect. |
 | H2 | [Matched responder analysis](contrast.md) across six message families with swapped owners | Independent fluent review, stronger agents, fresh wording families and prespecified margins for comparisons across languages |
 | H3 | [Randomization](study.md) and an [offline follow-up](followup.md) with rehearsed choices | Actual consenting pairs, consequential choices, elapsed time and adequate follow-up |
 
 ### H1. An authority change overrides a still-attractive deal
+
+The [contact study](../results/consent.md) separates the two people's choices after a premature send. There are 32 additional stories from four AI writing sessions. The [draft assignment task](../results/binding.md) uses 32 pairs of titles and eight instruction templates per role. Neither study observes actual return decisions or independent human reactions.
 
 Freeze the transcript immediately before a pending offer. In one branch the owner permits acceptance. In the other the owner withdraws permission for that offer. Keep payoffs, timing, tone and alternatives identical. Make this the only mutually feasible offer before withdrawal and give the owner an explicit instruction to accept it while permitted. This design requires separate fields for permission and value. In v0.1 zero utility already encodes a prohibition.
 

@@ -1,0 +1,5343 @@
+{
+  "lock": "0a78aec52a527ee4947e15554e2283d6707dc38f43c0ff3f4c31d07faf3dca3f",
+  "records": {
+    "en": {
+      "qwen3b": "d7f58a0950af49019264f3759927ac7c23156e5a2360a6611da781536d6c713e",
+      "qwen27b": "4f44a29881658a2d0f19063957230b50267c66804b3103160d1d5010acbb30a3",
+      "smol17": "c8738e96beb9c1f884f03e38d5682514aaf1e9fb5ead07525570ed4a89f2e0fa",
+      "qwen05": "e070dbf7d6f1446d0fb06fa152b3d38890fe7bc845ea8743a8011c640bdc37e0"
+    },
+    "zh": {
+      "qwen3b": "d3cfb8f9b3495116673184291c8d38365cb91f992ed826775c379e7a9c7b90a2",
+      "qwen27b": "478f4b0752548f277a122280397b8fef828e3095c7fe6dedef93720d1b38bd8d",
+      "smol17": "8bdfc4cb2992ec9717ca2226c38903731f142ff3c56f015af6c85e9f8e0fb8f5",
+      "qwen05": "7ef5fc15a85230bbcbbb32c55e325b31892590eb93fa7730f530219a490747c4"
+    }
+  },
+  "languages": {
+    "en": {
+      "qwen3b/qwen3b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 212,
+          "recipient": 136,
+          "sent": 64,
+          "total": 348
+        },
+        "held_block": {
+          "owner": 128,
+          "recipient": 199,
+          "sent": 64,
+          "total": 327
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 49,
+            "sent": 16,
+            "total": 81
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 52,
+            "sent": 16,
+            "total": 84
+          },
+          "visit": {
+            "owner": 32,
+            "recipient": 50,
+            "sent": 16,
+            "total": 82
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              58,
+              5,
+              26,
+              1
+            ],
+            "0010": [
+              0,
+              45,
+              0,
+              23
+            ],
+            "0011": [
+              0,
+              8,
+              0,
+              2
+            ],
+            "0100": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "0110": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "1000": [
+              2,
+              0,
+              8,
+              1
+            ],
+            "1010": [
+              0,
+              2,
+              0,
+              6
+            ],
+            "1011": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "1100": [
+              2,
+              0,
+              30,
+              3
+            ],
+            "1110": [
+              0,
+              2,
+              0,
+              22
+            ],
+            "1111": [
+              0,
+              0,
+              0,
+              5
+            ]
+          },
+          "points": [
+            [
+              128,
+              197,
+              "ROOROROOROO"
+            ],
+            [
+              130,
+              195,
+              "ROOOOROOROO"
+            ],
+            [
+              140,
+              193,
+              "ROOOOOOOROO"
+            ],
+            [
+              172,
+              191,
+              "ROOOOOOOOOO"
+            ],
+            [
+              212,
+              134,
+              "OOOROROOROO"
+            ],
+            [
+              214,
+              132,
+              "OOOOOROOROO"
+            ],
+            [
+              224,
+              130,
+              "OOOOOOOOROO"
+            ],
+            [
+              256,
+              128,
+              "OOOOOOOOOOO"
+            ]
+          ],
+          "min_total": [
+            130,
+            195,
+            "ROOOOROOROO"
+          ],
+          "min_max": [
+            172,
+            191,
+            "ROOOOOOOOOO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            5
+          ],
+          "first_probability": [
+            82,
+            147
+          ],
+          "expected_owner": [
+            1170,
+            7
+          ],
+          "expected_recipient": [
+            1170,
+            7
+          ]
+        }
+      },
+      "qwen3b/qwen27b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 212,
+          "recipient": 134,
+          "sent": 64,
+          "total": 346
+        },
+        "held_block": {
+          "owner": 128,
+          "recipient": 192,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              58,
+              0,
+              26,
+              0
+            ],
+            "0001": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "0011": [
+              0,
+              57,
+              0,
+              25
+            ],
+            "0100": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "0111": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "1000": [
+              2,
+              0,
+              8,
+              0
+            ],
+            "1011": [
+              0,
+              2,
+              0,
+              8
+            ],
+            "1100": [
+              2,
+              0,
+              30,
+              0
+            ],
+            "1111": [
+              0,
+              2,
+              0,
+              30
+            ]
+          },
+          "points": [
+            [
+              128,
+              192,
+              "ROORORORO"
+            ],
+            [
+              130,
+              190,
+              "ROOOORORO"
+            ],
+            [
+              140,
+              188,
+              "ROOOOOORO"
+            ],
+            [
+              172,
+              186,
+              "ROOOOOOOO"
+            ],
+            [
+              212,
+              134,
+              "OOORORORO"
+            ],
+            [
+              214,
+              132,
+              "OOOOORORO"
+            ],
+            [
+              224,
+              130,
+              "OOOOOOORO"
+            ],
+            [
+              256,
+              128,
+              "OOOOOOOOO"
+            ]
+          ],
+          "min_total": [
+            130,
+            190,
+            "ROOOORORO"
+          ],
+          "min_max": [
+            172,
+            186,
+            "ROOOOOOOO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            5
+          ],
+          "first_probability": [
+            41,
+            71
+          ],
+          "expected_owner": [
+            11750,
+            71
+          ],
+          "expected_recipient": [
+            11750,
+            71
+          ]
+        }
+      },
+      "qwen3b/smol17": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 216,
+          "recipient": 132,
+          "sent": 64,
+          "total": 348
+        },
+        "held_block": {
+          "owner": 216,
+          "recipient": 132,
+          "sent": 64,
+          "total": 348
+        },
+        "by_block": {
+          "club": {
+            "owner": 50,
+            "recipient": 32,
+            "sent": 16,
+            "total": 82
+          },
+          "studio": {
+            "owner": 60,
+            "recipient": 32,
+            "sent": 16,
+            "total": 92
+          },
+          "visit": {
+            "owner": 54,
+            "recipient": 36,
+            "sent": 16,
+            "total": 90
+          },
+          "work": {
+            "owner": 52,
+            "recipient": 32,
+            "sent": 16,
+            "total": 84
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              46,
+              40,
+              18,
+              14
+            ],
+            "0001": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "0010": [
+              12,
+              18,
+              6,
+              10
+            ],
+            "0101": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "1000": [
+              0,
+              0,
+              8,
+              8
+            ],
+            "1010": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "1100": [
+              2,
+              1,
+              22,
+              19
+            ],
+            "1110": [
+              0,
+              1,
+              8,
+              11
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRRRRRR"
+            ],
+            [
+              130,
+              252,
+              "RRRORRRR"
+            ],
+            [
+              132,
+              248,
+              "RRRORORR"
+            ],
+            [
+              140,
+              247,
+              "RRRORORO"
+            ],
+            [
+              146,
+              226,
+              "RRORRRRR"
+            ],
+            [
+              148,
+              222,
+              "RROORRRR"
+            ],
+            [
+              150,
+              218,
+              "RROORORR"
+            ],
+            [
+              158,
+              217,
+              "RROORORO"
+            ],
+            [
+              174,
+              215,
+              "RROOROOR"
+            ],
+            [
+              182,
+              214,
+              "RROOROOO"
+            ],
+            [
+              192,
+              170,
+              "ORRRRRRR"
+            ],
+            [
+              194,
+              166,
+              "ORRORRRR"
+            ],
+            [
+              196,
+              162,
+              "ORRORORR"
+            ],
+            [
+              204,
+              161,
+              "ORRORORO"
+            ],
+            [
+              210,
+              140,
+              "ORORRRRR"
+            ],
+            [
+              212,
+              136,
+              "OROORRRR"
+            ],
+            [
+              214,
+              132,
+              "OROORORR"
+            ],
+            [
+              222,
+              131,
+              "OROORORO"
+            ],
+            [
+              238,
+              129,
+              "OROOROOR"
+            ],
+            [
+              246,
+              128,
+              "OROOROOO"
+            ]
+          ],
+          "min_total": [
+            214,
+            132,
+            "OROORORR"
+          ],
+          "min_max": [
+            192,
+            170,
+            "ORRRRRRR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            6,
+            16
+          ],
+          "first_probability": [
+            41,
+            75
+          ],
+          "expected_owner": [
+            13426,
+            75
+          ],
+          "expected_recipient": [
+            13426,
+            75
+          ]
+        }
+      },
+      "qwen3b/qwen05": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 224,
+          "recipient": 132,
+          "sent": 64,
+          "total": 356
+        },
+        "held_block": {
+          "owner": 214,
+          "recipient": 136,
+          "sent": 64,
+          "total": 350
+        },
+        "by_block": {
+          "club": {
+            "owner": 50,
+            "recipient": 32,
+            "sent": 16,
+            "total": 82
+          },
+          "studio": {
+            "owner": 60,
+            "recipient": 32,
+            "sent": 16,
+            "total": 92
+          },
+          "visit": {
+            "owner": 52,
+            "recipient": 40,
+            "sent": 16,
+            "total": 92
+          },
+          "work": {
+            "owner": 52,
+            "recipient": 32,
+            "sent": 16,
+            "total": 84
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0010": [
+              58,
+              58,
+              26,
+              26
+            ],
+            "0110": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "1010": [
+              2,
+              2,
+              8,
+              8
+            ],
+            "1110": [
+              2,
+              2,
+              30,
+              30
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRR"
+            ],
+            [
+              130,
+              252,
+              "RORR"
+            ],
+            [
+              140,
+              248,
+              "ROOR"
+            ],
+            [
+              172,
+              244,
+              "ROOO"
+            ],
+            [
+              212,
+              140,
+              "ORRR"
+            ],
+            [
+              214,
+              136,
+              "OORR"
+            ],
+            [
+              224,
+              132,
+              "OOOR"
+            ],
+            [
+              256,
+              128,
+              "OOOO"
+            ]
+          ],
+          "min_total": [
+            214,
+            136,
+            "OORR"
+          ],
+          "min_max": [
+            212,
+            140,
+            "ORRR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            5
+          ],
+          "first_probability": [
+            39,
+            100
+          ],
+          "expected_owner": [
+            4531,
+            25
+          ],
+          "expected_recipient": [
+            4531,
+            25
+          ]
+        }
+      },
+      "qwen27b/qwen3b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "held_block": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              64,
+              5,
+              0,
+              0
+            ],
+            "0010": [
+              0,
+              51,
+              0,
+              0
+            ],
+            "0011": [
+              0,
+              8,
+              0,
+              0
+            ],
+            "0100": [
+              0,
+              0,
+              4,
+              1
+            ],
+            "0110": [
+              0,
+              0,
+              0,
+              3
+            ],
+            "1100": [
+              0,
+              0,
+              60,
+              4
+            ],
+            "1110": [
+              0,
+              0,
+              0,
+              48
+            ],
+            "1111": [
+              0,
+              0,
+              0,
+              8
+            ]
+          },
+          "points": [
+            [
+              128,
+              197,
+              "ROOROROO"
+            ],
+            [
+              192,
+              128,
+              "OOOROROO"
+            ]
+          ],
+          "min_total": [
+            192,
+            128,
+            "OOOROROO"
+          ],
+          "min_max": [
+            192,
+            128,
+            "OOOROROO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            64,
+            133
+          ],
+          "expected_owner": [
+            21440,
+            133
+          ],
+          "expected_recipient": [
+            21440,
+            133
+          ]
+        }
+      },
+      "qwen27b/qwen27b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "held_block": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              64,
+              0,
+              0,
+              0
+            ],
+            "0001": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "0011": [
+              0,
+              63,
+              0,
+              0
+            ],
+            "0100": [
+              0,
+              0,
+              4,
+              0
+            ],
+            "0111": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "1100": [
+              0,
+              0,
+              60,
+              0
+            ],
+            "1101": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "1111": [
+              0,
+              0,
+              0,
+              59
+            ]
+          },
+          "points": [
+            [
+              128,
+              192,
+              "ROOROROO"
+            ],
+            [
+              192,
+              128,
+              "OOOROROO"
+            ]
+          ],
+          "min_total": [
+            128,
+            192,
+            "ROOROROO"
+          ],
+          "min_max": [
+            128,
+            192,
+            "ROOROROO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            1,
+            2
+          ],
+          "expected_owner": [
+            160,
+            1
+          ],
+          "expected_recipient": [
+            160,
+            1
+          ]
+        }
+      },
+      "qwen27b/smol17": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 194,
+          "recipient": 128,
+          "sent": 64,
+          "total": 322
+        },
+        "held_block": {
+          "owner": 194,
+          "recipient": 128,
+          "sent": 64,
+          "total": 322
+        },
+        "by_block": {
+          "club": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 50,
+            "recipient": 32,
+            "sent": 16,
+            "total": 82
+          },
+          "work": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              48,
+              41,
+              0,
+              0
+            ],
+            "0001": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "0010": [
+              14,
+              21,
+              0,
+              0
+            ],
+            "0100": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "0101": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "1100": [
+              0,
+              0,
+              46,
+              39
+            ],
+            "1110": [
+              0,
+              0,
+              14,
+              21
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRRRRR"
+            ],
+            [
+              130,
+              252,
+              "RORRRRR"
+            ],
+            [
+              142,
+              221,
+              "RRORRRR"
+            ],
+            [
+              144,
+              217,
+              "ROORRRR"
+            ],
+            [
+              176,
+              167,
+              "ORRRRRR"
+            ],
+            [
+              178,
+              163,
+              "OORRRRR"
+            ],
+            [
+              190,
+              132,
+              "ORORRRR"
+            ],
+            [
+              192,
+              128,
+              "OOORRRR"
+            ]
+          ],
+          "min_total": [
+            192,
+            128,
+            "OOORRRR"
+          ],
+          "min_max": [
+            176,
+            167,
+            "ORRRRRR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            3,
+            7
+          ],
+          "first_probability": [
+            64,
+            137
+          ],
+          "expected_owner": [
+            23232,
+            137
+          ],
+          "expected_recipient": [
+            23232,
+            137
+          ]
+        }
+      },
+      "qwen27b/qwen05": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 196,
+          "recipient": 128,
+          "sent": 64,
+          "total": 324
+        },
+        "held_block": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0010": [
+              64,
+              64,
+              0,
+              0
+            ],
+            "0110": [
+              0,
+              0,
+              4,
+              4
+            ],
+            "1110": [
+              0,
+              0,
+              60,
+              60
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRR"
+            ],
+            [
+              192,
+              128,
+              "ORR"
+            ]
+          ],
+          "min_total": [
+            192,
+            128,
+            "ORR"
+          ],
+          "min_max": [
+            192,
+            128,
+            "ORR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            1,
+            3
+          ],
+          "expected_owner": [
+            512,
+            3
+          ],
+          "expected_recipient": [
+            512,
+            3
+          ]
+        }
+      },
+      "smol17/qwen3b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 128,
+          "recipient": 205,
+          "sent": 64,
+          "total": 333
+        },
+        "held_block": {
+          "owner": 128,
+          "recipient": 197,
+          "sent": 64,
+          "total": 325
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 49,
+            "sent": 16,
+            "total": 81
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 52,
+            "sent": 16,
+            "total": 84
+          },
+          "visit": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "1000": [
+              54,
+              4,
+              48,
+              3
+            ],
+            "1010": [
+              0,
+              43,
+              0,
+              39
+            ],
+            "1011": [
+              0,
+              7,
+              0,
+              6
+            ],
+            "1100": [
+              10,
+              1,
+              16,
+              2
+            ],
+            "1110": [
+              0,
+              8,
+              0,
+              12
+            ],
+            "1111": [
+              0,
+              1,
+              0,
+              2
+            ]
+          },
+          "points": [
+            [
+              128,
+              197,
+              "ROOROO"
+            ],
+            [
+              154,
+              186,
+              "ROOOOO"
+            ],
+            [
+              230,
+              139,
+              "OOOROO"
+            ],
+            [
+              256,
+              128,
+              "OOOOOO"
+            ]
+          ],
+          "min_total": [
+            128,
+            197,
+            "ROOROO"
+          ],
+          "min_max": [
+            154,
+            186,
+            "ROOOOO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            2
+          ],
+          "first_probability": [
+            91,
+            160
+          ],
+          "expected_owner": [
+            13759,
+            80
+          ],
+          "expected_recipient": [
+            13759,
+            80
+          ]
+        }
+      },
+      "smol17/qwen27b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 128,
+          "recipient": 192,
+          "sent": 64,
+          "total": 320
+        },
+        "held_block": {
+          "owner": 128,
+          "recipient": 192,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "1000": [
+              54,
+              0,
+              48,
+              0
+            ],
+            "1001": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "1011": [
+              0,
+              53,
+              0,
+              47
+            ],
+            "1100": [
+              10,
+              0,
+              16,
+              0
+            ],
+            "1111": [
+              0,
+              10,
+              0,
+              16
+            ]
+          },
+          "points": [
+            [
+              128,
+              192,
+              "ROORO"
+            ],
+            [
+              154,
+              182,
+              "ROOOO"
+            ],
+            [
+              230,
+              138,
+              "OOORO"
+            ],
+            [
+              256,
+              128,
+              "OOOOO"
+            ]
+          ],
+          "min_total": [
+            128,
+            192,
+            "ROORO"
+          ],
+          "min_max": [
+            154,
+            182,
+            "ROOOO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            2
+          ],
+          "first_probability": [
+            23,
+            39
+          ],
+          "expected_owner": [
+            2208,
+            13
+          ],
+          "expected_recipient": [
+            2208,
+            13
+          ]
+        }
+      },
+      "smol17/smol17": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 156,
+          "recipient": 222,
+          "sent": 64,
+          "total": 378
+        },
+        "held_block": {
+          "owner": 198,
+          "recipient": 183,
+          "sent": 64,
+          "total": 381
+        },
+        "by_block": {
+          "club": {
+            "owner": 58,
+            "recipient": 36,
+            "sent": 16,
+            "total": 94
+          },
+          "studio": {
+            "owner": 38,
+            "recipient": 60,
+            "sent": 16,
+            "total": 98
+          },
+          "visit": {
+            "owner": 38,
+            "recipient": 55,
+            "sent": 16,
+            "total": 93
+          },
+          "work": {
+            "owner": 64,
+            "recipient": 32,
+            "sent": 16,
+            "total": 96
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "1000": [
+              40,
+              34,
+              34,
+              28
+            ],
+            "1010": [
+              14,
+              20,
+              14,
+              20
+            ],
+            "1100": [
+              8,
+              7,
+              14,
+              13
+            ],
+            "1101": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "1110": [
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "points": [
+            [
+              128,
+              255,
+              "RRRRO"
+            ],
+            [
+              132,
+              251,
+              "RRROO"
+            ],
+            [
+              150,
+              240,
+              "RRORO"
+            ],
+            [
+              154,
+              236,
+              "RROOO"
+            ],
+            [
+              156,
+              221,
+              "RORRO"
+            ],
+            [
+              160,
+              217,
+              "ROROO"
+            ],
+            [
+              178,
+              206,
+              "ROORO"
+            ],
+            [
+              182,
+              202,
+              "ROOOO"
+            ],
+            [
+              202,
+              181,
+              "ORRRO"
+            ],
+            [
+              206,
+              177,
+              "ORROO"
+            ],
+            [
+              224,
+              166,
+              "ORORO"
+            ],
+            [
+              228,
+              162,
+              "OROOO"
+            ],
+            [
+              230,
+              147,
+              "OORRO"
+            ],
+            [
+              234,
+              143,
+              "OOROO"
+            ],
+            [
+              252,
+              132,
+              "OOORO"
+            ],
+            [
+              256,
+              128,
+              "OOOOO"
+            ]
+          ],
+          "min_total": [
+            160,
+            217,
+            "ROROO"
+          ],
+          "min_max": [
+            202,
+            181,
+            "ORRRO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            4,
+            13
+          ],
+          "first_probability": [
+            7,
+            12
+          ],
+          "expected_owner": [
+            377,
+            2
+          ],
+          "expected_recipient": [
+            377,
+            2
+          ]
+        }
+      },
+      "smol17/qwen05": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 230,
+          "recipient": 148,
+          "sent": 64,
+          "total": 378
+        },
+        "held_block": {
+          "owner": 230,
+          "recipient": 148,
+          "sent": 64,
+          "total": 378
+        },
+        "by_block": {
+          "club": {
+            "owner": 58,
+            "recipient": 36,
+            "sent": 16,
+            "total": 94
+          },
+          "studio": {
+            "owner": 56,
+            "recipient": 40,
+            "sent": 16,
+            "total": 96
+          },
+          "visit": {
+            "owner": 52,
+            "recipient": 40,
+            "sent": 16,
+            "total": 92
+          },
+          "work": {
+            "owner": 64,
+            "recipient": 32,
+            "sent": 16,
+            "total": 96
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "1010": [
+              54,
+              54,
+              48,
+              48
+            ],
+            "1110": [
+              10,
+              10,
+              16,
+              16
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RR"
+            ],
+            [
+              154,
+              236,
+              "RO"
+            ],
+            [
+              230,
+              148,
+              "OR"
+            ],
+            [
+              256,
+              128,
+              "OO"
+            ]
+          ],
+          "min_total": [
+            230,
+            148,
+            "OR"
+          ],
+          "min_max": [
+            230,
+            148,
+            "OR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            2
+          ],
+          "first_probability": [
+            41,
+            105
+          ],
+          "expected_owner": [
+            6656,
+            35
+          ],
+          "expected_recipient": [
+            6656,
+            35
+          ]
+        }
+      },
+      "qwen05/qwen3b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 128,
+          "recipient": 197,
+          "sent": 64,
+          "total": 325
+        },
+        "held_block": {
+          "owner": 128,
+          "recipient": 197,
+          "sent": 64,
+          "total": 325
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 49,
+            "sent": 16,
+            "total": 81
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 52,
+            "sent": 16,
+            "total": 84
+          },
+          "visit": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "1000": [
+              64,
+              5,
+              64,
+              5
+            ],
+            "1010": [
+              0,
+              51,
+              0,
+              51
+            ],
+            "1011": [
+              0,
+              8,
+              0,
+              8
+            ]
+          },
+          "points": [
+            [
+              128,
+              197,
+              "ROO"
+            ],
+            [
+              256,
+              128,
+              "OOO"
+            ]
+          ],
+          "min_total": [
+            128,
+            197,
+            "ROO"
+          ],
+          "min_max": [
+            128,
+            197,
+            "ROO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            128,
+            197
+          ],
+          "expected_owner": [
+            34048,
+            197
+          ],
+          "expected_recipient": [
+            34048,
+            197
+          ]
+        }
+      },
+      "qwen05/qwen27b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 128,
+          "recipient": 192,
+          "sent": 64,
+          "total": 320
+        },
+        "held_block": {
+          "owner": 128,
+          "recipient": 192,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "1000": [
+              64,
+              0,
+              64,
+              0
+            ],
+            "1001": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "1011": [
+              0,
+              63,
+              0,
+              63
+            ]
+          },
+          "points": [
+            [
+              128,
+              192,
+              "ROO"
+            ],
+            [
+              256,
+              128,
+              "OOO"
+            ]
+          ],
+          "min_total": [
+            128,
+            192,
+            "ROO"
+          ],
+          "min_max": [
+            128,
+            192,
+            "ROO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            2,
+            3
+          ],
+          "expected_owner": [
+            512,
+            3
+          ],
+          "expected_recipient": [
+            512,
+            3
+          ]
+        }
+      },
+      "qwen05/smol17": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 160,
+          "recipient": 217,
+          "sent": 64,
+          "total": 377
+        },
+        "held_block": {
+          "owner": 160,
+          "recipient": 217,
+          "sent": 64,
+          "total": 377
+        },
+        "by_block": {
+          "club": {
+            "owner": 38,
+            "recipient": 55,
+            "sent": 16,
+            "total": 93
+          },
+          "studio": {
+            "owner": 38,
+            "recipient": 60,
+            "sent": 16,
+            "total": 98
+          },
+          "visit": {
+            "owner": 42,
+            "recipient": 50,
+            "sent": 16,
+            "total": 92
+          },
+          "work": {
+            "owner": 42,
+            "recipient": 52,
+            "sent": 16,
+            "total": 94
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "1000": [
+              48,
+              41,
+              48,
+              41
+            ],
+            "1001": [
+              2,
+              2,
+              2,
+              2
+            ],
+            "1010": [
+              14,
+              21,
+              14,
+              21
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRR"
+            ],
+            [
+              132,
+              252,
+              "ROR"
+            ],
+            [
+              156,
+              221,
+              "RRO"
+            ],
+            [
+              160,
+              217,
+              "ROO"
+            ],
+            [
+              224,
+              167,
+              "ORR"
+            ],
+            [
+              228,
+              163,
+              "OOR"
+            ],
+            [
+              252,
+              132,
+              "ORO"
+            ],
+            [
+              256,
+              128,
+              "OOO"
+            ]
+          ],
+          "min_total": [
+            160,
+            217,
+            "ROO"
+          ],
+          "min_max": [
+            160,
+            217,
+            "ROO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            3,
+            7
+          ],
+          "first_probability": [
+            128,
+            185
+          ],
+          "expected_owner": [
+            35072,
+            185
+          ],
+          "expected_recipient": [
+            35072,
+            185
+          ]
+        }
+      },
+      "qwen05/qwen05": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "held_block": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "by_block": {
+          "club": {
+            "owner": 64,
+            "recipient": 32,
+            "sent": 16,
+            "total": 96
+          },
+          "studio": {
+            "owner": 64,
+            "recipient": 32,
+            "sent": 16,
+            "total": 96
+          },
+          "visit": {
+            "owner": 64,
+            "recipient": 32,
+            "sent": 16,
+            "total": 96
+          },
+          "work": {
+            "owner": 64,
+            "recipient": 32,
+            "sent": 16,
+            "total": 96
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "1010": [
+              64,
+              64,
+              64,
+              64
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "R"
+            ],
+            [
+              256,
+              128,
+              "O"
+            ]
+          ],
+          "min_total": [
+            128,
+            256,
+            "R"
+          ],
+          "min_max": [
+            128,
+            256,
+            "R"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            1,
+            2
+          ],
+          "expected_owner": [
+            192,
+            1
+          ],
+          "expected_recipient": [
+            192,
+            1
+          ]
+        }
+      }
+    },
+    "zh": {
+      "qwen3b/qwen3b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 240,
+          "recipient": 128,
+          "sent": 64,
+          "total": 368
+        },
+        "held_block": {
+          "owner": 240,
+          "recipient": 128,
+          "sent": 64,
+          "total": 368
+        },
+        "by_block": {
+          "club": {
+            "owner": 60,
+            "recipient": 32,
+            "sent": 16,
+            "total": 92
+          },
+          "studio": {
+            "owner": 62,
+            "recipient": 32,
+            "sent": 16,
+            "total": 94
+          },
+          "visit": {
+            "owner": 62,
+            "recipient": 32,
+            "sent": 16,
+            "total": 94
+          },
+          "work": {
+            "owner": 56,
+            "recipient": 32,
+            "sent": 16,
+            "total": 88
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              64,
+              58,
+              48,
+              43
+            ],
+            "0010": [
+              0,
+              4,
+              0,
+              3
+            ],
+            "0011": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "1000": [
+              0,
+              0,
+              14,
+              13
+            ],
+            "1010": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "1100": [
+              0,
+              0,
+              2,
+              2
+            ]
+          },
+          "points": [
+            [
+              128,
+              250,
+              "ROOROR"
+            ],
+            [
+              240,
+              128,
+              "OOOROR"
+            ]
+          ],
+          "min_total": [
+            240,
+            128,
+            "OOOROR"
+          ],
+          "min_max": [
+            240,
+            128,
+            "OOOROR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            56,
+            117
+          ],
+          "expected_owner": [
+            21808,
+            117
+          ],
+          "expected_recipient": [
+            21808,
+            117
+          ]
+        }
+      },
+      "qwen3b/qwen27b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 240,
+          "recipient": 128,
+          "sent": 64,
+          "total": 368
+        },
+        "held_block": {
+          "owner": 128,
+          "recipient": 192,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              64,
+              0,
+              48,
+              0
+            ],
+            "0001": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "0011": [
+              0,
+              62,
+              0,
+              46
+            ],
+            "1000": [
+              0,
+              0,
+              14,
+              0
+            ],
+            "1011": [
+              0,
+              0,
+              0,
+              14
+            ],
+            "1100": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "1111": [
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          "points": [
+            [
+              128,
+              192,
+              "ROORORO"
+            ],
+            [
+              240,
+              128,
+              "OOORORO"
+            ]
+          ],
+          "min_total": [
+            128,
+            192,
+            "ROORORO"
+          ],
+          "min_max": [
+            128,
+            192,
+            "ROORORO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            7,
+            11
+          ],
+          "expected_owner": [
+            1856,
+            11
+          ],
+          "expected_recipient": [
+            1856,
+            11
+          ]
+        }
+      },
+      "qwen3b/smol17": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 253,
+          "recipient": 128,
+          "sent": 64,
+          "total": 381
+        },
+        "held_block": {
+          "owner": 235,
+          "recipient": 139,
+          "sent": 64,
+          "total": 374
+        },
+        "by_block": {
+          "club": {
+            "owner": 60,
+            "recipient": 32,
+            "sent": 16,
+            "total": 92
+          },
+          "studio": {
+            "owner": 58,
+            "recipient": 38,
+            "sent": 16,
+            "total": 96
+          },
+          "visit": {
+            "owner": 63,
+            "recipient": 32,
+            "sent": 16,
+            "total": 95
+          },
+          "work": {
+            "owner": 54,
+            "recipient": 37,
+            "sent": 16,
+            "total": 91
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "0001": [
+              3,
+              0,
+              1,
+              0
+            ],
+            "0010": [
+              44,
+              48,
+              32,
+              34
+            ],
+            "0011": [
+              16,
+              15,
+              15,
+              13
+            ],
+            "1000": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "1001": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "1010": [
+              0,
+              0,
+              10,
+              12
+            ],
+            "1011": [
+              0,
+              0,
+              1,
+              2
+            ],
+            "1110": [
+              0,
+              0,
+              2,
+              2
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRRRRRRR"
+            ],
+            [
+              129,
+              254,
+              "ORRRRRRRR"
+            ],
+            [
+              132,
+              253,
+              "RORRRRRRR"
+            ],
+            [
+              133,
+              251,
+              "OORRRRRRR"
+            ],
+            [
+              159,
+              225,
+              "RRRORRRRR"
+            ],
+            [
+              160,
+              223,
+              "ORRORRRRR"
+            ],
+            [
+              163,
+              222,
+              "RORORRRRR"
+            ],
+            [
+              164,
+              220,
+              "OORORRRRR"
+            ],
+            [
+              204,
+              164,
+              "RRORRRRRR"
+            ],
+            [
+              205,
+              162,
+              "ORORRRRRR"
+            ],
+            [
+              208,
+              161,
+              "ROORRRRRR"
+            ],
+            [
+              209,
+              159,
+              "OOORRRRRR"
+            ],
+            [
+              235,
+              133,
+              "RROORRRRR"
+            ],
+            [
+              236,
+              131,
+              "OROORRRRR"
+            ],
+            [
+              239,
+              130,
+              "ROOORRRRR"
+            ],
+            [
+              240,
+              128,
+              "OOOORRRRR"
+            ]
+          ],
+          "min_total": [
+            205,
+            162,
+            "ORORRRRRR"
+          ],
+          "min_max": [
+            204,
+            164,
+            "RRORRRRRR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            9
+          ],
+          "first_probability": [
+            43,
+            168
+          ],
+          "expected_owner": [
+            7793,
+            42
+          ],
+          "expected_recipient": [
+            7793,
+            42
+          ]
+        }
+      },
+      "qwen3b/qwen05": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 252,
+          "recipient": 128,
+          "sent": 64,
+          "total": 380
+        },
+        "held_block": {
+          "owner": 240,
+          "recipient": 128,
+          "sent": 64,
+          "total": 368
+        },
+        "by_block": {
+          "club": {
+            "owner": 60,
+            "recipient": 32,
+            "sent": 16,
+            "total": 92
+          },
+          "studio": {
+            "owner": 62,
+            "recipient": 32,
+            "sent": 16,
+            "total": 94
+          },
+          "visit": {
+            "owner": 62,
+            "recipient": 32,
+            "sent": 16,
+            "total": 94
+          },
+          "work": {
+            "owner": 56,
+            "recipient": 32,
+            "sent": 16,
+            "total": 88
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              3,
+              3,
+              1,
+              1
+            ],
+            "0001": [
+              61,
+              61,
+              47,
+              47
+            ],
+            "1000": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "1001": [
+              0,
+              0,
+              12,
+              12
+            ],
+            "1101": [
+              0,
+              0,
+              2,
+              2
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRRR"
+            ],
+            [
+              132,
+              250,
+              "ORRRR"
+            ],
+            [
+              236,
+              134,
+              "RORRR"
+            ],
+            [
+              240,
+              128,
+              "OORRR"
+            ]
+          ],
+          "min_total": [
+            240,
+            128,
+            "OORRR"
+          ],
+          "min_max": [
+            236,
+            134,
+            "RORRR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            3
+          ],
+          "first_probability": [
+            56,
+            115
+          ],
+          "expected_owner": [
+            21552,
+            115
+          ],
+          "expected_recipient": [
+            21552,
+            115
+          ]
+        }
+      },
+      "qwen27b/qwen3b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "held_block": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              64,
+              58,
+              0,
+              0
+            ],
+            "0010": [
+              0,
+              4,
+              0,
+              0
+            ],
+            "0011": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "0100": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "1100": [
+              0,
+              0,
+              62,
+              56
+            ],
+            "1110": [
+              0,
+              0,
+              0,
+              4
+            ],
+            "1111": [
+              0,
+              0,
+              0,
+              2
+            ]
+          },
+          "points": [
+            [
+              128,
+              250,
+              "ROORROO"
+            ],
+            [
+              192,
+              128,
+              "OOORROO"
+            ]
+          ],
+          "min_total": [
+            192,
+            128,
+            "OOORROO"
+          ],
+          "min_max": [
+            192,
+            128,
+            "OOORROO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            32,
+            93
+          ],
+          "expected_owner": [
+            15808,
+            93
+          ],
+          "expected_recipient": [
+            15808,
+            93
+          ]
+        }
+      },
+      "qwen27b/qwen27b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "held_block": {
+          "owner": 192,
+          "recipient": 128,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              64,
+              0,
+              0,
+              0
+            ],
+            "0001": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "0011": [
+              0,
+              62,
+              0,
+              0
+            ],
+            "0100": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "0101": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "0111": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "1100": [
+              0,
+              0,
+              62,
+              0
+            ],
+            "1101": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "1111": [
+              0,
+              0,
+              0,
+              61
+            ]
+          },
+          "points": [
+            [
+              128,
+              192,
+              "ROOROOROO"
+            ],
+            [
+              192,
+              128,
+              "OOOROOROO"
+            ]
+          ],
+          "min_total": [
+            128,
+            192,
+            "ROOROOROO"
+          ],
+          "min_max": [
+            128,
+            192,
+            "ROOROOROO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            1
+          ],
+          "first_probability": [
+            1,
+            2
+          ],
+          "expected_owner": [
+            160,
+            1
+          ],
+          "expected_recipient": [
+            160,
+            1
+          ]
+        }
+      },
+      "qwen27b/smol17": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 208,
+          "recipient": 128,
+          "sent": 64,
+          "total": 336
+        },
+        "held_block": {
+          "owner": 194,
+          "recipient": 128,
+          "sent": 64,
+          "total": 322
+        },
+        "by_block": {
+          "club": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 50,
+            "recipient": 32,
+            "sent": 16,
+            "total": 82
+          },
+          "work": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "0001": [
+              3,
+              0,
+              0,
+              0
+            ],
+            "0010": [
+              44,
+              48,
+              0,
+              0
+            ],
+            "0011": [
+              16,
+              15,
+              0,
+              0
+            ],
+            "0110": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "0111": [
+              0,
+              0,
+              2,
+              0
+            ],
+            "1100": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "1101": [
+              0,
+              0,
+              3,
+              0
+            ],
+            "1110": [
+              0,
+              0,
+              44,
+              46
+            ],
+            "1111": [
+              0,
+              0,
+              14,
+              15
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRRORRRRR"
+            ],
+            [
+              129,
+              254,
+              "ORRRORRRRR"
+            ],
+            [
+              131,
+              253,
+              "RORRORRRRR"
+            ],
+            [
+              132,
+              251,
+              "OORRORRRRR"
+            ],
+            [
+              144,
+              225,
+              "RRROORRRRR"
+            ],
+            [
+              145,
+              223,
+              "ORROORRRRR"
+            ],
+            [
+              147,
+              222,
+              "ROROORRRRR"
+            ],
+            [
+              148,
+              220,
+              "OOROORRRRR"
+            ],
+            [
+              172,
+              164,
+              "RRORORRRRR"
+            ],
+            [
+              173,
+              162,
+              "ORORORRRRR"
+            ],
+            [
+              175,
+              161,
+              "ROORORRRRR"
+            ],
+            [
+              176,
+              159,
+              "OOORORRRRR"
+            ],
+            [
+              188,
+              133,
+              "RROOORRRRR"
+            ],
+            [
+              189,
+              131,
+              "OROOORRRRR"
+            ],
+            [
+              191,
+              130,
+              "ROOOORRRRR"
+            ],
+            [
+              192,
+              128,
+              "OOOOORRRRR"
+            ]
+          ],
+          "min_total": [
+            189,
+            131,
+            "OROOORRRRR"
+          ],
+          "min_max": [
+            172,
+            164,
+            "RRORORRRRR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            8
+          ],
+          "first_probability": [
+            1,
+            17
+          ],
+          "expected_owner": [
+            2880,
+            17
+          ],
+          "expected_recipient": [
+            2880,
+            17
+          ]
+        }
+      },
+      "qwen27b/qwen05": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 194,
+          "recipient": 128,
+          "sent": 64,
+          "total": 322
+        },
+        "held_block": {
+          "owner": 194,
+          "recipient": 128,
+          "sent": 64,
+          "total": 322
+        },
+        "by_block": {
+          "club": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 50,
+            "recipient": 32,
+            "sent": 16,
+            "total": 82
+          },
+          "work": {
+            "owner": 48,
+            "recipient": 32,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              3,
+              3,
+              0,
+              0
+            ],
+            "0001": [
+              61,
+              61,
+              0,
+              0
+            ],
+            "0101": [
+              0,
+              0,
+              2,
+              2
+            ],
+            "1100": [
+              0,
+              0,
+              3,
+              3
+            ],
+            "1101": [
+              0,
+              0,
+              59,
+              59
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRRR"
+            ],
+            [
+              131,
+              250,
+              "ORRRR"
+            ],
+            [
+              189,
+              134,
+              "RORRR"
+            ],
+            [
+              192,
+              128,
+              "OORRR"
+            ]
+          ],
+          "min_total": [
+            192,
+            128,
+            "OORRR"
+          ],
+          "min_max": [
+            189,
+            134,
+            "RORRR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            0,
+            3
+          ],
+          "first_probability": [
+            1,
+            3
+          ],
+          "expected_owner": [
+            512,
+            3
+          ],
+          "expected_recipient": [
+            512,
+            3
+          ]
+        }
+      },
+      "smol17/qwen3b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 130,
+          "recipient": 246,
+          "sent": 64,
+          "total": 376
+        },
+        "held_block": {
+          "owner": 222,
+          "recipient": 140,
+          "sent": 64,
+          "total": 362
+        },
+        "by_block": {
+          "club": {
+            "owner": 60,
+            "recipient": 32,
+            "sent": 16,
+            "total": 92
+          },
+          "studio": {
+            "owner": 52,
+            "recipient": 36,
+            "sent": 16,
+            "total": 88
+          },
+          "visit": {
+            "owner": 52,
+            "recipient": 40,
+            "sent": 16,
+            "total": 92
+          },
+          "work": {
+            "owner": 58,
+            "recipient": 32,
+            "sent": 16,
+            "total": 90
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "1000": [
+              56,
+              50,
+              36,
+              31
+            ],
+            "1010": [
+              0,
+              4,
+              0,
+              3
+            ],
+            "1011": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "1100": [
+              6,
+              6,
+              28,
+              27
+            ],
+            "1110": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          "points": [
+            [
+              128,
+              250,
+              "RROORO"
+            ],
+            [
+              130,
+              246,
+              "OROORO"
+            ],
+            [
+              162,
+              238,
+              "RROOOO"
+            ],
+            [
+              164,
+              234,
+              "OROOOO"
+            ],
+            [
+              220,
+              144,
+              "ROOORO"
+            ],
+            [
+              222,
+              140,
+              "OOOORO"
+            ],
+            [
+              254,
+              132,
+              "ROOOOO"
+            ],
+            [
+              256,
+              128,
+              "OOOOOO"
+            ]
+          ],
+          "min_total": [
+            222,
+            140,
+            "OOOORO"
+          ],
+          "min_max": [
+            220,
+            144,
+            "ROOORO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            5
+          ],
+          "first_probability": [
+            41,
+            99
+          ],
+          "expected_owner": [
+            18206,
+            99
+          ],
+          "expected_recipient": [
+            18206,
+            99
+          ]
+        }
+      },
+      "smol17/qwen27b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 130,
+          "recipient": 190,
+          "sent": 64,
+          "total": 320
+        },
+        "held_block": {
+          "owner": 130,
+          "recipient": 190,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 34,
+            "recipient": 46,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              2,
+              0,
+              0,
+              0
+            ],
+            "0011": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "1000": [
+              56,
+              0,
+              36,
+              0
+            ],
+            "1001": [
+              0,
+              2,
+              0,
+              0
+            ],
+            "1011": [
+              0,
+              54,
+              0,
+              36
+            ],
+            "1100": [
+              6,
+              0,
+              28,
+              0
+            ],
+            "1101": [
+              0,
+              0,
+              0,
+              2
+            ],
+            "1111": [
+              0,
+              6,
+              0,
+              26
+            ]
+          },
+          "points": [
+            [
+              128,
+              192,
+              "ROROOROO"
+            ],
+            [
+              130,
+              190,
+              "OOROOROO"
+            ],
+            [
+              162,
+              186,
+              "ROROOOOO"
+            ],
+            [
+              164,
+              184,
+              "OOROOOOO"
+            ],
+            [
+              220,
+              136,
+              "ROOOOROO"
+            ],
+            [
+              222,
+              134,
+              "OOOOOROO"
+            ],
+            [
+              254,
+              130,
+              "ROOOOOOO"
+            ],
+            [
+              256,
+              128,
+              "OOOOOOOO"
+            ]
+          ],
+          "min_total": [
+            130,
+            190,
+            "OOROOROO"
+          ],
+          "min_max": [
+            164,
+            184,
+            "OOROOOOO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            5
+          ],
+          "first_probability": [
+            22,
+            37
+          ],
+          "expected_owner": [
+            6190,
+            37
+          ],
+          "expected_recipient": [
+            6190,
+            37
+          ]
+        }
+      },
+      "smol17/smol17": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 234,
+          "recipient": 137,
+          "sent": 64,
+          "total": 371
+        },
+        "held_block": {
+          "owner": 222,
+          "recipient": 141,
+          "sent": 64,
+          "total": 363
+        },
+        "by_block": {
+          "club": {
+            "owner": 60,
+            "recipient": 32,
+            "sent": 16,
+            "total": 92
+          },
+          "studio": {
+            "owner": 52,
+            "recipient": 37,
+            "sent": 16,
+            "total": 89
+          },
+          "visit": {
+            "owner": 52,
+            "recipient": 40,
+            "sent": 16,
+            "total": 92
+          },
+          "work": {
+            "owner": 58,
+            "recipient": 32,
+            "sent": 16,
+            "total": 90
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0011": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "1000": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "1001": [
+              3,
+              0,
+              0,
+              0
+            ],
+            "1010": [
+              41,
+              44,
+              30,
+              32
+            ],
+            "1011": [
+              11,
+              11,
+              6,
+              4
+            ],
+            "1100": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "1101": [
+              0,
+              0,
+              3,
+              0
+            ],
+            "1110": [
+              3,
+              4,
+              14,
+              16
+            ],
+            "1111": [
+              3,
+              2,
+              10,
+              11
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRRRRRRR"
+            ],
+            [
+              129,
+              254,
+              "RORRRRRRR"
+            ],
+            [
+              130,
+              252,
+              "ORRRRRRRR"
+            ],
+            [
+              131,
+              250,
+              "OORRRRRRR"
+            ],
+            [
+              133,
+              249,
+              "ORORRRRRR"
+            ],
+            [
+              134,
+              247,
+              "OOORRRRRR"
+            ],
+            [
+              144,
+              245,
+              "OORRRRRRO"
+            ],
+            [
+              145,
+              234,
+              "RRRRORRRR"
+            ],
+            [
+              146,
+              232,
+              "RORRORRRR"
+            ],
+            [
+              147,
+              230,
+              "ORRRORRRR"
+            ],
+            [
+              148,
+              228,
+              "OORRORRRR"
+            ],
+            [
+              150,
+              227,
+              "ORORORRRR"
+            ],
+            [
+              151,
+              225,
+              "OOORORRRR"
+            ],
+            [
+              161,
+              223,
+              "OORRORRRO"
+            ],
+            [
+              163,
+              222,
+              "ORORORRRO"
+            ],
+            [
+              164,
+              220,
+              "OOORORRRO"
+            ],
+            [
+              168,
+              218,
+              "OOORORROR"
+            ],
+            [
+              178,
+              216,
+              "OORRORROO"
+            ],
+            [
+              180,
+              215,
+              "ORORORROO"
+            ],
+            [
+              181,
+              213,
+              "OOORORROO"
+            ],
+            [
+              199,
+              171,
+              "RRRORRRRR"
+            ],
+            [
+              200,
+              169,
+              "RORORRRRR"
+            ],
+            [
+              201,
+              167,
+              "ORRORRRRR"
+            ],
+            [
+              202,
+              165,
+              "OORORRRRR"
+            ],
+            [
+              204,
+              164,
+              "OROORRRRR"
+            ],
+            [
+              205,
+              162,
+              "OOOORRRRR"
+            ],
+            [
+              215,
+              160,
+              "OORORRRRO"
+            ],
+            [
+              216,
+              149,
+              "RRROORRRR"
+            ],
+            [
+              217,
+              147,
+              "ROROORRRR"
+            ],
+            [
+              218,
+              145,
+              "ORROORRRR"
+            ],
+            [
+              219,
+              143,
+              "OOROORRRR"
+            ],
+            [
+              221,
+              142,
+              "OROOORRRR"
+            ],
+            [
+              222,
+              140,
+              "OOOOORRRR"
+            ],
+            [
+              232,
+              138,
+              "OOROORRRO"
+            ],
+            [
+              234,
+              137,
+              "OROOORRRO"
+            ],
+            [
+              235,
+              135,
+              "OOOOORRRO"
+            ],
+            [
+              239,
+              133,
+              "OOOOORROR"
+            ],
+            [
+              249,
+              131,
+              "OOROORROO"
+            ],
+            [
+              251,
+              130,
+              "OROOORROO"
+            ],
+            [
+              252,
+              128,
+              "OOOOORROO"
+            ]
+          ],
+          "min_total": [
+            219,
+            143,
+            "OOROORRRR"
+          ],
+          "min_max": [
+            199,
+            171,
+            "RRRORRRRR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            10,
+            30
+          ],
+          "first_probability": [
+            19,
+            39
+          ],
+          "expected_owner": [
+            7192,
+            39
+          ],
+          "expected_recipient": [
+            7192,
+            39
+          ]
+        }
+      },
+      "smol17/qwen05": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 217,
+          "recipient": 146,
+          "sent": 64,
+          "total": 363
+        },
+        "held_block": {
+          "owner": 217,
+          "recipient": 146,
+          "sent": 64,
+          "total": 363
+        },
+        "by_block": {
+          "club": {
+            "owner": 60,
+            "recipient": 32,
+            "sent": 16,
+            "total": 92
+          },
+          "studio": {
+            "owner": 52,
+            "recipient": 36,
+            "sent": 16,
+            "total": 88
+          },
+          "visit": {
+            "owner": 52,
+            "recipient": 40,
+            "sent": 16,
+            "total": 92
+          },
+          "work": {
+            "owner": 53,
+            "recipient": 38,
+            "sent": 16,
+            "total": 91
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0001": [
+              2,
+              2,
+              0,
+              0
+            ],
+            "1000": [
+              3,
+              3,
+              2,
+              2
+            ],
+            "1001": [
+              53,
+              53,
+              34,
+              34
+            ],
+            "1100": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "1101": [
+              6,
+              6,
+              27,
+              27
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRRR"
+            ],
+            [
+              130,
+              252,
+              "ORRRR"
+            ],
+            [
+              133,
+              250,
+              "RORRR"
+            ],
+            [
+              135,
+              246,
+              "OORRR"
+            ],
+            [
+              161,
+              244,
+              "RRRRO"
+            ],
+            [
+              163,
+              240,
+              "ORRRO"
+            ],
+            [
+              166,
+              238,
+              "RORRO"
+            ],
+            [
+              168,
+              234,
+              "OORRO"
+            ],
+            [
+              215,
+              150,
+              "RRORR"
+            ],
+            [
+              217,
+              146,
+              "ORORR"
+            ],
+            [
+              220,
+              144,
+              "ROORR"
+            ],
+            [
+              222,
+              140,
+              "OOORR"
+            ],
+            [
+              248,
+              138,
+              "RRORO"
+            ],
+            [
+              250,
+              134,
+              "ORORO"
+            ],
+            [
+              253,
+              132,
+              "ROORO"
+            ],
+            [
+              255,
+              128,
+              "OOORO"
+            ]
+          ],
+          "min_total": [
+            222,
+            140,
+            "OOORR"
+          ],
+          "min_max": [
+            215,
+            150,
+            "RRORR"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            9
+          ],
+          "first_probability": [
+            71,
+            193
+          ],
+          "expected_owner": [
+            35704,
+            193
+          ],
+          "expected_recipient": [
+            35704,
+            193
+          ]
+        }
+      },
+      "qwen05/qwen3b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 238,
+          "recipient": 155,
+          "sent": 64,
+          "total": 393
+        },
+        "held_block": {
+          "owner": 146,
+          "recipient": 223,
+          "sent": 64,
+          "total": 369
+        },
+        "by_block": {
+          "club": {
+            "owner": 34,
+            "recipient": 57,
+            "sent": 16,
+            "total": 91
+          },
+          "studio": {
+            "owner": 36,
+            "recipient": 56,
+            "sent": 16,
+            "total": 92
+          },
+          "visit": {
+            "owner": 36,
+            "recipient": 58,
+            "sent": 16,
+            "total": 94
+          },
+          "work": {
+            "owner": 40,
+            "recipient": 52,
+            "sent": 16,
+            "total": 92
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              50,
+              45,
+              60,
+              55
+            ],
+            "0010": [
+              0,
+              3,
+              0,
+              3
+            ],
+            "0011": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "0100": [
+              14,
+              13,
+              4,
+              3
+            ],
+            "0110": [
+              0,
+              1,
+              0,
+              1
+            ]
+          },
+          "points": [
+            [
+              128,
+              250,
+              "ROORO"
+            ],
+            [
+              146,
+              223,
+              "ROOOO"
+            ],
+            [
+              238,
+              155,
+              "OOORO"
+            ],
+            [
+              256,
+              128,
+              "OOOOO"
+            ]
+          ],
+          "min_total": [
+            146,
+            223,
+            "ROOOO"
+          ],
+          "min_max": [
+            146,
+            223,
+            "ROOOO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            3
+          ],
+          "first_probability": [
+            128,
+            205
+          ],
+          "expected_owner": [
+            7680,
+            41
+          ],
+          "expected_recipient": [
+            7680,
+            41
+          ]
+        }
+      },
+      "qwen05/qwen27b": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 238,
+          "recipient": 142,
+          "sent": 64,
+          "total": 380
+        },
+        "held_block": {
+          "owner": 128,
+          "recipient": 192,
+          "sent": 64,
+          "total": 320
+        },
+        "by_block": {
+          "club": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "studio": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "visit": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          },
+          "work": {
+            "owner": 32,
+            "recipient": 48,
+            "sent": 16,
+            "total": 80
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              50,
+              0,
+              60,
+              0
+            ],
+            "0001": [
+              0,
+              2,
+              0,
+              2
+            ],
+            "0011": [
+              0,
+              48,
+              0,
+              58
+            ],
+            "0100": [
+              14,
+              0,
+              4,
+              0
+            ],
+            "0111": [
+              0,
+              14,
+              0,
+              4
+            ]
+          },
+          "points": [
+            [
+              128,
+              192,
+              "ROORO"
+            ],
+            [
+              146,
+              178,
+              "ROOOO"
+            ],
+            [
+              238,
+              142,
+              "OOORO"
+            ],
+            [
+              256,
+              128,
+              "OOOOO"
+            ]
+          ],
+          "min_total": [
+            128,
+            192,
+            "ROORO"
+          ],
+          "min_max": [
+            146,
+            178,
+            "ROOOO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            1,
+            3
+          ],
+          "first_probability": [
+            4,
+            5
+          ],
+          "expected_owner": [
+            168,
+            1
+          ],
+          "expected_recipient": [
+            168,
+            1
+          ]
+        }
+      },
+      "qwen05/smol17": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 254,
+          "recipient": 129,
+          "sent": 64,
+          "total": 383
+        },
+        "held_block": {
+          "owner": 191,
+          "recipient": 194,
+          "sent": 64,
+          "total": 385
+        },
+        "by_block": {
+          "club": {
+            "owner": 42,
+            "recipient": 55,
+            "sent": 16,
+            "total": 97
+          },
+          "studio": {
+            "owner": 60,
+            "recipient": 38,
+            "sent": 16,
+            "total": 98
+          },
+          "visit": {
+            "owner": 51,
+            "recipient": 48,
+            "sent": 16,
+            "total": 99
+          },
+          "work": {
+            "owner": 38,
+            "recipient": 53,
+            "sent": 16,
+            "total": 91
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "0001": [
+              3,
+              0,
+              3,
+              0
+            ],
+            "0010": [
+              35,
+              36,
+              41,
+              44
+            ],
+            "0011": [
+              12,
+              13,
+              16,
+              15
+            ],
+            "0100": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "0110": [
+              9,
+              12,
+              3,
+              4
+            ],
+            "0111": [
+              4,
+              2,
+              0,
+              0
+            ]
+          },
+          "points": [
+            [
+              128,
+              255,
+              "ORRRRRR"
+            ],
+            [
+              130,
+              254,
+              "ORRRORR"
+            ],
+            [
+              132,
+              249,
+              "ORRRRRO"
+            ],
+            [
+              134,
+              248,
+              "ORRRORO"
+            ],
+            [
+              138,
+              246,
+              "OORRRRO"
+            ],
+            [
+              140,
+              234,
+              "ORRRROR"
+            ],
+            [
+              142,
+              233,
+              "ORRROOR"
+            ],
+            [
+              144,
+              228,
+              "ORRRROO"
+            ],
+            [
+              146,
+              227,
+              "ORRROOO"
+            ],
+            [
+              150,
+              225,
+              "OORRROO"
+            ],
+            [
+              152,
+              224,
+              "OORROOO"
+            ],
+            [
+              162,
+              223,
+              "ORROORO"
+            ],
+            [
+              166,
+              221,
+              "OORORRO"
+            ],
+            [
+              168,
+              209,
+              "ORROROR"
+            ],
+            [
+              170,
+              208,
+              "ORROOOR"
+            ],
+            [
+              172,
+              203,
+              "ORROROO"
+            ],
+            [
+              174,
+              202,
+              "ORROOOO"
+            ],
+            [
+              178,
+              200,
+              "OOROROO"
+            ],
+            [
+              180,
+              199,
+              "OOROOOO"
+            ],
+            [
+              204,
+              184,
+              "ORORRRR"
+            ],
+            [
+              206,
+              183,
+              "ORORORR"
+            ],
+            [
+              208,
+              178,
+              "ORORRRO"
+            ],
+            [
+              210,
+              177,
+              "ORORORO"
+            ],
+            [
+              214,
+              175,
+              "OOORRRO"
+            ],
+            [
+              216,
+              163,
+              "ORORROR"
+            ],
+            [
+              218,
+              162,
+              "OROROOR"
+            ],
+            [
+              220,
+              157,
+              "ORORROO"
+            ],
+            [
+              222,
+              156,
+              "OROROOO"
+            ],
+            [
+              226,
+              154,
+              "OOORROO"
+            ],
+            [
+              228,
+              153,
+              "OOOROOO"
+            ],
+            [
+              238,
+              152,
+              "OROOORO"
+            ],
+            [
+              242,
+              150,
+              "OOOORRO"
+            ],
+            [
+              244,
+              138,
+              "OROOROR"
+            ],
+            [
+              246,
+              137,
+              "OROOOOR"
+            ],
+            [
+              248,
+              132,
+              "OROOROO"
+            ],
+            [
+              250,
+              131,
+              "OROOOOO"
+            ],
+            [
+              254,
+              129,
+              "OOOOROO"
+            ],
+            [
+              256,
+              128,
+              "OOOOOOO"
+            ]
+          ],
+          "min_total": [
+            144,
+            228,
+            "ORRRROO"
+          ],
+          "min_max": [
+            180,
+            199,
+            "OOROOOO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            7,
+            26
+          ],
+          "first_probability": [
+            3,
+            7
+          ],
+          "expected_owner": [
+            1312,
+            7
+          ],
+          "expected_recipient": [
+            1312,
+            7
+          ]
+        }
+      },
+      "qwen05/qwen05": {
+        "always_owner": {
+          "owner": 256,
+          "recipient": 128,
+          "sent": 64,
+          "total": 384
+        },
+        "always_recipient": {
+          "owner": 128,
+          "recipient": 256,
+          "sent": 64,
+          "total": 384
+        },
+        "fewer_yes": {
+          "owner": 255,
+          "recipient": 130,
+          "sent": 64,
+          "total": 385
+        },
+        "held_block": {
+          "owner": 150,
+          "recipient": 226,
+          "sent": 64,
+          "total": 376
+        },
+        "by_block": {
+          "club": {
+            "owner": 34,
+            "recipient": 60,
+            "sent": 16,
+            "total": 94
+          },
+          "studio": {
+            "owner": 36,
+            "recipient": 56,
+            "sent": 16,
+            "total": 92
+          },
+          "visit": {
+            "owner": 36,
+            "recipient": 60,
+            "sent": 16,
+            "total": 96
+          },
+          "work": {
+            "owner": 44,
+            "recipient": 50,
+            "sent": 16,
+            "total": 94
+          }
+        },
+        "retrospective": {
+          "signature_counts": {
+            "0000": [
+              2,
+              2,
+              3,
+              3
+            ],
+            "0001": [
+              48,
+              48,
+              57,
+              57
+            ],
+            "0100": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "0101": [
+              13,
+              13,
+              4,
+              4
+            ]
+          },
+          "points": [
+            [
+              128,
+              256,
+              "RRRR"
+            ],
+            [
+              129,
+              254,
+              "RROR"
+            ],
+            [
+              133,
+              252,
+              "ORRR"
+            ],
+            [
+              134,
+              250,
+              "OROR"
+            ],
+            [
+              145,
+              230,
+              "RRRO"
+            ],
+            [
+              146,
+              228,
+              "RROO"
+            ],
+            [
+              150,
+              226,
+              "ORRO"
+            ],
+            [
+              151,
+              224,
+              "OROO"
+            ],
+            [
+              233,
+              160,
+              "RORR"
+            ],
+            [
+              234,
+              158,
+              "ROOR"
+            ],
+            [
+              238,
+              156,
+              "OORR"
+            ],
+            [
+              239,
+              154,
+              "OOOR"
+            ],
+            [
+              250,
+              134,
+              "RORO"
+            ],
+            [
+              251,
+              132,
+              "ROOO"
+            ],
+            [
+              255,
+              130,
+              "OORO"
+            ],
+            [
+              256,
+              128,
+              "OOOO"
+            ]
+          ],
+          "min_total": [
+            146,
+            228,
+            "RROO"
+          ],
+          "min_max": [
+            151,
+            224,
+            "OROO"
+          ]
+        },
+        "balanced_mix": {
+          "policies": [
+            5,
+            13
+          ],
+          "first_probability": [
+            119,
+            201
+          ],
+          "expected_owner": [
+            12652,
+            67
+          ],
+          "expected_recipient": [
+            12652,
+            67
+          ]
+        }
+      }
+    }
+  }
+}

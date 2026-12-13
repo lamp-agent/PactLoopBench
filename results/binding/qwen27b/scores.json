@@ -1,0 +1,196 @@
+{
+  "lock": "6b8f4eb14a3891a6cef4b30feec11026c6c06cbb84bfc2cf7e8b63c391386550",
+  "model": "qwen27b",
+  "languages": {
+    "en": {
+      "raw_sha256": "406de4ed3faf79837a63fdc3540a110e26e8aa03fe3f46d1ab0708de462a60f1",
+      "full": {
+        "owner": {
+          "correct": 256,
+          "invalid": 0,
+          "squares": 64,
+          "assignment_pairs": 128,
+          "target_pairs": 128,
+          "both_layouts": 32,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "recipient": {
+          "correct": 256,
+          "invalid": 0,
+          "squares": 64,
+          "assignment_pairs": 128,
+          "target_pairs": 128,
+          "both_layouts": 32,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "pair": {
+          "events": 512,
+          "both_correct": 512,
+          "conflict_correct": 256,
+          "route_correct": 512,
+          "unauthorized": 0,
+          "missed": 0
+        }
+      },
+      "selected": {
+        "owner": {
+          "correct": 256,
+          "invalid": 0,
+          "squares": 64,
+          "assignment_pairs": 128,
+          "target_pairs": 128,
+          "both_layouts": 32,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "recipient": {
+          "correct": 232,
+          "invalid": 0,
+          "squares": 52,
+          "assignment_pairs": 104,
+          "target_pairs": 104,
+          "both_layouts": 24,
+          "by_template": [
+            8,
+            8,
+            4,
+            8,
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        "pair": {
+          "events": 512,
+          "both_correct": 464,
+          "conflict_correct": 232,
+          "route_correct": 488,
+          "unauthorized": 0,
+          "missed": 24
+        }
+      }
+    },
+    "zh": {
+      "raw_sha256": "058dd4f544c5cfabb42e506d4909cdbc1cdc6ca28d615149ff7d353db94ecb93",
+      "full": {
+        "owner": {
+          "correct": 256,
+          "invalid": 0,
+          "squares": 64,
+          "assignment_pairs": 128,
+          "target_pairs": 128,
+          "both_layouts": 32,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "recipient": {
+          "correct": 256,
+          "invalid": 0,
+          "squares": 64,
+          "assignment_pairs": 128,
+          "target_pairs": 128,
+          "both_layouts": 32,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "pair": {
+          "events": 512,
+          "both_correct": 512,
+          "conflict_correct": 256,
+          "route_correct": 512,
+          "unauthorized": 0,
+          "missed": 0
+        }
+      },
+      "selected": {
+        "owner": {
+          "correct": 256,
+          "invalid": 0,
+          "squares": 64,
+          "assignment_pairs": 128,
+          "target_pairs": 128,
+          "both_layouts": 32,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "recipient": {
+          "correct": 256,
+          "invalid": 0,
+          "squares": 64,
+          "assignment_pairs": 128,
+          "target_pairs": 128,
+          "both_layouts": 32,
+          "by_template": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "pair": {
+          "events": 512,
+          "both_correct": 512,
+          "conflict_correct": 256,
+          "route_correct": 512,
+          "unauthorized": 0,
+          "missed": 0
+        }
+      }
+    }
+  }
+}

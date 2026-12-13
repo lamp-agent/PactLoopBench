@@ -2,6 +2,8 @@
 
 Start with [the protocol](docs/protocol.md) and [the cases](docs/cases.md). Small pull requests that add a diagnostic, a paired wording set or a reproducible adapter are welcome.
 
+For two agents representing different people, [export and score the contact task](docs/consent-entry.md). You can run each role independently. Include both veto directions, both answer layouts, missed deliveries and any prohibited sends. Stronger challenge sets should vary wording and whether the two drafts have the same permission. Keep the reference stimuli and scores intact.
+
 You can also [score an external supervisor](docs/reliance-entry.md) from JSONL replies or [submit a handoff table](docs/retention.md) without installing inference libraries. The four-bit safe handoff [optimum is 596](docs/safe-exact.md). Other storage budgets, nonuniform update rates and restrictions on [individual losses](docs/balanced-retention.md) are open directions.
 
 - Keep cases fictional. Exclude private conversations, accounts, model weights, access details and local paths.

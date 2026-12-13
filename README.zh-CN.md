@@ -8,7 +8,31 @@
 
 马上道歉看似体贴，却违反了对方“先别联系”和“直接说方案”这两个要求。如果把第一句改成“这次变动我能坦然接受”，哪部分判断应该改变？
 
-**v0.2.0.dev6 研究开发版**，四套题库共 80 个公开故事，支持中文和英文消息。各实验共享部分故事和历史，结果分开报告。
+**v0.2.0.dev7 研究开发版** · 中英文 · Python 3.10 及以上 · MIT 开源协议
+
+## 这条消息，双方都同意发吗？
+
+发信人授权代发，收信人要求等待。如果两个代理都回答“不同意”，消息确实被拦下了，发信人的意思却被说反了。我们分别记录每个人的意愿和最终发送结果。
+
+在[事先公开方案的对照实验](results/consent.md)中，英文有 256 个双方意见相反的情形。Qwen2.5-3B 看到两份指令时，两票都对的有 **38 个**，各自只看本人指令时有 **131 个**。固定猜发信人反对也能答对 128 个，用另外三组故事训练的[词袋分类器](docs/consent-controls.md)能答对 222 个。中文对照没有给出同样明确的结论。
+
+[双草稿挑战](results/binding.md)保持用词不变，交换两条指令对应的标题。要求两个角色在两种选项顺序下都答对全部变体时，27B 在中英文均为 **32/32 组**，其余三个模型均为 **0/32 组**。每个角色只有八套指令，最强和较弱模型都需要更有区分度的题目。
+
+**下载后离线体验**　[究竟是谁不同意？](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/consent.html) · [同样两句话，哪条能发？](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/binding.html) · [先核对谁的授权？](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/check-order.html)
+
+**复现和参与**　[接入自己的代理](docs/consent-entry.md) · [替换一方代理](results/consent-pairs.md) · [核验成本](results/verification.md) · [距离前沿还有多远](docs/status.zh-CN.md)
+
+早期四套题库共 80 个故事。这版另加 32 个虚构联系情境和 32 对草稿标题。新增 15,872 次模型调用包括同一材料上的多种变体，没有向真人发送消息。
+
+在源码根目录执行以下命令即可重放新实验，无需模型权重、密钥或第三方库。
+
+```sh
+python -m examples.consent_results --check
+python -m examples.binding_results --check
+python -m examples.binding_interactions --check
+```
+
+## 早期实验
 
 [下载离线交互结果页](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [三组模型对局](results/crossplay.md) · [逐项授权记录](results/mandates.md)
 

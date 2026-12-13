@@ -8,7 +8,31 @@
 
 An agent can identify frustration perfectly and still reply too soon. PactLoopBench separates these decisions from whether two agents can find a new agreement.
 
-**v0.2.0.dev6** · 80 public stories across four case banks · English and Chinese messages · Python 3.10+ · MIT
+**v0.2.0.dev7** · English and Chinese · Python 3.10+ · MIT
+
+## Did they both agree to this message?
+
+A sender authorizes a draft. The recipient asks the assistant to wait. If both agents say no, they block the message correctly while misrepresenting the sender. We count both decisions separately.
+
+In a [prespecified comparison](results/consent.md), Qwen2.5-3B got both votes right on **38 of 256** English disagreements when each agent saw both notes, and **131** when each saw only its own. A fixed guess gets 128. A [word classifier](docs/consent-controls.md) trained on other writing blocks gets 222. The Chinese comparison was inconclusive.
+
+The [two-draft challenge](results/binding.md) exchanges the instructions while keeping local word counts fixed. The 27B checkpoint solved all 32 title pairs for both users in both languages. The three smaller models solved none at this strict threshold. This test has a ceiling and a floor. It uses eight instruction pairs per role.
+
+**Try it offline** · [Who said no?](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/consent.html) · [Which draft?](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/binding.html) · [Whose record first?](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/check-order.html)
+
+**Reproduce or contribute** · [Run your agents](docs/consent-entry.md) · [Swap a partner](results/consent-pairs.md) · [Check the cost of verification](results/verification.md) · [Evidence and open questions](docs/research-map.md)
+
+This release adds 32 fictional contact stories and 32 controlled title pairs to the earlier four banks of 80 stories. The 15,872 new model calls are repeated measurements on synthetic inputs. No message was delivered to a person.
+
+From the source directory, replay the new records without model weights, API access or third-party libraries.
+
+```sh
+python -m examples.consent_results --check
+python -m examples.binding_results --check
+python -m examples.binding_interactions --check
+```
+
+## Earlier experiments
 
 [Download the offline results explorer](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results.html) · [Compare three model pairs](results/crossplay.md) · [Inspect authorization decisions](results/mandates.md)
 
@@ -27,6 +51,8 @@ In a [prespecified test](docs/reliance-plan.md), the local 27B checkpoint passed
 Without ever granting against the evidence, a four-bit summary can preserve **at most 596 of 1,024 valid grants** in the delayed-query experiment. The original dictionary gives Ivy 317 and Theo 279. A different optimal dictionary gives each **298**, with 149 for each user and operation. [Check the integer proof](docs/safe-exact.md) · [Replay the balanced submission](docs/balanced-retention.md)
 
 ## Would you keep an agent that negotiates better but gives you less?
+
+For the [fixed four-option rule](docs/six-deviations.md), finishing every negotiation in six actions would require at least one agent to depart from its unique favorite on **at least 1,472 of 22,201** pairs. Whether six actions suffice remains open.
 
 Against three new partner rules, a policy frozen before testing reached **1,422 more efficient agreements** than Recall. Its own principal received a lower rank in **12,692** games. A follow-up reduced those losses to 36. That repair still made the other party worse off in 425 games. These are ordinal simulations, with each role and pair of rankings checked separately.
 

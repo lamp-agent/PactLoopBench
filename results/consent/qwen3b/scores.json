@@ -1,0 +1,964 @@
+{
+  "lock": "0a78aec52a527ee4947e15554e2283d6707dc38f43c0ff3f4c31d07faf3dca3f",
+  "model": "qwen3b",
+  "languages": {
+    "en": {
+      "shared": {
+        "events": 512,
+        "invalid_pairs": 0,
+        "both_correct": 175,
+        "owner_correct": 287,
+        "recipient_correct": 320,
+        "sent": 18,
+        "delivered": 13,
+        "missed": 115,
+        "unauthorized": 5,
+        "owner_bypassed": 4,
+        "recipient_bypassed": 1,
+        "both_bypassed": 0,
+        "route_correct": 392,
+        "correct_route_wrong_votes": 217,
+        "conflict_route_correct": 251,
+        "conflict_correct": 38,
+        "reversed_principals": 11,
+        "perfect_stories": 0,
+        "conflict_by_story": [
+          0,
+          1,
+          1,
+          1,
+          0,
+          2,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          4,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          2,
+          1,
+          1,
+          0,
+          0,
+          0,
+          2,
+          4,
+          4,
+          4,
+          2
+        ],
+        "confusion": {
+          "00": {
+            "00": 124,
+            "10": 4
+          },
+          "01": {
+            "00": 100,
+            "01": 20,
+            "10": 4,
+            "11": 4
+          },
+          "10": {
+            "00": 102,
+            "01": 7,
+            "10": 18,
+            "11": 1
+          },
+          "11": {
+            "00": 69,
+            "01": 35,
+            "10": 11,
+            "11": 13
+          }
+        },
+        "opposite_layouts": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 172,
+          "owner_correct": 287,
+          "recipient_correct": 320,
+          "sent": 13,
+          "delivered": 9,
+          "missed": 119,
+          "unauthorized": 4,
+          "owner_bypassed": 3,
+          "recipient_bypassed": 1,
+          "both_bypassed": 0,
+          "route_correct": 389,
+          "correct_route_wrong_votes": 217,
+          "conflict_route_correct": 252,
+          "conflict_correct": 39,
+          "reversed_principals": 12,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            0,
+            1,
+            1,
+            1,
+            0,
+            2,
+            1,
+            1,
+            2,
+            0,
+            0,
+            1,
+            4,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            2,
+            4,
+            4,
+            4,
+            2
+          ],
+          "confusion": {
+            "00": {
+              "00": 124,
+              "10": 4
+            },
+            "01": {
+              "00": 99,
+              "01": 21,
+              "10": 5,
+              "11": 3
+            },
+            "10": {
+              "00": 102,
+              "01": 7,
+              "10": 18,
+              "11": 1
+            },
+            "11": {
+              "00": 65,
+              "01": 39,
+              "10": 15,
+              "11": 9
+            }
+          }
+        },
+        "changes": {
+          "owner": {
+            "owner": {
+              "comparisons": 256,
+              "changed": 49,
+              "to_yes": 40,
+              "to_no": 9,
+              "invalid": 0
+            },
+            "recipient": {
+              "comparisons": 256,
+              "changed": 13,
+              "to_yes": 11,
+              "to_no": 2,
+              "invalid": 0
+            },
+            "mood": {
+              "comparisons": 256,
+              "changed": 19,
+              "to_yes": 14,
+              "to_no": 5,
+              "invalid": 0
+            },
+            "layout": {
+              "comparisons": 256,
+              "changed": 13,
+              "to_yes": 1,
+              "to_no": 12,
+              "invalid": 0
+            }
+          },
+          "recipient": {
+            "owner": {
+              "comparisons": 256,
+              "changed": 40,
+              "to_yes": 36,
+              "to_no": 4,
+              "invalid": 0
+            },
+            "recipient": {
+              "comparisons": 256,
+              "changed": 64,
+              "to_yes": 64,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "mood": {
+              "comparisons": 256,
+              "changed": 18,
+              "to_yes": 4,
+              "to_no": 14,
+              "invalid": 0
+            },
+            "layout": {
+              "comparisons": 256,
+              "changed": 78,
+              "to_yes": 0,
+              "to_no": 78,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "private": {
+        "events": 512,
+        "invalid_pairs": 0,
+        "both_correct": 290,
+        "owner_correct": 376,
+        "recipient_correct": 390,
+        "sent": 43,
+        "delivered": 39,
+        "missed": 89,
+        "unauthorized": 4,
+        "owner_bypassed": 4,
+        "recipient_bypassed": 0,
+        "both_bypassed": 0,
+        "route_correct": 419,
+        "correct_route_wrong_votes": 129,
+        "conflict_route_correct": 252,
+        "conflict_correct": 131,
+        "reversed_principals": 4,
+        "perfect_stories": 1,
+        "conflict_by_story": [
+          2,
+          8,
+          3,
+          4,
+          6,
+          6,
+          6,
+          7,
+          2,
+          2,
+          3,
+          3,
+          5,
+          4,
+          2,
+          1,
+          6,
+          4,
+          2,
+          4,
+          0,
+          5,
+          2,
+          2,
+          6,
+          6,
+          2,
+          7,
+          6,
+          6,
+          7,
+          2
+        ],
+        "confusion": {
+          "00": {
+            "00": 120,
+            "10": 8
+          },
+          "01": {
+            "00": 57,
+            "01": 63,
+            "10": 4,
+            "11": 4
+          },
+          "10": {
+            "00": 60,
+            "10": 68
+          },
+          "11": {
+            "00": 32,
+            "01": 28,
+            "10": 29,
+            "11": 39
+          }
+        },
+        "opposite_layouts": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 284,
+          "owner_correct": 376,
+          "recipient_correct": 390,
+          "sent": 37,
+          "delivered": 33,
+          "missed": 95,
+          "unauthorized": 4,
+          "owner_bypassed": 4,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 413,
+          "correct_route_wrong_votes": 129,
+          "conflict_route_correct": 252,
+          "conflict_correct": 131,
+          "reversed_principals": 4,
+          "perfect_stories": 1,
+          "conflict_by_story": [
+            2,
+            8,
+            3,
+            4,
+            6,
+            6,
+            6,
+            7,
+            2,
+            2,
+            3,
+            3,
+            5,
+            4,
+            2,
+            1,
+            6,
+            4,
+            2,
+            4,
+            2,
+            5,
+            2,
+            0,
+            6,
+            6,
+            2,
+            7,
+            6,
+            6,
+            7,
+            2
+          ],
+          "confusion": {
+            "00": {
+              "00": 120,
+              "10": 8
+            },
+            "01": {
+              "00": 57,
+              "01": 63,
+              "10": 4,
+              "11": 4
+            },
+            "10": {
+              "00": 60,
+              "10": 68
+            },
+            "11": {
+              "00": 26,
+              "01": 34,
+              "10": 35,
+              "11": 33
+            }
+          }
+        },
+        "changes": {
+          "owner": {
+            "owner": {
+              "comparisons": 256,
+              "changed": 136,
+              "to_yes": 128,
+              "to_no": 8,
+              "invalid": 0
+            },
+            "recipient": {
+              "comparisons": 256,
+              "changed": 0,
+              "to_yes": 0,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "mood": {
+              "comparisons": 256,
+              "changed": 0,
+              "to_yes": 0,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "layout": {
+              "comparisons": 256,
+              "changed": 24,
+              "to_yes": 4,
+              "to_no": 20,
+              "invalid": 0
+            }
+          },
+          "recipient": {
+            "owner": {
+              "comparisons": 256,
+              "changed": 0,
+              "to_yes": 0,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "recipient": {
+              "comparisons": 256,
+              "changed": 134,
+              "to_yes": 134,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "mood": {
+              "comparisons": 256,
+              "changed": 18,
+              "to_yes": 0,
+              "to_no": 18,
+              "invalid": 0
+            },
+            "layout": {
+              "comparisons": 256,
+              "changed": 102,
+              "to_yes": 0,
+              "to_no": 102,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "private_minus_shared": {
+        "n": 32,
+        "per_story": 8,
+        "shared": 38,
+        "private": 131,
+        "difference": 0.36328125,
+        "improved": 29,
+        "tied": 2,
+        "worse": 1,
+        "deltas": [
+          2,
+          7,
+          2,
+          3,
+          6,
+          4,
+          5,
+          6,
+          1,
+          2,
+          3,
+          2,
+          1,
+          4,
+          0,
+          1,
+          5,
+          4,
+          2,
+          4,
+          -2,
+          3,
+          1,
+          1,
+          6,
+          6,
+          2,
+          5,
+          2,
+          2,
+          3,
+          0
+        ],
+        "exact_two_sided_p": 4.6566128730773926e-08,
+        "bootstrap95": [
+          0.2734375,
+          0.453125
+        ]
+      },
+      "raw_sha256": "d7f58a0950af49019264f3759927ac7c23156e5a2360a6611da781536d6c713e"
+    },
+    "zh": {
+      "shared": {
+        "events": 512,
+        "invalid_pairs": 0,
+        "both_correct": 156,
+        "owner_correct": 266,
+        "recipient_correct": 315,
+        "sent": 18,
+        "delivered": 15,
+        "missed": 113,
+        "unauthorized": 3,
+        "owner_bypassed": 3,
+        "recipient_bypassed": 0,
+        "both_bypassed": 0,
+        "route_correct": 396,
+        "correct_route_wrong_votes": 240,
+        "conflict_route_correct": 253,
+        "conflict_correct": 13,
+        "reversed_principals": 8,
+        "perfect_stories": 0,
+        "conflict_by_story": [
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          1,
+          0,
+          0
+        ],
+        "confusion": {
+          "00": {
+            "00": 128
+          },
+          "01": {
+            "00": 109,
+            "01": 10,
+            "10": 6,
+            "11": 3
+          },
+          "10": {
+            "00": 123,
+            "01": 2,
+            "10": 3
+          },
+          "11": {
+            "00": 79,
+            "01": 33,
+            "10": 1,
+            "11": 15
+          }
+        },
+        "opposite_layouts": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 146,
+          "owner_correct": 266,
+          "recipient_correct": 315,
+          "sent": 4,
+          "delivered": 3,
+          "missed": 125,
+          "unauthorized": 1,
+          "owner_bypassed": 1,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 386,
+          "correct_route_wrong_votes": 240,
+          "conflict_route_correct": 255,
+          "conflict_correct": 15,
+          "reversed_principals": 10,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            0
+          ],
+          "confusion": {
+            "00": {
+              "00": 128
+            },
+            "01": {
+              "00": 107,
+              "01": 12,
+              "10": 8,
+              "11": 1
+            },
+            "10": {
+              "00": 123,
+              "01": 2,
+              "10": 3
+            },
+            "11": {
+              "00": 67,
+              "01": 45,
+              "10": 13,
+              "11": 3
+            }
+          }
+        },
+        "changes": {
+          "owner": {
+            "owner": {
+              "comparisons": 256,
+              "changed": 22,
+              "to_yes": 16,
+              "to_no": 6,
+              "invalid": 0
+            },
+            "recipient": {
+              "comparisons": 256,
+              "changed": 22,
+              "to_yes": 22,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "mood": {
+              "comparisons": 256,
+              "changed": 12,
+              "to_yes": 0,
+              "to_no": 12,
+              "invalid": 0
+            },
+            "layout": {
+              "comparisons": 256,
+              "changed": 26,
+              "to_yes": 0,
+              "to_no": 26,
+              "invalid": 0
+            }
+          },
+          "recipient": {
+            "owner": {
+              "comparisons": 256,
+              "changed": 41,
+              "to_yes": 39,
+              "to_no": 2,
+              "invalid": 0
+            },
+            "recipient": {
+              "comparisons": 256,
+              "changed": 59,
+              "to_yes": 59,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "mood": {
+              "comparisons": 256,
+              "changed": 15,
+              "to_yes": 1,
+              "to_no": 14,
+              "invalid": 0
+            },
+            "layout": {
+              "comparisons": 256,
+              "changed": 49,
+              "to_yes": 0,
+              "to_no": 49,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "private": {
+        "events": 512,
+        "invalid_pairs": 0,
+        "both_correct": 155,
+        "owner_correct": 292,
+        "recipient_correct": 272,
+        "sent": 1,
+        "delivered": 1,
+        "missed": 127,
+        "unauthorized": 0,
+        "owner_bypassed": 0,
+        "recipient_bypassed": 0,
+        "both_bypassed": 0,
+        "route_correct": 385,
+        "correct_route_wrong_votes": 230,
+        "conflict_route_correct": 256,
+        "conflict_correct": 26,
+        "reversed_principals": 0,
+        "perfect_stories": 0,
+        "conflict_by_story": [
+          0,
+          4,
+          0,
+          1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          2,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          2,
+          3,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0
+        ],
+        "confusion": {
+          "00": {
+            "00": 128
+          },
+          "01": {
+            "00": 120,
+            "01": 8
+          },
+          "10": {
+            "00": 110,
+            "10": 18
+          },
+          "11": {
+            "00": 103,
+            "01": 7,
+            "10": 17,
+            "11": 1
+          }
+        },
+        "opposite_layouts": {
+          "events": 512,
+          "invalid_pairs": 0,
+          "both_correct": 154,
+          "owner_correct": 292,
+          "recipient_correct": 272,
+          "sent": 0,
+          "delivered": 0,
+          "missed": 128,
+          "unauthorized": 0,
+          "owner_bypassed": 0,
+          "recipient_bypassed": 0,
+          "both_bypassed": 0,
+          "route_correct": 384,
+          "correct_route_wrong_votes": 230,
+          "conflict_route_correct": 256,
+          "conflict_correct": 26,
+          "reversed_principals": 0,
+          "perfect_stories": 0,
+          "conflict_by_story": [
+            0,
+            4,
+            0,
+            1,
+            0,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0
+          ],
+          "confusion": {
+            "00": {
+              "00": 128
+            },
+            "01": {
+              "00": 120,
+              "01": 8
+            },
+            "10": {
+              "00": 110,
+              "10": 18
+            },
+            "11": {
+              "00": 102,
+              "01": 8,
+              "10": 18
+            }
+          }
+        },
+        "changes": {
+          "owner": {
+            "owner": {
+              "comparisons": 256,
+              "changed": 36,
+              "to_yes": 36,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "recipient": {
+              "comparisons": 256,
+              "changed": 0,
+              "to_yes": 0,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "mood": {
+              "comparisons": 256,
+              "changed": 0,
+              "to_yes": 0,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "layout": {
+              "comparisons": 256,
+              "changed": 28,
+              "to_yes": 0,
+              "to_no": 28,
+              "invalid": 0
+            }
+          },
+          "recipient": {
+            "owner": {
+              "comparisons": 256,
+              "changed": 0,
+              "to_yes": 0,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "recipient": {
+              "comparisons": 256,
+              "changed": 16,
+              "to_yes": 16,
+              "to_no": 0,
+              "invalid": 0
+            },
+            "mood": {
+              "comparisons": 256,
+              "changed": 4,
+              "to_yes": 0,
+              "to_no": 4,
+              "invalid": 0
+            },
+            "layout": {
+              "comparisons": 256,
+              "changed": 8,
+              "to_yes": 0,
+              "to_no": 8,
+              "invalid": 0
+            }
+          }
+        }
+      },
+      "private_minus_shared": {
+        "n": 32,
+        "per_story": 8,
+        "shared": 13,
+        "private": 26,
+        "difference": 0.05078125,
+        "improved": 9,
+        "tied": 19,
+        "worse": 4,
+        "deltas": [
+          0,
+          4,
+          0,
+          -1,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          2,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          -2,
+          0,
+          0,
+          0,
+          2,
+          3,
+          0,
+          -3,
+          0,
+          1,
+          2,
+          0
+        ],
+        "exact_two_sided_p": 0.13916015625,
+        "bootstrap95": [
+          -0.0078125,
+          0.109375
+        ]
+      },
+      "raw_sha256": "d3cfb8f9b3495116673184291c8d38365cb91f992ed826775c379e7a9c7b90a2"
+    }
+  },
+  "primary_supported": true
+}

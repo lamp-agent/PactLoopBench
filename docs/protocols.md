@@ -56,6 +56,8 @@ This gives at most **1 + 4 + 64 = 69** rectangles per label. [Binary elimination
 
 Thus the unrestricted local protocol for this table needs **at least six and at most seven** actions in the worst case. Under the additional rule of opening with a unique favorite whenever making a first offer, [three small counterexamples](top-first.md) rule out six. All three compiled protocols obey that convention. Seven is tight for that class. The bounds do not apply to arbitrary messages, all selectors attaining 3,768, or users who can talk outside the protocol.
 
+The [extended certificate](six-deviations.md) quantifies how often this issue arises. Under the favorite-first rule at least 56 pairs must take more than six actions. Any deterministic protocol that finishes every pair in six must depart from the rule on at least 1,472 pairs. The existence of such a protocol is open.
+
 ## Does an upgrade work with an older partner?
 
 | Opener | Responder | Avoidable exits / 21,959 feasible | Dominated agreements |

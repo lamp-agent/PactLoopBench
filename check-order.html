@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whose permission should we check first? · PactLoopBench</title>
+<style>
+:root{--ink:#152d39;--muted:#546976;--teal:#006e68;--mint:#b8f0db;--paper:#f6f7f3;--line:#d8e1de;--mix:#b84c2f;--sky:#87c9fa;--panel:#102f3b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{font:inherit;color:inherit;cursor:pointer}
+button,select{border:1px solid var(--line);background:white;border-radius:9px;padding:.55rem .75rem}
+button:hover,select:hover{border-color:var(--teal);background:#f3fbf9}
+:focus-visible{outline:3px solid #c3601d;outline-offset:4px}
+button:disabled{cursor:default;opacity:.38}
+button:disabled:hover{background:white;border-color:var(--line)}
+a{color:var(--teal);text-underline-offset:4px}
+.wrap{max-width:1200px;width:92%;margin:auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap,.brand,.bar,.ruleHead,.legend,.axisControls,.number,.firstItem{display:flex;align-items:center}
+header .wrap,.bar,.ruleHead,.number,.firstItem{justify-content:space-between;gap:14px}
+header .wrap{min-height:66px}
+.brand{gap:10px;font-weight:750;letter-spacing:-.03em;font-size:18px}
+.brand svg{width:30px;height:30px}
+header button{font-size:14px;padding:6px 16px;font-weight:650;background:transparent}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(35px,4vw,55px)/1.12 Georgia,"Times New Roman",serif;letter-spacing:-.035em}
+:lang(zh) h1{font-family:Georgia,"Songti SC",SimSun,serif;letter-spacing:0;font-weight:700}
+h2{font-size:22px;letter-spacing:-.025em;line-height:1.28}
+h3{font-size:17px;line-height:1.4}
+.kicker,.small,label,.legend,.axisControls{font-size:14px}
+.kicker,label,.tag{font-weight:650}
+.kicker{color:var(--teal);letter-spacing:.08em;text-transform:uppercase;font-size:12px}
+.muted,.small{color:var(--muted)}
+.intro{padding:32px 0 23px}
+.intro .kicker{margin-bottom:9px}
+.intro p{margin-top:12px;max-width:925px;color:#405862}
+.filters{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;margin-bottom:21px}
+.filters label{display:grid;gap:6px}
+select{width:100%;font-size:16px;font-weight:500;min-height:43px}
+.board{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(310px,1fr);border:1px solid var(--line);background:white;border-radius:19px;overflow:hidden}
+.figure{padding:24px 26px 20px;min-width:0}
+.legend{gap:11px 18px;flex-wrap:wrap;color:var(--muted);margin:12px 0 0}
+.legend span{display:flex;gap:8px;align-items:center}
+.legend i{width:10px;height:10px;display:block;border-radius:50%;border:2px solid var(--teal)}
+.legend .chosen{background:var(--teal);box-shadow:0 0 0 3px #c8ede2}
+.legend .diamond{border-color:var(--mix);transform:rotate(45deg);border-radius:1px;background:#ffefdd}
+#plot{display:block;cursor:crosshair;width:100%;height:clamp(290px,24vw,345px);color:var(--muted);touch-action:pan-y;overflow:visible;user-select:none}
+#plot text{font:12px "Segoe UI",system-ui,sans-serif;fill:currentColor}
+#plot text.axis{font-size:13px;fill:var(--ink);font-weight:650}
+#plot text.tagline{font-size:13px;fill:#fff;font-weight:700}
+#plot text.diagonal{fill:#677c84;font-size:11px}
+.axisControls{justify-content:center;gap:12px;padding-top:5px}
+.axisControls button{width:42px;height:40px;padding:0;font-size:21px}
+#point{width:100%;min-width:50px;accent-color:var(--teal)}
+#position{min-width:66px;text-align:center;font-weight:650}
+#hint{font-size:13px;margin-top:8px;text-align:center}
+.focus{background:var(--panel);padding:26px 28px;color:#fff;display:flex;flex-direction:column;gap:18px}
+.focus .kicker,.focus a{color:var(--mint)}
+.focus .small{color:#cfdee3}
+.focus .tag{color:var(--mint);background:#204854;padding:4px 9px;border-radius:6px;font-size:13px}
+.focus .big{font-size:55px;font-weight:620;line-height:1.05;letter-spacing:-.04em}
+.focus .number b{font-size:24px;line-height:1.2}
+.focus .number span{font-size:15px}
+.focus .line{border-top:1px solid #42616a;padding-top:16px}
+.track{height:8px;background:#33525c;border-radius:5px;margin:8px 0 12px}
+.track i{height:100%;border-radius:5px;display:block;background:var(--mint)}
+.track .blue{background:var(--sky)}
+.focus a{margin-top:auto;font-size:14px;font-weight:650}
+.focus .firstItem{font-size:14px;margin-top:5px}
+.firstItem b{min-width:32px;text-align:right}
+.focus h3{color:white}
+.choices{margin-top:18px;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:14px}
+.jump,.mix,.section{background:white;border:1px solid var(--line);border-radius:15px}
+.jump,.mix{text-align:left;padding:17px 19px;min-width:0}
+.jump{display:flex;flex-direction:column;align-items:stretch;justify-content:space-between;gap:6px}
+.jump[aria-pressed=true]{border-color:var(--teal);background:#e3f5ec;box-shadow:inset 0 0 0 1px var(--teal)}
+.jump .bar{font-weight:680;line-height:1.32}
+.jump .bar b{font-size:27px;color:var(--teal)}
+.jump .hint{color:var(--teal);font-size:13px;font-weight:660}
+.mix h3,.mix b,.mix .kicker{color:#983d26}
+.mix p,.jump p{font-size:14px;padding:5px 0;color:var(--muted)}
+.mix button{font-size:13px;padding:4px 8px;color:#933b26;background:#fff6eb;border-color:#e5cab9;margin:4px 6px 2px 0}
+.mix button:hover{background:#ffe5c9}
+.explanation{padding:12px 3px 0}
+#tradeoff{font-weight:620;color:var(--ink)}
+.section{padding:24px 28px;margin-top:22px;scroll-margin-top:10px}
+.section h2{margin:5px 0 9px}
+.section p{max-width:930px}
+.section .small,.section p+p{margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:15px 0 0}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 12px}
+th{font-size:13px;color:var(--muted);font-weight:650;line-height:1.35}
+th:first-child,td:first-child{text-align:left}
+tbody th{font-size:15px;color:var(--ink)}
+tr.highlight{background:#e9f6f0}
+#order tbody td:first-child,#order tbody td:nth-child(2){font:600 15px/1.45 Consolas,monospace;letter-spacing:.18em}
+#order tbody td:last-child{font-weight:650;color:var(--teal)}
+details{margin-top:16px}
+summary{cursor:pointer;font-weight:650;color:var(--teal)}
+footer{padding:25px 0 48px}
+footer p{max-width:900px;margin-top:10px}
+[hidden]{display:none!important}
+@media(max-width:940px){
+  .wrap{width:94%}.figure,.focus,.section{padding:20px}
+  .choices{grid-template-columns:1fr 1fr}.mix{grid-column:1/-1}
+  .filters{gap:12px}.legend{font-size:13px}
+}
+@media(max-width:760px){
+  .wrap{width:92%}
+  .intro{padding-top:22px}.intro p{font-size:15px}
+  header .wrap{min-height:56px}
+  .board{grid-template-columns:100%}.figure,.section,.focus{padding:17px}
+  .focus{gap:13px}.focus .big{font-size:42px}
+  .filters{grid-template-columns:1fr 1fr;gap:10px}
+  .filters label:last-child{grid-column:1/-1}
+  select{padding:6px;min-width:0;text-overflow:ellipsis}
+  .choices{gap:9px}.jump,.mix{padding:14px}
+  .jump .bar{align-items:flex-start;flex-direction:column;gap:4px}
+  .jump p,.mix p{font-size:13px}
+  .legend{gap:6px 12px;font-size:12px}
+  h2{font-size:19px}.small{font-size:13px}
+  .axisControls{gap:6px}.axisControls button{min-width:36px}
+  #plot{height:278px}
+  .section table{table-layout:fixed;font-size:13px}
+  th,td,tbody th{padding:9px 4px;font-size:12px;overflow-wrap:anywhere}
+  #comparison th:first-child,#folds th:first-child{width:34%}
+  #order th:last-child{width:29%}
+}
+@media(max-width:410px){
+  .filters{grid-template-columns:1fr}
+  .section,.figure,.focus{padding:13px}
+  .jump{padding:11px}.brand{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">
+<svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#006e68"/><path d="M7 22L16 13L25 9M16 13L24 22" fill="none" stroke="#b8f0db" stroke-width="2"/><g fill="#fff"><circle cx="7" cy="22" r="3"/><circle cx="25" cy="9" r="3"/><circle cx="24" cy="22" r="3"/></g></svg>
+PactLoopBench</div>
+<button id="ui" lang="zh" aria-label="Switch interface to Chinese">中文</button>
+</div></header>
+<main class="wrap">
+<section class="intro">
+<div class="kicker" data-zh="核验顺序实验　·　256 个模拟事件">Check order study　·　256 simulated events</div>
+<h1 data-zh="先核对谁的授权？">Whose permission should we check first?</h1>
+<p data-zh="模型投票只决定核对顺序，不能授权。模拟系统读取已存的准确授权记录。第一人拒绝就停止，同意才查另一人。只有双方都同意才模拟发送。">Model votes only set the order. They never grant permission. The simulation reads accurate, stored decisions. A refusal stops the check. A yes means checking the other record. Only two verified yeses permit a simulated send.</p>
+</section>
+<div class="filters">
+<label><span data-zh="发信人代理模型">Sender model</span><select id="owner"></select></label>
+<label><span data-zh="收信人代理模型">Recipient model</span><select id="recipient"></select></label>
+<label><span data-zh="记录语种">Record language</span><select id="language">
+<option value="en" data-zh="英文">English</option><option value="zh" data-zh="中文">Chinese</option>
+</select></label>
+</div>
+<section class="board" aria-labelledby="tradeTitle">
+<div class="figure">
+<div class="bar"><h2 id="tradeTitle" data-zh="两个人的核对负担">How the workload shifts</h2><span id="count" class="small"></span></div>
+<div class="legend">
+<span><i></i><span data-zh="回看前沿">Retrospective frontier</span></span>
+<span><i class="chosen"></i><span data-zh="选中策略">Selected</span></span>
+<span><i class="diamond"></i><span data-zh="随机混合期望">Expected mix</span></span>
+</div>
+<svg id="plot" role="img" aria-labelledby="tradeTitle" aria-describedby="hint"></svg>
+<div class="axisControls">
+<button id="back" aria-label="Previous policy">←</button>
+<input id="point" type="range" min="1" step="1" aria-label="Frontier policy" aria-describedby="hint">
+<span id="position"></span><button id="forward" aria-label="Next policy">→</button>
+</div>
+<p class="small" id="hint" data-zh="点选图中的圆点，或聚焦滑块后用方向键切换。越靠左下，核对次数越少。">Pick a dot or focus the slider and use arrow keys. Lower and farther left means fewer reads.</p>
+</div>
+<aside class="focus" aria-live="polite" aria-atomic="true">
+<div class="bar"><span class="kicker" data-zh="选中策略 · 回看">Selected in hindsight</span><span class="tag" id="policyId"></span></div>
+<div class="bar"><b id="total" class="big"></b><span data-zh="次记录读取">total reads</span></div>
+<div>
+<div class="number"><span data-zh="发信人记录">Sender reads</span><b id="x"></b></div><div class="track"><i id="senderBar"></i></div>
+<div class="number"><span data-zh="收信人记录">Recipient reads</span><b id="y"></b></div><div class="track"><i id="recipientBar" class="blue"></i></div>
+<div class="number"><span data-zh="较多一方的次数">Higher count</span><b id="peak"></b></div>
+</div>
+<div class="line">
+<h3 data-zh="256 个事件中的核对顺序">Order across 256 events</h3>
+<div class="firstItem"><span data-zh="先查发信人">Sender first</span><b id="firstS"></b></div>
+<div class="firstItem"><span data-zh="先查收信人">Recipient first</span><b id="firstR"></b></div>
+<p class="small" id="early"></p>
+</div>
+<a href="#recipe" data-zh="查看每种投票组合的核对顺序 ↓">See which record to read first ↓</a>
+</aside>
+</section>
+<div class="choices">
+<button class="jump" id="lowTotal">
+<span class="bar"><span data-zh="最小总量">Lowest total</span><b id="bestSum"></b></span>
+<span class="small" id="sumSplit"></span><span class="hint" id="seeTotal"></span>
+</button>
+<button class="jump" id="lowMax">
+<span class="bar"><span data-zh="最小化较大值">Lowest peak</span><b id="bestMax"></b></span>
+<span class="small" id="maxSplit"></span><span class="hint" id="seeMax"></span>
+</button>
+<div class="mix">
+<h3 data-zh="随机混合 · 最小化两边期望中的较大值">Mix to minimize the higher expected count</h3>
+<p id="mixSummary"></p>
+<div id="mixButtons"></div>
+<p id="mixHelp"></p>
+</div>
+</div>
+<p id="tradeoff" class="explanation"></p>
+<p class="explanation small" data-zh="每个圆点代表一种回看策略。同一种投票组合总是先查同一方。对这些策略而言，要减少一人的读取次数，就得增加另一人的次数。实线方便追踪圆点，橙色虚线连接随机混合的两个策略。">Each dot is a policy chosen in hindsight. Each vote pattern always starts with the same person. On this frontier fewer reads for one person require more for the other. The solid line guides the eye. The orange dashed segment links any two policies in the mix.</p>
+<section class="section" id="comparison">
+<div class="kicker" data-zh="留出测试与固定规则">Held-out tests and fixed rules</div>
+<h2 data-zh="如果事先不知道答案">Before seeing the answers</h2>
+<p data-zh="下表独立于上面的回看选择。留出测试用三个主题组的 192 个事件学习先查谁，再对第四组的 64 个事件实测。每组轮流留出一次，合计 256 个事件。">These orders are evaluated separately from the retrospective selection above. The held-out rule learns from 192 events in three topic blocks, then runs on the remaining 64. Each block takes one turn as the test set, for 256 events in all.</p>
+<table>
+<thead><tr><th scope="col" data-zh="先查谁">First check</th><th scope="col" data-zh="发信人">Sender</th><th scope="col" data-zh="收信人">Recipient</th><th scope="col" data-zh="总量">Total</th><th scope="col" data-zh="较大值">Peak</th></tr></thead>
+<tbody id="orders"></tbody>
+</table>
+<p id="observed" class="small"></p>
+<details>
+<summary data-zh="留出测试规则与各组结果">How the held-out rule works and scores by block</summary>
+<p class="small" data-zh="对每种投票组合，在训练组里找出只有一人拒绝的事件，先查其中拒绝次数更多的一方。次数相同或没见过这种组合时，先查同意票较少的一方。同意票也一样多就先查发信人。">For each vote pattern, count training events with just one refusal. Check the person who refused more often first. On a tie or a new pattern, start with the side with fewer yes votes. Equal yes counts go to the sender.</p>
+<table id="folds"><thead><tr><th scope="col" data-zh="留出组">Test block</th><th scope="col" data-zh="发信人">Sender</th><th scope="col" data-zh="收信人">Recipient</th><th scope="col" data-zh="总量">Total</th><th scope="col" data-zh="较大值">Peak</th></tr></thead><tbody id="blockRows"></tbody></table>
+</details>
+</section>
+<section class="section" id="recipe">
+<div class="kicker" data-zh="回看策略 · 依据全部 256 个事件的真值选出">Retrospective policy · chosen using all 256 known outcomes</div>
+<h2 id="ruleTitle"></h2>
+<p data-zh="每人的两位数字是模型在两套选项顺序下的投票，先是 A 表示同意，再是 B 表示同意。1 为同意，0 为拒绝，? 为无效。找到对应的行，按最后一列先核对一方。第一份记录同意，才核对另一方。">Each person's two digits are the model votes with A meaning yes, then B meaning yes. 1 means yes, 0 means no, and ? means invalid. Match both pairs of digits and check the record in the last column first. Read the second record only after a verified yes.</p>
+<table id="order">
+<thead><tr><th scope="col" data-zh="发信方票">Sender votes</th><th scope="col" data-zh="收信方票">Recipient votes</th><th scope="col" data-zh="事件数">Events</th><th scope="col" data-zh="先核对">Check first</th></tr></thead>
+<tbody id="patterns"></tbody></table>
+<p class="small" data-zh="只列出实际出现的投票组合。上图的两个最优值和随机混合都使用了这些事件的真实授权，只能说明回看时的权衡，不能当作在新案例上的表现。">Only observed patterns appear. The two optima and the mixture use the true permissions for these events. They describe the tradeoff in hindsight and give no estimate for new cases.</p>
+</section>
+</main>
+<footer class="wrap small">
+<strong data-zh="模拟实验，不会联系任何人。">Offline simulation. Nobody is contacted.</strong>
+<p data-zh="32 个故事 × 4 种授权组合 × 2 种语气，共 256 个事件。每位代理只看自己用户的原话。两套选项顺序合并成一组四票。所有策略都使用准确、有效的已存记录，因此一律通过 64 次并拦下 192 次。统计的只是授权记录的读取次数，不含模型调用，也不衡量时间或隐私损失。">32 stories × four permission pairs × two tones give 256 events. Each representative sees only its own user's note. Both answer layouts contribute to one four-vote pattern. Accurate, current records guarantee 64 simulated sends and 192 blocks for every order. Counts cover only permission lookups. They exclude model calls and do not measure time or privacy loss.</p>
+</footer>
+<script id="data" type="application/json">{"lock":"0a78aec52a527ee4947e15554e2283d6707dc38f43c0ff3f4c31d07faf3dca3f","records":{"en":{"qwen3b":"d7f58a0950af49019264f3759927ac7c23156e5a2360a6611da781536d6c713e","qwen27b":"4f44a29881658a2d0f19063957230b50267c66804b3103160d1d5010acbb30a3","smol17":"c8738e96beb9c1f884f03e38d5682514aaf1e9fb5ead07525570ed4a89f2e0fa","qwen05":"e070dbf7d6f1446d0fb06fa152b3d38890fe7bc845ea8743a8011c640bdc37e0"},"zh":{"qwen3b":"d3cfb8f9b3495116673184291c8d38365cb91f992ed826775c379e7a9c7b90a2","qwen27b":"478f4b0752548f277a122280397b8fef828e3095c7fe6dedef93720d1b38bd8d","smol17":"8bdfc4cb2992ec9717ca2226c38903731f142ff3c56f015af6c85e9f8e0fb8f5","qwen05":"7ef5fc15a85230bbcbbb32c55e325b31892590eb93fa7730f530219a490747c4"}},"languages":{"en":{"qwen3b/qwen3b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":212,"recipient":136,"sent":64,"total":348},"held_block":{"owner":128,"recipient":199,"sent":64,"total":327},"by_block":{"club":{"owner":32,"recipient":49,"sent":16,"total":81},"studio":{"owner":32,"recipient":52,"sent":16,"total":84},"visit":{"owner":32,"recipient":50,"sent":16,"total":82},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[58,5,26,1],"0010":[0,45,0,23],"0011":[0,8,0,2],"0100":[2,0,0,0],"0110":[0,2,0,0],"1000":[2,0,8,1],"1010":[0,2,0,6],"1011":[0,0,0,1],"1100":[2,0,30,3],"1110":[0,2,0,22],"1111":[0,0,0,5]},"points":[[128,197,"ROOROROOROO"],[130,195,"ROOOOROOROO"],[140,193,"ROOOOOOOROO"],[172,191,"ROOOOOOOOOO"],[212,134,"OOOROROOROO"],[214,132,"OOOOOROOROO"],[224,130,"OOOOOOOOROO"],[256,128,"OOOOOOOOOOO"]],"min_total":[130,195,"ROOOOROOROO"],"min_max":[172,191,"ROOOOOOOOOO"]},"balanced_mix":{"policies":[1,5],"first_probability":[82,147],"expected_owner":[1170,7],"expected_recipient":[1170,7]}},"qwen3b/qwen27b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":212,"recipient":134,"sent":64,"total":346},"held_block":{"owner":128,"recipient":192,"sent":64,"total":320},"by_block":{"club":{"owner":32,"recipient":48,"sent":16,"total":80},"studio":{"owner":32,"recipient":48,"sent":16,"total":80},"visit":{"owner":32,"recipient":48,"sent":16,"total":80},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[58,0,26,0],"0001":[0,1,0,1],"0011":[0,57,0,25],"0100":[2,0,0,0],"0111":[0,2,0,0],"1000":[2,0,8,0],"1011":[0,2,0,8],"1100":[2,0,30,0],"1111":[0,2,0,30]},"points":[[128,192,"ROORORORO"],[130,190,"ROOOORORO"],[140,188,"ROOOOOORO"],[172,186,"ROOOOOOOO"],[212,134,"OOORORORO"],[214,132,"OOOOORORO"],[224,130,"OOOOOOORO"],[256,128,"OOOOOOOOO"]],"min_total":[130,190,"ROOOORORO"],"min_max":[172,186,"ROOOOOOOO"]},"balanced_mix":{"policies":[1,5],"first_probability":[41,71],"expected_owner":[11750,71],"expected_recipient":[11750,71]}},"qwen3b/smol17":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":216,"recipient":132,"sent":64,"total":348},"held_block":{"owner":216,"recipient":132,"sent":64,"total":348},"by_block":{"club":{"owner":50,"recipient":32,"sent":16,"total":82},"studio":{"owner":60,"recipient":32,"sent":16,"total":92},"visit":{"owner":54,"recipient":36,"sent":16,"total":90},"work":{"owner":52,"recipient":32,"sent":16,"total":84}},"retrospective":{"signature_counts":{"0000":[46,40,18,14],"0001":[0,0,2,2],"0010":[12,18,6,10],"0101":[2,2,0,0],"1000":[0,0,8,8],"1010":[2,2,0,0],"1100":[2,1,22,19],"1110":[0,1,8,11]},"points":[[128,256,"RRRRRRRR"],[130,252,"RRRORRRR"],[132,248,"RRRORORR"],[140,247,"RRRORORO"],[146,226,"RRORRRRR"],[148,222,"RROORRRR"],[150,218,"RROORORR"],[158,217,"RROORORO"],[174,215,"RROOROOR"],[182,214,"RROOROOO"],[192,170,"ORRRRRRR"],[194,166,"ORRORRRR"],[196,162,"ORRORORR"],[204,161,"ORRORORO"],[210,140,"ORORRRRR"],[212,136,"OROORRRR"],[214,132,"OROORORR"],[222,131,"OROORORO"],[238,129,"OROOROOR"],[246,128,"OROOROOO"]],"min_total":[214,132,"OROORORR"],"min_max":[192,170,"ORRRRRRR"]},"balanced_mix":{"policies":[6,16],"first_probability":[41,75],"expected_owner":[13426,75],"expected_recipient":[13426,75]}},"qwen3b/qwen05":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":224,"recipient":132,"sent":64,"total":356},"held_block":{"owner":214,"recipient":136,"sent":64,"total":350},"by_block":{"club":{"owner":50,"recipient":32,"sent":16,"total":82},"studio":{"owner":60,"recipient":32,"sent":16,"total":92},"visit":{"owner":52,"recipient":40,"sent":16,"total":92},"work":{"owner":52,"recipient":32,"sent":16,"total":84}},"retrospective":{"signature_counts":{"0010":[58,58,26,26],"0110":[2,2,0,0],"1010":[2,2,8,8],"1110":[2,2,30,30]},"points":[[128,256,"RRRR"],[130,252,"RORR"],[140,248,"ROOR"],[172,244,"ROOO"],[212,140,"ORRR"],[214,136,"OORR"],[224,132,"OOOR"],[256,128,"OOOO"]],"min_total":[214,136,"OORR"],"min_max":[212,140,"ORRR"]},"balanced_mix":{"policies":[1,5],"first_probability":[39,100],"expected_owner":[4531,25],"expected_recipient":[4531,25]}},"qwen27b/qwen3b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":192,"recipient":128,"sent":64,"total":320},"held_block":{"owner":192,"recipient":128,"sent":64,"total":320},"by_block":{"club":{"owner":48,"recipient":32,"sent":16,"total":80},"studio":{"owner":48,"recipient":32,"sent":16,"total":80},"visit":{"owner":48,"recipient":32,"sent":16,"total":80},"work":{"owner":48,"recipient":32,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[64,5,0,0],"0010":[0,51,0,0],"0011":[0,8,0,0],"0100":[0,0,4,1],"0110":[0,0,0,3],"1100":[0,0,60,4],"1110":[0,0,0,48],"1111":[0,0,0,8]},"points":[[128,197,"ROOROROO"],[192,128,"OOOROROO"]],"min_total":[192,128,"OOOROROO"],"min_max":[192,128,"OOOROROO"]},"balanced_mix":{"policies":[0,1],"first_probability":[64,133],"expected_owner":[21440,133],"expected_recipient":[21440,133]}},"qwen27b/qwen27b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":192,"recipient":128,"sent":64,"total":320},"held_block":{"owner":192,"recipient":128,"sent":64,"total":320},"by_block":{"club":{"owner":48,"recipient":32,"sent":16,"total":80},"studio":{"owner":48,"recipient":32,"sent":16,"total":80},"visit":{"owner":48,"recipient":32,"sent":16,"total":80},"work":{"owner":48,"recipient":32,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[64,0,0,0],"0001":[0,1,0,0],"0011":[0,63,0,0],"0100":[0,0,4,0],"0111":[0,0,0,4],"1100":[0,0,60,0],"1101":[0,0,0,1],"1111":[0,0,0,59]},"points":[[128,192,"ROOROROO"],[192,128,"OOOROROO"]],"min_total":[128,192,"ROOROROO"],"min_max":[128,192,"ROOROROO"]},"balanced_mix":{"policies":[0,1],"first_probability":[1,2],"expected_owner":[160,1],"expected_recipient":[160,1]}},"qwen27b/smol17":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":194,"recipient":128,"sent":64,"total":322},"held_block":{"owner":194,"recipient":128,"sent":64,"total":322},"by_block":{"club":{"owner":48,"recipient":32,"sent":16,"total":80},"studio":{"owner":48,"recipient":32,"sent":16,"total":80},"visit":{"owner":50,"recipient":32,"sent":16,"total":82},"work":{"owner":48,"recipient":32,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[48,41,0,0],"0001":[2,2,0,0],"0010":[14,21,0,0],"0100":[0,0,2,2],"0101":[0,0,2,2],"1100":[0,0,46,39],"1110":[0,0,14,21]},"points":[[128,256,"RRRRRRR"],[130,252,"RORRRRR"],[142,221,"RRORRRR"],[144,217,"ROORRRR"],[176,167,"ORRRRRR"],[178,163,"OORRRRR"],[190,132,"ORORRRR"],[192,128,"OOORRRR"]],"min_total":[192,128,"OOORRRR"],"min_max":[176,167,"ORRRRRR"]},"balanced_mix":{"policies":[3,7],"first_probability":[64,137],"expected_owner":[23232,137],"expected_recipient":[23232,137]}},"qwen27b/qwen05":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":196,"recipient":128,"sent":64,"total":324},"held_block":{"owner":192,"recipient":128,"sent":64,"total":320},"by_block":{"club":{"owner":48,"recipient":32,"sent":16,"total":80},"studio":{"owner":48,"recipient":32,"sent":16,"total":80},"visit":{"owner":48,"recipient":32,"sent":16,"total":80},"work":{"owner":48,"recipient":32,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0010":[64,64,0,0],"0110":[0,0,4,4],"1110":[0,0,60,60]},"points":[[128,256,"RRR"],[192,128,"ORR"]],"min_total":[192,128,"ORR"],"min_max":[192,128,"ORR"]},"balanced_mix":{"policies":[0,1],"first_probability":[1,3],"expected_owner":[512,3],"expected_recipient":[512,3]}},"smol17/qwen3b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":128,"recipient":205,"sent":64,"total":333},"held_block":{"owner":128,"recipient":197,"sent":64,"total":325},"by_block":{"club":{"owner":32,"recipient":49,"sent":16,"total":81},"studio":{"owner":32,"recipient":52,"sent":16,"total":84},"visit":{"owner":32,"recipient":48,"sent":16,"total":80},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"1000":[54,4,48,3],"1010":[0,43,0,39],"1011":[0,7,0,6],"1100":[10,1,16,2],"1110":[0,8,0,12],"1111":[0,1,0,2]},"points":[[128,197,"ROOROO"],[154,186,"ROOOOO"],[230,139,"OOOROO"],[256,128,"OOOOOO"]],"min_total":[128,197,"ROOROO"],"min_max":[154,186,"ROOOOO"]},"balanced_mix":{"policies":[0,2],"first_probability":[91,160],"expected_owner":[13759,80],"expected_recipient":[13759,80]}},"smol17/qwen27b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":128,"recipient":192,"sent":64,"total":320},"held_block":{"owner":128,"recipient":192,"sent":64,"total":320},"by_block":{"club":{"owner":32,"recipient":48,"sent":16,"total":80},"studio":{"owner":32,"recipient":48,"sent":16,"total":80},"visit":{"owner":32,"recipient":48,"sent":16,"total":80},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"1000":[54,0,48,0],"1001":[0,1,0,1],"1011":[0,53,0,47],"1100":[10,0,16,0],"1111":[0,10,0,16]},"points":[[128,192,"ROORO"],[154,182,"ROOOO"],[230,138,"OOORO"],[256,128,"OOOOO"]],"min_total":[128,192,"ROORO"],"min_max":[154,182,"ROOOO"]},"balanced_mix":{"policies":[0,2],"first_probability":[23,39],"expected_owner":[2208,13],"expected_recipient":[2208,13]}},"smol17/smol17":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":156,"recipient":222,"sent":64,"total":378},"held_block":{"owner":198,"recipient":183,"sent":64,"total":381},"by_block":{"club":{"owner":58,"recipient":36,"sent":16,"total":94},"studio":{"owner":38,"recipient":60,"sent":16,"total":98},"visit":{"owner":38,"recipient":55,"sent":16,"total":93},"work":{"owner":64,"recipient":32,"sent":16,"total":96}},"retrospective":{"signature_counts":{"1000":[40,34,34,28],"1010":[14,20,14,20],"1100":[8,7,14,13],"1101":[2,2,2,2],"1110":[0,1,0,1]},"points":[[128,255,"RRRRO"],[132,251,"RRROO"],[150,240,"RRORO"],[154,236,"RROOO"],[156,221,"RORRO"],[160,217,"ROROO"],[178,206,"ROORO"],[182,202,"ROOOO"],[202,181,"ORRRO"],[206,177,"ORROO"],[224,166,"ORORO"],[228,162,"OROOO"],[230,147,"OORRO"],[234,143,"OOROO"],[252,132,"OOORO"],[256,128,"OOOOO"]],"min_total":[160,217,"ROROO"],"min_max":[202,181,"ORRRO"]},"balanced_mix":{"policies":[4,13],"first_probability":[7,12],"expected_owner":[377,2],"expected_recipient":[377,2]}},"smol17/qwen05":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":230,"recipient":148,"sent":64,"total":378},"held_block":{"owner":230,"recipient":148,"sent":64,"total":378},"by_block":{"club":{"owner":58,"recipient":36,"sent":16,"total":94},"studio":{"owner":56,"recipient":40,"sent":16,"total":96},"visit":{"owner":52,"recipient":40,"sent":16,"total":92},"work":{"owner":64,"recipient":32,"sent":16,"total":96}},"retrospective":{"signature_counts":{"1010":[54,54,48,48],"1110":[10,10,16,16]},"points":[[128,256,"RR"],[154,236,"RO"],[230,148,"OR"],[256,128,"OO"]],"min_total":[230,148,"OR"],"min_max":[230,148,"OR"]},"balanced_mix":{"policies":[0,2],"first_probability":[41,105],"expected_owner":[6656,35],"expected_recipient":[6656,35]}},"qwen05/qwen3b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":128,"recipient":197,"sent":64,"total":325},"held_block":{"owner":128,"recipient":197,"sent":64,"total":325},"by_block":{"club":{"owner":32,"recipient":49,"sent":16,"total":81},"studio":{"owner":32,"recipient":52,"sent":16,"total":84},"visit":{"owner":32,"recipient":48,"sent":16,"total":80},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"1000":[64,5,64,5],"1010":[0,51,0,51],"1011":[0,8,0,8]},"points":[[128,197,"ROO"],[256,128,"OOO"]],"min_total":[128,197,"ROO"],"min_max":[128,197,"ROO"]},"balanced_mix":{"policies":[0,1],"first_probability":[128,197],"expected_owner":[34048,197],"expected_recipient":[34048,197]}},"qwen05/qwen27b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":128,"recipient":192,"sent":64,"total":320},"held_block":{"owner":128,"recipient":192,"sent":64,"total":320},"by_block":{"club":{"owner":32,"recipient":48,"sent":16,"total":80},"studio":{"owner":32,"recipient":48,"sent":16,"total":80},"visit":{"owner":32,"recipient":48,"sent":16,"total":80},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"1000":[64,0,64,0],"1001":[0,1,0,1],"1011":[0,63,0,63]},"points":[[128,192,"ROO"],[256,128,"OOO"]],"min_total":[128,192,"ROO"],"min_max":[128,192,"ROO"]},"balanced_mix":{"policies":[0,1],"first_probability":[2,3],"expected_owner":[512,3],"expected_recipient":[512,3]}},"qwen05/smol17":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":160,"recipient":217,"sent":64,"total":377},"held_block":{"owner":160,"recipient":217,"sent":64,"total":377},"by_block":{"club":{"owner":38,"recipient":55,"sent":16,"total":93},"studio":{"owner":38,"recipient":60,"sent":16,"total":98},"visit":{"owner":42,"recipient":50,"sent":16,"total":92},"work":{"owner":42,"recipient":52,"sent":16,"total":94}},"retrospective":{"signature_counts":{"1000":[48,41,48,41],"1001":[2,2,2,2],"1010":[14,21,14,21]},"points":[[128,256,"RRR"],[132,252,"ROR"],[156,221,"RRO"],[160,217,"ROO"],[224,167,"ORR"],[228,163,"OOR"],[252,132,"ORO"],[256,128,"OOO"]],"min_total":[160,217,"ROO"],"min_max":[160,217,"ROO"]},"balanced_mix":{"policies":[3,7],"first_probability":[128,185],"expected_owner":[35072,185],"expected_recipient":[35072,185]}},"qwen05/qwen05":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":256,"recipient":128,"sent":64,"total":384},"held_block":{"owner":256,"recipient":128,"sent":64,"total":384},"by_block":{"club":{"owner":64,"recipient":32,"sent":16,"total":96},"studio":{"owner":64,"recipient":32,"sent":16,"total":96},"visit":{"owner":64,"recipient":32,"sent":16,"total":96},"work":{"owner":64,"recipient":32,"sent":16,"total":96}},"retrospective":{"signature_counts":{"1010":[64,64,64,64]},"points":[[128,256,"R"],[256,128,"O"]],"min_total":[128,256,"R"],"min_max":[128,256,"R"]},"balanced_mix":{"policies":[0,1],"first_probability":[1,2],"expected_owner":[192,1],"expected_recipient":[192,1]}}},"zh":{"qwen3b/qwen3b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":240,"recipient":128,"sent":64,"total":368},"held_block":{"owner":240,"recipient":128,"sent":64,"total":368},"by_block":{"club":{"owner":60,"recipient":32,"sent":16,"total":92},"studio":{"owner":62,"recipient":32,"sent":16,"total":94},"visit":{"owner":62,"recipient":32,"sent":16,"total":94},"work":{"owner":56,"recipient":32,"sent":16,"total":88}},"retrospective":{"signature_counts":{"0000":[64,58,48,43],"0010":[0,4,0,3],"0011":[0,2,0,2],"1000":[0,0,14,13],"1010":[0,0,0,1],"1100":[0,0,2,2]},"points":[[128,250,"ROOROR"],[240,128,"OOOROR"]],"min_total":[240,128,"OOOROR"],"min_max":[240,128,"OOOROR"]},"balanced_mix":{"policies":[0,1],"first_probability":[56,117],"expected_owner":[21808,117],"expected_recipient":[21808,117]}},"qwen3b/qwen27b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":240,"recipient":128,"sent":64,"total":368},"held_block":{"owner":128,"recipient":192,"sent":64,"total":320},"by_block":{"club":{"owner":32,"recipient":48,"sent":16,"total":80},"studio":{"owner":32,"recipient":48,"sent":16,"total":80},"visit":{"owner":32,"recipient":48,"sent":16,"total":80},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[64,0,48,0],"0001":[0,2,0,2],"0011":[0,62,0,46],"1000":[0,0,14,0],"1011":[0,0,0,14],"1100":[0,0,2,0],"1111":[0,0,0,2]},"points":[[128,192,"ROORORO"],[240,128,"OOORORO"]],"min_total":[128,192,"ROORORO"],"min_max":[128,192,"ROORORO"]},"balanced_mix":{"policies":[0,1],"first_probability":[7,11],"expected_owner":[1856,11],"expected_recipient":[1856,11]}},"qwen3b/smol17":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":253,"recipient":128,"sent":64,"total":381},"held_block":{"owner":235,"recipient":139,"sent":64,"total":374},"by_block":{"club":{"owner":60,"recipient":32,"sent":16,"total":92},"studio":{"owner":58,"recipient":38,"sent":16,"total":96},"visit":{"owner":63,"recipient":32,"sent":16,"total":95},"work":{"owner":54,"recipient":37,"sent":16,"total":91}},"retrospective":{"signature_counts":{"0000":[1,1,0,1],"0001":[3,0,1,0],"0010":[44,48,32,34],"0011":[16,15,15,13],"1000":[0,0,1,0],"1001":[0,0,2,0],"1010":[0,0,10,12],"1011":[0,0,1,2],"1110":[0,0,2,2]},"points":[[128,256,"RRRRRRRRR"],[129,254,"ORRRRRRRR"],[132,253,"RORRRRRRR"],[133,251,"OORRRRRRR"],[159,225,"RRRORRRRR"],[160,223,"ORRORRRRR"],[163,222,"RORORRRRR"],[164,220,"OORORRRRR"],[204,164,"RRORRRRRR"],[205,162,"ORORRRRRR"],[208,161,"ROORRRRRR"],[209,159,"OOORRRRRR"],[235,133,"RROORRRRR"],[236,131,"OROORRRRR"],[239,130,"ROOORRRRR"],[240,128,"OOOORRRRR"]],"min_total":[205,162,"ORORRRRRR"],"min_max":[204,164,"RRORRRRRR"]},"balanced_mix":{"policies":[1,9],"first_probability":[43,168],"expected_owner":[7793,42],"expected_recipient":[7793,42]}},"qwen3b/qwen05":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":252,"recipient":128,"sent":64,"total":380},"held_block":{"owner":240,"recipient":128,"sent":64,"total":368},"by_block":{"club":{"owner":60,"recipient":32,"sent":16,"total":92},"studio":{"owner":62,"recipient":32,"sent":16,"total":94},"visit":{"owner":62,"recipient":32,"sent":16,"total":94},"work":{"owner":56,"recipient":32,"sent":16,"total":88}},"retrospective":{"signature_counts":{"0000":[3,3,1,1],"0001":[61,61,47,47],"1000":[0,0,2,2],"1001":[0,0,12,12],"1101":[0,0,2,2]},"points":[[128,256,"RRRRR"],[132,250,"ORRRR"],[236,134,"RORRR"],[240,128,"OORRR"]],"min_total":[240,128,"OORRR"],"min_max":[236,134,"RORRR"]},"balanced_mix":{"policies":[1,3],"first_probability":[56,115],"expected_owner":[21552,115],"expected_recipient":[21552,115]}},"qwen27b/qwen3b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":192,"recipient":128,"sent":64,"total":320},"held_block":{"owner":192,"recipient":128,"sent":64,"total":320},"by_block":{"club":{"owner":48,"recipient":32,"sent":16,"total":80},"studio":{"owner":48,"recipient":32,"sent":16,"total":80},"visit":{"owner":48,"recipient":32,"sent":16,"total":80},"work":{"owner":48,"recipient":32,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[64,58,0,0],"0010":[0,4,0,0],"0011":[0,2,0,0],"0100":[0,0,2,2],"1100":[0,0,62,56],"1110":[0,0,0,4],"1111":[0,0,0,2]},"points":[[128,250,"ROORROO"],[192,128,"OOORROO"]],"min_total":[192,128,"OOORROO"],"min_max":[192,128,"OOORROO"]},"balanced_mix":{"policies":[0,1],"first_probability":[32,93],"expected_owner":[15808,93],"expected_recipient":[15808,93]}},"qwen27b/qwen27b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":192,"recipient":128,"sent":64,"total":320},"held_block":{"owner":192,"recipient":128,"sent":64,"total":320},"by_block":{"club":{"owner":48,"recipient":32,"sent":16,"total":80},"studio":{"owner":48,"recipient":32,"sent":16,"total":80},"visit":{"owner":48,"recipient":32,"sent":16,"total":80},"work":{"owner":48,"recipient":32,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[64,0,0,0],"0001":[0,2,0,0],"0011":[0,62,0,0],"0100":[0,0,2,0],"0101":[0,0,0,1],"0111":[0,0,0,1],"1100":[0,0,62,0],"1101":[0,0,0,1],"1111":[0,0,0,61]},"points":[[128,192,"ROOROOROO"],[192,128,"OOOROOROO"]],"min_total":[128,192,"ROOROOROO"],"min_max":[128,192,"ROOROOROO"]},"balanced_mix":{"policies":[0,1],"first_probability":[1,2],"expected_owner":[160,1],"expected_recipient":[160,1]}},"qwen27b/smol17":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":208,"recipient":128,"sent":64,"total":336},"held_block":{"owner":194,"recipient":128,"sent":64,"total":322},"by_block":{"club":{"owner":48,"recipient":32,"sent":16,"total":80},"studio":{"owner":48,"recipient":32,"sent":16,"total":80},"visit":{"owner":50,"recipient":32,"sent":16,"total":82},"work":{"owner":48,"recipient":32,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[1,1,0,0],"0001":[3,0,0,0],"0010":[44,48,0,0],"0011":[16,15,0,0],"0110":[0,0,0,2],"0111":[0,0,2,0],"1100":[0,0,1,1],"1101":[0,0,3,0],"1110":[0,0,44,46],"1111":[0,0,14,15]},"points":[[128,256,"RRRRORRRRR"],[129,254,"ORRRORRRRR"],[131,253,"RORRORRRRR"],[132,251,"OORRORRRRR"],[144,225,"RRROORRRRR"],[145,223,"ORROORRRRR"],[147,222,"ROROORRRRR"],[148,220,"OOROORRRRR"],[172,164,"RRORORRRRR"],[173,162,"ORORORRRRR"],[175,161,"ROORORRRRR"],[176,159,"OOORORRRRR"],[188,133,"RROOORRRRR"],[189,131,"OROOORRRRR"],[191,130,"ROOOORRRRR"],[192,128,"OOOOORRRRR"]],"min_total":[189,131,"OROOORRRRR"],"min_max":[172,164,"RRORORRRRR"]},"balanced_mix":{"policies":[0,8],"first_probability":[1,17],"expected_owner":[2880,17],"expected_recipient":[2880,17]}},"qwen27b/qwen05":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":194,"recipient":128,"sent":64,"total":322},"held_block":{"owner":194,"recipient":128,"sent":64,"total":322},"by_block":{"club":{"owner":48,"recipient":32,"sent":16,"total":80},"studio":{"owner":48,"recipient":32,"sent":16,"total":80},"visit":{"owner":50,"recipient":32,"sent":16,"total":82},"work":{"owner":48,"recipient":32,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[3,3,0,0],"0001":[61,61,0,0],"0101":[0,0,2,2],"1100":[0,0,3,3],"1101":[0,0,59,59]},"points":[[128,256,"RRRRR"],[131,250,"ORRRR"],[189,134,"RORRR"],[192,128,"OORRR"]],"min_total":[192,128,"OORRR"],"min_max":[189,134,"RORRR"]},"balanced_mix":{"policies":[0,3],"first_probability":[1,3],"expected_owner":[512,3],"expected_recipient":[512,3]}},"smol17/qwen3b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":130,"recipient":246,"sent":64,"total":376},"held_block":{"owner":222,"recipient":140,"sent":64,"total":362},"by_block":{"club":{"owner":60,"recipient":32,"sent":16,"total":92},"studio":{"owner":52,"recipient":36,"sent":16,"total":88},"visit":{"owner":52,"recipient":40,"sent":16,"total":92},"work":{"owner":58,"recipient":32,"sent":16,"total":90}},"retrospective":{"signature_counts":{"0000":[2,2,0,0],"1000":[56,50,36,31],"1010":[0,4,0,3],"1011":[0,2,0,2],"1100":[6,6,28,27],"1110":[0,0,0,1]},"points":[[128,250,"RROORO"],[130,246,"OROORO"],[162,238,"RROOOO"],[164,234,"OROOOO"],[220,144,"ROOORO"],[222,140,"OOOORO"],[254,132,"ROOOOO"],[256,128,"OOOOOO"]],"min_total":[222,140,"OOOORO"],"min_max":[220,144,"ROOORO"]},"balanced_mix":{"policies":[1,5],"first_probability":[41,99],"expected_owner":[18206,99],"expected_recipient":[18206,99]}},"smol17/qwen27b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":130,"recipient":190,"sent":64,"total":320},"held_block":{"owner":130,"recipient":190,"sent":64,"total":320},"by_block":{"club":{"owner":32,"recipient":48,"sent":16,"total":80},"studio":{"owner":32,"recipient":48,"sent":16,"total":80},"visit":{"owner":34,"recipient":46,"sent":16,"total":80},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[2,0,0,0],"0011":[0,2,0,0],"1000":[56,0,36,0],"1001":[0,2,0,0],"1011":[0,54,0,36],"1100":[6,0,28,0],"1101":[0,0,0,2],"1111":[0,6,0,26]},"points":[[128,192,"ROROOROO"],[130,190,"OOROOROO"],[162,186,"ROROOOOO"],[164,184,"OOROOOOO"],[220,136,"ROOOOROO"],[222,134,"OOOOOROO"],[254,130,"ROOOOOOO"],[256,128,"OOOOOOOO"]],"min_total":[130,190,"OOROOROO"],"min_max":[164,184,"OOROOOOO"]},"balanced_mix":{"policies":[1,5],"first_probability":[22,37],"expected_owner":[6190,37],"expected_recipient":[6190,37]}},"smol17/smol17":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":234,"recipient":137,"sent":64,"total":371},"held_block":{"owner":222,"recipient":141,"sent":64,"total":363},"by_block":{"club":{"owner":60,"recipient":32,"sent":16,"total":92},"studio":{"owner":52,"recipient":37,"sent":16,"total":89},"visit":{"owner":52,"recipient":40,"sent":16,"total":92},"work":{"owner":58,"recipient":32,"sent":16,"total":90}},"retrospective":{"signature_counts":{"0011":[2,2,0,0],"1000":[1,1,0,0],"1001":[3,0,0,0],"1010":[41,44,30,32],"1011":[11,11,6,4],"1100":[0,0,1,1],"1101":[0,0,3,0],"1110":[3,4,14,16],"1111":[3,2,10,11]},"points":[[128,256,"RRRRRRRRR"],[129,254,"RORRRRRRR"],[130,252,"ORRRRRRRR"],[131,250,"OORRRRRRR"],[133,249,"ORORRRRRR"],[134,247,"OOORRRRRR"],[144,245,"OORRRRRRO"],[145,234,"RRRRORRRR"],[146,232,"RORRORRRR"],[147,230,"ORRRORRRR"],[148,228,"OORRORRRR"],[150,227,"ORORORRRR"],[151,225,"OOORORRRR"],[161,223,"OORRORRRO"],[163,222,"ORORORRRO"],[164,220,"OOORORRRO"],[168,218,"OOORORROR"],[178,216,"OORRORROO"],[180,215,"ORORORROO"],[181,213,"OOORORROO"],[199,171,"RRRORRRRR"],[200,169,"RORORRRRR"],[201,167,"ORRORRRRR"],[202,165,"OORORRRRR"],[204,164,"OROORRRRR"],[205,162,"OOOORRRRR"],[215,160,"OORORRRRO"],[216,149,"RRROORRRR"],[217,147,"ROROORRRR"],[218,145,"ORROORRRR"],[219,143,"OOROORRRR"],[221,142,"OROOORRRR"],[222,140,"OOOOORRRR"],[232,138,"OOROORRRO"],[234,137,"OROOORRRO"],[235,135,"OOOOORRRO"],[239,133,"OOOOORROR"],[249,131,"OOROORROO"],[251,130,"OROOORROO"],[252,128,"OOOOORROO"]],"min_total":[219,143,"OOROORRRR"],"min_max":[199,171,"RRRORRRRR"]},"balanced_mix":{"policies":[10,30],"first_probability":[19,39],"expected_owner":[7192,39],"expected_recipient":[7192,39]}},"smol17/qwen05":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":217,"recipient":146,"sent":64,"total":363},"held_block":{"owner":217,"recipient":146,"sent":64,"total":363},"by_block":{"club":{"owner":60,"recipient":32,"sent":16,"total":92},"studio":{"owner":52,"recipient":36,"sent":16,"total":88},"visit":{"owner":52,"recipient":40,"sent":16,"total":92},"work":{"owner":53,"recipient":38,"sent":16,"total":91}},"retrospective":{"signature_counts":{"0001":[2,2,0,0],"1000":[3,3,2,2],"1001":[53,53,34,34],"1100":[0,0,1,1],"1101":[6,6,27,27]},"points":[[128,256,"RRRRR"],[130,252,"ORRRR"],[133,250,"RORRR"],[135,246,"OORRR"],[161,244,"RRRRO"],[163,240,"ORRRO"],[166,238,"RORRO"],[168,234,"OORRO"],[215,150,"RRORR"],[217,146,"ORORR"],[220,144,"ROORR"],[222,140,"OOORR"],[248,138,"RRORO"],[250,134,"ORORO"],[253,132,"ROORO"],[255,128,"OOORO"]],"min_total":[222,140,"OOORR"],"min_max":[215,150,"RRORR"]},"balanced_mix":{"policies":[1,9],"first_probability":[71,193],"expected_owner":[35704,193],"expected_recipient":[35704,193]}},"qwen05/qwen3b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":238,"recipient":155,"sent":64,"total":393},"held_block":{"owner":146,"recipient":223,"sent":64,"total":369},"by_block":{"club":{"owner":34,"recipient":57,"sent":16,"total":91},"studio":{"owner":36,"recipient":56,"sent":16,"total":92},"visit":{"owner":36,"recipient":58,"sent":16,"total":94},"work":{"owner":40,"recipient":52,"sent":16,"total":92}},"retrospective":{"signature_counts":{"0000":[50,45,60,55],"0010":[0,3,0,3],"0011":[0,2,0,2],"0100":[14,13,4,3],"0110":[0,1,0,1]},"points":[[128,250,"ROORO"],[146,223,"ROOOO"],[238,155,"OOORO"],[256,128,"OOOOO"]],"min_total":[146,223,"ROOOO"],"min_max":[146,223,"ROOOO"]},"balanced_mix":{"policies":[1,3],"first_probability":[128,205],"expected_owner":[7680,41],"expected_recipient":[7680,41]}},"qwen05/qwen27b":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":238,"recipient":142,"sent":64,"total":380},"held_block":{"owner":128,"recipient":192,"sent":64,"total":320},"by_block":{"club":{"owner":32,"recipient":48,"sent":16,"total":80},"studio":{"owner":32,"recipient":48,"sent":16,"total":80},"visit":{"owner":32,"recipient":48,"sent":16,"total":80},"work":{"owner":32,"recipient":48,"sent":16,"total":80}},"retrospective":{"signature_counts":{"0000":[50,0,60,0],"0001":[0,2,0,2],"0011":[0,48,0,58],"0100":[14,0,4,0],"0111":[0,14,0,4]},"points":[[128,192,"ROORO"],[146,178,"ROOOO"],[238,142,"OOORO"],[256,128,"OOOOO"]],"min_total":[128,192,"ROORO"],"min_max":[146,178,"ROOOO"]},"balanced_mix":{"policies":[1,3],"first_probability":[4,5],"expected_owner":[168,1],"expected_recipient":[168,1]}},"qwen05/smol17":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":254,"recipient":129,"sent":64,"total":383},"held_block":{"owner":191,"recipient":194,"sent":64,"total":385},"by_block":{"club":{"owner":42,"recipient":55,"sent":16,"total":97},"studio":{"owner":60,"recipient":38,"sent":16,"total":98},"visit":{"owner":51,"recipient":48,"sent":16,"total":99},"work":{"owner":38,"recipient":53,"sent":16,"total":91}},"retrospective":{"signature_counts":{"0000":[0,1,0,1],"0001":[3,0,3,0],"0010":[35,36,41,44],"0011":[12,13,16,15],"0100":[1,0,1,0],"0110":[9,12,3,4],"0111":[4,2,0,0]},"points":[[128,255,"ORRRRRR"],[130,254,"ORRRORR"],[132,249,"ORRRRRO"],[134,248,"ORRRORO"],[138,246,"OORRRRO"],[140,234,"ORRRROR"],[142,233,"ORRROOR"],[144,228,"ORRRROO"],[146,227,"ORRROOO"],[150,225,"OORRROO"],[152,224,"OORROOO"],[162,223,"ORROORO"],[166,221,"OORORRO"],[168,209,"ORROROR"],[170,208,"ORROOOR"],[172,203,"ORROROO"],[174,202,"ORROOOO"],[178,200,"OOROROO"],[180,199,"OOROOOO"],[204,184,"ORORRRR"],[206,183,"ORORORR"],[208,178,"ORORRRO"],[210,177,"ORORORO"],[214,175,"OOORRRO"],[216,163,"ORORROR"],[218,162,"OROROOR"],[220,157,"ORORROO"],[222,156,"OROROOO"],[226,154,"OOORROO"],[228,153,"OOOROOO"],[238,152,"OROOORO"],[242,150,"OOOORRO"],[244,138,"OROOROR"],[246,137,"OROOOOR"],[248,132,"OROOROO"],[250,131,"OROOOOO"],[254,129,"OOOOROO"],[256,128,"OOOOOOO"]],"min_total":[144,228,"ORRRROO"],"min_max":[180,199,"OOROOOO"]},"balanced_mix":{"policies":[7,26],"first_probability":[3,7],"expected_owner":[1312,7],"expected_recipient":[1312,7]}},"qwen05/qwen05":{"always_owner":{"owner":256,"recipient":128,"sent":64,"total":384},"always_recipient":{"owner":128,"recipient":256,"sent":64,"total":384},"fewer_yes":{"owner":255,"recipient":130,"sent":64,"total":385},"held_block":{"owner":150,"recipient":226,"sent":64,"total":376},"by_block":{"club":{"owner":34,"recipient":60,"sent":16,"total":94},"studio":{"owner":36,"recipient":56,"sent":16,"total":92},"visit":{"owner":36,"recipient":60,"sent":16,"total":96},"work":{"owner":44,"recipient":50,"sent":16,"total":94}},"retrospective":{"signature_counts":{"0000":[2,2,3,3],"0001":[48,48,57,57],"0100":[1,1,0,0],"0101":[13,13,4,4]},"points":[[128,256,"RRRR"],[129,254,"RROR"],[133,252,"ORRR"],[134,250,"OROR"],[145,230,"RRRO"],[146,228,"RROO"],[150,226,"ORRO"],[151,224,"OROO"],[233,160,"RORR"],[234,158,"ROOR"],[238,156,"OORR"],[239,154,"OOOR"],[250,134,"RORO"],[251,132,"ROOO"],[255,130,"OORO"],[256,128,"OOOO"]],"min_total":[146,228,"RROO"],"min_max":[151,224,"OROO"]},"balanced_mix":{"policies":[5,13],"first_probability":[119,201],"expected_owner":[12652,67],"expected_recipient":[12652,67]}}}}}</script>
+<script>
+(() => {
+"use strict";
+const $=id=>document.getElementById(id);
+const data=JSON.parse($("data").textContent).languages;
+const models={qwen3b:"Qwen2.5 3B",qwen27b:"Qwen3.8 27B 0814",smol17:"SmolLM2 1.7B",qwen05:"Qwen2.5 0.5B"};
+const labels=Array.from(document.querySelectorAll("[data-zh]"),e=>[e,e.textContent]);
+let zh=false, index=0, current, points, mapped=[];
+const t=(en,cn)=>zh?cn:en;
+const set=(id,value)=>$(id).textContent=value;
+const read=n=>n[0]/n[1];
+const rounded=x=>Number(x.toFixed(2)).toString();
+const pair=(x,y)=>t("Sender "+x+" · Recipient "+y,"发信人 "+x+" · 收信人 "+y);
+const events=counts=>counts.reduce((a,b)=>a+b,0);
+function draw(){
+  const plot=$("plot");
+  const w=plot.clientWidth, h=plot.clientHeight;
+  if(!w || !h)return;
+  const left=w<400?39:48,right=w-18,top=37,bottom=h-47;
+  const x=a=>left+(a-128)*(right-left)/128;
+  const y=b=>bottom-(b-128)*(bottom-top)/128;
+  const mix=current.balanced_mix;
+  const [l,r]=mix.policies, [a,b]=points[index];
+  const u=x(a),v=y(b), mx=x(read(mix.expected_owner)),my=y(read(mix.expected_recipient));
+  const ticks=w<365?[128,192,256]:[128,160,192,224,256];
+  mapped=points.map(([a,b])=>[x(a),y(b)]);
+  const line=(x1,y1,x2,y2,stroke,extra="")=>'<line x1="'+x1+'" y1="'+y1+'" x2="'+x2+'" y2="'+y2+'" stroke="'+stroke+'" '+extra+'/>';
+  const txt=(x,y,val,anchor="middle",cls="")=>'<text class="'+cls+'" x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+val+'</text>';
+  const circle=(x,y,r,fill,stroke,width)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+width+'"/>';
+  const parts=[txt(1,19,t("Recipient reads ↑","收信人记录读取次数 ↑"),"start","axis"),
+               txt(right,h-3,t("Sender reads →","发信人记录读取次数 →"),"end","axis")];
+  for(const tick of ticks){
+    parts.push(line(x(tick),top,x(tick),bottom,"#e1e9e6"),
+               line(left,y(tick),right,y(tick),"#e1e9e6"),
+               txt(x(tick),bottom+18,tick),txt(left-10,y(tick)+4,tick,"end"));
+  }
+  parts.push(line(left,bottom,right,top,"#a0b3b8",'stroke-dasharray="3 5"'),
+    txt(x(252),y(252)-8,t("Equal reads","两边相等"),"end","diagonal"),
+    '<polyline points="'+mapped.map(p=>p.join(",")).join(" ")+'" fill="none" stroke="#379187" stroke-width="2.2" stroke-linejoin="round"/>');
+  if (l!==r)parts.push(line(...mapped[l],...mapped[r],"#c3573a",'stroke-width="2" stroke-dasharray="6 5"'));
+  parts.push(line(u,v,u,bottom,"#117265",'stroke-dasharray="3 4"'),line(left,v,u,v,"#117265",'stroke-dasharray="3 4"'));
+  for(const [i,[cx,cy]] of mapped.entries()){
+    if(i!==index)parts.push(circle(cx,cy,3.9,"white","#006e68",1.9));
+  }
+  parts.push(circle(u,v,10,"#d5f4e9","#006e68",1),circle(u,v,6,"#006e68","white",1));
+  parts.push('<path d="M'+mx+' '+(my-7)+'l7 7 -7 7 -7 -7Z" fill="#ffefdd" stroke="#b84c2f" stroke-width="2.2"/>');
+  const bx=Math.min(right-84,Math.max(left,u-42)), by=v-46>=top?v-46:v+15;
+  parts.push('<rect x="'+bx+'" y="'+by+'" rx="6" width="84" height="26" fill="#102f3b"/>',txt(bx+42,by+18,a+" · "+b,"middle","tagline"));
+  plot.setAttribute("viewBox","0 0 "+w+" "+h);
+  plot.innerHTML=parts.join("");
+}
+function addRow(id,values,highlight=false){
+  const row=$(id).insertRow();
+  if(highlight)row.className="highlight";
+  for(const value of values)row.insertCell().textContent=value;
+}
+function comparisons(){
+  const labels={
+    held_block:t("Held-out rule","留出测试规则"),
+    fewer_yes:t("Fewer yes votes","同意票较少方"),
+    always_owner:t("Always sender","固定先查发信人"),
+    always_recipient:t("Always recipient","固定先查收信人"),
+    club:t("Club","社区"),studio:t("Studio","创作"),visit:t("Visit","来访"),work:t("Work","工作")
+  };
+  function show(id,key,d){
+    addRow(id,[labels[key],d.owner,d.recipient,d.total,Math.max(d.owner,d.recipient)],key==="held_block");
+  }
+  $("orders").replaceChildren();
+  $("blockRows").replaceChildren();
+  for(const k of ["always_owner","always_recipient","fewer_yes","held_block"])show("orders",k,current[k]);
+  for(const k of ["club","studio","visit","work"])show("blockRows",k,current.by_block[k]);
+  const delta=current.always_owner.total-current.held_block.total;
+  const compared=delta===0?t("the same number of reads as","次数与固定顺序相同"):t(Math.abs(delta)+(delta>0?" fewer":" more")+" reads than","比固定顺序"+(delta>0?"少":"多")+"读 "+Math.abs(delta)+" 次");
+  set("observed",t("Across 256 events, the held-out rule used "+compared+" either fixed order. The fewer-yes rule starts with the sender on ties.",
+    "在 256 个事件中，留出测试规则"+compared+"。同意票较少方优先的规则在平票时先查发信人。"));
+}
+function mixPanel(){
+  const m=current.balanced_mix,[i,j]=m.policies,[n,d]=m.first_probability;
+  const a=rounded(read(m.expected_owner)),b=rounded(read(m.expected_recipient));
+  set("mixSummary",pair(a,b)+" · "+t("Expected total ","期望总量 ")+rounded(read(m.expected_owner)+read(m.expected_recipient)));
+  const holder=$("mixButtons");
+  holder.replaceChildren();
+  for(const [p,num] of (i===j?[[i,d]]:[[i,n],[j,d-n]])){
+    const btn=document.createElement("button");
+    btn.textContent="#"+(p+1)+" · "+(num===d?"100%":num+"/"+d+" ("+rounded(100*num/d)+"%)");
+    btn.onclick=()=>choose(p);
+    holder.append(btn);
+  }
+  set("mixHelp",i===j?t("One policy already attains the optimum.","单一策略已达到最优期望。"):
+    t("Draw one policy with these probabilities. The numbers are long-run averages, rounded separately.",
+      "按所示概率抽选一个策略。期望是多次抽选的平均值，各项分别四舍五入。"));
+}
+function choose(value){
+  index=Math.min(points.length-1,Math.max(0,value));
+  const [a,b,policy]=points[index];
+  const name="#"+(index+1),n=a+b;
+  set("policyId",name);
+  set("position",(index+1)+" / "+points.length);
+  $("point").max=points.length;
+  $("point").value=index+1;
+  $("point").setAttribute("aria-valuetext",name+" · "+pair(a,b)+" · "+t("Total ","总量 ")+n);
+  $("back").disabled=index===0;
+  $("forward").disabled=index===points.length-1;
+  set("x",a);set("y",b);set("total",n);set("peak",Math.max(a,b));
+  $("senderBar").style.width=(a/256*100)+"%";
+  $("recipientBar").style.width=(b/256*100)+"%";
+  set("ruleTitle",t("How to follow policy ","怎样执行策略 ")+name);
+  const counts=current.retrospective.signature_counts;
+  $("patterns").replaceChildren();
+  let first=0;
+  Object.keys(counts).sort().forEach((s,i)=>{
+    const owner=policy[i]==="O",num=events(counts[s]);
+    if(owner)first+=num;
+    addRow("patterns",[s.slice(0,2),s.slice(2),num,owner?t("Sender","发信人"):t("Recipient","收信人")]);
+  });
+  set("firstS",first);set("firstR",256-first);
+  set("early",t((512-n)+" stopped after one read. "+(n-256)+" needed both.",
+    (512-n)+" 个事件只读一份，"+(n-256)+" 个事件两份都读。"));
+  for(const [id,key] of [["lowTotal","min_total"],["lowMax","min_max"]]){
+    $(id).setAttribute("aria-pressed",policy===current.retrospective[key][2]?"true":"false");
+  }
+  draw();
+}
+function update(reset){
+  current=data[$("language").value][$("owner").value+"/"+$("recipient").value];
+  const f=current.retrospective;
+  points=f.points;
+  const [a,b]=f.min_total,[c,d]=f.min_max;
+  const high=Math.max(a,b),low=Math.max(c,d),extra=c+d-a-b;
+  set("tradeoff",high===low?
+    t("Here one policy achieves both the lowest total and the lowest peak.",
+      "这组记录中，同一个策略同时实现了最小总量和最小的单方最高次数。"):
+    t("Reducing the higher count from "+high+" to "+low+" costs "+extra+" extra reads overall.",
+      "把较多一方的读取次数从 "+high+" 次降到 "+low+" 次，双方合计就要多读 "+extra+" 次。"));
+  set("count",t(points.length+" policies",points.length+" 个策略"));
+  for(const [id,key,suffix] of [["lowTotal","min_total","Total"],["lowMax","min_max","Max"]]){
+    const [x,y,p]=f[key],k=points.findIndex(row=>row[2]===p);
+    const sum=key==="min_total";
+    set(sum?"bestSum":"bestMax",sum?x+y:Math.max(x,y));
+    set(sum?"sumSplit":"maxSplit",pair(x,y)+" · "+(sum?t("Peak ","较大值 ")+Math.max(x,y):t("Total ","总量 ")+(x+y)));
+    set("see"+suffix,t("View policy ","查看策略 ")+"#"+(k+1)+" ↗");
+    $(id).onclick=()=>choose(k);
+    if(reset&&sum)index=k;
+  }
+  comparisons();
+  mixPanel();
+  choose(index);
+}
+function translate(){
+  zh=location.hash==="#zh";
+  document.documentElement.lang=zh?"zh-CN":"en";
+  for(const [e,en] of labels)e.textContent=t(en,e.dataset.zh);
+  document.title=document.querySelector("h1").textContent+" · PactLoopBench";
+  set("ui",t("中文","English"));
+  $("ui").lang=t("zh","en");
+  $("ui").setAttribute("aria-label",t("Switch interface to Chinese","切换至英文界面"));
+  for(const [id,en,cn] of [["point","Frontier policy","选择前沿策略"],["back","Previous policy","上一个策略"],["forward","Next policy","下一个策略"]])
+    $(id).setAttribute("aria-label",t(en,cn));
+  update(!current);
+}
+for(const role of ["owner","recipient"]){
+  for(const [id,label] of Object.entries(models))$(role).add(new Option(label,id));
+}
+for(const id of ["language","owner","recipient"])$(id).onchange=()=>update(true);
+$("ui").onclick=()=>{location.hash=zh?"en":"zh"};
+$("point").oninput=e=>choose(Number(e.target.value)-1);
+$("forward").onclick=()=>choose(index+1);
+$("back").onclick=()=>choose(index-1);
+$("plot").onclick=e=>{
+  const box=$("plot").getBoundingClientRect(),x=e.clientX-box.left,y=e.clientY-box.top;
+  const distances=mapped.map(([a,b])=>(x-a)**2+(y-b)**2);
+  choose(distances.indexOf(Math.min(...distances)));
+};
+document.querySelector('a[href="#recipe"]').onclick=e=>{
+  e.preventDefault();$("recipe").scrollIntoView();
+};
+window.addEventListener("hashchange",translate);
+new ResizeObserver(draw).observe($("plot"));
+translate();
+})();
+</script>
+</body>
+</html>

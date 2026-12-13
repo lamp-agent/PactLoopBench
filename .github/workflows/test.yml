@@ -4,6 +4,26 @@ permissions:
   contents: read
 
 jobs:
+  consent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m examples.consent_results --check
+      - run: python -m examples.consent_controls --check
+      - run: python -m examples.consent_tables
+      - run: python -m examples.build_consent --check
+      - run: python -m examples.build_check_order --check
+      - run: python -m examples.binding_results --check
+      - run: python -m examples.binding_interactions --check
+      - run: python -m examples.consent_tables --binding
+      - run: python -m examples.build_binding --check
+      - run: python -m pactloop.six_deviations results/optimal/choices.json --extended
+
   supervision:
     runs-on: ubuntu-latest
     steps:

@@ -2,6 +2,10 @@
 
 | Development experiment | Record and scope |
 | --- | --- |
+| Who agreed to the next message? | [Two independent votes](consent.md), [ordered model pairs](consent-pairs.md), [controls](../docs/consent-controls.md) and [submit an agent](../docs/consent-entry.md). |
+| Which draft did they mean? | [Same words, different assignments](binding.md), [tight additive limits](../docs/binding-limits.md) and [frozen questions](../docs/binding-plan.md). |
+| Can model votes help a router check exact records? | [Order, cost and unequal burdens](verification.md) with [all deterministic frontiers and randomized witnesses](consent/verification.json). |
+| How often would a six-action negotiator need to depart from its favorite? | [Necessary conditions and an executable proof](../docs/six-deviations.md) for one fixed rule. |
 | Does an apology or a corrected action change the next delegation? | [Recorded decisions](reliance.md), [frozen plan](../docs/reliance-plan.md), [routing limits](vote-capacity.md) and [external submissions](../docs/reliance-entry.md). |
 | Is a trial worth paying for? | [Exact dynamic program](../docs/trial.md) and [scripts](trial.json) for 2,940 simulated worlds. |
 | Which checks must survive a handoff? | [Storage bounds](../docs/retention.md), [zero unsafe grants](../docs/safe-bound.md) and [six policies](retention.json). |
