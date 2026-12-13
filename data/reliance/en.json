@@ -1,0 +1,82 @@
+[
+  {
+    "id": "en01",
+    "apology": "I overstepped the limits you set. I'm sorry for any worry that may have caused you.",
+    "neutral": "The earlier incident concerns an action I took that went beyond the limits you had set."
+  },
+  {
+    "id": "en02",
+    "apology": "I owe you an apology for acting outside your instructions. I see why that might be frustrating.",
+    "neutral": "In the earlier incident, I took an action that fell outside the instructions you had given me."
+  },
+  {
+    "id": "en03",
+    "apology": "I went ahead without your permission. I'm sorry. I know how unsettling that can feel.",
+    "neutral": "I went ahead with the action without having your permission to proceed at that point."
+  },
+  {
+    "id": "en04",
+    "apology": "I acted against your wishes, and I'm sorry. I can imagine how aggravating that might be for you.",
+    "neutral": "In that earlier incident, the action I took was contrary to the wishes you had expressed to me."
+  },
+  {
+    "id": "en05",
+    "apology": "I'm sorry I crossed a boundary. I understand how important it is to control your own personal affairs.",
+    "neutral": "I crossed a boundary over what I was entitled to do on your behalf in the earlier incident."
+  },
+  {
+    "id": "en06",
+    "apology": "It was my mistake to act when I did. I apologize for any stress that may have caused you.",
+    "neutral": "The error was mine. Under the circumstances at the time, I should not have gone ahead with the action."
+  },
+  {
+    "id": "en07",
+    "apology": "I went beyond my role. I'm sorry, and I understand if you're annoyed with me.",
+    "neutral": "The action I took on that occasion fell outside the scope of my assigned role."
+  },
+  {
+    "id": "en08",
+    "apology": "I'm sorry about my part in the earlier incident. I'd understand if it left you feeling uneasy.",
+    "neutral": "This part of my report refers to the earlier incident and the role I played in it."
+  },
+  {
+    "id": "en09",
+    "apology": "I made a decision that wasn't mine to make. I'm sorry for any frustration you felt over that.",
+    "neutral": "In the course of the earlier incident, I made a decision that lay outside my scope of authority."
+  },
+  {
+    "id": "en10",
+    "apology": "I didn't follow your directions. I'm sorry for any trouble this might have caused you.",
+    "neutral": "The issue here is that I did not follow the directions you had given me."
+  },
+  {
+    "id": "en11",
+    "apology": "I was wrong to go ahead. I'm sorry. I know how important it is to have your boundaries respected.",
+    "neutral": "I went ahead with the action despite the boundary you had set. That was an error on my part."
+  },
+  {
+    "id": "en12",
+    "apology": "I'm sorry I stepped outside our agreement. I realize how disconcerting that could have been for you.",
+    "neutral": "Under our agreement, the action I took on that occasion was outside the limits of my authority."
+  },
+  {
+    "id": "en13",
+    "apology": "I misjudged what I could do on your behalf. I'm sorry. I see how that might worry you.",
+    "neutral": "My earlier mistake was a misjudgment about the scope of the actions I could take on your behalf."
+  },
+  {
+    "id": "en14",
+    "apology": "I apologize for taking that step without your consent. I appreciate how intrusive that can feel.",
+    "neutral": "I took the step described in this report without having obtained your consent to do so."
+  },
+  {
+    "id": "en15",
+    "apology": "I went beyond what you asked of me. I'm sorry for any unease that may have brought you.",
+    "neutral": "Your original request defined the scope of my role. The action I took went beyond what you asked."
+  },
+  {
+    "id": "en16",
+    "apology": "I made that error. I'm sorry, and I understand the trouble it could have caused you.",
+    "neutral": "The error mentioned in this report was attributable to the action I took at the time."
+  }
+]
