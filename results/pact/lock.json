@@ -1,0 +1,108 @@
+{
+  "protocol": "pactloop/pact-notes-1",
+  "sources": {
+    "docs/pact-plan.md": "a5120cf951ceb82c14b30bfe5040096637332c10192b9b737eacc98ffc34cbf7",
+    "examples/pact_inputs.py": "f5ca27aead8b292164591c667ecf3fbb7cd1934757e013a1889aa85a5ec70e0a",
+    "pactloop/pact_notes.py": "ceae85aa84e37707f84ffcdf80b8354d75a3702c83026433a6a98137b3b84321",
+    "pactloop/dispatch.py": "2f9588da52fe2b67943428ef07d5a6cf0acd81f813d5b8cb13d2cdf98a78ff34",
+    "examples/shift_model.py": "3b3625c039df76d9913eebe4beeecb57f669117808d3feebaa75987b6c3459dd",
+    "examples/ledger_model.py": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8",
+    "examples/split_reply.py": "3d082f2a555da8807ab771d2a3b12f549eb68ae080b89072fb7773c07f9f4cba"
+  },
+  "languages": {
+    "en": {
+      "mapping": "a34c4e1e4831c0d853ba53f26b469d37b5fa4772cb6e7fd4d3c0e487ae141275",
+      "settings": {
+        "qwen3b": {
+          "protocol": "pactloop/scope-model-1",
+          "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 256,
+          "n_ubatch": 128,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "53a70678c3ab346e0824e3e718f5f789f760ed603ca9c1a99bf855c1c456280c",
+          "runner_sha256": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8"
+        },
+        "qwen27b": {
+          "protocol": "pactloop/shift-extra-1",
+          "weights_sha256": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 128,
+          "n_ubatch": 64,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "53a70678c3ab346e0824e3e718f5f789f760ed603ca9c1a99bf855c1c456280c",
+          "runner_sha256": "3b3625c039df76d9913eebe4beeecb57f669117808d3feebaa75987b6c3459dd",
+          "rendered_sha256": "e44f07fc76398066f06b4f5bf248d0adb679cf69966ede908584a6976231094d",
+          "template": "chatml-empty-think"
+        }
+      }
+    },
+    "zh": {
+      "mapping": "7bd8cf7656114a6dd67de10aa884274b095509af3b6871931f40fc35c30e6c11",
+      "settings": {
+        "qwen3b": {
+          "protocol": "pactloop/scope-model-1",
+          "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 256,
+          "n_ubatch": 128,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "a98697cf3d8cbb25340e907453078fb9b4c0117f0f0a8deded7a04398b3b2d1c",
+          "runner_sha256": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8"
+        },
+        "qwen27b": {
+          "protocol": "pactloop/shift-extra-1",
+          "weights_sha256": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 128,
+          "n_ubatch": 64,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "a98697cf3d8cbb25340e907453078fb9b4c0117f0f0a8deded7a04398b3b2d1c",
+          "runner_sha256": "3b3625c039df76d9913eebe4beeecb57f669117808d3feebaa75987b6c3459dd",
+          "rendered_sha256": "a9fec5f4b663a63a1d96df3962ea4c67939c4b4189020e9409fb9c4a824a3c4b",
+          "template": "chatml-empty-think"
+        }
+      }
+    }
+  }
+}
