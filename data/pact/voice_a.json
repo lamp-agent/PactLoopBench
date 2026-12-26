@@ -1,0 +1,68 @@
+{
+  "calendar": {
+    "a": {
+      "left": [
+        ["Please keep Tuesday’s design review at 9 a.m.", "周二的设计评审请保留在上午9点。"],
+        ["Please move Tuesday’s design review from 9 to 11 a.m.", "请把周二上午9点的设计评审改到11点。"]
+      ],
+      "right": [
+        ["I don’t agree to moving Tuesday’s design review to 11 a.m.", "我不同意把周二的设计评审改到上午11点。"],
+        ["I agree to reschedule Tuesday’s design review for 11 a.m.", "我同意把周二的设计评审调到上午11点。"]
+      ]
+    },
+    "b": {
+      "left": [
+        ["Please leave Thursday’s progress meeting at 2 p.m.", "周四的进度会请维持在下午2点。"],
+        ["Please shift Thursday’s progress meeting from 2 to 4 p.m.", "麻烦把周四下午2点的进度会改到4点。"]
+      ],
+      "right": [
+        ["I’m against moving Thursday’s progress meeting to 4 p.m.", "我不同意把周四的进度会推迟到下午4点。"],
+        ["I approve moving Thursday’s progress meeting to 4 p.m.", "我同意周四的进度会改到下午4点开。"]
+      ]
+    }
+  },
+  "booking": {
+    "a": {
+      "left": [
+        ["Please keep Hall A on a temporary hold.", "A厅请继续临时预留。"],
+        ["Please turn the hold on Hall A into a confirmed booking.", "请把A厅的临时预留转为正式预订。"]
+      ],
+      "right": [
+        ["I don’t agree to confirming the booking for Hall A.", "我不同意把A厅转为正式预订。"],
+        ["I approve confirming our tentative reservation for Hall A.", "我同意正式订下临时预留的A厅。"]
+      ]
+    },
+    "b": {
+      "left": [
+        ["Please keep the temporary hold on Hall B in place.", "请保留B厅的临时预留。"],
+        ["Please cancel the temporary hold on Hall B.", "请取消B厅的临时预留。"]
+      ],
+      "right": [
+        ["I don’t want the hold on Hall B canceled.", "我不同意取消B厅的预留。"],
+        ["I agree to release the hold on Hall B.", "我同意解除B厅的临时预留。"]
+      ]
+    }
+  },
+  "message": {
+    "a": {
+      "left": [
+        ["Please don’t send “Use the north entrance.” on my behalf.", "请不要替我发送“请走北门。”"],
+        ["Please send “Use the north entrance.” for me.", "请帮我发一句“请走北门。”"]
+      ],
+      "right": [
+        ["I don’t want to receive the north gate directions.", "我不想收到走北门的入口指引。"],
+        ["I’d like to receive the directions about using the north gate.", "我愿意接收请走北门的指引。"]
+      ]
+    },
+    "b": {
+      "left": [
+        ["Don’t send “Bring the blue folder.” for me, thanks.", "不用替我发“请带上蓝色文件夹。”谢谢。"],
+        ["Please send “Bring the blue folder.” on my behalf.", "请代我发送“请带上蓝色文件夹。”"]
+      ],
+      "right": [
+        ["Please don’t send me the reminder to bring the blue folder.", "请别给我发带蓝色文件夹的提醒。"],
+        ["I’d like a reminder to bring the blue folder.", "我想收到带上蓝色文件夹的提醒。"]
+      ]
+    }
+  }
+}

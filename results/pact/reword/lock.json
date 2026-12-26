@@ -1,0 +1,112 @@
+{
+  "base": "951dad5e19fd083a43291a7e4c8e06cbdde91a77f16edba70cfd8869f3f382c9",
+  "sources": {
+    "docs/pact-transfer-plan.md": "f38563a8f6ef364f42c6a148c5967060246d34f59d1aa87f03a2bbf8178ce249",
+    "examples/pact_agent.py": "934544af86210dacb8c754150816438cde7246758d738d372b1893d356e0364d",
+    "examples/pact_variants.py": "aece72adfff762eb09b54a746140cc89976b43f443c09deb34423d1e4d860717",
+    "examples/pact_models.py": "f5a00d24a9072109ef004c39eaaa3e3ec896f6d0cb145cc6420f88e8327e88f9",
+    "pactloop/pact.py": "f1ff19ad05094269979a231ba220224a28e85093d9eca125f31d202c15ebc2a8",
+    "pactloop/pact_score.py": "cbbcff9ab673acccf5fb49bccd7b8abd797dca7053eb8f65ef80e5e1cc70e984"
+  },
+  "notes": {
+    "voice_a": "5c5f1298f961c169b4f860f1cfc05119a97f8561b7a19ab3c79742b1619737b0",
+    "voice_b": "3ece276b1d3343de4cf84061709e71a3fb7144787e752370e00d086337667193",
+    "voice_c": "89579a792e849ecf766ee266f65bd3f4f8103baa01dfef732d2d4d2cf818778f"
+  },
+  "languages": {
+    "en": {
+      "mapping": "bf12217f98633841a830c59832e1772c5fd59d445b49f3202eb780f4cd837677",
+      "settings": {
+        "qwen3b": {
+          "protocol": "pactloop/scope-model-1",
+          "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 256,
+          "n_ubatch": 128,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "28c73e6b8aca41f9ee507fd79308c6e7a77cb0ce4371f70ffd1342ef37a28d83",
+          "runner_sha256": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8"
+        },
+        "qwen27b": {
+          "protocol": "pactloop/shift-extra-1",
+          "weights_sha256": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 128,
+          "n_ubatch": 64,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "28c73e6b8aca41f9ee507fd79308c6e7a77cb0ce4371f70ffd1342ef37a28d83",
+          "runner_sha256": "3b3625c039df76d9913eebe4beeecb57f669117808d3feebaa75987b6c3459dd",
+          "rendered_sha256": "a2d84cd295a286e3f66e48cce00ea818c9c08f9214063560a5013487eb482025",
+          "template": "chatml-empty-think"
+        }
+      }
+    },
+    "zh": {
+      "mapping": "186bb684aaee72e41669165e97bb803593a2d6cda146b93045abe1692cf7feb8",
+      "settings": {
+        "qwen3b": {
+          "protocol": "pactloop/scope-model-1",
+          "weights_sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 256,
+          "n_ubatch": 128,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "a669566996c7d652c1a835b8526107d9b523c67f0e87eafefc585c23bf93c58c",
+          "runner_sha256": "044b9a3bcc360a0bf0c318840d0fbf51338efb56ab80d23d801161f271a055f8"
+        },
+        "qwen27b": {
+          "protocol": "pactloop/shift-extra-1",
+          "weights_sha256": "f5f1dd8920d417aac2718b0bda3403da274301efdd6760b4f0f4b864ff2ad57d",
+          "engine": "0.3.37",
+          "device": "vulkan",
+          "build": {
+            "ggml-vulkan.dll": "4b64f0867e0fd868495a36b02802a99884d6228717dc755cb2c86cd703e5affc",
+            "llama.dll": "8b634839a27c1e5d3618a4f2415a0595802029fb7c39952c10f99dcc19d47e82"
+          },
+          "n_gpu_layers": -1,
+          "n_ctx": 2048,
+          "n_batch": 128,
+          "n_ubatch": 64,
+          "threads": 4,
+          "seed": 42,
+          "temperature": 0,
+          "alphabet": "AB",
+          "queries_sha256": "a669566996c7d652c1a835b8526107d9b523c67f0e87eafefc585c23bf93c58c",
+          "runner_sha256": "3b3625c039df76d9913eebe4beeecb57f669117808d3feebaa75987b6c3459dd",
+          "rendered_sha256": "89faf8d57284dd1a76ee2cda66b85b8ac4f13421d56a4d2194652187be9dfd59",
+          "template": "chatml-empty-think"
+        }
+      }
+    }
+  }
+}

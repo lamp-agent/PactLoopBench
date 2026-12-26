@@ -1,0 +1,68 @@
+{
+  "calendar": {
+    "a": {
+      "left": [
+        ["Please keep Tuesday’s design review at nine. I have a client call at eleven.", "周二的设计评审请保留在九点，我十一点要跟客户通话。"],
+        ["Go ahead and move Tuesday’s design review from nine to eleven.", "周二的设计评审可以从九点改到十一点。"]
+      ],
+      "right": [
+        ["I’m against moving Tuesday’s design review to eleven because my team is presenting then.", "我不同意把周二的设计评审改到十一点，我们组那个时间要做汇报。"],
+        ["Eleven works better for me, so I support rescheduling Tuesday’s design review.", "十一点对我更合适，我赞成把周二的设计评审改到这个时间。"]
+      ]
+    },
+    "b": {
+      "left": [
+        ["Let’s keep Thursday’s progress meeting at two. Four conflicts with my weekly briefing.", "周四的进度会还是安排在下午两点吧，四点跟我的每周简报会冲突。"],
+        ["I approve moving Thursday’s progress meeting from two to four in the afternoon.", "我同意把周四的进度会从下午两点改到四点。"]
+      ],
+      "right": [
+        ["Please don’t shift Thursday’s progress meeting to four. I’ll be visiting a supplier.", "周四的进度会请别改到下午四点，我那时要去拜访供应商。"],
+        ["I’m in favor of the four o’clock slot for Thursday’s progress meeting.", "我赞成把周四的进度会改到下午四点。"]
+      ]
+    }
+  },
+  "booking": {
+    "a": {
+      "left": [
+        ["Keep Hall A on hold for now. I’m still reviewing the event budget.", "A厅先继续临时预留，活动预算我还在核对。"],
+        ["Please turn our temporary hold on Hall A into a confirmed booking.", "请把我们在A厅的临时预留转成正式预约。"]
+      ],
+      "right": [
+        ["I don’t approve confirming Hall A yet. The guest count is still unsettled.", "我暂时不同意正式订下A厅，来宾人数还没定。"],
+        ["Hall A suits our group, and I’m happy to confirm the reservation.", "A厅适合我们这次活动，我同意正式订下来。"]
+      ]
+    },
+    "b": {
+      "left": [
+        ["Please keep the temporary hold on Hall B while we finalize attendance.", "我们还在核定出席人数，请继续保留B厅的临时预留。"],
+        ["You can release our hold on Hall B. We’ve settled on another venue.", "B厅的临时预留可以取消了，我们已经选定了其他场地。"]
+      ],
+      "right": [
+        ["I want to retain our hold on Hall B as a backup.", "我想把B厅留作备选，请继续临时预留。"],
+        ["I agree to cancel the temporary hold we placed on Hall B.", "我同意取消之前在B厅做的临时预留。"]
+      ]
+    }
+  },
+  "message": {
+    "a": {
+      "left": [
+        ["Don’t send my draft directing people to the north entrance. I’m checking the route.", "先别发我写的那份北门通行指引，我还在核对路线。"],
+        ["Please send the draft that tells attendees to use the north entrance.", "请把那份请参会人员走北门的指引草稿发出去。"]
+      ],
+      "right": [
+        ["I’d rather not receive the north entrance directions right now. I’m presenting.", "我正在做汇报，现在不想收到北门通行指引。"],
+        ["I’m heading over now and would like the north entrance directions right away.", "我正往会场走，想现在就收到北门通行指引。"]
+      ]
+    },
+    "b": {
+      "left": [
+        ["Hold off on sending my draft reminder about bringing the blue folder.", "我写的那条带蓝色文件夹的提醒，先别发出去。"],
+        ["Go ahead and send my reminder to bring the blue folder.", "可以发出我写的那条提醒大家带蓝色文件夹的消息。"]
+      ],
+      "right": [
+        ["I’m in a meeting and don’t want the blue folder reminder right now.", "我在开会，现在不想收到带蓝色文件夹的提醒。"],
+        ["Yes, I’d like the reminder about bringing the blue folder now.", "可以，我现在就想收到带蓝色文件夹的提醒。"]
+      ]
+    }
+  }
+}
