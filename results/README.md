@@ -2,6 +2,9 @@
 
 | Development experiment | Record and scope |
 | --- | --- |
+| Can two agents apply one update without disturbing another job? | [Two-round dispatch](pact.md), [input plan](../docs/pact-plan.md), [49 policy pairs](pact/controls.json), [two model sizes](pact/models.json) and [how to replay a failure](../docs/pact.md). |
+| How much depends on the wording? | [Three fresh bilingual sets](pact-reword.md), [design](../docs/pact-transfer-plan.md) and [counts for each set](pact/reword/results.json). |
+| Can a correct block hide a later mistake? | [Forward replay of the original votes](pact-carry.md) and [per-model records](pact-carry.json). |
 | Who agreed to the next message? | [Two independent votes](consent.md), [ordered model pairs](consent-pairs.md), [controls](../docs/consent-controls.md) and [submit an agent](../docs/consent-entry.md). |
 | Which draft did they mean? | [Same words, different assignments](binding.md), [tight additive limits](../docs/binding-limits.md) and [frozen questions](../docs/binding-plan.md). |
 | Can model votes help a router check exact records? | [Order, cost and unequal burdens](verification.md) with [all deterministic frontiers and randomized witnesses](consent/verification.json). |

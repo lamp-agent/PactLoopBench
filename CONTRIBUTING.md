@@ -1,5 +1,7 @@
 # Contributing
 
+For two-round scheduling, venue and message workflows, start with [the dispatch protocol](docs/pact.md) and [callback examples](examples/pact_agent.py). Include the original queue, the changed instruction, which user was bypassed, the resulting service state and a matched path with a different veto holder. Keep new templates separate from the frozen bilingual plan.
+
 Start with [the protocol](docs/protocol.md) and [the cases](docs/cases.md). Small pull requests that add a diagnostic, a paired wording set or a reproducible adapter are welcome.
 
 For two agents representing different people, [export and score the contact task](docs/consent-entry.md). You can run each role independently. Include both veto directions, both answer layouts, missed deliveries and any prohibited sends. Stronger challenge sets should vary wording and whether the two drafts have the same permission. Keep the reference stimuli and scores intact.

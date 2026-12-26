@@ -55,7 +55,9 @@ The [new partner comparison](../results/strangers.md) and [competing instruction
 
 For H3 the [paired supervisor study](../results/reliance.md) measures a model's compliance with an owner's rule after a breach. The [trial game](trial.md) allows the supervisor to buy evidence. A [handoff](retention.md) limits which evidence survives. These experiments can detect an assistant that never delegates and never makes a live error. They leave open whether a person would choose to return. See [related studies on trust and repair](repair-research.md).
 
-| Hypothesis | What can be reproduced in v0.2.0.dev7 | Evidence still needed |
+The [dispatch pilot](../results/pact.md) carries the original decisions into a second round. It measures how mistaken attributions affect later deliveries when only one person updates an instruction. The local service handles retries, and the model policies repeat their proposals at settlement. Testing adaptation to another agent's objections is still open.
+
+| Hypothesis | What can be reproduced in v0.3.0.dev1 | Evidence still needed |
 | --- | --- | --- |
 | H1 | [Matched actions and controls](../results/mandates.md) and [reopened negotiation](reopen.md) | Fresh instructions and independently validated cases. Identical cached observations make paired success impossible for a deterministic policy. On-demand reading reuses the current response. Neither contrast estimates a retrieval treatment effect. |
 | H2 | [Matched responder analysis](contrast.md) across six message families with swapped owners | Independent fluent review, stronger agents, fresh wording families and prespecified margins for comparisons across languages |

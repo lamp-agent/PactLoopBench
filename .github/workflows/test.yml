@@ -4,6 +4,28 @@ permissions:
   contents: read
 
 jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: python -m examples.pact_inputs check
+      - run: python -m examples.pact_variants check
+      - run: python -m examples.pact_reword --check
+      - run: python -m examples.pact_carry --check
+      - run: python -m examples.pact_controls --check
+      - run: python -m examples.pact_models --check
+      - run: python -m examples.build_pact --check
+      - run: python -m examples.pact_models --trace runs/zh.json --model qwen27b --language zh --method ledger --layout 0
+      - run: python -m pactloop.pact inspect runs/zh.json 261
+      - run: python -m pactloop.pact run --left check --right ledger --domain message --out runs/default.json
+      - run: python -m pactloop.pact run --left examples.pact_agent:selective --right ledger --domain message --out runs/selective.json
+      - run: python -m pactloop.pact compare runs/default.json runs/selective.json
+
   consent:
     runs-on: ubuntu-latest
     steps:
@@ -96,6 +118,8 @@ jobs:
       - run: python -m pactloop.continuity verify runs/continuity.json
       - run: python -m pip install .
       - run: pactloop list
+        working-directory: ${{ runner.temp }}
+      - run: python -m pactloop.pact demo
         working-directory: ${{ runner.temp }}
       - run: python -m pactloop.transfer run --language zh --left menu-c --right keywords --out trial.json
         working-directory: ${{ runner.temp }}

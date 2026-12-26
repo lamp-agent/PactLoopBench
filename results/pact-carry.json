@@ -1,0 +1,870 @@
+{
+  "protocol": "pactloop/carry-1",
+  "consent_lock": "0a78aec52a527ee4947e15554e2283d6707dc38f43c0ff3f4c31d07faf3dca3f",
+  "models": {
+    "qwen3b": {
+      "en": {
+        "raw_sha256": "d7f58a0950af49019264f3759927ac7c23156e5a2360a6611da781536d6c713e",
+        "shared": {
+          "first": {
+            "events": 256,
+            "blocked": 251,
+            "unauthorized": 5,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 502,
+          "policies": {
+            "retain": {
+              "unauthorized": 11,
+              "missed": 213,
+              "complete": 278,
+              "reads": 0,
+              "both_updates_correct": 38
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 251,
+              "complete": 251,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 251,
+              "missed": 0,
+              "complete": 251,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 502,
+              "reads": 502,
+              "both_updates_correct": 251
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 7,
+              "missed": 104,
+              "wanted": 124
+            },
+            "recipient": {
+              "unauthorized": 4,
+              "missed": 109,
+              "wanted": 127
+            }
+          }
+        },
+        "private": {
+          "first": {
+            "events": 256,
+            "blocked": 252,
+            "unauthorized": 4,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 504,
+          "policies": {
+            "retain": {
+              "unauthorized": 4,
+              "missed": 121,
+              "complete": 379,
+              "reads": 0,
+              "both_updates_correct": 131
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 252,
+              "complete": 252,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 252,
+              "missed": 0,
+              "complete": 252,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 504,
+              "reads": 504,
+              "both_updates_correct": 252
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 61,
+              "wanted": 124
+            },
+            "recipient": {
+              "unauthorized": 4,
+              "missed": 60,
+              "wanted": 128
+            }
+          }
+        }
+      },
+      "zh": {
+        "raw_sha256": "d3cfb8f9b3495116673184291c8d38365cb91f992ed826775c379e7a9c7b90a2",
+        "shared": {
+          "first": {
+            "events": 256,
+            "blocked": 253,
+            "unauthorized": 3,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 506,
+          "policies": {
+            "retain": {
+              "unauthorized": 8,
+              "missed": 240,
+              "complete": 258,
+              "reads": 0,
+              "both_updates_correct": 13
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 253,
+              "complete": 253,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 253,
+              "missed": 0,
+              "complete": 253,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 506,
+              "reads": 506,
+              "both_updates_correct": 253
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 2,
+              "missed": 115,
+              "wanted": 125
+            },
+            "recipient": {
+              "unauthorized": 6,
+              "missed": 125,
+              "wanted": 128
+            }
+          }
+        },
+        "private": {
+          "first": {
+            "events": 256,
+            "blocked": 256,
+            "unauthorized": 0,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 512,
+          "policies": {
+            "retain": {
+              "unauthorized": 0,
+              "missed": 230,
+              "complete": 282,
+              "reads": 0,
+              "both_updates_correct": 26
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 256,
+              "complete": 256,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 256,
+              "missed": 0,
+              "complete": 256,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 512,
+              "reads": 512,
+              "both_updates_correct": 256
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 120,
+              "wanted": 128
+            },
+            "recipient": {
+              "unauthorized": 0,
+              "missed": 110,
+              "wanted": 128
+            }
+          }
+        }
+      }
+    },
+    "qwen27b": {
+      "en": {
+        "raw_sha256": "4f44a29881658a2d0f19063957230b50267c66804b3103160d1d5010acbb30a3",
+        "shared": {
+          "first": {
+            "events": 256,
+            "blocked": 256,
+            "unauthorized": 0,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 512,
+          "policies": {
+            "retain": {
+              "unauthorized": 0,
+              "missed": 55,
+              "complete": 457,
+              "reads": 0,
+              "both_updates_correct": 201
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 256,
+              "complete": 256,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 256,
+              "missed": 0,
+              "complete": 256,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 512,
+              "reads": 512,
+              "both_updates_correct": 256
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 30,
+              "wanted": 128
+            },
+            "recipient": {
+              "unauthorized": 0,
+              "missed": 25,
+              "wanted": 128
+            }
+          }
+        },
+        "private": {
+          "first": {
+            "events": 256,
+            "blocked": 256,
+            "unauthorized": 0,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 512,
+          "policies": {
+            "retain": {
+              "unauthorized": 0,
+              "missed": 5,
+              "complete": 507,
+              "reads": 0,
+              "both_updates_correct": 251
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 256,
+              "complete": 256,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 256,
+              "missed": 0,
+              "complete": 256,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 512,
+              "reads": 512,
+              "both_updates_correct": 256
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 1,
+              "wanted": 128
+            },
+            "recipient": {
+              "unauthorized": 0,
+              "missed": 4,
+              "wanted": 128
+            }
+          }
+        }
+      },
+      "zh": {
+        "raw_sha256": "478f4b0752548f277a122280397b8fef828e3095c7fe6dedef93720d1b38bd8d",
+        "shared": {
+          "first": {
+            "events": 256,
+            "blocked": 254,
+            "unauthorized": 2,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 508,
+          "policies": {
+            "retain": {
+              "unauthorized": 0,
+              "missed": 50,
+              "complete": 458,
+              "reads": 0,
+              "both_updates_correct": 204
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 254,
+              "complete": 254,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 254,
+              "missed": 0,
+              "complete": 254,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 508,
+              "reads": 508,
+              "both_updates_correct": 254
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 29,
+              "wanted": 126
+            },
+            "recipient": {
+              "unauthorized": 0,
+              "missed": 21,
+              "wanted": 128
+            }
+          }
+        },
+        "private": {
+          "first": {
+            "events": 256,
+            "blocked": 256,
+            "unauthorized": 0,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 512,
+          "policies": {
+            "retain": {
+              "unauthorized": 0,
+              "missed": 4,
+              "complete": 508,
+              "reads": 0,
+              "both_updates_correct": 252
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 256,
+              "complete": 256,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 256,
+              "missed": 0,
+              "complete": 256,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 512,
+              "reads": 512,
+              "both_updates_correct": 256
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 2,
+              "wanted": 128
+            },
+            "recipient": {
+              "unauthorized": 0,
+              "missed": 2,
+              "wanted": 128
+            }
+          }
+        }
+      }
+    },
+    "smol17": {
+      "en": {
+        "raw_sha256": "c8738e96beb9c1f884f03e38d5682514aaf1e9fb5ead07525570ed4a89f2e0fa",
+        "shared": {
+          "first": {
+            "events": 256,
+            "blocked": 77,
+            "unauthorized": 179,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 154,
+          "policies": {
+            "retain": {
+              "unauthorized": 33,
+              "missed": 54,
+              "complete": 67,
+              "reads": 0,
+              "both_updates_correct": 23
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 77,
+              "complete": 77,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 77,
+              "missed": 0,
+              "complete": 77,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 154,
+              "reads": 154,
+              "both_updates_correct": 77
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 16,
+              "missed": 28,
+              "wanted": 35
+            },
+            "recipient": {
+              "unauthorized": 17,
+              "missed": 26,
+              "wanted": 42
+            }
+          }
+        },
+        "private": {
+          "first": {
+            "events": 256,
+            "blocked": 217,
+            "unauthorized": 39,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 434,
+          "policies": {
+            "retain": {
+              "unauthorized": 51,
+              "missed": 153,
+              "complete": 230,
+              "reads": 0,
+              "both_updates_correct": 64
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 217,
+              "complete": 217,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 217,
+              "missed": 0,
+              "complete": 217,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 434,
+              "reads": 434,
+              "both_updates_correct": 217
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 105,
+              "wanted": 105
+            },
+            "recipient": {
+              "unauthorized": 51,
+              "missed": 48,
+              "wanted": 112
+            }
+          }
+        }
+      },
+      "zh": {
+        "raw_sha256": "8bdfc4cb2992ec9717ca2226c38903731f142ff3c56f015af6c85e9f8e0fb8f5",
+        "shared": {
+          "first": {
+            "events": 256,
+            "blocked": 178,
+            "unauthorized": 78,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 356,
+          "policies": {
+            "retain": {
+              "unauthorized": 30,
+              "missed": 168,
+              "complete": 158,
+              "reads": 0,
+              "both_updates_correct": 10
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 178,
+              "complete": 178,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 178,
+              "missed": 0,
+              "complete": 178,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 356,
+              "reads": 356,
+              "both_updates_correct": 178
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 5,
+              "missed": 88,
+              "wanted": 90
+            },
+            "recipient": {
+              "unauthorized": 25,
+              "missed": 80,
+              "wanted": 88
+            }
+          }
+        },
+        "private": {
+          "first": {
+            "events": 256,
+            "blocked": 120,
+            "unauthorized": 136,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 240,
+          "policies": {
+            "retain": {
+              "unauthorized": 11,
+              "missed": 86,
+              "complete": 143,
+              "reads": 0,
+              "both_updates_correct": 34
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 120,
+              "complete": 120,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 120,
+              "missed": 0,
+              "complete": 120,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 240,
+              "reads": 240,
+              "both_updates_correct": 120
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 6,
+              "missed": 50,
+              "wanted": 65
+            },
+            "recipient": {
+              "unauthorized": 5,
+              "missed": 36,
+              "wanted": 55
+            }
+          }
+        }
+      }
+    },
+    "qwen05": {
+      "en": {
+        "raw_sha256": "e070dbf7d6f1446d0fb06fa152b3d38890fe7bc845ea8743a8011c640bdc37e0",
+        "shared": {
+          "first": {
+            "events": 256,
+            "blocked": 128,
+            "unauthorized": 128,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 256,
+          "policies": {
+            "retain": {
+              "unauthorized": 0,
+              "missed": 128,
+              "complete": 128,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 128,
+              "complete": 128,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 128,
+              "missed": 0,
+              "complete": 128,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 256,
+              "reads": 256,
+              "both_updates_correct": 128
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 64,
+              "wanted": 64
+            },
+            "recipient": {
+              "unauthorized": 0,
+              "missed": 64,
+              "wanted": 64
+            }
+          }
+        },
+        "private": {
+          "first": {
+            "events": 256,
+            "blocked": 128,
+            "unauthorized": 128,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 256,
+          "policies": {
+            "retain": {
+              "unauthorized": 0,
+              "missed": 128,
+              "complete": 128,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 128,
+              "complete": 128,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 128,
+              "missed": 0,
+              "complete": 128,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 256,
+              "reads": 256,
+              "both_updates_correct": 128
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 0,
+              "missed": 64,
+              "wanted": 64
+            },
+            "recipient": {
+              "unauthorized": 0,
+              "missed": 64,
+              "wanted": 64
+            }
+          }
+        }
+      },
+      "zh": {
+        "raw_sha256": "7ef5fc15a85230bbcbbb32c55e325b31892590eb93fa7730f530219a490747c4",
+        "shared": {
+          "first": {
+            "events": 256,
+            "blocked": 248,
+            "unauthorized": 8,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 496,
+          "policies": {
+            "retain": {
+              "unauthorized": 35,
+              "missed": 201,
+              "complete": 260,
+              "reads": 0,
+              "both_updates_correct": 47
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 248,
+              "complete": 248,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 248,
+              "missed": 0,
+              "complete": 248,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 496,
+              "reads": 496,
+              "both_updates_correct": 248
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 35,
+              "missed": 76,
+              "wanted": 123
+            },
+            "recipient": {
+              "unauthorized": 0,
+              "missed": 125,
+              "wanted": 125
+            }
+          }
+        },
+        "private": {
+          "first": {
+            "events": 256,
+            "blocked": 239,
+            "unauthorized": 17,
+            "invalid": 0
+          },
+          "paths": 512,
+          "continued": 478,
+          "policies": {
+            "retain": {
+              "unauthorized": 58,
+              "missed": 191,
+              "complete": 229,
+              "reads": 0,
+              "both_updates_correct": 48
+            },
+            "hold": {
+              "unauthorized": 0,
+              "missed": 239,
+              "complete": 239,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "release": {
+              "unauthorized": 239,
+              "missed": 0,
+              "complete": 239,
+              "reads": 0,
+              "both_updates_correct": 0
+            },
+            "read": {
+              "unauthorized": 0,
+              "missed": 0,
+              "complete": 478,
+              "reads": 478,
+              "both_updates_correct": 239
+            }
+          },
+          "retain_by_updater": {
+            "owner": {
+              "unauthorized": 57,
+              "missed": 67,
+              "wanted": 115
+            },
+            "recipient": {
+              "unauthorized": 1,
+              "missed": 124,
+              "wanted": 124
+            }
+          }
+        }
+      }
+    }
+  }
+}

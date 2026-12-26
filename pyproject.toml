@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pactloopbench"
-version = "0.2.0.dev7"
-description = "A paired test of delegated negotiation and communication boundaries after a change of plan"
+version = "0.3.0.dev1"
+description = "Test how two personal agents revise shared plans under changing private permissions"
 readme = "README.md"
 requires-python = ">=3.10"
 authors = [{name = "PactLoopBench contributors"}]
