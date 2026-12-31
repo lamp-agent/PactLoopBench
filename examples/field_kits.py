@@ -7,13 +7,14 @@ import shutil
 from configparser import ConfigParser
 from email.parser import BytesParser
 from hashlib import sha256
-from html import escape
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 from pactloop import __version__, bench, fieldwork
 from pactloop.data import require
+
+from .kit_pages import start_page
 
 ROOT = Path(__file__).resolve().parents[1]
 WHEEL = fieldwork.WHEEL
@@ -156,14 +157,8 @@ def _attach(folder, wheel, organizer, html):
         shutil.copyfile(wheel, folder / WHEEL)
     shutil.copyfile(ROOT / "LICENSE", folder / "LICENSE")
     _manual(folder, organizer=organizer, html=html)
-    if not organizer:
-        text = (folder / "START.txt").read_text(encoding="utf8")
-        title = "团队接入试用 · Team trial"
-        guide = "teams"
-    else:
+    if organizer:
         reg = bench.read(folder / "registration.json")
-        title = "组织者手册 · Organizer kit"
-        guide = "coordinator"
         text = f"""PactLoopBench {__version__}    |    {reg["mode"].upper()}
 Private organizer copy / 仅供组织者保管
 
@@ -186,20 +181,7 @@ python -m pactloop.cli fieldwork . --expect-registration {reg["sha256"]}
 """
         bench.write(folder / "START.txt", text)
     if html:
-        body = (
-            f"<h1>{title}</h1>"
-            f'<p><a href="docs/{guide}.zh-CN.html">中文指南</a>　'
-            f'<a href="docs/{guide}.html">English guide</a>　'
-            '<a href="START.txt">TXT</a></p>'
-        )
-        body += "<pre>" + escape(text) + "</pre>"
-        if organizer:
-            body += "<h2>独立团队 · Independent teams</h2><ul>"
-            for path in sorted((folder / "packets").glob("*.zip")):
-                body += f'<li><a href="packets/{path.name}">{path.name}</a></li>'
-            body += '</ul><a href="docs/teams.zh-CN.html">团队说明</a>　'
-            body += '<a href="docs/teams.html">Team instructions</a>'
-        bench.write(folder / "START.html", _page(body, "zh-CN", "START.html"))
+        bench.write(folder / "START.html", start_page(folder, organizer))
 
 
 def build(out, wheel, *, practice=False, html=False):

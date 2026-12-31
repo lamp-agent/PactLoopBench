@@ -101,6 +101,28 @@ class OfflineDistribution(TestCase):
         with self.assertRaisesRegex(ValueError, "wheel metadata"):
             kits.check_wheel(path)
 
+    def test_bilingual_start_pages_keep_team_and_organizer_roles_apart(self):
+        for practice in (True, False):
+            root = self.folder / str(practice)
+            stamp = fieldwork.prepare(root, practice=practice)
+            intro = kits.start_page(root, True)
+            self.assertIn(stamp, intro)
+            self.assertNotIn("acceptance finish", intro)
+            self.assertIn("docs/coordinator.zh-CN.html", intro)
+            self.assertIn("docs/coordinator.html", intro)
+            teams = list((root / "trial/teams").iterdir())
+            for team in teams:
+                page = kits.start_page(team, False)
+                self.assertNotIn("<script", page)
+                self.assertNotIn(stamp, page)
+                self.assertIn("docs/teams.html", page)
+                self.assertIn("docs/teams.zh-CN.html", page)
+                self.assertIn("acceptance start .", page)
+                self.assertEqual("--confirm" in page, not practice)
+                self.assertEqual("Practice only" in page, practice)
+                for other in teams:
+                    self.assertEqual(other.name + ".json" in page, team == other)
+
     def test_old_wheel_rejected_before_issuing_a_study(self):
         with ZipFile(self.wheel, "a") as z:
             z.writestr("pactloop/retired.py", "")
