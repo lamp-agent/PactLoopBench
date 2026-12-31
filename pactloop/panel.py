@@ -231,6 +231,7 @@ def _analyze(path, group):
         "folds": {},
     }
     files = {}
+    study_id = digest(group)
     disagreements = {"mode": group["mode"], "folds": {}}
     for fold, authors in _split(group).items():
         report["folds"][fold], eligible, disputes = analyze(authors, judgments)
@@ -240,17 +241,25 @@ def _analyze(path, group):
             for author in eligible:
                 for key in KEYS:
                     d, item, seat, intent = key
+                    # Keep each private line distinct from a freely splittable --bank
+                    # entry. Only corpus() unwraps it, after checking the study lock.
+                    entry = dict(
+                        author=author,
+                        domain=d,
+                        item=item,
+                        seat=seat,
+                        value=intent,
+                        language=group["language"],
+                        text=notes[author, key],
+                    )
                     lines.append(
                         _dump(
-                            dict(
-                                author=author,
-                                domain=d,
-                                item=item,
-                                seat=seat,
-                                value=intent,
-                                language=group["language"],
-                                text=notes[author, key],
-                            )
+                            {
+                                "panel": VERSION,
+                                "study_sha256": study_id,
+                                "fold": fold,
+                                "entry": entry,
+                            }
                         )
                     )
         files[fold + ".jsonl"] = "".join(lines)
@@ -263,7 +272,7 @@ def _analyze(path, group):
     ]
     files["lock.json"] = _dump(
         {
-            "study": digest(group),
+            "study": study_id,
             "responses": digest(returns),
             "summary": digest(report),
             "outputs": {name: digest(text) for name, text in files.items()},
@@ -321,7 +330,7 @@ def corpus(study, fold):
     _check(path, files)
     lines = files[fold + ".jsonl"].splitlines()
     require(lines, "No complete author set with unanimous matching labels in this fold")
-    return [json.loads(line) for line in lines]
+    return [json.loads(line)["entry"] for line in lines]
 
 
 def main(argv=None):

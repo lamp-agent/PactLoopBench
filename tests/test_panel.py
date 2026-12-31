@@ -89,6 +89,27 @@ class OfflineStudy(unittest.TestCase):
             self.assertEqual(rows["simulation"]["outcome"]["unauthorized"], 0)
             bank = panel.corpus(self.study, fold)
             self.assertEqual(len(bank), 24)
+            source = self.study / "private" / (fold + ".jsonl")
+            registration = json.loads((self.study / "study.json").read_bytes())
+            for line, entry in zip(
+                source.read_text("utf8").splitlines(), bank, strict=True
+            ):
+                self.assertEqual(
+                    json.loads(line),
+                    {
+                        "panel": panel.VERSION,
+                        "study_sha256": registration["sha256"],
+                        "fold": fold,
+                        "entry": entry,
+                    },
+                )
+            # The external-bank splitter uses a different assignment. Reject
+            # the file before applying either its own or the opposite fold.
+            for target in panel.FOLDS:
+                out = self.study / ("misrouted-" + fold + "-" + target)
+                with self.assertRaisesRegex(ValueError, "Invalid fields"):
+                    robustness_bank.prepare(out, bank=source, fold=target)
+                self.assertFalse(out.exists())
             self.assertEqual({k["author"] for k in bank}, set(panel._split(group)[fold]))
             self.assertEqual({k["language"] for k in bank}, {"zh"})
             self.assertEqual(

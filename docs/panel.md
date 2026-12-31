@@ -56,9 +56,10 @@ own JSON in their original form and change the indicated sentence, without
 showing them anyone else's text. Record such revisions privately. Once
 reading begins, the wording stays fixed.
 
-Give each reader **one** different file from `readers/forms`. They receive
-all statements in a different order. For each statement the order of the
-two definite answers alternates across readers. Unclear is always available.
+Give each reader **one** different file from `readers/forms`. Readers
+see the speaker's role, the proposed action and the statement. They judge
+all statements in a different order. The positions of Agree and Do not agree
+alternate across readers for each statement. Unclear is always available.
 Collect their final JSON files in `readers/returns`.
 
 ```sh
@@ -113,11 +114,23 @@ notes. The coordinator can inspect `private/review.json` for any note
 where a reader disagreed or chose Unclear. This file contains writer
 codes and vote counts. Keep it private and leave the labels unchanged.
 
-For a separate [local model comparison](robustness.md), use only
-writers whose entire 24-note set matched the intention for **every**
-reader. Report the number of eligible writers. This selects easier,
-unambiguous expressions. An empty fold stops model export. Keep even the
-exported question files offline. Do not send them to hosted models.
+## Evaluate a model on the agreed wording
+
+The [model study](robustness.md) includes a writer only when **every**
+reader matched the intended decision on all 24 notes. This selects
+especially clear wording. Human scores retain disputed notes and allow
+Unclear. Model prompts force a choice between two answers on the selected
+sample. Subtracting these scores cannot establish a human–model performance
+gap. Report the total and eligible writer counts in each fold. If no writer
+qualifies, report zero eligible writers and leave the model score unavailable.
+Keep the registered split even if it leaves a fold empty.
+
+Use `--panel` with the study directory. Each private JSONL record carries the
+panel protocol, study fingerprint and assigned fold. This keeps accidental
+imports through `--bank` from assigning a writer to a different fold. The
+panel loader checks all sealed files before extracting the statements.
+Keep even the exported question files offline. Do not send them to hosted
+models.
 
 ```sh
 python -m pactloop.robustness prepare --panel runs/panel --fold dev --out runs/panel-dev
