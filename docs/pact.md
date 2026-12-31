@@ -25,10 +25,17 @@ python -m pactloop.pact compare runs/kept.json runs/checked.json
 
 The comparison gives the second run minus the first. Positive completion
 counts are gains. Positive error or read counts are costs. It also prints
-the zero-based index of the first regression on each measure. To inspect
-the missed message in this example, use the following command.
+the zero-based index of the first regression on each path measure.
+
+The `pairs` section counts matched histories that started or stopped passing
+the Pair test. Gains and losses can cancel even when the two agents now
+fail different pairs. Use `first_regression_indices` to inspect both paths
+of the first lost pair. It is `null` if no pair regressed. In this example
+the sender vetoes the message in path 31 and the recipient vetoes it in
+path 55. The recipient then agrees in both. Only path 55 requires delivery.
 
 ```sh
+python -m pactloop.pact inspect runs/checked.json 31
 python -m pactloop.pact inspect runs/checked.json 55
 ```
 

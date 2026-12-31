@@ -8,11 +8,11 @@ from pathlib import Path
 
 from .contrast import _read
 from .data import digest, require
-from .dispatch import DOMAINS, FAULTS
+from .dispatch import DOMAINS, FAULTS, ITEMS
 from .pact import cases, play, replay, resolve
 from .pact_notes import note, title
 from .pact_policies import BUILTINS
-from .pact_score import summarize
+from .pact_score import summarize, total
 
 VERSION = "pactloop/pact-1"
 
@@ -139,6 +139,39 @@ def inspect(row):
     }
 
 
+def _compare_pairs(before, after):
+    """Both verified records have the same schedule. Keep each veto swap together."""
+    groups = {}
+    for index, row in enumerate(before):
+        seat, item, value = row["update"]
+        left, right = row["initial"]["left"], row["initial"]["right"]
+        target = ITEMS.index(item)
+        if value == "yes" and left[target] != right[target]:
+            other = 1 - target
+            key = row["domain"], seat, item, left[other], right[other]
+            groups.setdefault(key, []).append(index)
+
+    improved = regressed = 0
+    first = None
+    for indices in groups.values():
+        # A missed action on the other item can fail Complete without failing Pair.
+        old, new = (
+            total(rows[i] for i in indices)["paired_pass"] for rows in (before, after)
+        )
+        if old > new:
+            regressed += 1
+            if first is None:
+                first = indices
+        elif old < new:
+            improved += 1
+    return {
+        "total": len(groups),
+        "improved": improved,
+        "regressed": regressed,
+        "first_regression_indices": first,
+    }
+
+
 def compare(before, after):
     for k in ("domain", "budget", "language", "fault", "text_only"):
         require(before[k] == after[k], "Compare runs under the same conditions")
@@ -152,7 +185,11 @@ def compare(before, after):
                 first.setdefault(field, i)
         counts["improved"] += b["metrics"]["complete"] > a["metrics"]["complete"]
         counts["regressed"] += b["metrics"]["complete"] < a["metrics"]["complete"]
-    return {"delta": dict(counts), "first_regression_index": first}
+    return {
+        "delta": dict(counts),
+        "first_regression_index": first,
+        "pairs": _compare_pairs(before["paths"], after["paths"]),
+    }
 
 
 def line(label, s):
