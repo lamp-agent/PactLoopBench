@@ -119,7 +119,7 @@ The [two-draft challenge](results/binding.md) exchanges the instructions while k
 
 **Try it offline** · [Who said no?](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/consent.html) · [Which draft?](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/binding.html) · [Whose record first?](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/check-order.html)
 
-**Reproduce or contribute** · [Run your agents](docs/consent-entry.md) · [Swap a partner](results/consent-pairs.md) · [Check the cost of verification](results/verification.md) · [Evidence and open questions](docs/research-map.md)
+**Reproduce or contribute** · [Run your agents](docs/consent-entry.md) · [Score two drafts offline](docs/binding-entry.md) · [Swap a partner](results/consent-pairs.md) · [Check the cost of verification](results/verification.md) · [Evidence and open questions](docs/research-map.md)
 
 The previous release added 32 fictional contact stories and 32 controlled title pairs to the earlier four banks of 80 stories. Those 15,872 calls are repeated measurements on synthetic inputs.
 

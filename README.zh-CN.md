@@ -89,7 +89,7 @@ python -m unittest discover -q
 
 **下载后离线体验**　[究竟是谁不同意？](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/consent.html) · [同样两句话，哪条能发？](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/binding.html) · [先核对谁的授权？](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/check-order.html)
 
-**复现和参与**　[接入自己的代理](docs/consent-entry.md) · [替换一方代理](results/consent-pairs.md) · [核验成本](results/verification.md) · [距离前沿还有多远](docs/status.zh-CN.md)
+**复现和参与**　[接入自己的代理](docs/consent-entry.md) · [离线评测双草稿](docs/binding-entry.md) · [替换一方代理](results/consent-pairs.md) · [核验成本](results/verification.md) · [距离前沿还有多远](docs/status.zh-CN.md)
 
 早期四套题库共 80 个故事。上一版另加 32 个虚构联系情境和 32 对草稿标题，15,872 次模型调用包括同一材料上的多种变体。
 
