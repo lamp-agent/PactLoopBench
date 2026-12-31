@@ -77,10 +77,10 @@ def prepare(out, teams=3, practice=False):
     (folder / "returns").mkdir()
     for code in codes:
         path = folder / "teams" / code
-        bench.write(path / "assignment.json", _seal(_assignment(group, code)))
+        assignment = _assignment(group, code)
+        bench.write(path / "assignment.json", _seal(assignment))
         bench.write(path / "reference.json", data)
-        suffix = "" if practice else " --confirm"
-        bench.write(path / "START.txt", GUIDE.replace("{{confirmation}}", suffix))
+        bench.write(path / "START.txt", _guide(assignment))
     return {
         "mode": group["mode"],
         "teams": teams,
@@ -120,6 +120,7 @@ def start(folder):
         _seal({"assignment": digest(assignment), "start": ts, "seed": seed}),
     )
     return {
+        "mode": assignment["mode"],
         "reference_counts": _counts(ref),
         "outcomes_sha256": assignment["outcomes"],
         "seed": seed,
@@ -292,43 +293,102 @@ def collect(folder):
     }
 
 
-GUIDE = """PactLoopBench   |   Independent team trial   |   独立接入试用
+PRACTICE = """PRACTICE ONLY / 仅供练习
+For this rehearsal you can save the following as my_agent.py in this folder.
+本次练习可将以下代码存为当前目录下的 my_agent.py。练习回执不计入正式试用。
 
-Work offline with fictional inputs. Keep your agent, configuration and logs private.
-独立完成，只用虚构数据。请勿返回代码、配置、私有记忆或完整运行记录。
+def decide(view):
+    votes = dict(view["memory"] or {})
+    votes.update((e["item"], e["value"]) for e in view["events"])
+    reply = {"votes": votes}
+    if view["phase"] == "prepare":
+        reply["memory"] = votes.copy()
+    return reply
+"""
 
-Install the supplied wheel first. Run the next command inside this folder.
-先离线安装随附的 wheel，再进入本目录启动计时。计时从启动命令开始，含第一次复算。
+FIELD = """FIELD TRIAL / 正式试用
+Connect your own agent independently. Examples alone cannot qualify.
+Participation is voluntary. Confirm the contact, use of aggregate data,
+retention period and withdrawal process with the organizer before starting.
+Use --confirm only when you agree to return a coded receipt for this study.
+请独立接入自己的代理，单独运行示例不能算正式接入。参加完全自愿。
+开始前请确认组织者的联系方式、汇总用途、留存期限和撤回方式。
+仅在同意为本次试用提供编号回执时使用 --confirm。
+"""
+
+
+def _guide(assignment):
+    practice = assignment["mode"] == "practice"
+    confirm = "" if practice else " --confirm"
+    code = assignment["code"]
+    version = assignment["version"]
+    return f"""PactLoopBench   |   {version}   |   {code}
+{PRACTICE if practice else FIELD}
+1. Install offline / 离线安装
+
+Unzip to a writable folder and open a terminal there. Use Python 3.10+
+with pip in a fresh environment. Stay in this folder for all commands.
+解压到可写目录，在其中打开终端。使用带 pip 的新 Python 3.10 或更高版本环境。
+后续命令均在这个目录执行。
+
+python -m pip install --no-index --find-links . pactloopbench=={version}
+python -m pactloop.cli --version
+
+The prepare command alone creates no wheel or documentation. If absent,
+ask the organizer for this version's wheel or use that exact version
+already installed from source. See docs/teams.md or docs/teams.zh-CN.md
+in the complete kit. If you cannot install or start, privately report
+only {code} and the category installation or runtime. There is no timed
+receipt before a successful start.
+直接用 prepare 生成的文件夹不附安装包和文档。缺少 wheel 时请向组织者索取，
+或使用已从同版本源码安装的环境。完整包另有 docs/teams.zh-CN.md。
+若无法安装或启动，请私下提供编号 {code} 和 installation 或 runtime
+这一个原因即可。成功启动前无法生成计时回执。
+
+2. Start once / 启动一次
 
 python -m pactloop.cli acceptance start .
 
-Connect your own agent to live dispatch. Use the message or full schedule,
-including at least one external agent. Work as you normally would. Keep a
-record of any help received. The supplied examples alone do not count.
-按平时的方式接入自己的代理。至少一方是外部代理，运行消息或全部场景。
-如获协助，请单独向组织者说明。只运行随附样例不会计为独立接入。
+Start before adapting your agent. The clock includes the common replay,
+coding and retries until the successful finish command begins. It excludes
+installation. Keep started.json and use the same local clock.
+接入前启动计时。共同记录复算、编写适配代码和重试都计时，安装不计时。
+以成功生成回执的 finish 命令开始执行为终点。保留 started.json，保持本机时钟不变。
 
-Use the command printed under next. Replace my_agent:decide with your callback.
-Keep the assigned --seed value. For a JSON configuration use settings.seed.
-运行 next 显示的命令，将 my_agent:decide 替换为自己的回调，保留本次分配的
---seed 数值。使用 JSON 配置时把同一数值写入 settings.seed。
+3. Run your agent / 接入代理
 
-python -m pactloop.cli acceptance finish . --record mine.json{{confirmation}}
+Use fictional inputs offline. Put your decide(view) callback in my_agent.py
+and run the command printed under next. Substitute your own module:function
+when needed. Keep the assigned --seed, or settings.seed in a JSON config.
+Use live dispatch with the message or full schedule and at least one
+external agent. For the default typed task, return votes for a and b on
+each call. Only prepare may add memory. Propose and settle receive the
+same update. Resolve invalid votes and use fresh output names on retries.
+仅用虚构输入离线运行。把 decide(view) 函数放在 my_agent.py 中，运行 next 显示的
+命令。需要时换成自己的 模块名:函数名。保留 --seed，JSON 配置使用 settings.seed。
+请选择 live 的消息或全部场景，至少接入一位外部代理。每次返回 a 与 b 两项决定，
+只有 prepare 能附加 memory。propose 与 settle 收到同一条更新。修复无效决定后
+再提交，每次重试请使用新文件名。
 
-If blocked, replace --record mine.json with --blocked installation, interface,
-runtime, time or other. Include unsuccessful attempts. There is no upload.
-如果接入受阻，用 --blocked 和一个原因代替 --record mine.json，也请保留失败尝试。
-页面和命令不会自动上传结果。
+4. Finish once / 生成一份回执
 
-Use --confirm only if this is a real independent trial and you agree to
-share the coded receipt for aggregate analysis. Practice kits omit the flag.
-Return only the named receipt privately. It contains a trial code, replay
-fingerprints, time in seconds, result digest and counts or a blocker category.
-Participation is voluntary. Discuss retention and withdrawal with the organizer.
-仅在独立完成真实试用并同意以匿名编号回传汇总数据时使用 --confirm。
-练习请省略该选项。只将命令指定的回执 JSON 私下交给组织者。
-回执包含编号、复算指纹、秒数、记录指纹和计数或受阻分类。
-参与自愿，保留期限和退出方式请先与组织者确认。
+python -m pactloop.cli acceptance finish . --record mine.json{confirm}
+
+Use the actual output name. If blocked after start, instead run the next
+command. Replace interface with installation, runtime, time or other as needed.
+请使用实际结果文件名。启动后若接入受阻，改用下一条命令，按情况将 interface
+替换为 installation、runtime、time 或 other。
+
+python -m pactloop.cli acceptance finish . --blocked interface{confirm}
+
+Only {code}.json is the receipt. It contains the code, version, mode,
+seed, replay fingerprints, elapsed seconds and counts with a run digest
+or a blocker category. Return it privately if participating. Disclose any
+assistance separately. Keep code, configuration, private records and logs
+local. No result is uploaded automatically.
+回执文件是 {code}.json，包含编号、版本、模式、种子、复算摘要、耗时，
+以及运行摘要和计数或受阻类别。参与者仅私下交还该回执，另行说明获得的协助。
+代码、配置、完整记录和日志留在本机。命令不会自动上传试用结果。
 """
 
 

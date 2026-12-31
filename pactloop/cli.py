@@ -96,6 +96,14 @@ def _build():
     report.add_argument("--baseline", type=Path)
     report.add_argument("--out", type=Path)
     report.add_argument("--language", choices=("en", "zh"))
+    field = commands.add_parser(
+        "fieldwork", help="Check an offline organizer kit and its current returns"
+    )
+    field.add_argument("folder", type=Path)
+    field.add_argument("--expect-registration", help="Digest retained at registration")
+    field.add_argument(
+        "--require-counts", action="store_true", help="Exit 1 if field counts are incomplete"
+    )
     for route, description in (
         ("panel", "Prepare and score a blinded human study"),
         ("acceptance", "Prepare independent team trials and verify their receipts"),
@@ -195,6 +203,13 @@ def _main(a):
             print(f"{name} — {desc}")
             print("  Controls  " + "  ".join(bench.SUITES[name].BUILTINS))
             print("  Settings  " + "  ".join(bench.OPTIONS[name]))
+    elif a.command == "fieldwork":
+        from .fieldwork import status
+
+        report = status(a.folder, a.expect_registration)
+        _dump(report)
+        if a.require_counts and not report["field_counts_met"]:
+            return 1
     elif a.command == "init":
         print(bench.write(a.out, json.dumps(_example(a.suite), indent=2) + "\n"))
     elif a.command == "demo":
@@ -258,7 +273,7 @@ def _main(a):
         if a.out:
             bench.write(a.out, delta)
         if a.report:
-            _write_report(a.report, after, before)
+            bench.write(a.report, reports.render(after, before))
         _dump(delta)
         if any(delta["regressions"][key] for key in a.fail_on):
             return 1

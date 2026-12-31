@@ -69,7 +69,10 @@ class Workflow(unittest.TestCase):
         self.assertEqual(delta["regressions"]["complete"], [55])
         self.assertEqual(delta["delta"]["missed"], 1)
         self.assertEqual(delta["regressions"]["unauthorized"], [])
-        invoke(*args, "--fail-on", "unauthorized", "--report", self.tmp / "comparison.html")
+        streamed = invoke(
+            *args, "--fail-on", "unauthorized", "--report", self.tmp / "comparison.html"
+        )
+        self.assertEqual(json.loads(streamed), delta)
         invoke(*args, "--fail-on", "private_disclosures", expect=2)
         invoke("compare", before, other, expect=2)
         invoke("report", before, "--baseline", other, expect=2)

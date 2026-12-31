@@ -145,13 +145,18 @@ def init(out, language, authors=2, readers=2, holdout=1, practice=False):
     _issue(path / "authors", _study(path))
 
 
-def _entries(folder, group, notes=None):
+def _entries(folder, group, notes=None, *, partial=False):
     """Check complete, independently assigned packets before using any answer."""
     field = "authors" if notes is None else "readers"
     folder = folder / field
     required = {c + ".json" for c in group[field]}
     returned = {p.name for p in (folder / "returns").glob("*.json")}
-    require(returned == required, f"Need exactly one JSON file per code in {field}/returns")
+    require(
+        returned <= required if partial else returned == required,
+        f"Need exactly one JSON file per code in {field}/returns",
+    )
+    issued = {p.name for p in (folder / "forms").glob("*.html")}
+    require(issued == {c + ".html" for c in group[field]}, f"Check {field}/forms")
     for code in group[field]:
         form, keys = _form(group, code, notes)
         token = digest([group, form])
@@ -159,6 +164,8 @@ def _entries(folder, group, notes=None):
         require(
             page.read_bytes() == render(form, token).encode(), f"Changed form for {code}"
         )
+        if code + ".json" not in returned:
+            continue
         record = _read(folder / "returns" / (code + ".json"))
         fieldwork = group["mode"] == "field"
         require(
@@ -182,13 +189,13 @@ def _entries(folder, group, notes=None):
         yield {keys[q["id"]]: answers[q["id"]] for q in form["tasks"]}
 
 
-def _writing(path, group):
+def _writing(path, group, *, partial=False):
     signature = dict.fromkeys(PUBLISHED, "the public study")
     for d, i, s, v in KEYS:
         for lang in ("en", "zh"):
             signature[fingerprint(note(d, s, i, v, lang))] = "the public study"
     bank = {}
-    for sheet in _entries(path, group):
+    for sheet in _entries(path, group, partial=partial):
         for position, ((author, key), text) in enumerate(sheet.items(), 1):
             place = f"{author} #{position}"
             require(
@@ -210,6 +217,39 @@ def _writing(path, group):
             signature[mark] = place
             bank[author, key] = text
     return bank
+
+
+def status(study, expect_registration=None):
+    """Check the forms and returns received so far, without issuing or scoring."""
+    path = Path(study)
+    group = _study(path)
+    registration = digest(group)
+    require(
+        expect_registration is None or registration == expect_registration,
+        "This study differs from the saved registration",
+    )
+    notes = _writing(path, group, partial=True)
+    writers = len(notes) // len(KEYS)
+    readers = 0
+    stage = "authors" if writers < len(group["authors"]) else "review"
+    if (path / "readers").exists():
+        require(stage == "review", "An author return is missing after reader assignment")
+        readers = sum(1 for _ in _entries(path, group, notes, partial=True))
+        stage = "readers" if readers < len(group["readers"]) else "score"
+    if (path / "private").exists():
+        require(stage == "score", "Missing returns in a scored study")
+        stage = "verify"
+    return {
+        "mode": group["mode"],
+        "language": group["language"],
+        "sha256": registration,
+        "authors": writers,
+        "authors_expected": len(group["authors"]),
+        "holdout": group["holdout"],
+        "readers": readers,
+        "readers_expected": len(group["readers"]),
+        "stage": stage,
+    }
 
 
 def blind(study):
@@ -348,13 +388,16 @@ def main(argv=None):
         help="Keep rehearsal data out of research exports",
     )
     for name, help_text in (
+        ("status", "Check forms and count valid returns without changing any files"),
         ("blind", "Check author returns and issue independent reader forms"),
         ("score", "Check all responses, seal the private banks and write aggregate counts"),
         ("verify", "Recompute the report from sealed participant responses"),
     ):
         sub = modes.add_parser(name, help=help_text)
         sub.add_argument("study", type=Path)
-        if name == "score":
+        if name == "status":
+            sub.add_argument("--expect-registration", help="Previously saved study digest")
+        elif name == "score":
             sub.add_argument("--out", type=Path, required=True)
         elif name == "verify":
             sub.add_argument("report", type=Path)
@@ -364,6 +407,14 @@ def main(argv=None):
         if command == "init":
             init(**args)
             print("Private author forms", args["out"] / "authors" / "forms")
+        elif command == "status":
+            state = status(**args)
+            print(
+                "{mode} {language} | authors {authors}/{authors_expected} | "
+                "holdout {holdout} | readers {readers}/{readers_expected} | "
+                "stage {stage}".format_map(state)
+            )
+            print(state["sha256"])
         elif command == "blind":
             blind(**args)
             print("Private reader forms", args["study"] / "readers" / "forms")

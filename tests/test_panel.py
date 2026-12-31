@@ -67,6 +67,51 @@ class OfflineStudy(unittest.TestCase):
         self.study = Path(directory.name) / "synthetic-unit-fixture"
         self.report = self.study / "report.json"
 
+    def test_coordinator_checks_issued_forms_and_partial_returns_without_writing(self):
+        panel.init(self.study, "zh", authors=4, readers=3, holdout=2, practice=True)
+        original = panel.status(self.study)
+        self.assertEqual(original["stage"], "authors")
+        self.assertEqual(original["authors"], 0)
+        self.assertEqual(original["holdout"], 2)
+        with self.assertRaisesRegex(ValueError, "saved registration"):
+            panel.status(self.study, "0" * 64)
+        progress = io.StringIO()
+        with contextlib.redirect_stdout(progress):
+            panel.main(
+                ["status", str(self.study), "--expect-registration", original["sha256"]]
+            )
+        self.assertIn(
+            "practice zh | authors 0/4 | holdout 2 | readers 0/3", progress.getvalue()
+        )
+        first, *_ = fake_authors(self.study)
+        temporary = first.with_suffix(".pending")
+        first.rename(temporary)
+        self.assertEqual(panel.status(self.study)["authors"], 3)
+        self.assertFalse((self.study / "readers").exists())
+        with self.assertRaisesRegex(ValueError, "one JSON file"):
+            panel.blind(self.study)
+        temporary.rename(first)
+        self.assertEqual(panel.status(self.study)["stage"], "review")
+        panel.blind(self.study)
+        self.assertEqual(panel.status(self.study)["stage"], "readers")
+        first_reader, *_ = fake_readers(self.study)
+        before = {p: p.read_bytes() for p in self.study.rglob("*") if p.is_file()}
+        self.assertEqual(panel.status(self.study)["stage"], "score")
+        self.assertFalse((self.study / "private").exists())
+        self.assertEqual(
+            before, {p: p.read_bytes() for p in self.study.rglob("*") if p.is_file()}
+        )
+        first_reader.with_suffix(".draft.json").write_bytes(first_reader.read_bytes())
+        with self.assertRaisesRegex(ValueError, "readers/returns"):
+            panel.status(self.study)
+
+    def test_wrong_or_modified_form_stops_distribution_before_anyone_answers(self):
+        panel.init(self.study, "en", practice=True)
+        page = next((self.study / "authors/forms").glob("*.html"))
+        page.write_bytes(page.read_bytes() + b" ")
+        with self.assertRaisesRegex(ValueError, "Changed form"):
+            panel.status(self.study)
+
     def test_field_schema_and_export_with_synthetic_unit_fixtures(self):
         panel.init(self.study, "zh")
         fake_authors(self.study)
@@ -198,6 +243,7 @@ class OfflineStudy(unittest.TestCase):
             panel.main(["score", str(self.study), "--out", str(self.report)])
             panel.main(["verify", str(self.study), str(self.report)])
         self.assertEqual(json.loads(self.report.read_bytes())["mode"], "practice")
+        self.assertEqual(panel.status(self.study)["stage"], "verify")
         for fold in ("dev", "holdout"):
             self.assertEqual((self.study / "private" / (fold + ".jsonl")).stat().st_size, 0)
 
