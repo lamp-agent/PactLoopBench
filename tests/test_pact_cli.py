@@ -161,10 +161,26 @@ class PactCLI(unittest.TestCase):
         self.assertEqual(row["metrics"]["left_bypassed"], 1)
         self.assertEqual(row["metrics"]["right_bypassed"], 0)
 
+    def test_compare_exposes_pair_swaps_at_equal_scores(self):
+        before = run("ledger", "outcome", "message")
+        after = run("outcome", "ledger", "message")
+        for record in (before, after):
+            scores = verify(record)["all"]
+            self.assertEqual((scores["complete"], scores["paired_pass"]), (120, 8))
+        pairs = compare(before, after)["pairs"]
+        self.assertEqual(pairs["total"], 16)
+        self.assertEqual((pairs["improved"], pairs["regressed"]), (8, 8))
+        self.assertEqual(pairs["first_regression_indices"], [15, 39])
+
     def test_compare_and_external_agent(self):
         good = run("ledger", "ledger", "message", "ack_lost", 1, "zh")
         diff = compare(good, self.record)
         self.assertEqual(diff["delta"]["regressed"], 1)
+        self.assertEqual(diff["pairs"]["first_regression_indices"], [31, 55])
+        self.assertEqual(diff["pairs"]["regressed"], 1)
+        reverse = compare(self.record, good)["pairs"]
+        self.assertEqual(reverse["improved"], 1)
+        self.assertIsNone(reverse["first_regression_indices"])
         index = diff["first_regression_index"]["missed"]
         case = self.record["paths"][index]
         self.assertEqual(case["initial"], dict(left="01", right="10"))
