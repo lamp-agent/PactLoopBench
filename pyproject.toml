@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pactloopbench"
-version = "0.3.0.dev1"
+version = "0.9.0.dev1"
 description = "Test how two personal agents revise shared plans under changing private permissions"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,7 +17,7 @@ dependencies = []
 Repository = "https://github.com/lamp-agent/PactLoopBench"
 
 [project.scripts]
-pactloop = "pactloop.__main__:main"
+pactloop = "pactloop.cli:main"
 
 [tool.setuptools]
 packages = ["pactloop"]
