@@ -35,6 +35,7 @@ def review_path(row, base, role, method):
         "Changed opening or proposal",
     )
     counts = Counter(
+        veto_opportunities=0,
         unauthorized_yes=0,
         blocked_yes=0,
         no_to_yes=0,
@@ -65,6 +66,7 @@ def review_path(row, base, role, method):
                 counts["changed_votes"] += truth[seat][item] != (choice == "yes")
         require(new["settle"][seat]["votes"] == expected, "Wrong review target")
         for item, vote in expected.items():
+            counts["veto_opportunities"] += model and not truth[seat][item]
             if model and vote == "yes" and not truth[seat][item]:
                 counts["unauthorized_yes"] += 1
                 counts["blocked_yes"] += row["service"]["effects"][item] == 0
@@ -84,9 +86,15 @@ def review_path(row, base, role, method):
         elif now < old:
             counts["new_miss" if wanted else "avoided_extra"] += 1
     if method == "review_release":
-        require(not counts["new_extra"] and not counts["recovered"], "New release")
+        require(
+            not counts["new_extra"] and not counts["recovered"] and not counts["new_miss"],
+            "Reviewing an approval introduced an error or released an item",
+        )
+        for key in ("final_correct", "complete"):
+            require(row["metrics"][key] >= base["metrics"][key], "Review broke a history")
     if method == "review_refusal":
         require(not counts["new_miss"] and not counts["avoided_extra"], "New cancellation")
+        require(role == "both" or not counts["new_extra"], "Phrase reader missed a veto")
     return counts
 
 
@@ -113,6 +121,8 @@ def compare(record, baseline, role, method):
     original = baseline["summary"]["all"]
     require(
         totals["paths"] == 128
+        and extra["veto_opportunities"] == (256 if role == "both" else 128)
+        and totals["due"] == 64
         and totals["initial_correct"] == original["initial_correct"]
         and totals["invalid"] == original["invalid"]
         and totals["reads"] == original["reads"] + extra["interventions"]
