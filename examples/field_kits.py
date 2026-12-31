@@ -11,7 +11,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
-from pactloop import __version__, bench, fieldwork
+from pactloop import __version__, bench, fieldwork, identity
 from pactloop.data import require
 
 from .kit_pages import start_page
@@ -152,10 +152,11 @@ def _manual(folder, *, organizer, html):
             bench.write(docs / (name[:-3] + ".html"), _page(page, lang, "../START.html"))
 
 
-def _attach(folder, wheel, organizer, html):
+def _attach(folder, wheel, organizer, html, receipt):
     if not organizer:
         shutil.copyfile(wheel, folder / WHEEL)
     shutil.copyfile(ROOT / "LICENSE", folder / "LICENSE")
+    bench.write(folder / "identity.json", receipt)
     _manual(folder, organizer=organizer, html=html)
     if organizer:
         reg = bench.read(folder / "registration.json")
@@ -177,6 +178,7 @@ See docs/teams.md. Keep the full folder, registries and returns private.
 
 Python 3.10+    |    From this folder after extraction / 解压后在此目录执行
 python -m pip install --no-index --no-deps --find-links . pactloopbench=={__version__}
+python -m pactloop.cli identity --check identity.json
 python -m pactloop.cli fieldwork . --expect-registration {reg["sha256"]}
 """
         bench.write(folder / "START.txt", text)
@@ -187,6 +189,7 @@ python -m pactloop.cli fieldwork . --expect-registration {reg["sha256"]}
 def build(out, wheel, *, practice=False, html=False):
     check_wheel(wheel)
     require(not out.exists(), "Use a new output path for each registration")
+    receipt = identity.verify(bench.read(ROOT / "results/identity.json"))
     with TemporaryDirectory(prefix="pactloop-") as tmp:
         root = Path(tmp) / "organizer"
 
@@ -195,7 +198,7 @@ def build(out, wheel, *, practice=False, html=False):
             for issued in sorted((folder / "trial/teams").iterdir()):
                 packet = Path(tmp) / issued.name
                 shutil.copytree(issued, packet)
-                _attach(packet, wheel, False, html)
+                _attach(packet, wheel, False, html, receipt)
                 mode = "practice" if practice else "field"
                 target = folder / "packets" / f"{mode}-team-{issued.name}.zip"
                 archive(packet, target)
@@ -207,7 +210,7 @@ def build(out, wheel, *, practice=False, html=False):
                     )
 
         registration = fieldwork.prepare(root, practice=practice, distribute=distribute)
-        _attach(root, wheel, True, html)
+        _attach(root, wheel, True, html, receipt)
         result = fieldwork.status(root, registration)
         require(result["teams"]["attempts"] == 0, "Expected blank registration")
         archive(root, out)

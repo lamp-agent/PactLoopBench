@@ -26,13 +26,15 @@ copy only. These commands run in the directory containing registration.json.
 
 ```sh
 python -m pip install --no-index --find-links . pactloopbench==0.9.0.dev1
+python -m pactloop.cli identity --check identity.json
 python -m pactloop.cli fieldwork .
 python -m pactloop.cli fieldwork . --require-counts
 ```
 
-The first check returns zero for a consistent, empty kit. The second
-returns one until all field counts are met. Practice always returns one
-for the second check. Invalid files return two. Add `--expect-registration`
+The [installation check](reproduce.md) compares the package and tasks.
+The first `fieldwork` check returns zero for a consistent, empty kit.
+With `--require-counts` it returns one until all field counts are met.
+Practice always returns one for that check. Invalid files return two. Add `--expect-registration`
 followed by the original registration digest to check the whole kit against
 your earlier copy. Inspect `panels`, `teams` and `holdout_available`
 separately. A completed language panel can have zero eligible holdout

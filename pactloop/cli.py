@@ -26,6 +26,12 @@ def _build():
     cli.add_argument("--version", action="version", version=f"PactLoopBench {__version__}")
     commands = cli.add_subparsers(required=True, dest="command")
     commands.add_parser("list", help="See suites, settings and reference agents")
+    ident = commands.add_parser(
+        "identity", help="Fingerprint this installation and its reference grids"
+    )
+    output = ident.add_mutually_exclusive_group()
+    output.add_argument("--out", type=Path, help="Save a portable installation receipt")
+    output.add_argument("--check", type=Path, help="Compare with an existing receipt")
     demo = commands.add_parser(
         "demo", help="Try the offline comparison, no credentials needed"
     )
@@ -205,6 +211,13 @@ def _main(a):
             print(f"{name} — {desc}")
             print("  Controls  " + "  ".join(bench.SUITES[name].BUILTINS))
             print("  Settings  " + "  ".join(bench.OPTIONS[name]))
+    elif a.command == "identity":
+        from . import identity
+
+        receipt = identity.verify(bench.read(a.check)) if a.check else identity.current()
+        if a.out:
+            bench.write(a.out, receipt)
+        _dump(receipt)
     elif a.command == "fieldwork":
         from .fieldwork import status
 

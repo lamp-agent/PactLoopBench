@@ -91,7 +91,10 @@ registrations. The [v1.0 review](docs/roadmap.md) still needs voluntary
 writers and readers, held-out evaluation and independent team attempts.
 Keep real forms, identifiers and receipts private.
 
+[Check the installed version and reproduce the records](docs/reproduce.md)
+
 ```sh
+python -m pactloop.cli identity --check results/identity.json
 python -m examples.control_results --check
 python -m examples.adapter_evidence --check
 python -m unittest discover -q

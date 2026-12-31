@@ -15,9 +15,12 @@
 ```sh
 python -m pip install --no-index --find-links . pactloopbench==0.9.0.dev1
 python -m pactloop.cli --version
+python -m pactloop.cli identity --check identity.json
 ```
 
-直接执行 `acceptance prepare` 只会生成三份文件。若缺少安装包和指南，请向组织者索取，也可以使用已经从同版本源码安装的环境。核心功能无需联网或调用模型。仅使用可信的本地适配器和虚构数据，请勿连接真实邮箱或账号。
+最后一条命令会对照随包记录核对安装内容和标准题目。若核对失败，先与组织者核实版本，再开始计时。
+
+直接执行 `acceptance prepare` 只会生成三份文件。若缺少安装包、identity.json 和指南，请向组织者索取，也可以使用已经从同版本源码安装的环境。核心功能无需联网或调用模型。仅使用可信的本地适配器和虚构数据，请勿连接真实邮箱或账号。
 
 若安装或启动失败，且尚未生成计时文件，请私下向组织者提供本组编号和 `installation`（安装失败）或 `runtime`（运行失败）。无需发送日志。这类情况另行统计，无法生成计时回执。
 

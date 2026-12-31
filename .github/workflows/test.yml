@@ -14,6 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m examples.memory_replication check
+      - run: python -m pactloop.cli identity --check results/identity.json
       - run: python -m examples.live_study check
       - run: python -m examples.adapter_evidence --check
       - run: python -m examples.control_results --check
@@ -180,6 +181,7 @@ jobs:
         working-directory: ${{ runner.temp }}
         run: |
           pactloop --version
+          pactloop identity --check "${{ github.workspace }}/results/identity.json"
           pactloop demo --language zh --out intro.html
           pactloop run --suite live --domain message --out live.json
           pactloop verify live.json

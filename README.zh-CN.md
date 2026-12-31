@@ -62,7 +62,10 @@ pactloop compare runs/before.json runs/after.json --report changes.html --fail-o
 
 练习和正式研究分别登记。[v1.0 验收](docs/roadmap.zh-CN.md)仍需真实作者、独立读者、留出材料复测和外部团队试用。请私下保管答卷、人员编号和回执。
 
+[核对安装内容和标准题目，复算公开结果](docs/reproduce.md)
+
 ```sh
+python -m pactloop.cli identity --check results/identity.json
 python -m examples.control_results --check
 python -m examples.adapter_evidence --check
 python -m unittest discover -q

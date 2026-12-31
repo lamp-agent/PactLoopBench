@@ -49,6 +49,7 @@ class OfflineDistribution(TestCase):
                         {
                             "START.txt",
                             "assignment.json",
+                            "identity.json",
                             "reference.json",
                             "LICENSE",
                             kits.WHEEL,
@@ -63,6 +64,7 @@ class OfflineDistribution(TestCase):
                     ):
                         self.assertIn(f"docs/{file}.md", team.namelist())
                     self.assertEqual(team.read(kits.WHEEL), self.wheel.read_bytes())
+                    self.assertEqual(team.read("identity.json"), z.read("identity.json"))
                     self.assertEqual(json.loads(team.read("assignment.json"))["code"], code)
                     self.assertEqual(
                         z.read(f"trial/teams/{code}/reference.json"),

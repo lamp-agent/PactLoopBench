@@ -28,10 +28,14 @@ in START.txt. This example uses the bundled version.
 ```sh
 python -m pip install --no-index --find-links . pactloopbench==0.9.0.dev1
 python -m pactloop.cli --version
+python -m pactloop.cli identity --check identity.json
 ```
 
+The last command checks the software and reference tasks against the
+enclosed record. Resolve any mismatch with the organizer before timing.
+
 A folder created by `acceptance prepare` alone contains three files.
-Ask the organizer for the matching wheel and guides if missing, or use an
+Ask for the matching wheel, identity.json and guides if missing, or use an
 environment where that exact source version is already installed. The
 core works offline without model access. Use only trusted local adapters
 and fictional data. Never connect to a live mailbox or a real account.
