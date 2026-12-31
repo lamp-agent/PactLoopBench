@@ -27,6 +27,7 @@
 python -m venv .panel-env
 $py = ".\.panel-env\Scripts\python.exe"
 & $py -m pip install --no-index --no-deps --find-links . pactloopbench
+& $py -m pactloop.cli identity --check identity.json
 & $py -m pactloop.cli fieldwork .
 & $py -m pactloop.panel status study-zh
 ```
@@ -83,7 +84,7 @@ $py = ".\.panel-env\Scripts\python.exe"
 请保留报告原位置。若文件已经存在，只运行第二条核验命令。首次运行时，两条命令都应成功并输出相同的报告校验值。请与登记校验值分开保存。评分后，`stage verify` 只提示下一步。运行 `verify` 可重算结果、核对封存记录。若不一致，暂停发布，私下保留原件，用同版安装包核查。
 
 - 开发组和留出组各有 48 句话、144 次判断。每组都报告语种、作者数、读者数、判断数、正确数、不确定数和读者一致性。保留有分歧的题。κ 为空时写“无法定义”。`simulation` 重复使用已有判断，记录模拟执行的后果，不能当成新增参加者或独立的人工作答。
-- 可选的本地模型实验只收录三位读者对全部 24 句判断均符合预设意愿的作者。逐组报告 `eligible_authors`，无人符合时写明 0 人、该组无模型成绩。固定模型设置前不要查看留出组。用 `--panel` 指向研究目录。真人和模型使用的样本、可选答案不同，直接相减无法判断人机优劣。
+- [留出组模型复测](holdout.zh-CN.md)只收录三位读者对全部 24 句判断均符合预设意愿的作者。逐组报告 `eligible_authors`，无人符合时写明 0 人、该组无模型成绩。固定模型设置前不要查看留出组。真人和模型使用的样本、可选答案不同，直接相减无法判断人机优劣。
 - 先检查小样本是否可能暴露个人信息，仅发布经同意的汇总数字。资料包、个人表单、答卷、争议记录、日志和导出题目都要留在私有环境，禁止上传到公开仓库或在线模型。按约定执行留存和清理计划。
 
 ## 6. 核对整套资料

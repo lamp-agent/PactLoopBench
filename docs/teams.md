@@ -152,7 +152,8 @@ python -m pactloop.cli acceptance prepare --practice --teams 3 --out runs/practi
 python -m pactloop.cli acceptance prepare --teams 3 --out runs/field
 ```
 
-In each `teams/<code>/` folder, add the matching wheel beside START.txt.
+In each `teams/<code>/` folder, add the matching wheel and a copy of
+`results/identity.json` beside START.txt.
 Include the two team guides, both quickstarts and `wire.md` under `docs/`.
 Zip each folder separately. Test a practice ZIP in a fresh environment
 before giving each team its own field ZIP. Copy each receipt, with its

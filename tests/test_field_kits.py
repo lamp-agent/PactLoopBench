@@ -39,6 +39,8 @@ class OfflineDistribution(TestCase):
         with ZipFile(self.out) as z:
             z.extractall(organizer)
             self.assertIn("trial/returns/", z.namelist())
+            self.assertEqual(z.read(".gitignore"), b"*\n")
+            self.assertIn("docs/holdout.zh-CN.md", z.namelist())
             codes = json.loads(z.read("trial/registry.json"))["teams"]
             for code in codes:
                 with ZipFile(
@@ -48,6 +50,7 @@ class OfflineDistribution(TestCase):
                         {name for name in team.namelist() if not name.startswith("docs/")},
                         {
                             "START.txt",
+                            ".gitignore",
                             "assignment.json",
                             "identity.json",
                             "reference.json",

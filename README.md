@@ -84,7 +84,7 @@ fictional. Compliance with a request cannot establish how a person feels.
 
 ## Independent evaluation
 
-[Prepare a private study kit](docs/field-kits.md) · [Coordinate blind readings](docs/coordinator.md) · [Try an independent integration](docs/teams.md)
+[Prepare a private study kit](docs/field-kits.md) · [Coordinate blind readings](docs/coordinator.md) · [Evaluate held-out writing](docs/holdout.md) · [Try an independent integration](docs/teams.md)
 
 The development version includes a practice mode and separate field
 registrations. The [v1.0 review](docs/roadmap.md) still needs voluntary

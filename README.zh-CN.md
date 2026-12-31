@@ -58,7 +58,7 @@ pactloop compare runs/before.json runs/after.json --report changes.html --fail-o
 
 ## 参与独立验收
 
-[准备离线包](docs/field-kits.md) · [盲读组织者指南](docs/coordinator.zh-CN.md) · [独立团队试接入](docs/teams.zh-CN.md)
+[准备离线包](docs/field-kits.md) · [盲读组织者指南](docs/coordinator.zh-CN.md) · [留出作者复测](docs/holdout.zh-CN.md) · [独立团队试接入](docs/teams.zh-CN.md)
 
 练习和正式研究分别登记。[v1.0 验收](docs/roadmap.zh-CN.md)仍需真实作者、独立读者、留出材料复测和外部团队试用。请私下保管答卷、人员编号和回执。
 

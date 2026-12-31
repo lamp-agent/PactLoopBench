@@ -79,3 +79,10 @@ recomputes both reports, verifies the per-history reference digest and
 counts the timely team connections. It never certifies authorship,
 independence, actual use of a team's own agent or release readiness.
 Those judgments belong in a review of the real participation records.
+
+After the panels are sealed, [check the held-out evaluation](holdout.md).
+The separate `holdout` command reconstructs the complete set of eligible
+authors from each original panel and verifies their questions and scores.
+It also checks the local decision log when using the supplied reference
+reader. Only running that model needs local weights and an inference
+library. All verification steps work offline with the core package.

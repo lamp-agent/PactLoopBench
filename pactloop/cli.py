@@ -114,6 +114,8 @@ def _build():
     )
     for route, description in (
         ("panel", "Prepare and score a blinded human study"),
+        ("reader", "Run the fixed local reference reader on an anonymous packet"),
+        ("holdout", "Check held-out results against the original writing panels"),
         ("acceptance", "Prepare independent team trials and verify their receipts"),
         ("robustness", "Prepare wording variants, score and compare answer packets"),
         ("legacy", "Run the original negotiation CLI"),
@@ -318,6 +320,14 @@ def main(argv=None):
         from .panel import main as study
 
         return study(argv[1:])
+    if argv[:1] == ["holdout"]:
+        from .holdout import main as review
+
+        return review(argv[1:])
+    if argv[:1] == ["reader"]:
+        from .reader import main as reader
+
+        return reader(argv[1:])
     if argv[:1] == ["acceptance"]:
         from .acceptance import main as trials
 

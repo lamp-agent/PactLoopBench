@@ -31,7 +31,9 @@ map. Only versions shown in the repository's tags have been tagged.
 3. **v1.0.0 · Review and release.** Publish reviewed, privacy-preserving aggregates and exact reproduction instructions. Check a clean source archive and wheel, offline startup, supported Python versions, Windows, Linux and macOS, the replay of published experiments and compatibility of earlier records. Pin the protocol, dataset and scoring identities for the release. Check the final commit's CI before tagging. A changed score definition requires a new protocol identity and a migration note.
 
 The `fieldwork` command checks the supplied registration, counts and
-consistency. It cannot establish identity, consent or the validity of an
+consistency. Use [`holdout`](holdout.md) separately to check both languages
+against all eligible writers, all three services and the recorded scores.
+These checks cannot establish identity, consent or the validity of an
 interpretation. A completed rehearsal supplies no field evidence.
 A public score does not by itself establish that the agent will work for a
 new person, a new service or a future conversation.

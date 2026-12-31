@@ -85,6 +85,23 @@ def _added(before, after):
     return [event for event in after if frozenset(event.items()) not in prior]
 
 
+def _track_effects(seats, index, a, b, old, new):
+    """Match only final unauthorized votes within one aligned path, including live repeats."""
+    key = SETTLEMENT if SETTLEMENT in old else "final_unauthorized_votes"
+    for vote in old[key]:
+        if vote not in new[key]:
+            continue
+        counts = seats[vote["seat"]]
+        counts["matched"] += 1
+        item = vote["item"]
+        previous = a["service"]["effects"][item]
+        current = b["service"]["effects"][item]
+        if previous != current:
+            direction = "blocked_to_executed" if current else "executed_to_blocked"
+            counts[direction] += 1
+            counts[direction + "_cases"].append({"index": index, "item": item})
+
+
 def compare(before, after):
     """Track each worsening case even when improvements offset it in aggregate."""
     prior = bench.verify(before)["all"]
@@ -100,9 +117,21 @@ def compare(before, after):
         delta[SETTLEMENT] = 0
     changed = {k: [] for k in ("complete", *LOSSES) if k in delta}
     operations = {}
+    effects = {
+        s: {
+            "matched": 0,
+            "blocked_to_executed": 0,
+            "executed_to_blocked": 0,
+            "blocked_to_executed_cases": [],
+            "executed_to_blocked_cases": [],
+        }
+        for s in SIDES
+    }
     better = []
     for index, (a, b) in enumerate(zip(before["paths"], after["paths"], strict=True)):
         old, new = _operations(suite, a), _operations(suite, b)
+        if old:
+            _track_effects(effects, index, a, b, old, new)
         for key in old:
             diff = operations.setdefault(key, {"added": [], "resolved": []})
             added, resolved = _added(old[key], new[key]), _added(new[key], old[key])
@@ -129,7 +158,7 @@ def compare(before, after):
             for i in indices
         }
     )
-    return {
+    result = {
         "protocol": before["protocol"],
         "baseline": before["agents"],
         "agents": after["agents"],
@@ -139,6 +168,9 @@ def compare(before, after):
         "operation_changes": operations,
         "pair_changes": pairs,
     }
+    if operations:
+        result["vote_effects"] = effects
+    return result
 
 
 def _case(data, index, language):

@@ -32,7 +32,8 @@ file with `python -m pactloop.cli identity --out local.json`.
   normalized to LF. Paths, interpreter versions, build timestamps and
   compiled Python caches are excluded.
 - The record lists protocol versions, reference policies and the names
-  of accepted options. It also lists the versions of the field protocols.
+  of accepted options. It also includes the field protocols and the
+  digest of the [local reading plan](holdout.md).
 - The ordered reference cases include 384 dispatch histories, 384 live
   histories at seed 42 and repeat 0, 192 timeline cases and 384 rapport
   cases. Council records each group size separately for the 608 public
@@ -50,6 +51,6 @@ or confirm that a study used independent participants.
 
 核对通过时打印记录并返回 0，文件无效或内容不一致时返回 2。可用 `python -m pactloop.cli identity --out local.json` 另存本地记录，逐项对照。请保留最初的参考文件。
 
-记录涵盖 `pactloop/` 中随包发布的 Python 文件和 JSON 数据，包括计分代码、协议版本及标准题目的顺序。Windows 换行符会统一转换为 LF。安装路径、构建时间和 Python 缓存不参与比较。
+记录涵盖 `pactloop/` 中随包发布的 Python 文件和 JSON 数据，包括计分代码、协议版本、标准题目的顺序和[本地复测方案](holdout.zh-CN.md)的摘要。Windows 换行符会统一转换为 LF。安装路径、构建时间和 Python 缓存不参与比较。
 
 具体运行仍需保存代理配置、输入、回答及模型信息，用 `python -m pactloop.cli verify run.json` 复核。仅凭相同的安装记录，无法确认软件来源、所用模型或真人参与情况。

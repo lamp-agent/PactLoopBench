@@ -72,6 +72,7 @@ def _language(folder, organizer, info, zh):
     quick = "docs/quickstart" + ext
     practice = info["mode"] == "practice"
     install = f"python -m pip install --no-index --no-deps --find-links . pactloopbench=={__version__}"
+    install += "\npython -m pactloop.cli identity --check identity.json"
     badge = t("仅供练习", "Practice only") if practice else t("正式研究", "Field study")
     note = (
         t(

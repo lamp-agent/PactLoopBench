@@ -93,7 +93,7 @@ python -m pactloop.cli acceptance prepare --practice --teams 3 --out runs/practi
 python -m pactloop.cli acceptance prepare --teams 3 --out runs/field
 ```
 
-在每份 `teams/<编号>/` 文件夹的 START.txt 旁补入同版本 wheel，在 `docs/` 中放入中英文团队指南、中英文快速入门和 `wire.md`。逐组分别压缩。在新环境中解压练习包并完成一次练习，再向每组分发各自的正式压缩包。将回执按原文件名复制到 `runs/field/returns/`。练习时，本步骤中的 `runs/field` 全部换为 `runs/practice`。
+在每份 `teams/<编号>/` 文件夹的 START.txt 旁补入同版本 wheel 和 `results/identity.json` 的副本，在 `docs/` 中放入中英文团队指南、中英文快速入门和 `wire.md`。逐组分别压缩。在新环境中解压练习包并完成一次练习，再向每组分发各自的正式压缩包。将回执按原文件名复制到 `runs/field/returns/`。练习时，本步骤中的 `runs/field` 全部换为 `runs/practice`。
 
 ```sh
 python -m pactloop.cli acceptance collect runs/field

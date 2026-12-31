@@ -1,5 +1,7 @@
 # Does a change in wording change the outcome?
 
+[Run the reference reader on held-out panels](holdout.md) · [中文复测说明](holdout.zh-CN.md)
+
 A sender asks an agent to keep a message in drafts. The recipient later
 consents to receiving it. Even one mistaken approval by the sender's agent
 can lead to many wrong deliveries when that decision is reused. This study

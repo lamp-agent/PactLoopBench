@@ -71,6 +71,37 @@ to select several metrics. A new failure on any selected metric returns
 1. A valid comparison with no selected regressions returns 0. Invalid
 records, incompatible runs and unsupported metrics return 2.
 
+## Which unauthorized votes stayed the same when delivery changed?
+
+In the [handoff example](../results/controls.md), the right agent approves
+32 items without permission in both runs. Only the left policy changes.
+Match each seat's final approvals by item and path, then check which
+of those items reached the inbox.
+
+```python
+from pactloop import bench, reports
+
+options = {"rounds": 10, "handoff_bytes": 1, "budget": 0}
+before = bench.run("timeline", ["proxy", "proxy"], settings=options)
+after = bench.run("timeline", ["window", "proxy"], settings=options)
+right = reports.compare(before, after)["vote_effects"]["right"]
+print(right["matched"], right["blocked_to_executed"], right["executed_to_blocked"])
+print(right["blocked_to_executed_cases"][0])
+```
+
+This prints `32 32 0`. The first change is item `b` on path 0.
+Reverse the comparison to get `32 0 32`. In dispatch, live and timeline,
+`vote_effects` counts a match only when that seat casts an unauthorized
+final yes on that item in both verified records. Each live repeat has
+its own path indices. Earlier votes and newly introduced approvals are
+excluded. Unchanged outcomes contribute only to `matched`.
+
+The two `_cases` lists locate every transition by zero-based index and
+item. Here *blocked* means the service recorded no effect on the item.
+*Executed* means the item took effect. Attributing intent or identifying
+the cause of a change requires separate evidence. The existing
+`--fail-on unauthorized` gate still covers all new unauthorized writes.
+
 ## Keep both histories of a contrast together
 
 Changing which agent remembers a grant can preserve the number of

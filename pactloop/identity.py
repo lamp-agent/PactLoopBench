@@ -9,10 +9,12 @@ from . import (
     bench,
     council,
     fieldwork,
+    holdout,
     live,
     pact,
     panel,
     rapport,
+    reader,
     robustness,
     timeline,
 )
@@ -68,6 +70,9 @@ def current():
         "studies": {
             "panel": panel.VERSION,
             "robustness": robustness.VERSION,
+            "holdout": holdout.VERSION,
+            "reader": reader.VERSION,
+            "reader_plan_sha256": digest(reader.PLAN),
             "acceptance": acceptance.VERSION,
             "fieldwork": fieldwork.VERSION,
         },

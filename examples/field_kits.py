@@ -35,7 +35,14 @@ COMMON = (
     "frameworks",
     "a2a",
 )
-ORGANIZER = ("coordinator", "coordinator.zh-CN", "panel", "robustness")
+ORGANIZER = (
+    "coordinator",
+    "coordinator.zh-CN",
+    "panel",
+    "robustness",
+    "holdout",
+    "holdout.zh-CN",
+)
 
 
 def check_wheel(path):
@@ -156,6 +163,7 @@ def _attach(folder, wheel, organizer, html, receipt):
     if not organizer:
         shutil.copyfile(wheel, folder / WHEEL)
     shutil.copyfile(ROOT / "LICENSE", folder / "LICENSE")
+    bench.write(folder / ".gitignore", "*\n")
     bench.write(folder / "identity.json", receipt)
     _manual(folder, organizer=organizer, html=html)
     if organizer:

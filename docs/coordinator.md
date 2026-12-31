@@ -56,6 +56,7 @@ package offline once.
 python -m venv .panel-env
 $py = ".\.panel-env\Scripts\python.exe"
 & $py -m pip install --no-index --no-deps --find-links . pactloopbench
+& $py -m pactloop.cli identity --check identity.json
 & $py -m pactloop.cli fieldwork .
 & $py -m pactloop.panel status study-en
 ```
@@ -173,7 +174,7 @@ preserve the original records privately and investigate with the same package.
   Unclear responses and reader agreement. Keep disputed items in this count.
   Report a missing κ as undefined. The service paths under `simulation`
   reuse judgments. They count simulated consequences, never additional people.
-* The optional local model exercise admits a writer only when all three
+* The [held-out evaluation](holdout.md) admits a writer only when all three
   readers matched every intended choice. Report `eligible_authors` per group.
   Zero eligible writers means no model score for that group. Keep holdout
   sealed until the model settings are fixed. Use `--panel` with the study

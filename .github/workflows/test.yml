@@ -24,13 +24,21 @@ jobs:
       - name: Build and unpack a practice kit
         run: |
           python -m pip wheel --no-deps --wheel-dir runs/wheels .
-          python -m examples.field_kits --wheel runs/wheels/*.whl --practice --out runs/rehearsal.zip
+          python -m pip install markdown-it-py==4.2.0
+          python -m examples.field_kits --wheel runs/wheels/*.whl --practice --html --out runs/rehearsal.zip
           python -m zipfile -e runs/rehearsal.zip runs/practice
           cd runs/practice
           python -m pip install --no-index --no-deps ./*.whl
+          test -s START.html
+          test -s docs/holdout.zh-CN.html
+          pactloop identity --check identity.json
           pactloop fieldwork .
           code=0
           pactloop fieldwork . --require-counts || code=$?
+          test "$code" = 1
+          registration="$(python -c 'import json; print(json.load(open("registration.json"))["sha256"])')"
+          code=0
+          pactloop holdout . --expect-registration "$registration" --reader qwen25-3b-q4km-cpu-v1 || code=$?
           test "$code" = 1
 
   adapters:
