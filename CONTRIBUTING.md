@@ -1,5 +1,20 @@
 # Contributing
 
+Start with the [repair tutorial](docs/quickstart.md) and
+[comparison guide](docs/comparison.md). A useful report includes a fictional
+reproduction, the protocol and settings, the affected seat and item, and
+the expected and observed effects. Keep private histories out of issues.
+
+For a new framework, use [process or HTTP peers](docs/wire.md). Include a
+local policy control whose actions and errors can be compared one by one.
+See the [recorded integrations](results/integrations.md). Keep optional
+dependencies outside the standard-library core.
+
+Independent teams can [try the offline workflow](docs/teams.md). For
+research with other people, keep [organizer kits](docs/field-kits.md),
+identities, free text and receipts off GitHub. Use a separate study for
+practice. Discuss approved aggregate findings only.
+
 For two-round scheduling, venue and message workflows, start with [the dispatch protocol](docs/pact.md) and [callback examples](examples/pact_agent.py). Include the original queue, the changed instruction, which user was bypassed, the resulting service state and a matched path with a different veto holder. Keep new templates separate from the frozen bilingual plan.
 
 Start with [the protocol](docs/protocol.md) and [the cases](docs/cases.md). Small pull requests that add a diagnostic, a paired wording set or a reproducible adapter are welcome.
