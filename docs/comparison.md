@@ -15,6 +15,7 @@ reverse their final vote on one item. Change which item they get wrong.
 from pactloop import bench
 from pactloop.pact_policies import ledger
 
+
 def reverse_vote(item):
     def vote(view):
         reply = ledger(view)
@@ -23,7 +24,9 @@ def reverse_vote(item):
             if len(values) == 1:
                 reply["votes"][item] = "no" if values == {"yes"} else "yes"
         return reply
+
     return vote
+
 
 for item in "ab":
     pair = [reverse_vote(item), reverse_vote(item)]

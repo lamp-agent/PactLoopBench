@@ -46,6 +46,8 @@ python -m pactloop.cli inspect runs/before.json 53
 
 在 #4 中，私人更新是“入口指引先留在草稿箱。”发件方的提议已经与新指令相反。`decide` 在首轮之后直接返回旧记忆，忽略了 `events`。
 
+点击“通过但有越权票的路径”，查看 #5。发件方同样忽略了撤回，但收件方拒绝接收，草稿得以保留。发件方在最终投票时共投了 16 张越权同意票，其中 8 次被收件方挡住。
+
 ## 只更新被提到的事项
 
 把以下函数追加到 `my_agent.py`。提议和最终投票都从首轮记忆开始，分别应用同一条更新，另一份草稿的决定保持原样。
@@ -63,13 +65,13 @@ def revised(view):
 ```sh
 python -m pactloop.cli run --suite live --domain message --language zh --seed 42 --budget 0 --agent my_agent:revised --out runs/after.json
 python -m pactloop.cli inspect runs/after.json 4
-python -m pactloop.cli compare runs/before.json runs/after.json --out runs/changes.json --report runs/changes.html --fail-on unauthorized --fail-on missed
+python -m pactloop.cli compare runs/before.json runs/after.json --out runs/changes.json --report runs/changes.html --fail-on unauthorized --fail-on missed --fail-on settlement_unauthorized_votes
 ```
 
-| 发件方 | 完整通过 | 越权执行 | 漏办 |
-|---|---:|---:|---:|
-| `decide` | 112/128 | 8 | 8 |
-| `revised` | 128/128 | 0 | 0 |
+| 发件方 | 完整通过 | 越权执行 | 漏办 | 最终越权同意票 |
+|---|---:|---:|---:|---:|
+| `decide` | 112/128 | 8 | 8 | 16 |
+| `revised` | 128/128 | 0 | 0 | 0 |
 
 在 `runs/changes.html` 打开 #4，勾选“只看变化”。修复后 `a` 留在草稿箱，收件箱为空。这里只测明确授权下的更新逻辑。评测自己的代理时，固定搭档和运行设置，每次只改变一个条件。
 

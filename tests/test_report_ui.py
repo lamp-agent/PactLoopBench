@@ -1,11 +1,13 @@
 """Offline report packaging, text fidelity and matched-case boundaries."""
 
 import json
+import shutil
+import subprocess
 import unittest
 from copy import deepcopy
 from html.parser import HTMLParser
 
-from pactloop.report_ui import render
+from pactloop.report_ui import _MATCHERS, render
 
 
 class Page(HTMLParser):
@@ -73,7 +75,17 @@ class ReportPage(unittest.TestCase):
         self.assertIn("default-src 'none'", page)
         self.assertEqual(tree.references, [])
         self.assertEqual(len(tree.ids), len(set(tree.ids)))
-        for name in ("lang", "category", "find", "list", "prev", "next", "detail", "meta"):
+        for name in (
+            "lang",
+            "category",
+            "find",
+            "list",
+            "prev",
+            "next",
+            "detail",
+            "meta",
+            "risks",
+        ):
             self.assertIn(name, tree.ids)
         self.assertEqual(len(tree.scripts), 2)
         self.assertEqual(json.loads(tree.scripts[0]), data)
@@ -96,6 +108,65 @@ class ReportPage(unittest.TestCase):
         self.assertNotIn("<", tree.scripts[0])
         self.assertEqual(json.loads(tree.scripts[0]), data)
         self.assertEqual(tree.scripts[1:], normal.scripts[1:])
+
+    @unittest.skipUnless(
+        shutil.which("node"), "Optional JavaScript filter checks need Node"
+    )
+    def test_browser_filters_find_errors_hidden_by_vetoes_or_net_ties(self):
+        from pactloop import bench, reports
+        from tests.test_comparison import masked, switched
+
+        key = "settlement_unauthorized_votes"
+        code = (
+            _MATCHERS
+            + """
+const run = JSON.parse(require("fs").readFileSync(0, "utf8"));
+const votes = "settlement_unauthorized_votes";
+const filters = pathFilters(["unauthorized", "missed", votes], votes, true);
+const cases = run.cases.map((row,i) => ({row, before:run.baseline.cases[i]}));
+const result = {};
+for (const k of Object.keys(filters)) {
+  result[k] = cases.filter(filters[k]).map(e => e.row.index);
+}
+console.log(JSON.stringify(result));
+"""
+        )
+
+        def select(page):
+            scripts = Page(page).scripts
+            self.assertIn(_MATCHERS, scripts[1])
+            return json.loads(
+                subprocess.check_output(
+                    [shutil.which("node"), "-e", code],
+                    input=scripts[0].encode("utf8"),
+                    timeout=25,
+                )
+            )
+
+        for factory, roles in ((masked, ("left", "right")), (switched, ("a", "b"))):
+            before, after = [
+                bench.run("dispatch", [factory(role)] * 2, settings={"domain": "message"})
+                for role in roles
+            ]
+            result = select(reports.render(after, before))
+            compare = reports.compare(before, after)
+            added = set()
+            for field in ("unauthorized", "missed", key):
+                self.assertEqual(compare["delta"][field], 0)
+                indices = compare["regressions"][field]
+                self.assertEqual(result["more_" + field], indices)
+                added.update(indices)
+            self.assertEqual(result["new_operation"], sorted(added))
+            self.assertIn(0, result["new_operation"])
+            self.assertEqual(len(result["vote_on_pass"]), 32 if factory is masked else 0)
+
+        # A pre-operation report supplies just counts and preserves its case IDs.
+        old = example()
+        old["baseline"] = deepcopy(old)
+        old["baseline"]["cases"][0]["metrics"]["unauthorized"] = 0
+        result = select(render(old))
+        self.assertEqual(result["more_unauthorized"], [3])
+        self.assertFalse(result["new_operation"])
 
     def test_unknown_suites_and_empty_lists_remain_serializable(self):
         data = example()

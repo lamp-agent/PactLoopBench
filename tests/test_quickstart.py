@@ -75,9 +75,11 @@ class Quickstart(unittest.TestCase):
 
         before = json.loads((runs / "before.json").read_bytes())
         after = json.loads((runs / "after.json").read_bytes())
-        for result, agent, passed, errors in (
-            (before, "decide", 112, 8),
-            (after, "revised", 128, 0),
+        changes = report(runs / "changes.html")
+        key = "settlement_unauthorized_votes"
+        for result, data, agent, passed, errors, votes in (
+            (before, changes["baseline"], "decide", 112, 8, 16),
+            (after, changes, "revised", 128, 0, 0),
         ):
             self.assertEqual(result["agents"], ["external:" + agent, "ledger"])
             self.assertEqual(result["language"], lang)
@@ -86,7 +88,10 @@ class Quickstart(unittest.TestCase):
             counts = result["summary"]["all"]
             self.assertEqual((counts["paths"], counts["complete"]), (128, passed))
             self.assertEqual((counts["unauthorized"], counts["missed"]), (errors, errors))
-            self.assertIn(f"| `{agent}` | {passed}/128 | {errors} | {errors} |", doc)
+            self.assertEqual(data["summary"][key], votes)
+            self.assertIn(
+                f"| `{agent}` | {passed}/128 | {errors} | {errors} | {votes} |", doc
+            )
 
         diagnoses = [json.loads(s) for args, s in log if args[0] == "inspect"]
         self.assertEqual([d["index"] for d in diagnoses], [4, 53, 4])
@@ -101,10 +106,21 @@ class Quickstart(unittest.TestCase):
                 )
                 self.assertEqual("a" in final["drafts"], not delivered)
 
-        changes = report(runs / "changes.html")
         self.assertEqual(
             changes["baseline"]["cases"], report(runs / "before.html")["cases"]
         )
+        blocked = [
+            case["index"]
+            for case in changes["baseline"]["cases"]
+            if case["metrics"]["complete"] and case["operations"][key]
+        ]
+        self.assertEqual(len(blocked), 8)
+        self.assertIn(5, blocked)
+        row = before["paths"][5]
+        self.assertEqual(row["update"], ["left", "a", "no"])
+        self.assertEqual(row["stages"][1]["left"]["a"], "yes")
+        self.assertEqual(row["stages"][1]["right"]["a"], "no")
+        self.assertIn("a", row["service"]["final"]["drafts"])
         current = changes["cases"][4]
         self.assertFalse(current.get("operation_regressions"))
         for key, value in diagnoses[-1].items():

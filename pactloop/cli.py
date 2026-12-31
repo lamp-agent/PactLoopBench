@@ -102,7 +102,9 @@ def _build():
     field.add_argument("folder", type=Path)
     field.add_argument("--expect-registration", help="Digest retained at registration")
     field.add_argument(
-        "--require-counts", action="store_true", help="Exit 1 if field counts are incomplete"
+        "--require-counts",
+        action="store_true",
+        help="Exit 1 if field counts are incomplete",
     )
     for route, description in (
         ("panel", "Prepare and score a blinded human study"),

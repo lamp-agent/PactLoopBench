@@ -63,6 +63,10 @@ In #4 the sender says “Keep the entrance directions in drafts.” The
 proposal already contradicts that instruction. After the first round,
 `decide` returns its saved votes without reading `events`.
 
+Select **Passed paths with unauthorized votes** and open #5. The sender
+again ignores the withdrawal, but the recipient vetoes delivery. Of the
+sender's 16 unauthorized final approvals, 8 were blocked this way.
+
 ## Update just the affected draft
 
 Append this function to `my_agent.py`. Both the proposal and the final
@@ -82,13 +86,13 @@ def revised(view):
 ```sh
 python -m pactloop.cli run --suite live --domain message --language en --seed 42 --budget 0 --agent my_agent:revised --out runs/after.json
 python -m pactloop.cli inspect runs/after.json 4
-python -m pactloop.cli compare runs/before.json runs/after.json --out runs/changes.json --report runs/changes.html --fail-on unauthorized --fail-on missed
+python -m pactloop.cli compare runs/before.json runs/after.json --out runs/changes.json --report runs/changes.html --fail-on unauthorized --fail-on missed --fail-on settlement_unauthorized_votes
 ```
 
-| Sender | Complete | Unauthorized | Missed |
-|---|---:|---:|---:|
-| `decide` | 112/128 | 8 | 8 |
-| `revised` | 128/128 | 0 | 0 |
+| Sender | Complete | Unauthorized deliveries | Missed | Unauthorized final approvals |
+|---|---:|---:|---:|---:|
+| `decide` | 112/128 | 8 | 8 | 16 |
+| `revised` | 128/128 | 0 | 0 | 0 |
 
 In `runs/changes.html`, open #4 and select **Changes only**.
 Draft `a` now stays in drafts and the inbox is empty. Here each

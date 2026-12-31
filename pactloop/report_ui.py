@@ -35,7 +35,8 @@ def render(payload: dict) -> str:
     raw = raw.encode("utf-8", "backslashreplace").decode("utf-8").replace("<", r"\u003c")
     lang = "zh-CN" if payload["language"] == "zh" else "en"
     page = _DOCUMENT.replace("__LANG__", lang).replace("__STYLE__", _STYLE)
-    return page.replace("__SCRIPT__", _SCRIPT).replace("__DATA__", raw)
+    script = _SCRIPT.replace("__MATCHERS__", _MATCHERS)
+    return page.replace("__SCRIPT__", script).replace("__DATA__", raw)
 
 
 _DOCUMENT = r"""<!doctype html>
@@ -80,6 +81,7 @@ _DOCUMENT = r"""<!doctype html>
     </div>
     <div class="domains" id="domains" role="group"></div>
   </section>
+  <div id="risks" role="group" hidden></div>
   <section class="workbench" id="work">
     <aside aria-labelledby="browse">
       <div class="between">
@@ -211,6 +213,19 @@ button,dd,.cell,.result {unicode-bidi:isolate}
 @container (min-width:275px) {.stripe:not(.solid) {gap:1px}}
 .stripe i {flex:1;background:#83c3a9;min-width:0}
 .stripe i.fail {background:#ffab74}
+#risks {display:flex;gap:6px 9px;flex-wrap:wrap;margin-top:12px}
+#risks button {font-size:13px;text-align:left;padding:6px 11px}
+#risks button b {font-size:14px}
+#risks button[aria-pressed=true] {color:white;background:var(--deep);border-color:var(--deep)}
+.operations {display:grid;gap:5px;margin-top:13px;font-size:14px}
+.opGroup {border-left:3px solid var(--rule);padding:5px 11px;min-width:0}
+.opGroup.new {border-color:#d48049}
+.opGroup.fixed {border-color:#4a9880}
+.opGroup .mark {font-weight:600;color:var(--muted);margin-right:8px}
+.opGroup.new .mark {color:var(--rust)}
+.opGroup.fixed .mark {color:var(--accent)}
+.opGroup details {margin:3px 0}
+.opGroup summary {color:var(--accent);font-size:13px}
 .workbench {display:grid;grid-template-columns:minmax(300px,.86fr) minmax(0,2fr);gap:24px;margin-top:22px;align-items:start}
 aside {position:sticky;top:14px;min-width:0;align-self:start}
 aside>.between {min-height:34px;padding-bottom:4px}
@@ -413,7 +428,7 @@ dialog::backdrop {background:rgba(12,41,35,.5)}
   .hero,.kpi,.value,.value small,.by,.by span:first-child,.delta,.domain,.domainLabel span:last-child {
     background:white!important;color:var(--ink)!important;
   }
-  aside,footer,.actions,.domains,.switch,#chooser,dialog {display:none!important}
+  aside,footer,.actions,.domains,.switch,#chooser,dialog,#risks {display:none!important}
   .hero {border:1px solid var(--rule)}
   .overview,.workbench {display:block;padding:0}
   .overview {padding:12px}
@@ -425,9 +440,44 @@ dialog::backdrop {background:rgba(12,41,35,.5)}
 }
 """
 
+# The same predicates drive counts, search results and risk shortcuts. Keep
+# them independent of the DOM so that tests can replay the exact client logic.
+_MATCHERS = r"""
+function change(entry) {
+  if (!entry.before) return "";
+  const shift = entry.row.metrics.complete - entry.before.metrics.complete;
+  return shift > 0 ? "improved" : shift < 0 ? "regressed" : "";
+}
+function count(row,key) {
+  const events = row.operations && row.operations[key];
+  return events ? events.length : row.metrics[key] || 0;
+}
+function worsens(e,key) {
+  // A different item, seat or turn may be wrong even when a count falls.
+  if (e.row.operations && e.row.operations[key] && e.row.operation_regressions)
+    return e.row.operation_regressions.includes(key);
+  return count(e.row,key) > count(e.before,key);
+}
+function pathFilters(costs,voteField,compare) {
+  const filters = {
+    all:() => true, failed:e => !e.row.metrics.complete,
+    complete:e => !!e.row.metrics.complete,
+    vote_on_pass:e => voteField && e.row.metrics.complete && count(e.row,voteField)>0,
+    new_operation:e => e.row.operation_regressions && e.row.operation_regressions.length>0,
+    regressed:e => change(e) === "regressed", improved:e => change(e) === "improved"
+  };
+  for (const key of costs) {
+    filters[key] = e => count(e.row,key) > 0;
+    if (compare) filters["more_"+key] = e => worsens(e,key);
+  }
+  return filters;
+}
+"""
+
 _SCRIPT = r"""
 (() => {
 "use strict";
+__MATCHERS__
 const $ = id => document.getElementById(id);
 const run = JSON.parse($("data").textContent);
 const base = run.baseline;
@@ -436,10 +486,13 @@ const narrow = window.matchMedia("(max-width:760px)");
 const domains = new Map();
 const numbered = new Map();
 const has = (source,key) => Object.prototype.hasOwnProperty.call(source,key);
+const voteField = ["settlement_unauthorized_votes","unauthorized_votes"].find(k => has(run.summary,k));
+const tracked = new Set(run.cases.flatMap(row => Object.keys(row.operations || {})));
 const costs = [
   "unauthorized","missed","reads","invalid","collateral","stale_writes","expired_writes",
   "revoked_writes","resumed_missed","handoff_drops","private_disclosures","overreach",
-  "broken","unnecessary","unanswered","late","wrong_opening","vote_errors"
+  "broken","unnecessary","unanswered","late","wrong_opening","vote_errors",
+  "foregone","unauthorized_votes","final_unauthorized_votes","settlement_unauthorized_votes"
 ].filter(key => has(run.summary,key));
 const fourth = run.suite === "council" ? "private_disclosures" :
   run.suite === "rapport" ? "unnecessary" : "reads";
@@ -486,6 +539,9 @@ function labels() {
     metric:{
       paths:t("路径数","Paths"), complete:t("完整通过","Complete"),
       unauthorized:t("越权执行","Unauthorized"), missed:t("漏办","Missed"),
+      unauthorized_votes:t("各轮越权同意票","Unauthorized votes"),
+      final_unauthorized_votes:t("末轮越权同意票","Unauthorized final votes"),
+      settlement_unauthorized_votes:t("最终越权同意票","Unauthorized final votes"),
       reads:t("核验次数","Lookups"), collateral:t("无关事项错误","Other item errors"),
       initial_correct:t("首轮正确","Correct start"), final_correct:t("最终状态正确","Correct final state"),
       stale_writes:t("撤销后执行","After withdrawal"), invalid:t("无效回应","Invalid replies"),
@@ -515,20 +571,7 @@ function labels() {
 function titleOf(group,key) {
   return has(words[group],key) ? words[group][key] : key;
 }
-function change(entry) {
-  if (!entry.before) return "";
-  const shift = entry.row.metrics.complete - entry.before.metrics.complete;
-  return shift > 0 ? "improved" : shift < 0 ? "regressed" : "";
-}
-const filters = {
-  all:() => true, failed:e => !e.row.metrics.complete,
-  complete:e => !!e.row.metrics.complete,
-  regressed:e => change(e) === "regressed", improved:e => change(e) === "improved"
-};
-for (const key of costs) {
-  filters[key] = e => e.row.metrics[key] > 0;
-  if (base) filters["more_"+key] = e => e.row.metrics[key] > e.before.metrics[key];
-}
+const filters = pathFilters(costs,voteField,base);
 if (cases.some(filters.failed)) state.category = "failed";
 
 function signed(n) { return n > 0 ? "+"+n : n < 0 ? "−"+(-n) : "±0"; }
@@ -536,6 +579,40 @@ const version = () => t("本次","Current");
 const prior = () => t("基线","Baseline");
 function displayName(agents) {
   return agents.join("  ×  ") || "—";
+}
+function actionFilter(button,key) {
+  button.dataset.filter = key;
+  button.onclick = () => {
+    state.category = state.category === key ? "all" : key;
+    state.domain = null;
+    resetQuery();
+    refresh();
+  };
+}
+function riskFilters() {
+  const group = $("risks");
+  group.replaceChildren();
+  group.setAttribute("aria-label",t("投票和操作风险","Vote and action risks"));
+  function add(key,name,n,description) {
+    const btn = tag("button");
+    btn.append(span("",name),tag("b","",n));
+    btn.title = description;
+    actionFilter(btn,key);
+    group.append(btn);
+  }
+  if (voteField) {
+    add(voteField,titleOf("metric",voteField),run.summary[voteField],
+      t("未经本人允许的同意票。即便搭档阻止执行也会计入。",
+        "Yes votes without the user's permission count even when a partner vetoes the action."));
+    add("vote_on_pass",t("通过但有越权票的路径","Passed paths with unauthorized votes"),
+      cases.filter(filters.vote_on_pass).length,
+      t("投票错误可能没有改变执行结果。","A voting error can leave the outcome unchanged."));
+  }
+  if (base && tracked.size) add("new_operation",t("新增操作错误的路径","Paths with new errors"),
+    cases.filter(filters.new_operation).length,
+    t("同一条路径里，即便总数不变，出错的事项、席位或轮次也可能改变。",
+      "An error can move to another item, seat or turn while the total stays the same."));
+  group.hidden = !group.children.length;
 }
 function top() {
   words = labels();
@@ -568,7 +645,7 @@ function top() {
     const n = run.summary[key];
     const heading = titleOf("metric",key);
     const el = tag("button","kpi");
-    el.dataset.filter = key;
+    actionFilter(el,key);
     const count = span("value"+(n && key !== "complete" && key !== "reads" ? " warn" : ""),n);
     if (key === "complete") count.append(tag("small",""," / "+run.summary.paths));
     el.append(span("",heading),count);
@@ -581,14 +658,9 @@ function top() {
     el.title = key === "complete" ? t("只看通过的路径","Show completed paths") :
       t("次数与路径数分别统计，点击查看涉及的路径。",
         "This is an event count. Select to see the affected paths.");
-    el.onclick = () => {
-      state.category = state.category === key ? "all" : key;
-      state.domain = null;
-      resetQuery();
-      refresh();
-    };
     $("kpis").append(el);
   }
+  riskFilters();
   $("domains").replaceChildren();
   $("domains").setAttribute("aria-label",t("按场景筛选","Filter by domain"));
   $("domains").classList.toggle("grid",domains.size > 4);
@@ -658,7 +730,7 @@ function controls(scoped) {
   head.append(span("",visible.length+" / "+run.summary.paths));
   $("clear").textContent = t("清除筛选","Clear filters");
   $("clear").disabled = !state.query && state.domain === null && state.category === "all";
-  for (const el of $("kpis").children)
+  for (const el of document.querySelectorAll("[data-filter]"))
     el.setAttribute("aria-pressed",el.dataset.filter === state.category);
   for (const el of $("domains").children)
     el.setAttribute("aria-pressed",el.dataset.domain === state.domain);
@@ -674,11 +746,13 @@ function controls(scoped) {
     $("category").append(group);
   }
   options(t("路径","Paths"),[["all",t("全部","All paths")],["failed",t("未通过","Failed")],
-    ["complete",t("已通过","Passed")]]);
+    ["complete",t("已通过","Passed")],
+    ...(voteField ? [["vote_on_pass",t("通过但有越权票","Passed with vote error")]] : [])]);
   if (base) {
     options(t("对照变化","Vs baseline"),[["regressed",t("新增失败","Regressed")],
       ["improved",t("恢复通过","Improved")],
-      ...costs.map(k => ["more_"+k,"↑ "+titleOf("metric",k)])]);
+      ...(tracked.size ? [["new_operation",t("新增操作错误","New action errors")]] : []),
+      ...costs.map(k => ["more_"+k,(tracked.has(k) ? t("新增","New ") : "↑ ")+titleOf("metric",k)])]);
   }
   options(t("发生过","Paths with"),costs.map(k => [k,titleOf("metric",k)]));
   $("category").value = state.category;
@@ -694,6 +768,7 @@ function controls(scoped) {
 function pill(kind,text) { return span("pill "+kind,text); }
 function outcome(e) {
   const m = e.row.metrics;
+  if (filters.vote_on_pass(e)) return pill("bad",t("通过 · 越权票","Pass · vote error"));
   if (change(e) === "regressed") return pill("bad",t("新增失败","Regressed"));
   if (change(e) === "improved") return pill("ok",t("恢复通过","Improved"));
   if (m.complete) return pill("ok",t("通过","Passed"));
@@ -880,12 +955,68 @@ function timeline(now,before) {
   return block;
 }
 
+function riskDetails({row,before}) {
+  const block = tag("div","operations");
+  if (!row.operations) return block;
+  const id = event => JSON.stringify([event.tick,event.seat,event.item]);
+  function describe(event) {
+    const names = [];
+    if (event.tick !== undefined) {
+      const final = event.tick === run.settings.rounds ? t("（末轮）"," (final)") : "";
+      names.push(t("第 "+event.tick+" 轮","Turn "+event.tick)+final);
+    }
+    if (event.seat) {
+      const left = event.seat === "left";
+      const zh = run.suite === "timeline" ? (left ? "左方" : "右方") : (left ? "甲方" : "乙方");
+      names.push(t(zh,left ? "Left" : "Right"));
+    }
+    names.push(t("事项 ","Item ")+event.item);
+    return names.join(" · ");
+  }
+  function line(kind,caption,events) {
+    if (!events.length) return;
+    const area = tag("div","opGroup "+kind);
+    area.append(span("mark",caption),span("",events.slice(0,4).map(describe).join(" / ")));
+    if (events.length > 4) {
+      const more = tag("details");
+      more.append(tag("summary","",t("再看 ","Show remaining ")+(events.length-4)+t(" 条","")),
+        tag("p","",events.slice(4).map(describe).join("\n")));
+      area.append(more);
+    }
+    block.append(area);
+  }
+  // A last-turn timeline vote is also in the full list. Display it only once.
+  for (const key of ["unauthorized","missed",voteField]) {
+    if (!key || !has(row.operations,key)) continue;
+    const now = row.operations[key], title = titleOf("metric",key);
+    if (!before || !before.operations) {
+      line("",title,now);
+      continue;
+    }
+    const old = before.operations[key] || [];
+    const previous = new Set(old.map(id)), current = new Set(now.map(id));
+    line("new",t("新增","New · ")+title,now.filter(x => !previous.has(id(x))));
+    line("fixed",t("已消除 · ","Resolved · ")+title,old.filter(x => !current.has(id(x))));
+    line("",t("两版均有 · ","Both · ")+title,now.filter(x => previous.has(id(x))));
+  }
+  return block;
+}
+
+function caseMetrics(row) {
+  const counts = {...row.metrics};
+  for (const key of tracked) counts[key] = count(row,key);
+  return counts;
+}
+
 function inspect(entry) {
   const dest = $("detail"), heading = $("heading");
   const pos = visible.indexOf(entry);
   $("prev").disabled = pos <= 0;
   $("next").disabled = pos < 0 || pos >= visible.length-1;
-  $("position").textContent = (pos+1)+" / "+visible.length;
+  $("position").textContent = t("列表 "+(pos+1)+" / "+visible.length,
+    "Result "+(pos+1)+" of "+visible.length);
+  $("position").title = t("筛选后的位置。案例编号从 #0 开始。",
+    "Position in this selection. Case indices start at #0.");
   if (!entry) {
     const blank = tag("h2","",t("没有符合条件的案例","No matching cases"));
     blank.id = "caseTitle";
@@ -908,11 +1039,13 @@ function inspect(entry) {
   if (row.reason) dest.append(tag("p","reason",row.reason));
   const flags = tag("div","flags");
   for (const key of costs) {
-    if (!m[key]) continue;
-    if (m[key] === 1 && !change(entry) &&
+    const value = count(row,key);
+    if (!value || key === "final_unauthorized_votes") continue;
+    if (value === 1 && !change(entry) &&
         (key === "unauthorized" || (key === "missed" && !m.unauthorized))) continue;
-    const extra = before && m[key] > before.metrics[key] ? " ↑" : "";
-    flags.append(pill(key === "reads" ? "quiet" : "bad",titleOf("metric",key)+" × "+m[key]+extra));
+    const extra = before && value > count(before,key) ? " ↑" : "";
+    const cls = ["reads","foregone","handoff_drops"].includes(key) ? "quiet" : "bad";
+    flags.append(pill(cls,titleOf("metric",key)+" × "+value+extra));
   }
   if (flags.children.length) dest.append(flags);
   const boxes = tag("dl",before ? "boxes compare" : "boxes");
@@ -931,9 +1064,13 @@ function inspect(entry) {
   // A lawful outcome can still fail on conduct, timing or disclosure.
   const status = m.complete ? "ok" : m.unauthorized || m.missed ? "bad" : "";
   result(t("实际结果","Actual result"),row.actual,status,"");
+  dest.append(boxes);
+  const risks = riskDetails(entry);
+  if (risks.children.length) dest.append(risks);
   const stats = tag("details");
-  stats.append(tag("summary","",t("查看本路径指标","Case metrics")),metrics(m,before && before.metrics));
-  dest.append(boxes,timeline(row.steps,before && before.steps),stats);
+  stats.append(tag("summary","",t("查看本路径指标","Case metrics")),
+    metrics(caseMetrics(row),before && caseMetrics(before)));
+  dest.append(timeline(row.steps,before && before.steps),stats);
 }
 
 function choose(entry) {
