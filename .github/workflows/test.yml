@@ -14,6 +14,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m examples.memory_replication check
+      - run: python -m examples.memory_evidence --check
+      - run: python -m examples.memory_view --check
       - run: python -m pactloop.cli identity --check results/identity.json
       - run: python -m examples.live_study check
       - run: python -m examples.live_evidence --check

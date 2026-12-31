@@ -84,10 +84,10 @@ fictional. Compliance with a request cannot establish how a person feels.
   refusal when a recipient proposed yes cut missed deliveries from
   64 to 16 in both languages. The same rule can fail to trigger when
   neither agent proposes yes.
-- [Earlier model decisions](results/pact.md) show why more memory can
-  backfire. In one Chinese 27B comparison, saving both votes raised
-  completion from 595 to 668 of 768 and unauthorized actions from 44 to 52.
-  [Wording changes](results/pact-reword.md) can also reverse a comparison.
+- In [3,456 fresh model calls](results/memory.md), saving both votes
+  improved completion in all eight wording and language combinations
+  for the 27B checkpoint. Six also had more unauthorized actions.
+  The 1.7B checkpoint tied in five and declined in three.
 
 ## Independent evaluation
 

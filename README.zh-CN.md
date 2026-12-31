@@ -56,7 +56,7 @@ pactloop compare runs/before.json runs/after.json --report changes.html --fail-o
 - [五类接入实测](results/integrations.md)保留了 14 次本机运行的决策记录。规则代理通过真实框架运行，离线复核无需安装框架。
 - [离线包的参考模型](results/reader.md)在两种记忆策略下都完成了 40/256 条路径。保留个人决定后，少漏办 12 项，也多执行了 20 项未获授权的操作。
 - [3,072 次实时模型调用](results/live.md)中，搭档提议同意时核验发件人的拒绝票，能将中英文两组的漏办分别从 64 项降到 16 项。双方都不提议同意时，这条规则无法触发。
-- [此前的模型实验](results/pact.md)显示，记住错误判断也有代价。中文 27B 的一组对照中，完成数从 595/768 升至 668/768，越权执行也从 44 次升至 52 次。[换一种说法](results/pact-reword.md)也可能改变成绩。
+- [3,456 次模型复测](results/memory.md)覆盖中英文各 4 组措辞。保留双方各自的决定后，27B 模型在 8 组中都完成了更多任务，其中 6 组也增加了越权操作。1.7B 模型有 5 组持平、3 组退步。[下载离线对照页](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/results/memory/view.html)可逐组检查谁没有授权。
 
 ## 参与独立验收
 

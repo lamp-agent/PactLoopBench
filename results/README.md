@@ -6,6 +6,7 @@
 | Can an integration change an agent's decisions? | [14 runs with five local integrations](integrations.md), [versions and evidence](integrations/manifest.json). |
 | Which refused deliveries can an exact permission check recover? | [3,072 live model calls](live.md), [study plan](../docs/live-study.md) and [six sets of original responses](live.md#original-model-responses). |
 | What can change while completion stays at 40/256? | [The offline reader](reader.md) on 48 public Chinese questions, including the log and replay steps. |
+| Which extra actions did both people authorize? | [3,456 model calls](memory.md) across three checkpoints, two languages and four wording sets, with [all counts](memory/results.json) and an [offline comparison](memory/view.html). |
 | Can two agents apply one update without disturbing another job? | [Two-round dispatch](pact.md), [input plan](../docs/pact-plan.md), [49 policy pairs](pact/controls.json), [two model sizes](pact/models.json) and [how to replay a failure](../docs/pact.md). |
 | How much depends on the wording? | [Three fresh bilingual sets](pact-reword.md), [design](../docs/pact-transfer-plan.md) and [counts for each set](pact/reword/results.json). |
 | Can a correct block hide a later mistake? | [Forward replay of the original votes](pact-carry.md) and [per-model records](pact-carry.json). |
