@@ -2,6 +2,8 @@
 
 Research notes, 13 December 2026. This focused comparison complements the [design references](related-work.md). It cannot establish priority or rule out other work.
 
+The [current release criteria](roadmap.md) and [recorded runs](../results/README.md) cover subsequent work on live handoffs, communication and independent studies.
+
 **The question.** Suppose Kai's agent replies while Ari has asked for a pause. On their next shared task, will Kai delegate to that agent again? Will Ari choose to work with Kai's agent again? These are two different decisions, made by two different people. The agent could save its owner time while imposing a cost on the other person.
 
 ## What would justify a stronger claim?

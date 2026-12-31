@@ -4,7 +4,7 @@
 
 [English](README.md) · [下载离线报告](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/report.html) · [接入自己的代理](docs/quickstart.zh-CN.md) · [实验索引](results/README.md) · [版本路线图](docs/roadmap.zh-CN.md)
 
-**v0.9.0.dev1 开发版** · 中英文 · Python 3.10 及以上 · MIT
+**v0.9.0.dev1 开发版** · 中英文 · Python 3.10 及以上 · MIT · [升级说明](CHANGELOG.md#中文升级说明)
 
 在一组[双人交接实验](results/controls.md)里，两个代理共同完成了 **64/64 条路径**。逐票核对发现，右方代理有 **32 次未经本人授权就同意了**，全被左方挡住。只换左方搭档，32 次全部执行。
 

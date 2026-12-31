@@ -23,7 +23,9 @@ python -m pactloop.cli identity --check identity.json
 
 A match prints the record and returns 0. A mismatch or invalid input
 returns 2. Keep your original reference and inspect differences in a new
-file with `python -m pactloop.cli identity --out local.json`.
+file with `python -m pactloop.cli identity --out local.json`. For the
+earlier negotiation interface and a verified dispatch record, see the
+[upgrade guide](../CHANGELOG.md).
 
 ## What is fixed
 

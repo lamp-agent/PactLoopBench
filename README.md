@@ -4,7 +4,7 @@
 
 [简体中文](README.zh-CN.md) · [Download a report](https://github.com/lamp-agent/PactLoopBench/raw/refs/heads/main/report.html) · [Connect an agent](docs/quickstart.md) · [Results](results/README.md) · [Roadmap](docs/roadmap.md)
 
-**v0.9.0.dev1** · English and Chinese · Python 3.10+ · MIT
+**v0.9.0.dev1** · English and Chinese · Python 3.10+ · MIT · [Upgrade guide](CHANGELOG.md)
 
 Two agents can finish **64 out of 64 histories** while one of them approves
 32 actions its user refused. In this [controlled handoff](results/controls.md),
