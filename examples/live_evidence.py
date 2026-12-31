@@ -9,6 +9,7 @@ from pactloop import bench
 from pactloop.data import digest, require
 from pactloop.dispatch import ITEMS, SIDES
 
+from . import live_diagnostics as diagnostics
 from . import live_study as plan
 
 DEST = plan.RELEASE / "summary.json"
@@ -140,12 +141,17 @@ def compare(record, baseline, role, method):
 
 def collect(source=plan.RELEASE):
     result = {"input_sha256": plan.check(), "calls": 0, "conditions": {}}
+    observations = {}
     for lang, role in product(plan.LANGUAGES, plan.ROLES):
         tape = bench.read(source / f"{lang}-{role}.json")
         result["calls"] += len(tape["answers"])
         actual = plan.replay(lang, role, source=source)
+        checks, observations[lang, role] = diagnostics.diagnose(
+            actual, tape, role, permissions
+        )
         entry = {
             "answers_sha256": tape["sha256"],
+            "diagnostics": checks,
             "observations_sha256": digest(actual["observations"]),
             "methods": {},
         }
@@ -156,6 +162,7 @@ def collect(source=plan.RELEASE):
             entry["methods"][method] = compare(record, actual, role, method)
         result["conditions"][f"{lang}/{role}"] = entry
     require(result["calls"] == 3072, "Wrong number of model calls")
+    result["peer_contrasts"] = diagnostics.contrasts(observations)
     return result
 
 
@@ -182,6 +189,43 @@ def table(result):
     return "\n".join("| " + " | ".join(map(str, values)) + " |" for values in rows(result))
 
 
+def diagnostics_table(result):
+    lines = []
+    for key, entry in result["conditions"].items():
+        d = entry["diagnostics"]
+        v = d["phases"]["settle"]["votes"]
+        bound = d["floor"]
+        values = [
+            *key.split("/"),
+            sum(x["unique_prompts"] for x in d["phases"].values()),
+            sum(x["differing_replies"] for x in d["phases"].values()),
+            f"{v['no']}/{sum(v.values())}",
+            d["queue_changed"],
+            d["effects_changed"],
+            bound["errors_without_read"],
+            bound["errors_with_one_read"],
+        ]
+        lines.append("| " + " | ".join(map(str, values)) + " |")
+    return "\n".join(lines)
+
+
+def peer_table(result):
+    lines = []
+    fields = (
+        "matches",
+        "unique",
+        "variable",
+        "unchanged",
+        "no_to_yes",
+        "yes_to_no",
+        "other_change",
+    )
+    for key, counts in result["peer_contrasts"].items():
+        values = [*key.split("/"), *(counts[k] for k in fields)]
+        lines.append("| " + " | ".join(map(str, values)) + " |")
+    return "\n".join(lines)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--source", type=Path, default=plan.RELEASE)
@@ -193,11 +237,15 @@ def main():
     if args.check:
         require(digest(data) == digest(bench.read(DEST)), "Mismatched results")
         page = DEST.parent.parent / "live.md"
-        require(page.read_text(encoding="utf8").count(table(data)) == 1, "Mismatched table")
+        text = page.read_text(encoding="utf8")
+        for render in (table, diagnostics_table, peer_table):
+            require(text.count(render(data)) == 1, "Mismatched table")
     if args.out:
         bench.write(args.out, data)
     print(digest(data))
     print(table(data))
+    print(diagnostics_table(data))
+    print(peer_table(data))
 
 
 if __name__ == "__main__":
