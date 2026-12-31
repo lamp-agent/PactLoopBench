@@ -16,6 +16,7 @@ jobs:
       - run: python -m examples.memory_replication check
       - run: python -m examples.live_study check
       - run: python -m examples.adapter_evidence --check
+      - run: python -m examples.control_results --check
       - run: python -m examples.check_study
       - run: python -m examples.check_live
       - run: python -m pactloop.council_audit --check
