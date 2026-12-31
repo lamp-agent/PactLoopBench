@@ -33,7 +33,7 @@ $py = ".\.panel-env\Scripts\python.exe"
 
 每次新开 PowerShell，先回到资料包目录并重做上面第二行。在 macOS 或 Linux 上先运行 `python3 -m venv .panel-env` 和 `. .panel-env/bin/activate`，安装和后续操作中的 `& $py` 都换成 `python`。
 
-邀请前，先将根目录的 `registration.json` 在其他私有位置单独留存。它记录了中、英文盲读和团队试用三份登记指纹。保留它自身的 `sha256`，用于核对整套资料。
+邀请前，先将根目录的 `registration.json` 在其他私有位置单独留存。它记录了中、英文盲读和团队试用三份登记指纹。保留它自身的 `sha256`，用于核对整套资料。新包在发放前应显示 `distribution` 为 `verified`。保留根目录的 wheel 和 `packets/` 中的三份原始压缩包，只发副本。老版本若显示 `unsealed`，请另用原始压缩包核对附件。
 
 首次中文组检查应显示 `field zh | authors 0/4 | holdout 2 | readers 0/3 | stage authors`。第二行是本次登记的校验值，请连同日期、安装包版本单独留存。每次交接前再次运行 `status`，核对第二行。也可以在命令末尾加 `--expect-registration`，空一格后粘贴先前保存的中文组校验值，交给程序核对。回收数量会变，登记校验值应保持不变。若不一致，先停止发放。请保留原安装包和表单，不要在预建的研究目录重复运行 `init`。
 
@@ -47,7 +47,7 @@ $py = ".\.panel-env\Scripts\python.exe"
 | `score` | 确认无人撤回且同意有效，再生成报告。 |
 | `verify` | 复算并检查已保存的报告。 |
 
-**演练单独进行。** 如需熟悉操作，在新目录生成带“练习表”标记的文件，后续命令中的 `study-zh` 全部替换为 `practice-zh`，演练报告也保存到练习目录。正式目录只接收本人独立完成的答卷。不得混入练习、机器生成、代填或补填的结果。
+**演练单独进行。** 若解压的是标有 PRACTICE 的整套练习包，直接使用其中的 `study-zh` 和 `study-en`，跳过下条命令。若只想单独练习一种语言，可以使用下条命令新建练习目录。后续面板命令中的 `study-zh` 全部替换为 `practice-zh`，演练报告也保存到练习目录。另建的练习目录不计入整包进度。正式目录只接收本人独立完成的答卷。不得混入练习、机器生成、代填或补填的结果。
 
 ```powershell
 & $py -m pactloop.panel init --practice --language zh --authors 4 --readers 3 --holdout 2 --out practice-zh

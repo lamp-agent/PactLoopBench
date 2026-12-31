@@ -39,6 +39,13 @@ separately. A completed language panel can have zero eligible holdout
 writers. Report disagreements even when no writer qualifies for model
 testing.
 
+Keep the three original ZIPs under `packets/` and distribute copies.
+For newly built kits `distribution: verified` means that the three archives
+and organizer wheel match their registration. The check also compares
+the original assignments with the team registry. For older kits without
+registered attachment digests, `distribution: unsealed` means you need
+to check the packages against your original archive separately.
+
 ## Issue an independent registration
 
 ```sh

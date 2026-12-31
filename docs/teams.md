@@ -110,40 +110,62 @@ configuration, reports and keys local. Nothing is submitted automatically.
 
 ## For organizers
 
-1. Choose at least three independent external teams. Before inviting them,
-   explain the study, the contact channel, voluntary participation,
-   withdrawal deadline, privacy, retention period and intended publication.
-   Record any help and keep the identities apart from receipts.
-2. If your coordinator kit already contains `trial/registry.json`, use
-   that trial and keep the original registration. Skip the field setup
-   command below. For a standalone study, rehearse in a separate directory
-   first. Run the field command only for an actual study. Retain the printed
-   registration and reference digests.
+Invite at least three independent external teams. Before anyone agrees,
+explain the study, the contact channel, voluntary participation, withdrawal
+deadline, privacy, retention period and intended publication. Record any help
+and keep identities apart from receipts. Rehearse in a separate practice
+copy first. Choose the instructions below that match your setup.
+
+### If you have an organizer ZIP
+
+Keep the original ZIP and save the registration digest separately. From
+the folder containing `registration.json`, run the `fieldwork` command in
+START.txt with the saved digest before issuing packets. Keep this registration
+throughout the trial. Skip `acceptance prepare`.
+
+In a field study give each team just its own **`packets/field-team-<code>.zip`**.
+Each ZIP includes its wheel, assignment, shared replay and guides. Keep
+`trial/teams/` with the organizer. Those source folders lack the wheel and
+guides. Use `packets/practice-team-<code>.zip` only for rehearsals.
+
+Copy each receipt to `trial/returns/` with its original filename. The first
+command summarizes the team trial. The second checks progress across both
+language panels and the teams.
+
+```sh
+python -m pactloop.cli acceptance collect trial
+python -m pactloop.cli fieldwork .
+```
+
+### If you are organizing a standalone team trial from source
+
+Generate practice folders first. Use the second command only for a new
+field study. Keep the registry and the printed registration and reference
+digests private.
 
 ```sh
 python -m pactloop.cli acceptance prepare --practice --teams 3 --out runs/practice
 python -m pactloop.cli acceptance prepare --teams 3 --out runs/field
 ```
 
-3. Keep the registry and `returns/` private. Give each team only its own
-   `teams/<code>/` folder. For source-generated packets add the matching
-   wheel beside START.txt and include the two team guides, both quickstarts
-   and `wire.md` under `docs/`. Check the extracted practice kit in a fresh
-   environment before distributing field kits.
-4. Copy each returned JSON, with its name unchanged, into that study's
-   `returns/`. Keep pre-start reports separately. For withdrawals remove
-   the receipt from the analysis before aggregation and follow the agreed
-   deletion process. In a coordinator kit use `trial/returns/` and replace
-   `runs/field` with `trial` in the collection command.
+In each `teams/<code>/` folder, add the matching wheel beside START.txt.
+Include the two team guides, both quickstarts and `wire.md` under `docs/`.
+Zip each folder separately. Test a practice ZIP in a fresh environment
+before giving each team its own field ZIP. Copy each receipt, with its
+original filename, into `runs/field/returns/`. For a rehearsal use
+`runs/practice` throughout this step.
 
 ```sh
 python -m pactloop.cli acceptance collect runs/field
 ```
 
+### Review the returns
+
 Collection checks assignments, mode, the reference replay, receipt integrity
 and unique run digests. Compare the result with the retained registration.
-Record every failure. Missing returns and pre-start reports cannot count as
-completed replays.
+Record every failure. Track pre-start reports separately. Missing returns
+and pre-start reports cannot count as completed replays. For withdrawals,
+exclude the receipt before aggregation and follow the agreed deletion process.
 
 **Release review** requires at least three independent attempts, including
 at least two teams that connect within an hour and independently reproduce

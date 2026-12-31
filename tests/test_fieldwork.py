@@ -23,6 +23,7 @@ class Fieldwork(TestCase):
         data = json.loads(invoke(*args))
         self.assertEqual(data["status"], "collecting")
         self.assertEqual(data["teams"]["attempts"], 0)
+        self.assertEqual(data["distribution"], "unsealed")
         self.assertEqual(data["panels"]["zh"]["authors_expected"], 4)
         self.assertEqual(data["panels"]["en"]["readers"], 0)
         self.assertEqual(data["holdout_available"], {"en": False, "zh": False})
@@ -33,6 +34,9 @@ class Fieldwork(TestCase):
                 self.assertNotIn(code, str(data))
         with self.assertRaises(FileExistsError):
             fieldwork.prepare(self.root)
+        team = next((self.root / "trial/teams").iterdir())
+        (team / "assignment.json").write_text("{}", encoding="utf8")
+        invoke(*args, expect=2)
 
     def test_same_reports_in_a_rehearsal_can_never_count(self):
         stamp = fieldwork.prepare(self.root, practice=True)

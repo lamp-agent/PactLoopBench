@@ -1,8 +1,11 @@
 """Build personal offline kits in a fresh folder. Never package existing returns."""
 
 import argparse
+import csv
 import re
 import shutil
+from configparser import ConfigParser
+from email.parser import BytesParser
 from hashlib import sha256
 from html import escape
 from pathlib import Path
@@ -13,7 +16,7 @@ from pactloop import __version__, bench, fieldwork
 from pactloop.data import require
 
 ROOT = Path(__file__).resolve().parents[1]
-WHEEL = f"pactloopbench-{__version__}-py3-none-any.whl"
+WHEEL = fieldwork.WHEEL
 URL = "https://github.com/lamp-agent/PactLoopBench/blob/main/"
 COMMON = (
     "teams",
@@ -52,6 +55,28 @@ def check_wheel(path):
             )
             and all(z.read(k) == p.read_bytes() for k, p in files.items()),
             "The bundled package differs from this checkout",
+        )
+        meta = f"pactloopbench-{__version__}.dist-info/"
+        require(
+            {meta + f for f in ("METADATA", "WHEEL", "RECORD", "entry_points.txt")}
+            <= set(names),
+            "Expected installable wheel metadata",
+        )
+        metadata = BytesParser().parsebytes(z.read(meta + "METADATA"), headersonly=True)
+        tags = BytesParser().parsebytes(z.read(meta + "WHEEL"), headersonly=True)
+        scripts = ConfigParser(interpolation=None)
+        scripts.read_string(z.read(meta + "entry_points.txt").decode())
+        listed = list(csv.reader(z.read(meta + "RECORD").decode().splitlines()))
+        require(
+            metadata["Name"] == "pactloopbench"
+            and metadata["Version"] == __version__
+            and "py3-none-any" in tags.get_all("Tag", [])
+            and scripts.get("console_scripts", "pactloop", fallback=None)
+            == "pactloop.cli:main"
+            and len(listed) == len(names)
+            and all(len(row) == 3 for row in listed)
+            and {row[0] for row in listed} == set(names),
+            "Use the matching Python wheel with its pactloop console command",
         )
 
 
@@ -127,7 +152,8 @@ def _manual(folder, *, organizer, html):
 
 
 def _attach(folder, wheel, organizer, html):
-    shutil.copyfile(wheel, folder / WHEEL)
+    if not organizer:
+        shutil.copyfile(wheel, folder / WHEEL)
     shutil.copyfile(ROOT / "LICENSE", folder / "LICENSE")
     _manual(folder, organizer=organizer, html=html)
     if not organizer:
@@ -181,13 +207,24 @@ def build(out, wheel, *, practice=False, html=False):
     require(not out.exists(), "Use a new output path for each registration")
     with TemporaryDirectory(prefix="pactloop-") as tmp:
         root = Path(tmp) / "organizer"
-        registration = fieldwork.prepare(root, practice=practice)
-        for issued in sorted((root / "trial/teams").iterdir()):
-            packet = Path(tmp) / issued.name
-            shutil.copytree(issued, packet)
-            _attach(packet, wheel, False, html)
-            mode = "practice" if practice else "field"
-            archive(packet, root / "packets" / f"{mode}-team-{issued.name}.zip")
+
+        def distribute(folder):
+            shutil.copyfile(wheel, folder / WHEEL)
+            for issued in sorted((folder / "trial/teams").iterdir()):
+                packet = Path(tmp) / issued.name
+                shutil.copytree(issued, packet)
+                _attach(packet, wheel, False, html)
+                mode = "practice" if practice else "field"
+                target = folder / "packets" / f"{mode}-team-{issued.name}.zip"
+                archive(packet, target)
+                with ZipFile(target) as z:
+                    require(
+                        all(z.read(f.name) == f.read_bytes() for f in issued.iterdir())
+                        and z.read(WHEEL) == wheel.read_bytes(),
+                        "The trial packet differs from the original assignment",
+                    )
+
+        registration = fieldwork.prepare(root, practice=practice, distribute=distribute)
         _attach(root, wheel, True, html)
         result = fieldwork.status(root, registration)
         require(result["teams"]["attempts"] == 0, "Expected blank registration")

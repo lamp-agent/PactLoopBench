@@ -68,6 +68,10 @@ activate it with `. .panel-env/bin/activate`, then replace `& $py` with
 Copy the root `registration.json` to a separate private location before
 inviting anyone. Keep its own `sha256` as the reference for the kit. This
 file binds the two language registrations and the independent team trial.
+For newly built kits, check that `distribution` reads `verified` before
+sharing copies. Keep all three numbered archives in `packets/` and the
+original wheel in place. In older kits with `unsealed` attachments,
+check these files against the original ZIP separately.
 The next check is for one language only.
 
 Expect `field en | authors 0/4 | holdout 2 | readers 0/3 | stage authors`.
@@ -90,9 +94,12 @@ neither issues new assignments nor scores participants.
 | `score` | Confirm withdrawals and consent before producing a report. |
 | `verify` | Recompute the saved report. |
 
-**Rehearsals** use a new folder. These forms say *Practice only*. For a
-dry run, use `practice-en` in all later commands and choose a separate
-report path inside the practice folder. Never put rehearsal files,
+**Rehearsals** use their own kit. If START says PRACTICE, use the existing
+`study-en` and `study-zh` folders and skip the next command.
+To rehearse one language separately, create a new folder as below.
+Replace `study-en` with `practice-en` in the panel commands and keep its
+report there. This extra folder is outside the combined fieldwork check.
+Never put rehearsal files,
 automated answers or substitutes for missing participants into the field study.
 
 ```powershell

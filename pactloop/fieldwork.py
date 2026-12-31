@@ -1,5 +1,6 @@
 """Read-only progress across two blinded panels and the independent team trial."""
 
+from hashlib import sha256
 from pathlib import Path
 
 from . import __version__, acceptance, bench, panel
@@ -7,9 +8,50 @@ from .data import digest, require
 
 VERSION = "pactloop/fieldwork-1"
 LANGUAGES = ("zh", "en")
+WHEEL = f"pactloopbench-{__version__}-py3-none-any.whl"
 
 
-def prepare(folder, *, practice=False):
+def _attachments(root, group):
+    """Read the three original packets and wheel as bytes, without extracting anything."""
+    packets = root / "packets"
+    names = {f"{group['mode']}-team-{code}.zip" for code in group["teams"]}
+    require(
+        packets.is_dir() and {p.name for p in packets.glob("*.zip")} == names,
+        "Keep all three original team ZIPs under packets",
+    )
+    files = [root / WHEEL, *(packets / name for name in sorted(names))]
+    require(all(f.is_file() for f in files), "Missing team packet or organizer wheel")
+    return digest([sha256(f.read_bytes()).hexdigest() for f in files])
+
+
+def _issued(root, registration):
+    trial = root / "trial"
+    registry = bench.read(trial / "registry.json")
+    require(
+        registry.pop("sha256") == registration["registry"],
+        "Trial differs from registration",
+    )
+    for code in registry["teams"]:
+        issued = trial / "teams" / code
+        assigned = acceptance._assignment(registry, code)
+        require(
+            digest(bench.read(issued / "assignment.json"))
+            == digest(acceptance._seal(assigned))
+            and digest(bench.read(issued / "reference.json")) == registry["reference"]
+            and (issued / "START.txt").read_text(encoding="utf8")
+            == acceptance._guide(assigned),
+            "Keep the original team assignments, instructions and reference replays",
+        )
+    if "distribution" in registration:
+        require(
+            _attachments(root, registry) == registration["distribution"],
+            "The original team ZIPs or wheel changed after registration",
+        )
+        return "verified"
+    return "unsealed"
+
+
+def prepare(folder, *, practice=False, distribute=None):
     """Issue new, disjoint packets in a fresh private folder for the organizer."""
     root = Path(folder)
     root.mkdir(parents=True, exist_ok=False)
@@ -26,6 +68,11 @@ def prepare(folder, *, practice=False):
         "studies": studies,
         "registry": trial["registry_sha256"],
     }
+    if distribute is not None:
+        distribute(root)
+        registration["distribution"] = _attachments(
+            root, bench.read(root / "trial/registry.json")
+        )
     fingerprint = digest(registration)
     bench.write(root / "registration.json", registration | {"sha256": fingerprint})
     return fingerprint
@@ -62,7 +109,8 @@ def status(folder, expect_registration=None):
     reg = bench.read(root / "registration.json")
     reference = reg.pop("sha256", None)
     require(
-        reg.keys() == {"protocol", "version", "mode", "studies", "registry"}
+        set(reg) - {"distribution"}
+        == {"protocol", "version", "mode", "studies", "registry"}
         and reference == digest(reg)
         and (expect_registration is None or reference == expect_registration)
         and reg["protocol"] == VERSION
@@ -80,17 +128,17 @@ def status(folder, expect_registration=None):
     trial = root / "trial"
     teams = acceptance.collect(trial)
     require(
-        teams["mode"] == reg["mode"]
-        and teams["invited_slots"] == 3
-        and bench.read(trial / "registry.json")["sha256"] == reg["registry"],
+        teams["mode"] == reg["mode"] and teams["invited_slots"] == 3,
         "Trial differs from registration",
     )
+    distribution = _issued(root, reg)
     panels_complete = all(s["verified"] for s in studies.values())
     field = reg["mode"] == "field"
     counts_met = field and panels_complete and teams["field_counts_met"]
     return {
         "mode": reg["mode"],
         "registration_sha256": reference,
+        "distribution": distribution,
         "panels": studies,
         "teams": teams,
         "field_counts_met": counts_met,

@@ -22,6 +22,16 @@ class OfflineDistribution(TestCase):
             for f in (kits.ROOT / "pactloop").iterdir():
                 if f.suffix in (".py", ".json"):
                     z.write(f, f"pactloop/{f.name}")
+            version = kits.__version__
+            meta = f"pactloopbench-{version}.dist-info/"
+            z.writestr(meta + "METADATA", f"Name: pactloopbench\nVersion: {version}\n")
+            z.writestr(meta + "WHEEL", "Wheel-Version: 1.0\nTag: py3-none-any\n")
+            z.writestr(
+                meta + "entry_points.txt",
+                "[console_scripts]\npactloop = pactloop.cli:main\n",
+            )
+            index = meta + "RECORD"
+            z.writestr(index, "".join(name + ",,\n" for name in [*z.namelist(), index]))
 
     def test_anonymous_separate_trial_packets_and_empty_studies(self):
         stamp = kits.build(self.out, self.wheel, practice=True)
@@ -63,6 +73,7 @@ class OfflineDistribution(TestCase):
                         self.assertNotIn(other.encode(), team.read("assignment.json"))
         result = fieldwork.status(organizer, stamp)
         self.assertEqual(result["teams"]["mode"], "practice")
+        self.assertEqual(result["distribution"], "verified")
         for lang in ("zh", "en"):
             path = organizer / f"study-{lang}"
             self.assertEqual(len(list((path / "authors/forms").glob("*.html"))), 4)
@@ -70,6 +81,25 @@ class OfflineDistribution(TestCase):
             self.assertFalse((path / "readers").exists())
         with self.assertRaisesRegex(ValueError, "new output"):
             kits.build(self.out, self.wheel)
+        a, b, c = sorted((organizer / "packets").glob("*.zip"))
+        original = c.read_bytes()
+        c.write_bytes(a.read_bytes())
+        with self.assertRaisesRegex(ValueError, "changed after registration"):
+            fieldwork.status(organizer, stamp)
+        c.write_bytes(original)
+        b.rename(b.with_suffix(".pending"))
+        with self.assertRaisesRegex(ValueError, "three original"):
+            fieldwork.status(organizer, stamp)
+
+    def test_source_files_with_no_metadata_are_not_an_installable_wheel(self):
+        path = self.folder / "bad" / kits.WHEEL
+        path.parent.mkdir()
+        with ZipFile(self.wheel) as src, ZipFile(path, "x") as dst:
+            for name in src.namelist():
+                if name.startswith("pactloop/"):
+                    dst.writestr(name, src.read(name))
+        with self.assertRaisesRegex(ValueError, "wheel metadata"):
+            kits.check_wheel(path)
 
     def test_old_wheel_rejected_before_issuing_a_study(self):
         with ZipFile(self.wheel, "a") as z:
