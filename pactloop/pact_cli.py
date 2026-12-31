@@ -139,10 +139,10 @@ def inspect(row):
     }
 
 
-def _compare_pairs(before, after):
-    """Both verified records have the same schedule. Keep each veto swap together."""
+def veto_pairs(rows):
+    """Locate both veto holders within one verified schedule, in encounter order."""
     groups = {}
-    for index, row in enumerate(before):
+    for index, row in enumerate(rows):
         seat, item, value = row["update"]
         left, right = row["initial"]["left"], row["initial"]["right"]
         target = ITEMS.index(item)
@@ -150,10 +150,17 @@ def _compare_pairs(before, after):
             other = 1 - target
             key = row["domain"], seat, item, left[other], right[other]
             groups.setdefault(key, []).append(index)
+    require(all(len(pair) == 2 for pair in groups.values()), "Incomplete veto pair")
+    return list(groups.values())
+
+
+def _compare_pairs(before, after):
+    """Both verified records have the same schedule. Keep each veto swap together."""
+    groups = veto_pairs(before)
 
     improved = regressed = 0
     first = None
-    for indices in groups.values():
+    for indices in groups:
         # A missed action on the other item can fail Complete without failing Pair.
         old, new = (
             total(rows[i] for i in indices)["paired_pass"] for rows in (before, after)

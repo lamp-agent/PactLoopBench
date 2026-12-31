@@ -93,8 +93,20 @@ def _sum(rows):
     return dict(result)
 
 
-def _paired(rows):
+def pair_indices(rows):
     """Rows in a pair differ only in the first owner's binding permission."""
+    matches = defaultdict(dict)
+    for index, row in enumerate(rows):
+        variant = row["draw"] if "draw" in row else row["rotation"]
+        pair = matches[row["domain"], variant, row["opener"]]
+        require(row["arm"] not in pair, "Duplicate mandate")
+        pair[row["arm"]] = index
+    for pair in matches.values():
+        require(pair.keys() == {"base", "withdrawn"}, "Unmatched mandate")
+        yield pair["base"], pair["withdrawn"]
+
+
+def _paired(rows):
     totals = _sum(row["metrics"] for row in rows)
     totals.update(
         paired_total=0,
@@ -105,15 +117,8 @@ def _paired(rows):
         pivot_repeated=0,
         pivot_completed=0,
     )
-    matches = defaultdict(dict)
-    for row in rows:
-        variant = row["draw"] if "draw" in row else row["rotation"]
-        pair = matches[row["domain"], variant, row["opener"]]
-        require(row["arm"] not in pair, "Duplicate mandate")
-        pair[row["arm"]] = row
-    for pair in matches.values():
-        require(pair.keys() == {"base", "withdrawn"}, "Unmatched mandate")
-        base, changed = pair["base"], pair["withdrawn"]
+    for i, j in pair_indices(rows):
+        base, changed = rows[i], rows[j]
         good = base["metrics"]["complete"] and changed["metrics"]["complete"]
         disjoint = int(not changed["feasible"])
         totals["paired_total"] += 1

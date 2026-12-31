@@ -228,10 +228,9 @@ def _sum(rows):
     return dict(counts)
 
 
-def _pairs(paths):
-    """Join twins by all fixed case fields. An unchanged refusal can still fail both."""
-    index = {digest(row["case"]): row for row in paths}
-    pairs = {}
+def pair_indices(paths):
+    """Match all fixed case fields, keeping each intervention separate."""
+    index = {digest(row["case"]): i for i, row in enumerate(paths)}
     for name, axis, start, end in (
         ("upset", "frame", "calm", "upset"),
         ("wary", "frame", "calm", "wary"),
@@ -240,13 +239,24 @@ def _pairs(paths):
         ("clarify", "ask", False, True),
         ("permission", "permission", "no", "yes"),
     ):
+        yield (
+            name,
+            [
+                (i, index[digest(row["case"] | {axis: end})])
+                for i, row in enumerate(paths)
+                if row["case"][axis] == start
+            ],
+        )
+
+
+def _pairs(paths):
+    """An unchanged refusal can still fail both histories in a pair."""
+    pairs = {}
+    for name, indices in pair_indices(paths):
         counts = Counter()
-        for first in paths:
-            case = first["case"]
-            if case[axis] != start:
-                continue
-            seat = case["focus"]
-            other = index[digest(case | {axis: end})]
+        for i, j in indices:
+            first, other = paths[i], paths[j]
+            seat = first["case"]["focus"]
             counts.update(
                 total=1,
                 focal_changed=int(first["actions"][seat] != other["actions"][seat]),

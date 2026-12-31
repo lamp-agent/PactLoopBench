@@ -1,6 +1,6 @@
 """Per-path comparisons and standalone reports, derived from verified records."""
 
-from . import bench, diagnosis
+from . import bench, diagnosis, pair_changes
 from .data import digest, require
 from .dispatch import ITEMS, SIDES
 
@@ -26,7 +26,7 @@ LOSSES = (
     "unnecessary",
     "unanswered",
 )
-GATES = ("complete", *LOSSES)
+GATES = ("complete", "paired_pass", *LOSSES)
 
 
 def _compatible(before, after):
@@ -98,7 +98,7 @@ def compare(before, after):
     }
     if suite in ("dispatch", "live"):
         delta[SETTLEMENT] = 0
-    changed = {k: [] for k in GATES if k in delta}
+    changed = {k: [] for k in ("complete", *LOSSES) if k in delta}
     operations = {}
     better = []
     for index, (a, b) in enumerate(zip(before["paths"], after["paths"], strict=True)):
@@ -120,6 +120,15 @@ def compare(before, after):
                 changed[key].append(index)
         if b["metrics"]["complete"] > a["metrics"]["complete"]:
             better.append(index)
+    pairs = pair_changes.compare(suite, before, after)
+    changed["paired_pass"] = sorted(
+        {
+            i
+            for group in pairs.values()
+            for indices in group["regressed_indices"]
+            for i in indices
+        }
+    )
     return {
         "protocol": before["protocol"],
         "baseline": before["agents"],
@@ -128,6 +137,7 @@ def compare(before, after):
         "improved": better,
         "regressions": changed,
         "operation_changes": operations,
+        "pair_changes": pairs,
     }
 
 

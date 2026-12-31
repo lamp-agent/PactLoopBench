@@ -86,7 +86,7 @@ def _build():
         action="append",
         default=[],
         choices=reports.GATES,
-        help="Exit 1 for any worse case on this metric. Repeat to add a gate.",
+        help="Exit 1 for a new regression, including a lost pair. Repeat to add a gate.",
     )
     report = commands.add_parser("report", help="Build a bilingual offline HTML report")
     report.add_argument("record", type=Path, nargs="?")

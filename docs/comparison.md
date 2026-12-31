@@ -70,3 +70,36 @@ Other metrics and suites retain path-level comparisons. Repeat `--fail-on`
 to select several metrics. A new failure on any selected metric returns
 1. A valid comparison with no selected regressions returns 0. Invalid
 records, incompatible runs and unsupported metrics return 2.
+
+## Keep both histories of a contrast together
+
+Changing which agent remembers a grant can preserve the number of
+successful pairs while losing every pair the first policy solved.
+These commands reproduce the swap using the same message histories.
+
+```sh
+pactloop run --suite dispatch --domain message --agent ledger --agent outcome --out runs/left.json
+pactloop run --suite dispatch --domain message --agent outcome --agent ledger --out runs/right.json
+pactloop compare runs/left.json runs/right.json --fail-on paired_pass --out runs/swapped.json
+```
+
+Each run passes 8 of 16 veto-holder pairs. Eight pairs improve and
+eight regress. The last command returns 1. The first lost pair consists
+of paths 15 and 39. Inspect both with `pactloop inspect runs/right.json 15`
+and `pactloop inspect runs/right.json 39`.
+
+`pair_changes` reports each contrast separately with counts and all
+matched indices. The `paired_pass` gate flags the loss of any previously
+passing pair. Its regression index list contains **both** members of
+the pair, including a member that still passes on its own.
+
+| Suite | How pairs are matched | Pass condition |
+|---|---|---|
+| dispatch, live | Swap the original veto holder and hold the update fixed. Match within each repeat only. | The disputed item passes the [veto test](pact.md) in both histories. |
+| timeline | Change one permission history while holding the other job fixed. | Both histories complete. |
+| council | Match the same preferences and opener before and after a withdrawal. | Both histories complete. |
+| rapport | Each contrast changes one of tone, timing, opening, requested clarification or permission. | Both histories complete in the given contrast. |
+
+Rapport has six overlapping contrasts, including two tone comparisons.
+The same history can belong to several pairs. The output retains each
+contrast and omits a pooled pair delta.
