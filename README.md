@@ -80,6 +80,10 @@ fictional. Compliance with a request cannot establish how a person feels.
 - The [kit's local model](results/reader.md) completed 40/256 histories
   under each of two memory policies. Keeping both votes reduced misses
   by 12 and added 20 unauthorized deliveries on this public example.
+- In [3,072 live model calls](results/live.md), checking a sender's
+  refusal when a recipient proposed yes cut missed deliveries from
+  64 to 16 in both languages. The same rule can fail to trigger when
+  neither agent proposes yes.
 - [Earlier model decisions](results/pact.md) show why more memory can
   backfire. In one Chinese 27B comparison, saving both votes raised
   completion from 595 to 668 of 768 and unauthorized actions from 44 to 52.

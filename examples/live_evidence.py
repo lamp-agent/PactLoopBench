@@ -5,7 +5,7 @@ from collections import Counter
 from itertools import product
 from pathlib import Path
 
-from pactloop import bench
+from pactloop import bench, reports
 from pactloop.data import digest, require
 from pactloop.dispatch import ITEMS, SIDES
 
@@ -249,6 +249,12 @@ def assignment_table(result):
     return "\n".join(lines)
 
 
+def review_report(source, language="en"):
+    before = plan.replay(language, "left", "agent", source)
+    after = plan.replay(language, "left", "review_refusal", source)
+    return reports.render(after, before)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--source", type=Path, default=plan.RELEASE)
@@ -263,6 +269,11 @@ def main():
         text = page.read_text(encoding="utf8")
         for render in (table, diagnostics_table, peer_table, assignment_table):
             require(text.count(render(data)) == 1, "Mismatched table")
+        require(
+            (DEST.parent / "review.html").read_bytes()
+            == review_report(args.source).encode(),
+            "Live review example differs from the recorded decisions",
+        )
     if args.out:
         bench.write(args.out, data)
     print(digest(data))

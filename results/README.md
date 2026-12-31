@@ -4,6 +4,7 @@
 | --- | --- |
 | Can two agents get every shared decision right and still exceed a person's authority? | [Five suites and 19 controls](controls.md) with [per-language digests](suite-controls.json) and [operation comparisons](../docs/comparison.md). |
 | Can an integration change an agent's decisions? | [14 runs with five local integrations](integrations.md), [versions and evidence](integrations/manifest.json). |
+| Which refused deliveries can an exact permission check recover? | [3,072 live model calls](live.md), [original instructions for the experiment](../docs/live-study.md) and [replayable answers](live/). |
 | What can change while completion stays at 40/256? | [The offline reader](reader.md) on 48 public Chinese questions, including the log and replay steps. |
 | Can two agents apply one update without disturbing another job? | [Two-round dispatch](pact.md), [input plan](../docs/pact-plan.md), [49 policy pairs](pact/controls.json), [two model sizes](pact/models.json) and [how to replay a failure](../docs/pact.md). |
 | How much depends on the wording? | [Three fresh bilingual sets](pact-reword.md), [design](../docs/pact-transfer-plan.md) and [counts for each set](pact/reword/results.json). |
