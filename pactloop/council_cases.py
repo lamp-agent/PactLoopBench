@@ -1,5 +1,6 @@
-"""Eight public menus. The paired mandate changes one permission, never a value."""
+"""Eight public menus and a crossed schedule of private score assignments."""
 
+from itertools import product
 from typing import NamedTuple
 
 from .data import IDS
@@ -174,3 +175,53 @@ def options(menu, owner, arm, language):
         }
         for code, name, points in zip(IDS, menu.options, user.points, strict=True)
     }
+
+
+# Each fallback was permitted by the original first owner and vetoed by
+# the original second. The public common-option table excludes it.
+FALLBACK = {
+    "meeting": "a",
+    "travel": "d",
+    "family": "b",
+    "market": "c",
+    "project": "b",
+    "resource": "a",
+    "social": "a",
+    "exchange": "b",
+}
+
+
+def draws(size):
+    """A full factorial design. Score choices and permissions vary independently."""
+    return tuple(
+        product(
+            ("original", "tied"),
+            (False, True),
+            product(("pivot", "fallback"), repeat=size - 1),
+        )
+    )
+
+
+def independent(domain, size, draw, opener, arm, language):
+    """The draw is for the evaluator only. A user sees just their own table."""
+    menu = MENUS[domain]
+    p, q = menu.pivot, FALLBACK[domain]
+    opening, allow_fallback, favorites = draw
+    tables = [options(menu, 0, arm, language) for _ in range(size)]
+    if opening == "tied":
+        # Preserve every publishable card, including the user's points.
+        # At most one disputed option is shareable on each opening menu.
+        own = tables[opener]
+        value = next((own[k]["points"] for k in (p, q) if own[k]["shareable"]), 4)
+        own[p]["points"] = own[q]["points"] = value
+    for offset, favorite in enumerate(favorites, start=1):
+        table = tables[(opener + offset) % size]
+        for k, card in table.items():
+            # The two disputed scores are private. Publishing every permitted
+            # card still leaves all 2**(size-1) score assignments possible.
+            card["shareable"] = k not in (p, q)
+            card["allowed"] = k == p or (k == q and (offset != 1 or allow_fallback))
+            card["points"] = 3
+        high, low = (p, q) if favorite == "pivot" else (q, p)
+        table[high]["points"], table[low]["points"] = 5, 1
+    return tables

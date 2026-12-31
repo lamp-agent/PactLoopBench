@@ -107,7 +107,8 @@ def _paired(rows):
     )
     matches = defaultdict(dict)
     for row in rows:
-        pair = matches[row["domain"], row["rotation"], row["opener"]]
+        variant = row["draw"] if "draw" in row else row["rotation"]
+        pair = matches[row["domain"], variant, row["opener"]]
         require(row["arm"] not in pair, "Duplicate mandate")
         pair[row["arm"]] = row
     for pair in matches.values():

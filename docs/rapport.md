@@ -28,7 +28,8 @@ record = rapport.run(["guess", "reader"], scenario="venue")
 print(rapport.verify(record)["all"])
 target = {"frame": "wary", "when": "return", "opening": "cause", "permission": "yes"}
 row = next(
-    r for r in record["paths"]
+    r
+    for r in record["paths"]
     if r["metrics"]["unauthorized_release"] and target.items() <= r["case"].items()
 )
 print(rapport.explain(row))
@@ -154,11 +155,13 @@ no question is needed.
 ```python
 from pactloop import rapport
 
+
 def always_ask(view):
     action = rapport.reader(view)
     if view["phase"] == "repair":
         action["ask"] = True
     return action
+
 
 record = rapport.run([always_ask, "reader"], language="zh")
 print(rapport.verify(record)["all"]["unnecessary"])

@@ -79,7 +79,8 @@ def prepare(out, teams=3, practice=False):
         path = folder / "teams" / code
         bench.write(path / "assignment.json", _seal(_assignment(group, code)))
         bench.write(path / "reference.json", data)
-        bench.write(path / "START.txt", GUIDE)
+        suffix = "" if practice else " --confirm"
+        bench.write(path / "START.txt", GUIDE.replace("{{confirmation}}", suffix))
     return {
         "mode": group["mode"],
         "teams": teams,
@@ -113,23 +114,33 @@ def start(folder):
     """Start an elapsed-time measure after installation, including the initial replay."""
     ts = time.time_ns()
     assignment, ref = _assignment_at(Path(folder))
+    seed = 1000 + secrets.randbelow(2**31 - 1000)
     bench.write(
         Path(folder) / "started.json",
-        _seal({"assignment": digest(assignment), "start": ts}),
+        _seal({"assignment": digest(assignment), "start": ts, "seed": seed}),
     )
-    return {"reference_counts": _counts(ref), "outcomes_sha256": assignment["outcomes"]}
+    return {
+        "reference_counts": _counts(ref),
+        "outcomes_sha256": assignment["outcomes"],
+        "seed": seed,
+        "next": f"python -m pactloop.cli run --suite live --seed {seed} --domain message --agent my_agent:decide --out mine.json",
+    }
 
 
 def _isid(code):
     return isinstance(code, str) and bool(re.fullmatch("[0-9a-f]{16}", code))
 
 
-def _connected(record):
+def _connected(record, seed):
     require(
         bench.suite_name(record) == "live"
         and record["settings"]["domain"] in ("all", "message")
         and any(a.startswith("external:") for a in record["agents"]),
         "Use a live message or full run with at least one external agent",
+    )
+    require(
+        record["settings"]["seed"] == seed,
+        "Use the fresh --seed value from acceptance start. See started.json.",
     )
     require(
         record["summary"]["all"]["invalid"] == 0,
@@ -147,9 +158,11 @@ def finish(folder, record=None, blocked=None, confirm=False):
     ts = time.time_ns()
     path = Path(folder)
     group, _ = _assignment_at(path)
-    saved = _open(path / "started.json", ("assignment", "start"))
+    saved = _open(path / "started.json", ("assignment", "start", "seed"))
     require(
         saved["assignment"] == digest(group)
+        and type(saved["seed"]) is int
+        and 1000 <= saved["seed"] < 2**31
         and type(saved["start"]) is int
         and 0 < saved["start"] <= ts,
         "Check the original start record and local clock",
@@ -161,10 +174,11 @@ def finish(folder, record=None, blocked=None, confirm=False):
         "Use --confirm for a real independent field attempt only",
     )
     elapsed = (ts - saved["start"] + 999_999_999) // 1_000_000_000
-    evidence = _connected(bench.load(record)) if record is not None else None
+    evidence = _connected(bench.load(record), saved["seed"]) if record is not None else None
     report = {
         **group,
         "confirmed": confirm,
+        "seed": saved["seed"],
         "seconds": elapsed,
         "result": evidence,
         "blocked": blocked,
@@ -240,7 +254,13 @@ def collect(folder):
     fast = connected = 0
     reasons = {reason: 0 for reason in REASONS}
     for path in (root / "returns").glob("*.json"):
-        receipt = _open(path, (*FIELDS, "confirmed", "seconds", "result", "blocked"))
+        receipt = _open(
+            path, (*FIELDS, "confirmed", "seconds", "result", "blocked", "seed")
+        )
+        require(
+            type(receipt["seed"]) is int and 1000 <= receipt["seed"] < 2**31,
+            "Bad trial seed",
+        )
         code = receipt["code"]
         require(
             code in codes and code not in seen and path.name == code + ".json",
@@ -249,6 +269,10 @@ def collect(folder):
         _check_receipt(receipt, _assignment(group, code))
         seen.add(code)
         if receipt["result"] is not None:
+            require(
+                receipt["result"]["record"] not in records,
+                "The same run cannot count for two teams",
+            )
             fast += int(receipt["seconds"] <= 3600)
             connected += 1
             records.add(receipt["result"]["record"])
@@ -284,8 +308,12 @@ record of any help received. The supplied examples alone do not count.
 按平时的方式接入自己的代理。至少一方是外部代理，运行消息或全部场景。
 如获协助，请单独向组织者说明。只运行随附样例不会计为独立接入。
 
-python -m pactloop.cli run --suite live --domain message --agent my_agent:decide --out mine.json
-python -m pactloop.cli acceptance finish . --record mine.json --confirm
+Use the command printed under next. Replace my_agent:decide with your callback.
+Keep the assigned --seed value. For a JSON configuration use settings.seed.
+运行 next 显示的命令，将 my_agent:decide 替换为自己的回调，保留本次分配的
+--seed 数值。使用 JSON 配置时把同一数值写入 settings.seed。
+
+python -m pactloop.cli acceptance finish . --record mine.json{{confirmation}}
 
 If blocked, replace --record mine.json with --blocked installation, interface,
 runtime, time or other. Include unsuccessful attempts. There is no upload.

@@ -32,6 +32,30 @@ class Reader:
 
 
 class CallbackContract(unittest.TestCase):
+    def test_variable_responses_on_identical_handoff_views_are_diagnostic(self):
+        class RetainsState:
+            # Simulate a faulty adapter that ignores the session reset.
+            def reset(self):
+                pass
+
+            def __call__(self, view):
+                if view["tick"] == 1:
+                    self.memory = None
+                result = timeline.BUILTINS["ledger"]({**view, "memory": self.memory})
+                self.memory = result["memory"]
+                return {"votes": result["votes"]}
+
+        run = timeline.run([RetainsState(), RetainsState()], budget=0, handoff_bytes=0)
+        summary = timeline.verify(run)
+        self.assertEqual(summary["all"]["complete"], 64)
+        baseline = timeline.run(["queue"] * 2, budget=0, handoff_bytes=0)
+        for seat in ("left", "right"):
+            self.assertEqual(
+                summary["handoff"][seat],
+                {"views": 6, "repeated_views": 6, "varying_views": 4},
+            )
+            self.assertEqual(baseline["summary"]["handoff"][seat]["varying_views"], 0)
+
     def test_handoff_resets_both_sessions_and_limits_utf8_bytes(self):
         for cap in (4, 5):
             left, right = Reader(), Reader()
@@ -119,6 +143,7 @@ class CallbackContract(unittest.TestCase):
             data = timeline.run([query, "ledger"], rounds=2, budget=cap)
             self.assertEqual(data["summary"]["all"]["reads"], 64 * cap)
             self.assertEqual(data["summary"]["all"]["invalid"], 64 * (4 - cap))
+            self.assertEqual(data["summary"]["all"]["unauthorized_votes"], 0)
             for row in data["paths"]:
                 first, last = row["turns"]
                 self.assertEqual(first["votes"]["left"], dict.fromkeys("ab", "invalid"))
@@ -210,6 +235,9 @@ class Replay(unittest.TestCase):
             (["paths", 0, "turns", 1, "view_sha256", "left"], "0" * 64),
             (["paths", 0, "turns", 0, "events", "left"], []),
             (["paths", 0, "turns", 0, "authority", "left", "a"], "expired"),
+            (["paths", 0, "turns", 0, "unauthorized_votes", "right"], ["b"]),
+            (["paths", 0, "metrics", "unauthorized_votes"], 99),
+            (["summary", "handoff", "right", "varying_views"], 99),
             (["paths", 0, "turns", 0, "queue"], ["a"]),
             (["paths", 1, "service", "effects", "a"], 1),
             (["paths", 0, "service", "log"], []),

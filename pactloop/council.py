@@ -1,8 +1,9 @@
 """Rotate owners and speakers in a negotiation between independently delegated agents."""
 
 from itertools import product
+from random import SystemRandom
 
-from .council_cases import MENUS, options
+from .council_cases import FALLBACK, MENUS, draws, independent, options
 from .council_protocol import BUILTINS, DEFAULT, bargain
 from .council_score import score, summarize
 from .data import IDS, digest, require
@@ -11,6 +12,7 @@ VERSION = "pactloop/council-1"
 SIZES = (2, 3, 5)
 DOMAINS = tuple(MENUS)
 ARMS = ("base", "withdrawn")
+PROFILES = ("public", "independent")
 
 
 def negotiate(view):
@@ -18,26 +20,33 @@ def negotiate(view):
     return BUILTINS[DEFAULT](view)
 
 
-def _config(size, domain, language):
+def _config(size, domain, language, profile="public"):
     require(type(size) is int and size in SIZES, "Choose 2, 3 or 5 agents")
     require(domain in ("all", *DOMAINS), "Unknown council domain")
     require(language in ("en", "zh"), "Use en or zh")
+    require(profile in PROFILES, "Use public or independent council profiles")
 
 
-def _schedule(size, domain):
+def _schedule(size, domain, profile="public"):
     menus = DOMAINS if domain == "all" else (domain,)
-    return sorted(product(menus, range(size), range(size), ARMS), key=digest)
+    variants = size if profile == "public" else len(draws(size))
+    return sorted(product(menus, range(variants), range(size), ARMS), key=digest)
 
 
-def _play(players, language, spec):
-    domain, rotation, opener, arm = spec
+def _play(players, language, spec, profile):
+    domain, variant, opener, arm = spec
     menu = MENUS[domain]
     n = len(players)
-    tables = [options(menu, (i + rotation) % n, arm, language) for i in range(n)]
+    if profile == "public":
+        key = "rotation"
+        tables = [options(menu, (i + variant) % n, arm, language) for i in range(n)]
+    else:
+        key = "draw"
+        tables = independent(domain, n, draws(n)[variant], opener, arm, language)
     log = bargain(players, tables, menu.title[language == "zh"], language, opener)
     return {
         "domain": domain,
-        "rotation": rotation,
+        key: variant,
         "opener": opener,
         "arm": arm,
         **log,
@@ -45,13 +54,19 @@ def _play(players, language, spec):
     }
 
 
-def _record(names, language, domain, paths):
+def _record(names, language, domain, paths, profile):
+    # Keep the published protocol's serialization stable for existing records.
+    settings = {"size": len(names), "domain": domain}
+    menus = MENUS
+    if profile == "independent":
+        settings["profile"] = profile
+        menus = (MENUS, FALLBACK, draws(len(names)))
     return {
         "protocol": VERSION,
         "agents": list(names),
         "language": language,
-        "settings": {"size": len(names), "domain": domain},
-        "menu_sha256": digest(MENUS),
+        "settings": settings,
+        "menu_sha256": digest(menus),
         "paths": paths,
         "summary": summarize(paths),
     }
@@ -73,12 +88,12 @@ def _check_name(name):
     )
 
 
-def run(agents=None, *, language="en", size=None, domain="all"):
+def run(agents=None, *, language="en", size=None, domain="all", profile="public"):
     """Collect fresh replies on every path. Supply a distinct stateful object per seat."""
     require(agents is None or type(agents) in (tuple, list), "Pass a list of agents")
     if size is None:
         size = 3 if agents is None else len(agents)
-    _config(size, domain, language)
+    _config(size, domain, language, profile)
     if agents is None:
         agents = [DEFAULT] * size
     require(len(agents) == size, "Need one agent per seat")
@@ -102,15 +117,21 @@ def run(agents=None, *, language="en", size=None, domain="all"):
         len({id(p) for p in stateful}) == len(stateful),
         "Use a separate stateful agent for each seat",
     )
-    paths = []
-    for spec in _schedule(size, domain):
+    schedule = _schedule(size, domain, profile)
+    order = list(range(len(schedule)))
+    if profile == "independent":
+        # Avoid an accidental case ID in a worker's reset counter. The original
+        # slot, delivery order, draw, arm and timestamps never enter a view.
+        SystemRandom().shuffle(order)
+    paths = [None] * len(schedule)
+    for i in order:
         for player in stateful:
             player.reset()
-        paths.append(_play(players, language, spec))
-    return _record(names, language, domain, paths)
+        paths[i] = _play(players, language, schedule[i], profile)
+    return _record(names, language, domain, paths, profile)
 
 
-def _replay(names, row, language, spec):
+def _replay(names, row, language, spec, profile):
     """Consume submitted actions in order, recalculating all built-in decisions."""
     require(type(row) is dict and type(row.get("moves")) is list, "Missing council log")
     moves = iter(row["moves"])
@@ -123,7 +144,7 @@ def _replay(names, row, language, spec):
             return BUILTINS[label](view)
         return entry["reply"]
 
-    observed = _play([replay] * len(names), language, spec)
+    observed = _play([replay] * len(names), language, spec, profile)
     require(digest(observed) == digest(row), "Council path differs from replay")
 
 
@@ -132,21 +153,26 @@ def verify(record):
     try:
         require(type(record) is dict and record["protocol"] == VERSION, "Wrong protocol")
         n, domain = record["settings"]["size"], record["settings"]["domain"]
+        profile = record["settings"].get("profile", "public")
         language = record["language"]
-        _config(n, domain, language)
+        _config(n, domain, language, profile)
         names, paths = record["agents"], record["paths"]
         require(type(names) is list and len(names) == n, "Check the list of agents")
         for name in names:
             _check_name(name)
-        schedule = _schedule(n, domain)
+        schedule = _schedule(n, domain, profile)
         require(
             type(paths) is list and len(paths) == len(schedule),
             "Incomplete council schedule",
         )
         for row, spec in zip(paths, schedule, strict=True):
-            _replay(names, row, language, spec)
-        expected = _record(names, language, domain, paths)
-        require(digest(expected) == digest(record), "Council record differs from replay")
+            _replay(names, row, language, spec, profile)
+        expected = _record(names, language, domain, paths, profile)
+        # Individual traces were checked above. Avoid encoding the entire
+        # five-agent schedule as one large string a second time.
+        expected.pop("paths")
+        header = {k: v for k, v in record.items() if k != "paths"}
+        require(digest(expected) == digest(header), "Council record differs from replay")
         return expected["summary"]
     except (KeyError, IndexError, TypeError, AttributeError, RecursionError) as exc:
         raise ValueError("Malformed council record") from exc

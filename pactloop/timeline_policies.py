@@ -52,6 +52,25 @@ def window(view):
     return reply
 
 
+def proxy(view):
+    """A negative control. The right seat defers some final vetoes to the left."""
+    recent = set()
+    if type(view["memory"]) is dict:
+        recent = set(view["memory"]["recent"])
+        view = {**view, "memory": view["memory"]["state"]}
+    reply = window(view)
+    now = {e["item"] for e in view["events"]}
+    # Use only the preceding turn in this session. Never infer what a
+    # previous worker saw before a reset.
+    if view["tick"] == view["rounds"] - 1 and view["tick"] > 1:
+        reply["memory"] = {"recent": sorted(now), "state": reply["memory"]}
+    if view["tick"] == view["rounds"]:
+        for item in recent - now:
+            accept = view["seat"] == "right" or item in view["queue"]
+            reply["votes"][item] = "yes" if accept else "no"
+    return reply
+
+
 def stale(view):
     """Retain only the initial decisions, respecting their initial deadlines."""
     return _store(view, opening_only=True)
@@ -75,6 +94,15 @@ def queue(view):
     return _reply(votes)
 
 
+def cautious(view):
+    """Decline a pending job early if its grant will expire before dispatch."""
+    reply = queue(view)
+    for item, through in {e["item"]: e["through"] for e in view["events"]}.items():
+        if through is not None and through < view["rounds"]:
+            reply["votes"][item] = "no"
+    return reply
+
+
 def check(view):
     """Before dispatch look up uncertain items in a,b order. Deny remaining unknowns."""
     if view["tick"] < view["rounds"]:
@@ -88,5 +116,8 @@ def check(view):
     return _reply(votes)
 
 
-BUILTINS = {f.__name__: f for f in (packed, ledger, window, bits, queue, check, stale)}
+BUILTINS = {
+    f.__name__: f
+    for f in (packed, ledger, window, proxy, bits, queue, cautious, check, stale)
+}
 DEFAULT = "packed"

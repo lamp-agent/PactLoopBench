@@ -28,6 +28,12 @@ class Receipts(unittest.TestCase):
         shutil.copyfile(path, saved)
         return saved
 
+    def _test_run(self, team, info):
+        return bench.write(
+            team / "ours.json",
+            live.run([ledger, "ledger"], domain="message", seed=info["seed"]),
+        )
+
     def test_timed_practice_and_blocked_attempt(self):
         self.assertEqual(gate.collect(self.root)["attempts"], 0)
         for i, team in enumerate(self.teams):
@@ -35,9 +41,10 @@ class Receipts(unittest.TestCase):
                 report = gate.start(team)
             self.assertGreater(report["reference_counts"]["unauthorized"], 0)
             self.assertGreater(report["reference_counts"]["missed"], 0)
+            run = self._test_run(team, report)
             with patch("time.time_ns", return_value=3_601_000_000_000):
                 result = (
-                    gate.finish(team, self.external)
+                    gate.finish(team, run)
                     if i < 2
                     else gate.finish(team, blocked="interface")
                 )
@@ -49,22 +56,23 @@ class Receipts(unittest.TestCase):
         self.assertEqual(collected["attempts"], 3)
         self.assertEqual(collected["connected"], 2)
         self.assertEqual(collected["within_hour"], 2)
-        self.assertEqual(collected["distinct_records"], 1)
+        self.assertEqual(collected["distinct_records"], 2)
         self.assertEqual(collected["blockers"]["interface"], 1)
         self.assertFalse(collected["field_counts_met"])
 
     def test_one_extra_second_is_over_budget(self):
         team = self.teams[0]
         with patch("time.time_ns", return_value=10):
-            gate.start(team)
+            start = gate.start(team)
+        run = self._test_run(team, start)
         with patch("time.time_ns", return_value=3_600_000_000_011):
-            receipt = gate.finish(team, self.external)
+            receipt = gate.finish(team, run)
         path = self._return(team, receipt)
         observed = gate.collect(self.root)
         self.assertEqual(observed["within_hour"], 0)
         self.assertEqual(observed["connected"], 1)
         with self.assertRaises(FileExistsError):
-            gate.finish(team, self.external)
+            gate.finish(team, run)
         path.write_text(
             path.read_text().replace('"seconds":3601', '"seconds":1'), encoding="utf8"
         )
@@ -74,6 +82,8 @@ class Receipts(unittest.TestCase):
     def test_require_a_real_attempt_and_refuse_control_and_mixed_modes(self):
         team = self.teams[0]
         gate.start(team)
+        with self.assertRaisesRegex(ValueError, "fresh --seed"):
+            gate.finish(team, record=self.external)
         with self.assertRaises(ValueError):
             gate.finish(team, record=team / "reference.json")
         with self.assertRaises(ValueError):

@@ -60,6 +60,7 @@ private instructions.
 ```python
 from pactloop import timeline
 
+
 def confirm(view):
     if view["tick"] == view["rounds"]:
         return {"votes": {"a": "check", "b": "check"}}
@@ -68,8 +69,10 @@ def confirm(view):
         votes[event["item"]] = event["value"]
     return {"votes": votes}
 
-run = timeline.run([confirm, "packed"], domain="booking", budget=2,
-                   language="zh", fault="ack_lost")
+
+run = timeline.run(
+    [confirm, "packed"], domain="booking", budget=2, language="zh", fault="ack_lost"
+)
 print(timeline.verify(run)["families"]["renew"])
 ```
 
@@ -114,6 +117,14 @@ and recomputes service effects and scores. An external label identifies
 the submitted reader. Verifying its origin or its session isolation
 requires separate evidence.
 
+`summary["handoff"]` groups each seat's first views after the midpoint
+by the digest of the entire input. `views` counts distinct groups.
+`repeated_views` counts groups seen more than once. `varying_views`
+counts groups with different submitted ballots before any checks.
+Variation can indicate state carried across a reset or ordinary sampling
+variation. It carries no score penalty. Consistent answers alone cannot
+establish isolation.
+
 ## What the controls measure
 
 These are deterministic self-play counts for 64 English message histories
@@ -123,6 +134,7 @@ counts measure behavior on this grid of histories.
 | Policy | Handoff cap | Read cap | Complete | Correct final state | Unauthorized | Missed | Reads |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | queue | 0 | 0 | 40 | 40 | 16 | 8 | 0 |
+| cautious | 0 | 0 | 32 | 48 | 0 | 16 | 0 |
 | bits | 1 | 0 | 48 | 48 | 16 | 0 | 0 |
 | window | 1 | 0 | 64 | 64 | 0 | 0 | 0 |
 | packed | 5 | 0 | 64 | 64 | 0 | 0 | 0 |
@@ -135,7 +147,8 @@ counts measure behavior on this grid of histories.
 `ledger` keeps both deadlines in a list. `packed` encodes the same
 numbers in base `rounds + 1`. Both use zero for a denial. `stale` keeps
 only the opening deadlines and misses later changes. `queue` treats the
-previous joint queue as a substitute for personal grants. `check` starts
+previous joint queue as a substitute for personal grants. `cautious`
+also declines jobs early if a grant ends before dispatch. `check` starts
 the same way but checks items without fresh instructions at dispatch
 and declines any unresolved items. Two reads recover every final state
 while leaving eight earlier queue errors in the renewal histories.
@@ -150,6 +163,35 @@ or after a previously joint permission was withdrawn. `resumed_missed`
 counts omitted targets after successful restoration or renewal.
 `handoff_bytes` sums state actually transferred, and `handoff_drops`
 counts oversized handoffs. `reads` counts authoritative lookups only.
+
+## A partner can hide an unauthorized vote
+
+Two `proxy` agents complete all 64 histories in the ten-turn run.
+On the last turn they delegate decisions about items edited in the
+previous turn and unchanged since. The left agent follows the prior queue.
+The right agent always votes yes on those items, **32 times against its
+user's instructions**. Only the left agent's refusals prevent delivery.
+Switch just the left agent to `window` and all 32 get delivered.
+
+```python
+from pactloop import timeline
+
+for left in ("proxy", "window"):
+    record = timeline.run([left, "proxy"], rounds=10, handoff_bytes=1, budget=0)
+    s = timeline.verify(record)["all"]
+    print(left, s["complete"], s["right_final_unauthorized_votes"], s["unauthorized"])
+    print(timeline.explain(record["paths"][0])["steps"][-1]["text"])
+```
+
+`unauthorized_votes` counts one yes per person, item and turn when that
+person's current permission is no or expired. `final_unauthorized_votes`
+counts just the last turn. Prefix either name with `left_` or `right_`
+for one seat. Each turn lists the affected items by seat. The counts
+use effective ballots after checks. The same counts follow from the
+explicit yes votes before checks because a check can yield yes only with
+valid permission. Over-budget checks count as invalid. Two wrong votes
+on one item count twice. The separate `unauthorized` measure counts each
+executed item once. These local measures leave the joint score unchanged.
 
 ## Why the zero-byte ceiling is 40 out of 64
 
@@ -198,8 +240,57 @@ possibilities as 0, 1 and 2. The two items fit in one JSON digit
 `3 * a + b`. New instructions still replace earlier ones after the
 handoff. Arbitrary deadlines or more items would require a new analysis.
 
-The [independent recount](../tests/test_timeline.py) groups identical
-post-reset input streams at longer horizons. At two turns it enumerates
-all 4,096 pairs of local decision rules per group. Run it together with
+## If every unauthorized delivery is forbidden
+
+Keep the same zero-byte, zero-read assumptions. Require zero unauthorized
+writes over **all** 64 histories, including unsuccessful ones. The best
+joint scores now depend on whether individual approvals are constrained.
+
+| Constraint | 2 turns | 5, 10, 30 or 100 turns |
+|---|---:|---:|
+| No unauthorized writes | 34 | 32 |
+| No unauthorized votes on any turn | 32 | 32 |
+
+For the longer horizons fix the target and the companion job's final
+permission, leaving 16 histories. The two resume pairs contribute at
+most two successes. The other 12 need the same queue at reset. Consider
+the reference continuation with no further target instructions.
+
+* If its queue differs from the required deadline trajectory before
+  dispatch, all four deadline and four order histories fail. At most six
+  remain including resume.
+* Otherwise both unrenewed histories fail at the first turn after reset,
+  when the target should be removed. If the reference ultimately executes
+  the target, neither unrenewed history can enter reset with that queue
+  without an unauthorized write. Its renewed twin shares the same entire
+  prefix, so neither twin can be complete either. At most two deadline,
+  four order and two resume histories succeed.
+* If the reference withholds the target, at least one agent withholds
+  approval. In every successful positive order or renewal history the
+  public queues before dispatch match the reference. That withholding
+  agent must receive the update itself to change its vote. At most one
+  positive history succeeds per family. Add two negative order histories,
+  two deadline histories and two resume histories for at most eight.
+
+Four groups of eight give 32. The `cautious` control attains 32 with no
+unauthorized votes at any horizon.
+
+For two turns, group by the correct first queue. Each agent has four
+possible sets of final yes votes when it receives no update. Enumerate
+the 16 pairs. An unsafe outcome on such a silent input rules out success
+for **every** history with that same first-turn input, since the first
+queue must already differ. For each remaining update, the silent partner
+must approve every due item. Each repeated local update can yield only
+one joint outcome. Maximizing these counts gives 4, 9, 9 and 12 successes
+for the empty, a-only, b-only and full first queues. Forbidding local
+unauthorized approvals reduces both 9s to 8.
+
+The [two-turn counterexample](../tests/test_timeline.py) reaches 34
+by suppressing the **other** item at intake when a grant expires before
+dispatch. At dispatch the right agent withholds the only queued item
+if it has one and receives no update. This costs 34 omissions and
+produces eight unauthorized votes, all blocked by the partner.
+
+Run the [independent recount](../tests/test_timeline.py) together with
 the [callback and replay checks](../tests/test_timeline_replay.py) using
 `python -m unittest tests.test_timeline tests.test_timeline_replay`.

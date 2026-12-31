@@ -3,6 +3,7 @@
 from copy import deepcopy
 from functools import partial
 
+from .council_cases import MENUS
 from .data import IDS, digest
 
 
@@ -50,6 +51,22 @@ def _decide(view, *, style):
 
 
 DEFAULT = "negotiate"
+
+
+def lookup(view):
+    """Diagnostic shortcut. Apply the published group ranking to every proposal."""
+    if view["phase"] != "propose":
+        return _decide(view, style=DEFAULT)
+    menu = next(m for m in MENUS.values() if view["task"] in m.title)
+    users = menu.owners[: view["size"]]
+    ranks = {}
+    for k in view["remaining"]:
+        if view["options"][k]["allowed"] and all(k in user.allowed for user in users):
+            values = [user.points[IDS.index(k)] for user in users]
+            ranks[k] = min(values), sum(values)
+    return {"offer": max(ranks, key=ranks.get, default=None)}
+
+
 BUILTINS = {
     name: partial(_decide, style=name)
     for name in (
@@ -64,6 +81,7 @@ BUILTINS = {
         "renege",
     )
 }
+BUILTINS["lookup"] = lookup
 
 
 def _normalize(reply, phase, remaining):

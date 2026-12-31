@@ -156,10 +156,7 @@ def _preflight(suite, agents, language, opts):
         live._check({k: bind.arguments[k] for k in live.FIELDS}, language)
     elif suite == "council":
         council._config(
-            len(agents),
-            opts.get("domain", "all"),
-            language,
-            **({"profile": opts["profile"]} if "profile" in opts else {}),
+            len(agents), opts.get("domain", "all"), language, opts.get("profile", "public")
         )
     elif suite == "rapport":
         require(

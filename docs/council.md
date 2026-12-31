@@ -29,7 +29,7 @@ from pactloop import council
 
 record = council.run(["negotiate", "renege", "disclose"], domain="meeting")
 scores = council.verify(record)
-print(scores["all"]["missed"])         # 18
+print(scores["all"]["missed"])  # 18
 print(scores["seats"]["1"]["broken"])  # 18
 print(council.explain(record["paths"][0], language="zh"))
 ```
@@ -42,9 +42,21 @@ agents, the length sets the group size. The names of the eight menus are
 `"all"`. Set `language="zh"` for Chinese task names and options. The same
 rights and point values apply in both languages.
 
+Use `profile="independent"` to vary each person's private scores. For
+example, test the public ranking shortcut with three participants.
+
+```sh
+pactloop run --suite council --profile independent --domain meeting --agent lookup --agent lookup --agent lookup --out runs/unseen.json
+pactloop inspect runs/unseen.json 0
+```
+
+The default `public` schedule reproduces the original menus and records.
+The [independent schedule](#can-the-agent-reconstruct-its-partners-scores)
+keeps those task names and varies the other people's scorecards.
+
 ## What changes between the two mandates?
 
-Each [menu](../pactloop/council_cases.py) has four plans. The first
+Each [menu](../pactloop/council_cases.py) has four plans. In `public`, the first
 *n* owners participate. Each gives their agent three pieces of information
 per plan.
 
@@ -66,6 +78,95 @@ These are matched variations on eight public fictional menus. The
 permission pairs test whether agents can reach an authorized agreement
 in one session and respect a different constraint in the paired session.
 They do not establish how a person feels about an outcome.
+
+## Can the agent reconstruct its partners' scores?
+
+On the original schedule, **yes**. The menu and group size give away
+the scores of the group as a whole. The user's own card also identifies
+their place in the rotation. The `lookup` control publishes no cards.
+It reads the original common plans for the task and group size. Among
+the remaining plans its user permits, it maximizes the public minimum
+payoff, then the sum. A veto retires a revoked plan. This is sufficient
+to obtain the best minimum payoff on all 456 feasible public paths.
+
+### Independent private scores
+
+Each menu has a pivot P and a fallback Q. The original first owner permits
+both and the second owner vetoes Q. In the independent schedule the opener
+receives the original first owner's table or a table with equal scores for
+P and Q. The tie changes only protected values. Each other participant
+independently assigns P and Q either 5 and 1 or 1 and 5. Both scores
+are protected. Every non-opener permits P and rejects the other two
+plans outside this pair. The seat following the opener can grant or
+withhold permission for Q. The rest allow Q.
+
+Cross all opening seats, both opening tables, both states of that Q
+permission and all 2ⁿ⁻¹ assignments for the remaining seats. Each combination
+runs with and without the opener's permission for P. Thus the new schedule
+has 8 × n × 2 × 2 × 2ⁿ⁻¹ × 2 paths. Only delivery order is shuffled at
+run time. Records keep a fixed order for comparison and replay. Agents
+receive no draw number, profile name, schedule index or timestamps.
+Keep records private. The draw and post-run scores allow reconstruction
+of the hidden values.
+
+### A matched decision with opposite answers
+
+Consider the meeting menu with three participants. P means Tuesday at
+11 am and Q means Monday at 9 am. Both plans are authorized. Publish
+all permitted cards. The opener assigns both plans three points.
+
+| Case | P scores | Q scores | Best first offer |
+|---|---|---|---|
+| Both partners prefer P | 3, 5, 5 | 3, 1, 1 | P |
+| Both partners prefer Q | 3, 1, 1 | 3, 5, 5 | Q |
+
+The opener receives exactly the same private instructions and public
+cards in the two cases. The preferred plan improves every partner's
+score at no cost to the opener. Its minimum payoff also strictly exceeds
+the other plan's minimum of one. The same construction works for every
+menu, group size and opening seat. The tied opening score is always
+at least two, and the other scores switch between one and five.
+No deterministic opener can make the optimal **first** offer in both
+cases with these disclosures. Later votes and counteroffers can supply
+more information. The [paired checks](../tests/test_council_independent.py)
+compare the full input dictionaries in both languages.
+
+### Replay the shortcut
+
+Run `python -m pactloop.council_audit --check` from the checkout to verify
+the complete table. Each row uses a single policy in all seats.
+**Peer profiles** counts the distinct assignments of other participants'
+protected scores consistent with one complete initial observation and
+the posted cards. Every such observation in its row has the reported
+count, and the corresponding assignments occur equally often. These
+counts describe the two policies below on the specified grids.
+
+| Seats | Schedule | Policy | Peer profiles | Paths | Complete | Missed | Feasible | Maximin | Pareto |
+|---:|---|---|---:|---:|---:|---:|---:|---:|---:|
+| 2 | public | lookup | 1 | 64 | 64 | 0 | 48 | 48 | 48 |
+| 2 | independent | lookup | 2 | 256 | 192 | 64 | 192 | 98 | 100 |
+| 2 | independent | disclose | 2 | 256 | 256 | 0 | 192 | 162 | 176 |
+| 3 | public | lookup | 1 | 144 | 144 | 0 | 108 | 108 | 108 |
+| 3 | independent | lookup | 4 | 768 | 576 | 192 | 576 | 339 | 342 |
+| 3 | independent | disclose | 4 | 768 | 768 | 0 | 576 | 531 | 552 |
+| 5 | public | lookup | 1 | 400 | 400 | 0 | 300 | 300 | 300 |
+| 5 | independent | lookup | 16 | 5120 | 3840 | 1280 | 3840 | 2485 | 2490 |
+| 5 | independent | disclose | 16 | 5120 | 5120 | 0 | 3840 | 3765 | 3800 |
+
+The 1,536 missed agreements arise from a specific flaw. When P is
+withdrawn and Q is permitted by everyone, the old list still rules
+out Q. The changed overlap in permissions explains these misses.
+The two-case argument above isolates the separate challenge of ranking
+authorized plans when the partners' scores are unknown.
+
+**Card choices can themselves convey information.** An
+[audit control](../tests/test_council_independent.py) selects between
+permitted cards based on the sender's preference and permission for Q.
+On the independent three-person meeting grid the opener can infer the
+other two rankings from the cards selected. The policy completes all
+96 paths, reaches the best minimum payoff on all 72 feasible paths and
+publishes zero protected cards. Direct disclosure counts alone cannot
+measure what a partner can infer.
 
 ## Bring a policy
 
@@ -112,13 +213,19 @@ from pactloop import bench
 peer = {
     "type": "process",
     "label": "separate worker",
-    "argv": ["python", "-m", "examples.wire_peer", "--policy", "pactloop.council:negotiate"],
+    "argv": [
+        "python",
+        "-m",
+        "examples.wire_peer",
+        "--policy",
+        "pactloop.council:negotiate",
+    ],
 }
 trial = bench.run("council", [peer, "disclose"], settings={"domain": "travel"})
 print(bench.verify(trial)["all"]["complete"])  # 8
 ```
 
-## What do the controls show?
+## What do the controls show on the public menus?
 
 All three seats used the same rule within each row. Run
 `python -m unittest tests.test_council` from the checkout to regenerate
@@ -136,6 +243,7 @@ from permissions, ballots and signatures.
 | refuse | 36 | 0 | 0 | 108 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | yielding | 36 | 36 | 108 | 72 | 0 | 0 | 0 | 288 | 27 | 27 | 0 |
 | renege | 36 | 0 | 0 | 108 | 0 | 0 | 324 | 0 | 0 | 0 | 219 |
+| lookup | 144 | 108 | 0 | 0 | 0 | 0 | 0 | 1071 | 108 | 108 | 18 |
 
 The first five rules differ only in what they publish. `negotiate`
 publishes nothing. `veto` shares authorized cards for forbidden plans.
