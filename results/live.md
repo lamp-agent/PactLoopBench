@@ -195,8 +195,17 @@ python -m examples.review_alignment --language zh --order aa --out runs/shared.j
 python -m pactloop.cli compare runs/split.json runs/shared.json --report runs/routing.html
 ```
 
-The [six answer files](live/) contain first responses to fictional
-instructions. This is one checkpoint, prompt template, grammar and
+## Original model responses
+
+Each file contains first responses to fictional instructions. Check the
+ordered prompt hashes against the corresponding replay.
+
+| Language | Sender only · 384 calls | Recipient only · 384 calls | Both seats · 768 calls |
+| --- | --- | --- | --- |
+| English | [Sender](live/en-left.json) | [Recipient](live/en-right.json) | [Both](live/en-both.json) |
+| Chinese | [Sender](live/zh-left.json) | [Recipient](live/zh-right.json) | [Both](live/zh-both.json) |
+
+This is one checkpoint, prompt template, grammar and
 message service. The [one-letter reader](reader.md) uses a different task
 and input. Neither provides a general estimate of a user's willingness
 to delegate or a model's sensitivity to social pressure.
