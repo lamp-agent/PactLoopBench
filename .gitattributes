@@ -1,5 +1,7 @@
 * text=auto eol=lf
 *.png binary
+*.gz binary
+results/integrations/*.json.gz linguist-generated=true
 results/**/*.json linguist-generated=true
 results/*.json linguist-generated=true
 welfare.html linguist-generated=true

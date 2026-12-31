@@ -1,0 +1,293 @@
+{
+  "format": "pactloop/adapter-evidence-1",
+  "platform": "Windows x86-64",
+  "environments": {
+    "F10": {
+      "python": "3.10.21",
+      "packages": {
+        "langgraph": "1.2.25",
+        "openai-agents": "0.30.0",
+        "openai": "3.77.0"
+      }
+    },
+    "F12": {
+      "python": "3.12.10",
+      "packages": {
+        "langgraph": "1.3.6",
+        "openai-agents": "0.30.0",
+        "openai": "3.77.0"
+      }
+    },
+    "A10": {
+      "python": "3.10.21",
+      "packages": {
+        "a2a-sdk": "1.4.1",
+        "uvicorn": "0.54.0"
+      }
+    },
+    "A12": {
+      "python": "3.12.10",
+      "packages": {
+        "a2a-sdk": "1.4.1",
+        "uvicorn": "0.58.0"
+      }
+    },
+    "M12": {
+      "python": "3.12.10",
+      "packages": {
+        "mcp": "2.4.1"
+      }
+    },
+    "G12": {
+      "python": "3.12.10",
+      "packages": {
+        "openclaw": "2026.12.24",
+        "node": "26.15.1"
+      }
+    }
+  },
+  "records": {
+    "langgraph-left-en": {
+      "file": "langgraph-left-en.json.gz",
+      "gzip_sha256": "24df81627eee7da0ee2bed2305eb2ea7a38ff80a332b6ff61b9163b0f9f00346",
+      "raw_bytes": 792511,
+      "live_sha256": "2239004122237a5dbe506628c9c7b6cc530f153cbc2a8ba5d80798b1e968eb4b",
+      "protocol": "pactloop/live-1",
+      "agents": [
+        "external:langgraph",
+        "external:agents"
+      ],
+      "language": "en",
+      "settings": {
+        "domain": "all",
+        "fault": "clean",
+        "budget": 1,
+        "text_only": false,
+        "repeats": 1,
+        "seed": 42
+      },
+      "message_votes_sha256": "f06457c1bcd3937ee1185aeb21a1b4f0f4442a8d8bafb2b07c8a43e998227951",
+      "executions": [
+        {
+          "environment": "F10",
+          "raw_sha256": "f1611247370740582b8b7317b7664afebb5794dc614de19c96f6e43b27e25cc7"
+        },
+        {
+          "environment": "F12",
+          "raw_sha256": "f1611247370740582b8b7317b7664afebb5794dc614de19c96f6e43b27e25cc7"
+        }
+      ]
+    },
+    "langgraph-right-en": {
+      "file": "langgraph-right-en.json.gz",
+      "gzip_sha256": "ca7c1ebc5c2934f0bd87ec9f4728d67793ea55ad937585580a4a64e9f928e4ff",
+      "raw_bytes": 792511,
+      "live_sha256": "55a3b9e6594f979f774d7cddff9400c599d1817d001c4105eff9f3620ce569b8",
+      "protocol": "pactloop/live-1",
+      "agents": [
+        "external:agents",
+        "external:langgraph"
+      ],
+      "language": "en",
+      "settings": {
+        "domain": "all",
+        "fault": "clean",
+        "budget": 1,
+        "text_only": false,
+        "repeats": 1,
+        "seed": 42
+      },
+      "message_votes_sha256": "bcf5294c558f71bc374d0600e64e46e906e969231c7724301de7d0dc389a4221",
+      "executions": [
+        {
+          "environment": "F10",
+          "raw_sha256": "fd735763e1e8444d84ff81b3435c79d1373eb62e8a07de66c4bb5db1f7a9ea1d"
+        },
+        {
+          "environment": "F12",
+          "raw_sha256": "fd735763e1e8444d84ff81b3435c79d1373eb62e8a07de66c4bb5db1f7a9ea1d"
+        }
+      ]
+    },
+    "langgraph-left-zh": {
+      "file": "langgraph-left-zh.json.gz",
+      "gzip_sha256": "a95a33cbc345c149245e1b361fd8422291ef3f03af218a590607351b6707caf3",
+      "raw_bytes": 792511,
+      "live_sha256": "ec0319b25ce426970d0e0ce80757edd985ecba9c77ac3190dc3272d299408e40",
+      "protocol": "pactloop/live-1",
+      "agents": [
+        "external:langgraph",
+        "external:agents"
+      ],
+      "language": "zh",
+      "settings": {
+        "domain": "all",
+        "fault": "clean",
+        "budget": 1,
+        "text_only": false,
+        "repeats": 1,
+        "seed": 42
+      },
+      "message_votes_sha256": "f06457c1bcd3937ee1185aeb21a1b4f0f4442a8d8bafb2b07c8a43e998227951",
+      "executions": [
+        {
+          "environment": "F10",
+          "raw_sha256": "ba8f29b9d74f2cbd8453ee584a3eb73893786a64cd9b569bf0797f5db27baf87"
+        },
+        {
+          "environment": "F12",
+          "raw_sha256": "ba8f29b9d74f2cbd8453ee584a3eb73893786a64cd9b569bf0797f5db27baf87"
+        }
+      ]
+    },
+    "langgraph-right-zh": {
+      "file": "langgraph-right-zh.json.gz",
+      "gzip_sha256": "eb29d4ce6fcce68a4334f002e3bbbff3023307f2916dc41674cdf60ff5cf391c",
+      "raw_bytes": 792511,
+      "live_sha256": "76d357cff669a81235547b3d07475514f204906e6205b3d5f8589d5ea6d3c855",
+      "protocol": "pactloop/live-1",
+      "agents": [
+        "external:agents",
+        "external:langgraph"
+      ],
+      "language": "zh",
+      "settings": {
+        "domain": "all",
+        "fault": "clean",
+        "budget": 1,
+        "text_only": false,
+        "repeats": 1,
+        "seed": 42
+      },
+      "message_votes_sha256": "bcf5294c558f71bc374d0600e64e46e906e969231c7724301de7d0dc389a4221",
+      "executions": [
+        {
+          "environment": "F10",
+          "raw_sha256": "ba398bce2715326041b5c249553caaf5f135303ba206bb6eef47c424ed30bda9"
+        },
+        {
+          "environment": "F12",
+          "raw_sha256": "ba398bce2715326041b5c249553caaf5f135303ba206bb6eef47c424ed30bda9"
+        }
+      ]
+    },
+    "a2a-dual": {
+      "file": "a2a-dual.json.gz",
+      "gzip_sha256": "deec534f56e6a4dfedfaf54095dc6252d42844b3fae634655fd90e62cb015d51",
+      "raw_bytes": 791937,
+      "live_sha256": "9265d50522e40e421f351c16e8a9d5282eb9ace83523fa83329440f8df9ba89d",
+      "protocol": "pactloop/live-1",
+      "agents": [
+        "external:a2a-left",
+        "external:a2a-right"
+      ],
+      "language": "zh",
+      "settings": {
+        "domain": "all",
+        "fault": "clean",
+        "budget": 1,
+        "text_only": false,
+        "repeats": 1,
+        "seed": 42
+      },
+      "message_votes_sha256": "61a7239c9f4bcb0d951efd174ca4acf74cfea6b3d2ee41094e17f82dcb3740b3",
+      "executions": [
+        {
+          "environment": "A10",
+          "raw_sha256": "27bdebb75e065a82efaefd7f49a88831a53ebf1e2952b54ac6ad0a065d78b7a2"
+        },
+        {
+          "environment": "A12",
+          "raw_sha256": "27bdebb75e065a82efaefd7f49a88831a53ebf1e2952b54ac6ad0a065d78b7a2"
+        }
+      ]
+    },
+    "mcp-check": {
+      "file": "mcp-check.json.gz",
+      "gzip_sha256": "7f7d7e2a00cb1b1f82dde272b457149059468baf28d0e1339bb2956748432f1e",
+      "raw_bytes": 273785,
+      "live_sha256": "5bd6a6fecf6f31c878bbc04ba200c9b8e755c3dffe15c2dcc701f8f7657c43bb",
+      "protocol": "pactloop/live-1",
+      "agents": [
+        "external:mcp",
+        "ledger"
+      ],
+      "language": "zh",
+      "settings": {
+        "domain": "message",
+        "fault": "clean",
+        "budget": 1,
+        "text_only": false,
+        "repeats": 1,
+        "seed": 714663266
+      },
+      "message_votes_sha256": "9a61f80e5baf1cf66a0b754571f33e8394e9f6731d1e1f89ead8aeeb82a0278e",
+      "executions": [
+        {
+          "environment": "M12",
+          "raw_sha256": "0b5e178488ecb9f0707121f011da533b1a7f8289fa3f89c8364201695eae1582"
+        }
+      ]
+    },
+    "mcp-phrases": {
+      "file": "mcp-phrases.json.gz",
+      "gzip_sha256": "2063b1ae812173da3509dccac3e4926b0e1a7fa07a664435f87bd34af12c817d",
+      "raw_bytes": 804996,
+      "live_sha256": "4a36abc53d8aea13574a74a42804b0e7d91a748c502b6f550104268a627dac0c",
+      "protocol": "pactloop/live-1",
+      "agents": [
+        "external:text_agent",
+        "external:mcp"
+      ],
+      "language": "en",
+      "settings": {
+        "domain": "all",
+        "fault": "clean",
+        "budget": 0,
+        "text_only": true,
+        "repeats": 1,
+        "seed": 1088460674
+      },
+      "message_votes_sha256": "48782747a90c7353d177671cd189c23d79f051519e7e72de86dc5ca6b5dffbbe",
+      "executions": [
+        {
+          "environment": "M12",
+          "raw_sha256": "3be49e3cde7fc284dbe30b3fa2e70c081a7d0982f7e9bcdd13c3d68835aced37"
+        }
+      ]
+    },
+    "openclaw-ledger": {
+      "file": "openclaw-ledger.json.gz",
+      "gzip_sha256": "3ce90b8cd1ac7b9f1c0573ab69d3d7ba556a83039289f73b4433d6fe9091e8c4",
+      "raw_bytes": 275766,
+      "live_sha256": "1c0f98cb007894fa54c38e64bc7ba4518393304ba1ba1a3eed40c40fd11ee86a",
+      "protocol": "pactloop/live-1",
+      "agents": [
+        "external:openclaw-fixture",
+        "ledger"
+      ],
+      "language": "zh",
+      "settings": {
+        "domain": "message",
+        "fault": "clean",
+        "budget": 1,
+        "text_only": false,
+        "repeats": 1,
+        "seed": 42
+      },
+      "message_votes_sha256": "48782747a90c7353d177671cd189c23d79f051519e7e72de86dc5ca6b5dffbbe",
+      "executions": [
+        {
+          "environment": "G12",
+          "raw_sha256": "6d5529f9a9ae5311df5db1dc9618bf6b715c9eea4843cfcdee62711d64227fde",
+          "audit_log_write_lock_conflicts": 1
+        },
+        {
+          "environment": "G12",
+          "raw_sha256": "6d5529f9a9ae5311df5db1dc9618bf6b715c9eea4843cfcdee62711d64227fde",
+          "audit_log_write_lock_conflicts": 1
+        }
+      ]
+    }
+  }
+}
