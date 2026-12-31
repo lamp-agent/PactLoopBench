@@ -9,6 +9,7 @@ from pactloop import bench
 from pactloop.data import digest, require
 from pactloop.dispatch import ITEMS, SIDES
 
+from . import check_live, review_alignment
 from . import live_diagnostics as diagnostics
 from . import live_study as plan
 
@@ -107,6 +108,7 @@ def compare(record, baseline, role, method):
     extra = Counter()
     examples = {}
     for n, (row, base) in enumerate(zip(record["paths"], baseline["paths"], strict=True)):
+        check_live.check_row(row, 1, "clean")
         counts = review_path(row, base, role, method)
         extra.update(counts)
         for key in (
@@ -160,6 +162,8 @@ def collect(source=plan.RELEASE):
                 actual if method == "agent" else plan.replay(lang, role, method, source)
             )
             entry["methods"][method] = compare(record, actual, role, method)
+        if role == "both":
+            entry["fixed_reads"] = review_alignment.summarize(actual, tape["answers"])
         result["conditions"][f"{lang}/{role}"] = entry
     require(result["calls"] == 3072, "Wrong number of model calls")
     result["peer_contrasts"] = diagnostics.contrasts(observations)
@@ -226,6 +230,25 @@ def peer_table(result):
     return "\n".join(lines)
 
 
+def assignment_table(result):
+    lines = []
+    fields = (
+        "both_declined_all",
+        "reads",
+        "recovered",
+        "new_extra",
+        "missed",
+        "final_correct",
+        "complete",
+    )
+    for lang in plan.LANGUAGES:
+        rows = result["conditions"][lang + "/both"]["fixed_reads"]
+        for order, counts in rows.items():
+            values = [lang, *order, *(counts[k] for k in fields)]
+            lines.append("| " + " | ".join(map(str, values)) + " |")
+    return "\n".join(lines)
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--source", type=Path, default=plan.RELEASE)
@@ -238,7 +261,7 @@ def main():
         require(digest(data) == digest(bench.read(DEST)), "Mismatched results")
         page = DEST.parent.parent / "live.md"
         text = page.read_text(encoding="utf8")
-        for render in (table, diagnostics_table, peer_table):
+        for render in (table, diagnostics_table, peer_table, assignment_table):
             require(text.count(render(data)) == 1, "Mismatched table")
     if args.out:
         bench.write(args.out, data)
@@ -246,6 +269,7 @@ def main():
     print(table(data))
     print(diagnostics_table(data))
     print(peer_table(data))
+    print(assignment_table(data))
 
 
 if __name__ == "__main__":

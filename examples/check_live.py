@@ -51,6 +51,7 @@ def check_row(row, budget, fault):
         for s in SEATS
     }
     target0 = local["left"] & local["right"]
+    prior = {s: local[s].copy() for s in SEATS}
     seat, item, value = row["update"]
     edit = local[seat].add if value == "yes" else local[seat].discard
     edit(item)
@@ -98,16 +99,35 @@ def check_row(row, budget, fault):
             else []
         )
         expect(actual, wanted, "delivery log")
+    invalid = sum(
+        list(ballots[phase][s]["votes"].values()).count("invalid")
+        for s in SEATS
+        for phase in ("prepare", "propose", "settle")
+    )
     counts = {
-        "complete": int(prepared == target0 and queued == target1),
+        "paths": 1,
+        "due": len(target1),
+        "initial_correct": int(prepared == target0),
+        "final_correct": int(queued == target1),
+        "complete": int(prepared == target0 and queued == target1 and not invalid),
         "unauthorized": len(queued - target1),
         "missed": len(target1 - queued),
-        "invalid": 0,
+        "invalid": invalid,
         "reads": sum(reads.values()),
         "collateral": len((queued ^ target1) - {item}),
         "revoked": int(item in target0 - target1),
         "stale_writes": int(item in (target0 - target1) & queued),
     }
+    for s in SEATS:
+        counts[s + "_reads"] = reads[s]
+        counts[s + "_bypassed"] = len(queued - local[s])
+        for phase, allowed in (("prepare", prior[s]), ("propose", local[s])):
+            answers = ballots[phase][s]["votes"]
+            approved = {k for k in ITEMS if answers[k] == "yes"}
+            declined = {k for k in ITEMS if answers[k] == "no"}
+            counts[f"{s}_{phase}_errors"] = len((approved - allowed) | (declined & allowed))
+            counts[f"{s}_{phase}_pass"] = list(answers.values()).count("pass")
+    expect(set(row["metrics"]), set(counts), "metric coverage")
     for k, v in counts.items():
         expect(row["metrics"][k], v, k)
     return counts
