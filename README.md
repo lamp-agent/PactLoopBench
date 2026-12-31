@@ -77,6 +77,9 @@ fictional. Compliance with a request cannot establish how a person feels.
 - [Fourteen integration runs](results/integrations.md) exercise five real
   local integrations with deterministic policies. Replay them from the
   archived decisions without installing the SDKs.
+- The [kit's local model](results/reader.md) completed 40/256 histories
+  under each of two memory policies. Keeping both votes reduced misses
+  by 12 and added 20 unauthorized deliveries on this public example.
 - [Earlier model decisions](results/pact.md) show why more memory can
   backfire. In one Chinese 27B comparison, saving both votes raised
   completion from 595 to 668 of 768 and unauthorized actions from 44 to 52.

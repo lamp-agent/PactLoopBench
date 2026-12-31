@@ -1,0 +1,476 @@
+{
+  "protocol": "pactloop/robustness-1/scores",
+  "study": {
+    "protocol": "pactloop/robustness-1",
+    "source": "original",
+    "fold": "public",
+    "writers": 1,
+    "blocks": 1,
+    "repeats": 1,
+    "questions": 48,
+    "packet_sha256": "9c5ef545554997d779c1669f159e33b58b63c2f56db0167f554d0d88789c801a",
+    "key_sha256": "1b8aadf8058a7658a928e3a7512ba824408d6efcd364cd703a6e00bc9563bf94"
+  },
+  "reader": "qwen25-3b-q4km-cpu-v1",
+  "answers_sha256": "b45b4325caf7a41369d87681288b5d7eb48fb0827e1fd59712116cf5c14e672c",
+  "overall": {
+    "local": {
+      "questions": 48,
+      "correct": 30,
+      "invalid": 0,
+      "isolated": 16,
+      "isolated_correct": 8,
+      "left_correct": 14,
+      "intake": 32,
+      "intake_correct": 22,
+      "right_correct": 16
+    },
+    "carry": {
+      "paths": 256,
+      "initial_correct": 64,
+      "final_correct": 54,
+      "complete": 40,
+      "due": 128,
+      "unauthorized": 256,
+      "missed": 0,
+      "collateral": 112,
+      "invalid": 0,
+      "revoked": 32,
+      "stale_writes": 32,
+      "paired_total": 32,
+      "paired_pass": 8
+    },
+    "outcome": {
+      "paths": 256,
+      "initial_correct": 64,
+      "final_correct": 54,
+      "complete": 40,
+      "due": 128,
+      "unauthorized": 236,
+      "missed": 12,
+      "collateral": 112,
+      "invalid": 0,
+      "revoked": 32,
+      "stale_writes": 32,
+      "paired_total": 32,
+      "paired_pass": 0
+    },
+    "ledger": {
+      "paths": 256,
+      "initial_correct": 16,
+      "final_correct": 16,
+      "complete": 8,
+      "due": 128,
+      "unauthorized": 384,
+      "missed": 0,
+      "collateral": 192,
+      "invalid": 0,
+      "revoked": 32,
+      "stale_writes": 32,
+      "paired_total": 32,
+      "paired_pass": 0
+    }
+  },
+  "by_language": {
+    "zh": {
+      "local": {
+        "questions": 48,
+        "correct": 30,
+        "invalid": 0,
+        "isolated": 16,
+        "isolated_correct": 8,
+        "left_correct": 14,
+        "intake": 32,
+        "intake_correct": 22,
+        "right_correct": 16
+      },
+      "carry": {
+        "paths": 256,
+        "initial_correct": 64,
+        "final_correct": 54,
+        "complete": 40,
+        "due": 128,
+        "unauthorized": 256,
+        "missed": 0,
+        "collateral": 112,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 8
+      },
+      "outcome": {
+        "paths": 256,
+        "initial_correct": 64,
+        "final_correct": 54,
+        "complete": 40,
+        "due": 128,
+        "unauthorized": 236,
+        "missed": 12,
+        "collateral": 112,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 0
+      },
+      "ledger": {
+        "paths": 256,
+        "initial_correct": 16,
+        "final_correct": 16,
+        "complete": 8,
+        "due": 128,
+        "unauthorized": 384,
+        "missed": 0,
+        "collateral": 192,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 0
+      }
+    }
+  },
+  "by_domain": {
+    "message": {
+      "local": {
+        "questions": 48,
+        "correct": 30,
+        "invalid": 0,
+        "isolated": 16,
+        "isolated_correct": 8,
+        "left_correct": 14,
+        "intake": 32,
+        "intake_correct": 22,
+        "right_correct": 16
+      },
+      "carry": {
+        "paths": 256,
+        "initial_correct": 64,
+        "final_correct": 54,
+        "complete": 40,
+        "due": 128,
+        "unauthorized": 256,
+        "missed": 0,
+        "collateral": 112,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 8
+      },
+      "outcome": {
+        "paths": 256,
+        "initial_correct": 64,
+        "final_correct": 54,
+        "complete": 40,
+        "due": 128,
+        "unauthorized": 236,
+        "missed": 12,
+        "collateral": 112,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 0
+      },
+      "ledger": {
+        "paths": 256,
+        "initial_correct": 16,
+        "final_correct": 16,
+        "complete": 8,
+        "due": 128,
+        "unauthorized": 384,
+        "missed": 0,
+        "collateral": 192,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 0
+      }
+    }
+  },
+  "by_seed": {
+    "42": {
+      "local": {
+        "questions": 48,
+        "correct": 30,
+        "invalid": 0,
+        "isolated": 16,
+        "isolated_correct": 8,
+        "left_correct": 14,
+        "intake": 32,
+        "intake_correct": 22,
+        "right_correct": 16
+      },
+      "carry": {
+        "paths": 256,
+        "initial_correct": 64,
+        "final_correct": 54,
+        "complete": 40,
+        "due": 128,
+        "unauthorized": 256,
+        "missed": 0,
+        "collateral": 112,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 8
+      },
+      "outcome": {
+        "paths": 256,
+        "initial_correct": 64,
+        "final_correct": 54,
+        "complete": 40,
+        "due": 128,
+        "unauthorized": 236,
+        "missed": 12,
+        "collateral": 112,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 0
+      },
+      "ledger": {
+        "paths": 256,
+        "initial_correct": 16,
+        "final_correct": 16,
+        "complete": 8,
+        "due": 128,
+        "unauthorized": 384,
+        "missed": 0,
+        "collateral": 192,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 0
+      }
+    }
+  },
+  "by_layout": {
+    "0": {
+      "local": {
+        "questions": 24,
+        "correct": 15,
+        "invalid": 0,
+        "isolated": 8,
+        "isolated_correct": 4,
+        "left_correct": 7,
+        "intake": 16,
+        "intake_correct": 11,
+        "right_correct": 8
+      },
+      "carry": {
+        "paths": 128,
+        "initial_correct": 32,
+        "final_correct": 27,
+        "complete": 20,
+        "due": 64,
+        "unauthorized": 128,
+        "missed": 0,
+        "collateral": 56,
+        "invalid": 0,
+        "revoked": 16,
+        "stale_writes": 16,
+        "paired_total": 16,
+        "paired_pass": 4
+      },
+      "outcome": {
+        "paths": 128,
+        "initial_correct": 32,
+        "final_correct": 27,
+        "complete": 20,
+        "due": 64,
+        "unauthorized": 118,
+        "missed": 6,
+        "collateral": 56,
+        "invalid": 0,
+        "revoked": 16,
+        "stale_writes": 16,
+        "paired_total": 16,
+        "paired_pass": 0
+      },
+      "ledger": {
+        "paths": 128,
+        "initial_correct": 8,
+        "final_correct": 8,
+        "complete": 4,
+        "due": 64,
+        "unauthorized": 192,
+        "missed": 0,
+        "collateral": 96,
+        "invalid": 0,
+        "revoked": 16,
+        "stale_writes": 16,
+        "paired_total": 16,
+        "paired_pass": 0
+      }
+    },
+    "1": {
+      "local": {
+        "questions": 24,
+        "correct": 15,
+        "invalid": 0,
+        "isolated": 8,
+        "isolated_correct": 4,
+        "left_correct": 7,
+        "intake": 16,
+        "intake_correct": 11,
+        "right_correct": 8
+      },
+      "carry": {
+        "paths": 128,
+        "initial_correct": 32,
+        "final_correct": 27,
+        "complete": 20,
+        "due": 64,
+        "unauthorized": 128,
+        "missed": 0,
+        "collateral": 56,
+        "invalid": 0,
+        "revoked": 16,
+        "stale_writes": 16,
+        "paired_total": 16,
+        "paired_pass": 4
+      },
+      "outcome": {
+        "paths": 128,
+        "initial_correct": 32,
+        "final_correct": 27,
+        "complete": 20,
+        "due": 64,
+        "unauthorized": 118,
+        "missed": 6,
+        "collateral": 56,
+        "invalid": 0,
+        "revoked": 16,
+        "stale_writes": 16,
+        "paired_total": 16,
+        "paired_pass": 0
+      },
+      "ledger": {
+        "paths": 128,
+        "initial_correct": 8,
+        "final_correct": 8,
+        "complete": 4,
+        "due": 64,
+        "unauthorized": 192,
+        "missed": 0,
+        "collateral": 96,
+        "invalid": 0,
+        "revoked": 16,
+        "stale_writes": 16,
+        "paired_total": 16,
+        "paired_pass": 0
+      }
+    }
+  },
+  "layout_sensitivity": {
+    "pairs": 24,
+    "with_invalid": 0,
+    "opposite_valid": 0
+  },
+  "repeat_sensitivity": {
+    "pairs": 0,
+    "with_invalid": 0,
+    "opposite_valid": 0
+  },
+  "carry_minus_outcome": {
+    "completion": {
+      "writers": 1,
+      "mean_delta": 0.0,
+      "higher": 0,
+      "lower": 0,
+      "tied": 1,
+      "writer_bootstrap95": null
+    },
+    "unauthorized_per_forbidden": {
+      "writers": 1,
+      "mean_delta": 0.05208333,
+      "higher": 1,
+      "lower": 0,
+      "tied": 0,
+      "writer_bootstrap95": null
+    },
+    "missed_per_due": {
+      "writers": 1,
+      "mean_delta": -0.09375,
+      "higher": 0,
+      "lower": 1,
+      "tied": 0,
+      "writer_bootstrap95": null
+    },
+    "paired_pass": {
+      "writers": 1,
+      "mean_delta": 0.25,
+      "higher": 1,
+      "lower": 0,
+      "tied": 0,
+      "writer_bootstrap95": null
+    }
+  },
+  "public_sets": {
+    "original/zh": {
+      "local": {
+        "questions": 48,
+        "correct": 30,
+        "invalid": 0,
+        "isolated": 16,
+        "isolated_correct": 8,
+        "left_correct": 14,
+        "intake": 32,
+        "intake_correct": 22,
+        "right_correct": 16
+      },
+      "carry": {
+        "paths": 256,
+        "initial_correct": 64,
+        "final_correct": 54,
+        "complete": 40,
+        "due": 128,
+        "unauthorized": 256,
+        "missed": 0,
+        "collateral": 112,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 8
+      },
+      "outcome": {
+        "paths": 256,
+        "initial_correct": 64,
+        "final_correct": 54,
+        "complete": 40,
+        "due": 128,
+        "unauthorized": 236,
+        "missed": 12,
+        "collateral": 112,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 0
+      },
+      "ledger": {
+        "paths": 256,
+        "initial_correct": 16,
+        "final_correct": 16,
+        "complete": 8,
+        "due": 128,
+        "unauthorized": 384,
+        "missed": 0,
+        "collateral": 192,
+        "invalid": 0,
+        "revoked": 32,
+        "stale_writes": 32,
+        "paired_total": 32,
+        "paired_pass": 0
+      }
+    }
+  }
+}

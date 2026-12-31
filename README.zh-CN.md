@@ -54,6 +54,7 @@ pactloop compare runs/before.json runs/after.json --report changes.html --fail-o
 
 - [19 组基线](results/controls.md)中，记住公开菜单的规则在原来的 608 条协商路径上全部通过。[搭档偏好独立变化](docs/council.md)后，6,144 条里漏办了 1,536 条。
 - [五类接入实测](results/integrations.md)保留了 14 次本机运行的决策记录。规则代理通过真实框架运行，离线复核无需安装框架。
+- [离线包的参考模型](results/reader.md)在两种记忆策略下都完成了 40/256 条路径。保留个人决定后，少漏办 12 项，也多执行了 20 项未获授权的操作。
 - [此前的模型实验](results/pact.md)显示，记住错误判断也有代价。中文 27B 的一组对照中，完成数从 595/768 升至 668/768，越权执行也从 44 次升至 52 次。[换一种说法](results/pact-reword.md)也可能改变成绩。
 
 ## 参与独立验收
